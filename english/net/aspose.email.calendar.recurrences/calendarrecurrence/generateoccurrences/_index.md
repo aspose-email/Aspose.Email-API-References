@@ -1,14 +1,14 @@
 ---
 title: CalendarRecurrence.GenerateOccurrences
 second_title: Aspose.Email for .NET API Reference
-description: CalendarRecurrence method. Generates the occurrences
+description: CalendarRecurrence method. Generates every occurrence of the series from its start date onwards
 type: docs
 weight: 110
 url: /net/aspose.email.calendar.recurrences/calendarrecurrence/generateoccurrences/
 ---
 ## GenerateOccurrences() {#generateoccurrences}
 
-Generates the occurrences.
+Generates every occurrence of the series, from its start date onwards.
 
 ```csharp
 public DateCollection GenerateOccurrences()
@@ -16,13 +16,17 @@ public DateCollection GenerateOccurrences()
 
 ### Return Value
 
-Collection of dates[`DateCollection`](../../datecollection/).
+A [`DateCollection`](../../datecollection/) with the dates the series falls on, in ascending order.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| Exception | throws if StartDate is not set. |
+| [AsposeException](../../../aspose.email/asposeexception/) | [`StartDate`](../startdate/) is not set. |
+
+## Remarks
+
+A series that never ends would produce an unbounded number of dates, so generation stops at the end of the year 9000. Use `GenerateOccurrences` or `GenerateOccurrences` to ask for a smaller set.
 
 ### See Also
 
@@ -35,7 +39,7 @@ Collection of dates[`DateCollection`](../../datecollection/).
 
 ## GenerateOccurrences(int) {#generateoccurrences_1}
 
-Generates n next occurrences.
+Generates the first occurrences of the series, at most the requested number of them.
 
 ```csharp
 public DateCollection GenerateOccurrences(int nNextOccurrences)
@@ -43,18 +47,22 @@ public DateCollection GenerateOccurrences(int nNextOccurrences)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| nNextOccurrences | Int32 | The amount of needed occurrences. |
+| nNextOccurrences | Int32 | The number of occurrences to generate. |
 
 ### Return Value
 
-Collection of dates[`DateCollection`](../../datecollection/).
+A [`DateCollection`](../../datecollection/) with up to *nNextOccurrences* dates, in ascending order. Fewer are returned when the series ends first.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| Exception | throws if StartDate is not set. |
-| ArgumentOutOfRangeException | throws if amount of needed occurrences is less or equal zero. |
+| [AsposeException](../../../aspose.email/asposeexception/) | [`StartDate`](../startdate/) is not set. |
+| ArgumentOutOfRangeException | *nNextOccurrences* is less than or equal to zero. |
+
+## Remarks
+
+Use this overload for a series that never ends, where generating every occurrence is not possible.
 
 ### See Also
 
@@ -67,7 +75,7 @@ Collection of dates[`DateCollection`](../../datecollection/).
 
 ## GenerateOccurrences(DateTime, DateTime) {#generateoccurrences_2}
 
-Generates the occurrences.
+Generates the occurrences of the series that fall within the specified range of dates.
 
 ```csharp
 public DateCollection GenerateOccurrences(DateTime rangeStart, DateTime rangeEnd)
@@ -75,18 +83,31 @@ public DateCollection GenerateOccurrences(DateTime rangeStart, DateTime rangeEnd
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| rangeStart | DateTime | The range start. |
-| rangeEnd | DateTime | The range end. |
+| rangeStart | DateTime | The first date to consider. |
+| rangeEnd | DateTime | The last date to consider. |
 
 ### Return Value
 
-Collection of dates[`DateCollection`](../../datecollection/).
+A [`DateCollection`](../../datecollection/) with the dates within the range, in ascending order.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| Exception | throws if StartDate is not set |
+| [AsposeException](../../../aspose.email/asposeexception/) | [`StartDate`](../startdate/) is not set. |
+
+## Remarks
+
+Use this overload to fill a calendar view, by asking only for the occurrences of the period on screen.
+
+## Examples
+
+[C#]
+
+```csharp
+DateCollection dates = recurrence.GenerateOccurrences(
+    new DateTime(2026, 11, 1), new DateTime(2026, 11, 30));
+```
 
 ### See Also
 
@@ -99,7 +120,7 @@ Collection of dates[`DateCollection`](../../datecollection/).
 
 ## GenerateOccurrences(DateTime, DateTime, int) {#generateoccurrences_3}
 
-Generates n next occurrences.
+Generates the occurrences of the series that fall within the specified range of dates, at most the requested number of them.
 
 ```csharp
 public DateCollection GenerateOccurrences(DateTime rangeStart, DateTime rangeEnd, 
@@ -108,20 +129,20 @@ public DateCollection GenerateOccurrences(DateTime rangeStart, DateTime rangeEnd
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| rangeStart | DateTime | The range start. |
-| rangeEnd | DateTime | The range end. |
-| nNextOccurrences | Int32 | The amount of needed occurrences. |
+| rangeStart | DateTime | The first date to consider. |
+| rangeEnd | DateTime | The last date to consider. |
+| nNextOccurrences | Int32 | The number of occurrences to generate. |
 
 ### Return Value
 
-Collection of dates[`DateCollection`](../../datecollection/).
+A [`DateCollection`](../../datecollection/) with up to *nNextOccurrences* dates from within the range, in ascending order.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| Exception | throws if StartDate is not set. |
-| ArgumentOutOfRangeException | throws if amount of needed occurrences is less or equal zero. |
+| [AsposeException](../../../aspose.email/asposeexception/) | [`StartDate`](../startdate/) is not set. |
+| ArgumentOutOfRangeException | *nNextOccurrences* is less than or equal to zero. |
 
 ### See Also
 

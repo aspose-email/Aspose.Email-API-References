@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_COMMENT_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_COMMENT. Property tag 0x3004001F PT_UNICODE
 type: docs
-weight: 1590
+weight: 1610
 url: /net/aspose.email.mapi/mapipropertytag/pr_comment_w/
 ---
 ## MapiPropertyTag.PR_COMMENT_W field

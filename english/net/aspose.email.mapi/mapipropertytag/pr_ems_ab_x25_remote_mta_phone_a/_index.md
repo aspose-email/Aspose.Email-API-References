@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_X25_REMOTE_MTA_PHONE_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_EMS_AB_X25_REMOTE_MTA_PHONE. Property tag 0x815F001E PT_STRING8
 type: docs
-weight: 11230
+weight: 11250
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_a/
 ---
 ## MapiPropertyTag.PR_EMS_AB_X25_REMOTE_MTA_PHONE_A field

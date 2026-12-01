@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_IPM_SENTMAIL_SEARCH_KEY
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x34130102 PT_BINARY
 type: docs
-weight: 13240
+weight: 13260
 url: /net/aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_search_key/
 ---
 ## MapiPropertyTag.PR_IPM_SENTMAIL_SEARCH_KEY field

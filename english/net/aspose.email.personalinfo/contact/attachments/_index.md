@@ -1,18 +1,22 @@
 ---
 title: Contact.Attachments
 second_title: Aspose.Email for .NET API Reference
-description: Contact property. Gets attachments collection
+description: Contact property. Gets the files attached to the contact
 type: docs
 weight: 40
 url: /net/aspose.email.personalinfo/contact/attachments/
 ---
 ## Contact.Attachments property
 
-Gets attachments collection
+Gets the files attached to the contact.
 
 ```csharp
 public AttachmentCollection Attachments { get; }
 ```
+
+### Property Value
+
+An [`AttachmentCollection`](../../../aspose.email/attachmentcollection/) with the files that belong to the contact, which is empty for a new contact.
 
 ### See Also
 

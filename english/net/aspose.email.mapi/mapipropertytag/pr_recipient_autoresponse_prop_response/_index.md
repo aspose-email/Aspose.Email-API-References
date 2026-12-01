@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The tag of the PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE MAPI property. Property tag 0x5FEC001F PT_UNICODE
 type: docs
-weight: 17810
+weight: 17830
 url: /net/aspose.email.mapi/mapipropertytag/pr_recipient_autoresponse_prop_response/
 ---
 ## MapiPropertyTag.PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE field

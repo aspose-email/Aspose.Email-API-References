@@ -3,7 +3,7 @@ title: Enum MapiTaskHistory
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskHistory enum. Defines the last change made to a task
 type: docs
-weight: 17550
+weight: 17670
 url: /net/aspose.email.mapi/mapitaskhistory/
 ---
 ## MapiTaskHistory enumeration

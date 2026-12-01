@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_NEWSGROUP_NAME_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_INTERNET_NEWSGROUP_NAME. Property tag 0x66A7001E PT_STRING8
 type: docs
-weight: 12920
+weight: 12940
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_a/
 ---
 ## MapiPropertyTag.PR_INTERNET_NEWSGROUP_NAME_A field

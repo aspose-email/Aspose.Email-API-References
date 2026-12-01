@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SUPPLEMENTARY_INFO_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_SUPPLEMENTARY_INFO. Property tag 0x0C1B001E PT_STRING8
 type: docs
-weight: 19890
+weight: 19910
 url: /net/aspose.email.mapi/mapipropertytag/pr_supplementary_info_a/
 ---
 ## MapiPropertyTag.PR_SUPPLEMENTARY_INFO_A field

@@ -1,14 +1,14 @@
 ---
 title: EmailAddressCategory.EmailValue
 second_title: Aspose.Email for .NET API Reference
-description: EmailAddressCategory field. String value for Email category
+description: EmailAddressCategory field. The string value for the Email category
 type: docs
 weight: 180
 url: /net/aspose.email.personalinfo/emailaddresscategory/emailvalue/
 ---
 ## EmailAddressCategory.EmailValue field
 
-String value for 'Email' category
+The string value for the 'Email' category.
 
 ```csharp
 public const string EmailValue;

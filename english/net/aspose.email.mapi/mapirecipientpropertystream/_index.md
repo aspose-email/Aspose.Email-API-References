@@ -3,7 +3,7 @@ title: Class MapiRecipientPropertyStream
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiRecipientPropertyStream class. The property stream of a recipient
 type: docs
-weight: 17480
+weight: 17600
 url: /net/aspose.email.mapi/mapirecipientpropertystream/
 ---
 ## MapiRecipientPropertyStream class

@@ -1,14 +1,14 @@
 ---
 title: EventList.Add
 second_title: Aspose.Email for .NET API Reference
-description: EventList method. Adds an item to the list
+description: EventList method. Adds an event to the end of the list
 type: docs
 weight: 70
 url: /net/aspose.email.personalinfo/eventlist/add/
 ---
 ## EventList.Add method
 
-Adds an item to the list.
+Adds an event to the end of the list.
 
 ```csharp
 public void Add(CustomerEvent value)
@@ -16,11 +16,7 @@ public void Add(CustomerEvent value)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | CustomerEvent | The object to add to the list. |
-
-### Return Value
-
-The position into which the new element was inserted.
+| value | CustomerEvent | The event to add to the list. |
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Enum ItemType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Zimbra.ItemType enum. Represents a item type such as messagecontactcalendartask
 type: docs
-weight: 19390
+weight: 19510
 url: /net/aspose.email.storage.zimbra/itemtype/
 ---
 ## ItemType enumeration

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CALLBACK_TELEPHONE_NUMBER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_CALLBACK_TELEPHONE_NUMBER. Property tag 0x3A02001F PT_UNICODE
 type: docs
-weight: 1410
+weight: 1430
 url: /net/aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_w/
 ---
 ## MapiPropertyTag.PR_CALLBACK_TELEPHONE_NUMBER_W field

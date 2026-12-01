@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.SpouseValue
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory field. String value for Spouse category
+description: AssociatedPersonCategory field. The string value for the Spouse category
 type: docs
 weight: 360
 url: /net/aspose.email.personalinfo/associatedpersoncategory/spousevalue/
 ---
 ## AssociatedPersonCategory.SpouseValue field
 
-String value for 'Spouse' category
+The string value for the 'Spouse' category.
 
 ```csharp
 public const string SpouseValue;

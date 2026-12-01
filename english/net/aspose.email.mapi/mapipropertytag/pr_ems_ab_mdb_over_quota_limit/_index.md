@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_MDB_OVER_QUOTA_LIMIT
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80D10003 PT_LONG
 type: docs
-weight: 7620
+weight: 7640
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_over_quota_limit/
 ---
 ## MapiPropertyTag.PR_EMS_AB_MDB_OVER_QUOTA_LIMIT field

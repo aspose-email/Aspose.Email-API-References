@@ -3,7 +3,7 @@ title: Class MapiCalendarMonthlyRecurrencePattern
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarMonthlyRecurrencePattern class. A recurrence on a given day of every N months such as the 15th of every month
 type: docs
-weight: 16810
+weight: 16930
 url: /net/aspose.email.mapi/mapicalendarmonthlyrecurrencepattern/
 ---
 ## MapiCalendarMonthlyRecurrencePattern class

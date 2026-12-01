@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_POSTAL_ADDRESS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the mail users postal address. Canonical name PidTagPostalAddress. Property tag 0x3A15001E PT_STRING8
 type: docs
-weight: 16130
+weight: 16150
 url: /net/aspose.email.mapi/mapipropertytag/pr_postal_address/
 ---
 ## MapiPropertyTag.PR_POSTAL_ADDRESS field

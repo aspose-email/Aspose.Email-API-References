@@ -18,7 +18,31 @@ public abstract class TaskSaveOptions
 
 | Name | Description |
 | --- | --- |
-| [SaveFormat](../../aspose.email.calendar/tasksaveoptions/saveformat/) { get; } | Gets the format these options save to. |
+| [SaveFormat](../../aspose.email.calendar/tasksaveoptions/saveformat/) { get; } | Gets the format to which the task will be saved. |
+
+## Remarks
+
+This abstract class only carries the format a [`Task`](../task/) is saved to. Do not instantiate it directly; use one of the derived classes instead:
+
+* [`TaskIcsSaveOptions`](../taskicssaveoptions/) for saving to iCalendar (ICS) format.
+* [`TaskMsgSaveOptions`](../taskmsgsaveoptions/) for saving to Outlook message (MSG) format.
+
+An instance of either class is accepted by [`Save`](../task/save/) and [`Save`](../task/save/).
+
+## Examples
+
+[C#]
+
+```csharp
+var task = new Task();
+task.Subject = "Review documentation";
+
+// Use TaskIcsSaveOptions for ICS format
+task.Save("task.ics", new TaskIcsSaveOptions());
+
+// Use TaskMsgSaveOptions for MSG format
+task.Save("task.msg", new TaskMsgSaveOptions());
+```
 
 ### See Also
 

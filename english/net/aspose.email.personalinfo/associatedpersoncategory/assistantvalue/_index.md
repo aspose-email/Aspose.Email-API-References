@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.AssistantValue
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory field. String value for Assistant category
+description: AssociatedPersonCategory field. The string value for the Assistant category
 type: docs
 weight: 220
 url: /net/aspose.email.personalinfo/associatedpersoncategory/assistantvalue/
 ---
 ## AssociatedPersonCategory.AssistantValue field
 
-String value for 'Assistant' category
+The string value for the 'Assistant' category.
 
 ```csharp
 public const string AssistantValue;

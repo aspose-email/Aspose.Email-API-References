@@ -1,14 +1,14 @@
 ---
 title: VCardContact.IsMultiContacts
 second_title: Aspose.Email for .NET API Reference
-description: VCardContact method. Checks whether source file contains multi contacts
+description: VCardContact method. Checks whether the specified file holds more than one contact
 type: docs
 weight: 160
 url: /net/aspose.email.personalinfo.vcard/vcardcontact/ismulticontacts/
 ---
 ## IsMultiContacts(string) {#ismulticontacts_1}
 
-Checks whether source file contains multi contacts.
+Checks whether the specified file holds more than one contact.
 
 ```csharp
 public static bool IsMultiContacts(string filePath)
@@ -16,11 +16,15 @@ public static bool IsMultiContacts(string filePath)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | Path to source file |
+| filePath | String | The path of the vCard file to check. |
 
 ### Return Value
 
-True if multi contacts, otherwise false.
+`true` if the file holds several contacts; otherwise, `false`.
+
+## Remarks
+
+Use this method to decide between [`Load`](../load/) and [`LoadAsMultiple`](../loadasmultiple/).
 
 ### See Also
 
@@ -32,7 +36,7 @@ True if multi contacts, otherwise false.
 
 ## IsMultiContacts(Stream) {#ismulticontacts}
 
-Checks whether source stream contains multi contacts.
+Checks whether the specified stream holds more than one contact.
 
 ```csharp
 public static bool IsMultiContacts(Stream stream)
@@ -40,11 +44,15 @@ public static bool IsMultiContacts(Stream stream)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Source stream |
+| stream | Stream | The stream to check. |
 
 ### Return Value
 
-True if multi contacts, otherwise false.
+`true` if the stream holds several contacts; otherwise, `false`.
+
+## Remarks
+
+The position of the stream is restored, so it can be read afterwards.
 
 ### See Also
 

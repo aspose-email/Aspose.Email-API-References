@@ -3,7 +3,7 @@ title: Class FileFormatInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.FileFormatInfo class. Information about the format of a file as detected by FileFormatUtil.DetectFileFormat
 type: docs
-weight: 16210
+weight: 16330
 url: /net/aspose.email/fileformatinfo/
 ---
 ## FileFormatInfo class

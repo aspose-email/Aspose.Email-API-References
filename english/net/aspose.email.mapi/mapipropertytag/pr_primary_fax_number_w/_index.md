@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PRIMARY_FAX_NUMBER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_PRIMARY_FAX_NUMBER. Property tag 0x3A23001F PT_UNICODE
 type: docs
-weight: 16460
+weight: 16480
 url: /net/aspose.email.mapi/mapipropertytag/pr_primary_fax_number_w/
 ---
 ## MapiPropertyTag.PR_PRIMARY_FAX_NUMBER_W field

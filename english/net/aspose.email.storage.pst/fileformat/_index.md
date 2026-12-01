@@ -3,7 +3,7 @@ title: Enum FileFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.FileFormat enum. Defines the format of an Outlook data file
 type: docs
-weight: 19090
+weight: 19210
 url: /net/aspose.email.storage.pst/fileformat/
 ---
 ## FileFormat enumeration

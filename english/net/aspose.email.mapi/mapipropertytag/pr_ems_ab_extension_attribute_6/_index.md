@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_EXTENSION_ATTRIBUTE_6
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains custom values defined and populated by the organization that modified the display templates. Canonical name PidTagAddressBookExtensionAttribute6. Property tag 0x8032001E PT_STRING8
 type: docs
-weight: 5840
+weight: 5860
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6/
 ---
 ## MapiPropertyTag.PR_EMS_AB_EXTENSION_ATTRIBUTE_6 field

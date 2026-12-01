@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.op_Inequality
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory method. Determines whether the specified objects are not equal
+description: AssociatedPersonCategory method. Determines whether the specified categories are not equal
 type: docs
 weight: 380
 url: /net/aspose.email.personalinfo/associatedpersoncategory/op_inequality/
 ---
 ## AssociatedPersonCategory Inequality operator
 
-Determines whether the specified objects are not equal.
+Determines whether the specified categories are not equal.
 
 ```csharp
 public static bool operator !=(AssociatedPersonCategory a, AssociatedPersonCategory b)
@@ -16,12 +16,12 @@ public static bool operator !=(AssociatedPersonCategory a, AssociatedPersonCateg
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | AssociatedPersonCategory | First object to compare |
-| b | AssociatedPersonCategory | Second object to compare |
+| a | AssociatedPersonCategory | The first category to compare. |
+| b | AssociatedPersonCategory | The second category to compare. |
 
 ### Return Value
 
-Returns true if objects are not equal, otherwise false.
+`true` if the categories have different string representations; otherwise, `false`.
 
 ### See Also
 

@@ -14,6 +14,10 @@ Gets or sets whether the event is saved as new, as an update or as a cancellatio
 public AppointmentAction Action { get; set; }
 ```
 
+### Property Value
+
+An [`AppointmentAction`](../../appointmentaction/) value that tells the recipient what to do with the event.
+
 ### Exceptions
 
 | exception | condition |

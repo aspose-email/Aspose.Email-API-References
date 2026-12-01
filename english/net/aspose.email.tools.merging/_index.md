@@ -3,7 +3,7 @@ title: Aspose.Email.Tools.Merging
 second_title: Aspose.Email for .NET API Reference
 description: Produce personalized messages from a template and a data source mail merge
 type: docs
-weight: 440
+weight: 450
 url: /net/aspose.email.tools.merging/
 ---
 Produce personalized messages from a template and a data source (mail merge).

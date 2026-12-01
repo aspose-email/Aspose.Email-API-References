@@ -14,6 +14,10 @@ Gets the event read by the last call to `NextEvent`, or `null` before the first 
 public Appointment Current { get; }
 ```
 
+### Property Value
+
+The [`Appointment`](../../appointment/) that [`NextEvent`](../nextevent/) read last, or `null` when no event has been read yet.
+
 ### See Also
 
 * class [Appointment](../../appointment/)

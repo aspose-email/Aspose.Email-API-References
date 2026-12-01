@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_IPM_FAVORITES_ENTRYID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66300102 PT_BINARY
 type: docs
-weight: 13150
+weight: 13170
 url: /net/aspose.email.mapi/mapipropertytag/pr_ipm_favorites_entryid/
 ---
 ## MapiPropertyTag.PR_IPM_FAVORITES_ENTRYID field

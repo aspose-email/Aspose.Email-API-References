@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SECURITY
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x00340003 PT_LONG
 type: docs
-weight: 18970
+weight: 18990
 url: /net/aspose.email.mapi/mapipropertytag/pr_security/
 ---
 ## MapiPropertyTag.PR_SECURITY field

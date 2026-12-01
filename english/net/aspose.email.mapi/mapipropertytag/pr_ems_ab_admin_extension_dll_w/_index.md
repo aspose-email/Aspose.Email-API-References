@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_ADMIN_EXTENSION_DLL_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_ADMIN_EXTENSION_DLL. Property tag 0x804C001F PT_UNICODE
 type: docs
-weight: 3100
+weight: 3120
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_ADMIN_EXTENSION_DLL_W field

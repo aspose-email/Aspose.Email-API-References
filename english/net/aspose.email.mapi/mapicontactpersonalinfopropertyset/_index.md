@@ -3,7 +3,7 @@ title: Class MapiContactPersonalInfoPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactPersonalInfoPropertySet class. The personal details of a contact such as web pages spouse children hobbies and notes
 type: docs
-weight: 17080
+weight: 17200
 url: /net/aspose.email.mapi/mapicontactpersonalinfopropertyset/
 ---
 ## MapiContactPersonalInfoPropertySet class

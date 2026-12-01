@@ -14,13 +14,23 @@ Gets or sets the nth occurrence of the day of the week.
 public int NthOccurrence { get; set; }
 ```
 
+### Property Value
+
+The occurrence of the day of the week, from -53 to 53; 0 means all occurrences.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| InvalidOperationException | The value assigned is less than -53 or greater than 53. |
+
 ## Remarks
 
 Valid range for this property is from -53 to 53.
 
-Positive values represent Nth occurrence from the beginning of the period, for example NthOccurrence = 1, represents 1st occurrence of the day of the week.
+Positive values represent the Nth occurrence from the beginning of the period, for example NthOccurrence = 1 represents the 1st occurrence of the day of the week.
 
-Negative values represent Nth occurrence from the end of the period, for example NthOccurrence = -1, represents last occurrence of the day of the week.
+Negative values represent the Nth occurrence from the end of the period, for example NthOccurrence = -1 represents the last occurrence of the day of the week.
 
 When NthOccurrence is zero, it represents all occurrences of the specified day of the week. For example, BYDAY=MO has NthOccurrence zero and represents all Mondays in the set.
 

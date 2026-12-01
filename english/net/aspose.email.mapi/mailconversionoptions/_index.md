@@ -3,7 +3,7 @@ title: Class MailConversionOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MailConversionOptions class. Options that control how a MapiMessage is converted to a MailMessage
 type: docs
-weight: 16660
+weight: 16780
 url: /net/aspose.email.mapi/mailconversionoptions/
 ---
 ## MailConversionOptions class

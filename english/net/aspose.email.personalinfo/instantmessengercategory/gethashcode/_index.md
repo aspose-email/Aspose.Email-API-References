@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.GetHashCode
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory method. GetHashCode returns a hash function for this object
+description: InstantMessengerCategory method. Returns a hash code for this object
 type: docs
 weight: 170
 url: /net/aspose.email.personalinfo/instantmessengercategory/gethashcode/
 ---
 ## InstantMessengerCategory.GetHashCode method
 
-GetHashCode returns a hash function for this object.
+Returns a hash code for this object.
 
 ```csharp
 public override int GetHashCode()
@@ -16,7 +16,7 @@ public override int GetHashCode()
 
 ### Return Value
 
-Returns a hash function for this object.
+A hash code calculated from the string representation of the category.
 
 ### See Also
 

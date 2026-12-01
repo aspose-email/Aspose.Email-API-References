@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INSTANCE_KEY
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains an object on an NSPI server. Canonical name PidTagInstanceKey. Property tag 0x0FF60102 PT_BINARY
 type: docs
-weight: 12650
+weight: 12670
 url: /net/aspose.email.mapi/mapipropertytag/pr_instance_key/
 ---
 ## MapiPropertyTag.PR_INSTANCE_KEY field

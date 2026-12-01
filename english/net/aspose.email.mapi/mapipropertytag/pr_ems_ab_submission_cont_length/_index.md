@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_SUBMISSION_CONT_LENGTH
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x813C0003 PT_LONG
 type: docs
-weight: 10250
+weight: 10270
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_submission_cont_length/
 ---
 ## MapiPropertyTag.PR_EMS_AB_SUBMISSION_CONT_LENGTH field

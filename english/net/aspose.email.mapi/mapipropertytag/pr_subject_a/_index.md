@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SUBJECT_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_SUBJECT. Property tag 0x0037001E PT_STRING8
 type: docs
-weight: 19770
+weight: 19790
 url: /net/aspose.email.mapi/mapipropertytag/pr_subject_a/
 ---
 ## MapiPropertyTag.PR_SUBJECT_A field

@@ -3,7 +3,7 @@ title: Class PersonalStorageLoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.PersonalStorageLoadOptions class. Options for opening a PST or OST file or stream
 type: docs
-weight: 19270
+weight: 19390
 url: /net/aspose.email.storage.pst/personalstorageloadoptions/
 ---
 ## PersonalStorageLoadOptions class

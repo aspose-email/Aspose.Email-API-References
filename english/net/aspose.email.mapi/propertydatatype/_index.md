@@ -3,7 +3,7 @@ title: Enum PropertyDataType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.PropertyDataType enum. Defines the data types of property values as specified in MSOXCDATA
 type: docs
-weight: 17850
+weight: 17970
 url: /net/aspose.email.mapi/propertydatatype/
 ---
 ## PropertyDataType enumeration

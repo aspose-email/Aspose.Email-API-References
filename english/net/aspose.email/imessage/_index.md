@@ -3,7 +3,7 @@ title: Interface IMessage
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.IMessage interface. The common interface of messages
 type: docs
-weight: 16340
+weight: 16460
 url: /net/aspose.email/imessage/
 ---
 ## IMessage interface

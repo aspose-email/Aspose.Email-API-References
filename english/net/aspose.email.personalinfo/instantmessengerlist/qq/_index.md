@@ -1,18 +1,26 @@
 ---
 title: InstantMessengerList.QQ
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerList property. Default QQ id
+description: InstantMessengerList property. Gets or sets the Tencent QQ address of the contact
 type: docs
 weight: 100
 url: /net/aspose.email.personalinfo/instantmessengerlist/qq/
 ---
 ## InstantMessengerList.QQ property
 
-Default QQ id
+Gets or sets the Tencent QQ address of the contact.
 
 ```csharp
 public string QQ { get; set; }
 ```
+
+### Property Value
+
+The address of the preferred entry in the [`QQ`](../../instantmessengercategory/qq/) category, or `null` when the contact has none.
+
+## Remarks
+
+Setting this property adds a new preferred [`InstantMessengerAddress`](../../instantmessengeraddress/) of that category to the list, so an entry that is already there is kept.
 
 ### See Also
 

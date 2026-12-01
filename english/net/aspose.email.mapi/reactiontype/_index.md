@@ -3,7 +3,7 @@ title: Enum ReactionType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.ReactionType enum. Defines the reactions a user can leave on a message
 type: docs
-weight: 17870
+weight: 17990
 url: /net/aspose.email.mapi/reactiontype/
 ---
 ## ReactionType enumeration

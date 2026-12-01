@@ -3,7 +3,7 @@ title: Class MapiCalendarRecurrencePatternFactory
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarRecurrencePatternFactory class. Creates recurrence patterns from iCalendar recurrence rules
 type: docs
-weight: 16880
+weight: 17000
 url: /net/aspose.email.mapi/mapicalendarrecurrencepatternfactory/
 ---
 ## MapiCalendarRecurrencePatternFactory class

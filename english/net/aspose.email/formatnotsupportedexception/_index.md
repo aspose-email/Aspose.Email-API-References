@@ -3,7 +3,7 @@ title: Class FormatNotSupportedException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.FormatNotSupportedException class. The exception that is thrown when the format of a document is not recognized or not supported
 type: docs
-weight: 16230
+weight: 16350
 url: /net/aspose.email/formatnotsupportedexception/
 ---
 ## FormatNotSupportedException class

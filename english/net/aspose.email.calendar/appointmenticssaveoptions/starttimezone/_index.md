@@ -14,6 +14,10 @@ Gets or sets the time zone for the start of the event. When set, it is assigned 
 public string StartTimeZone { get; set; }
 ```
 
+### Property Value
+
+The identifier of a time zone, such as "Pacific Standard Time", or `null` to keep the time zone of the appointment.
+
 ### See Also
 
 * class [AppointmentIcsSaveOptions](../)

@@ -3,7 +3,7 @@ title: Enum MapiJournalFlags
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiJournalFlags enum. Defines the flags of a journal entry
 type: docs
-weight: 17280
+weight: 17400
 url: /net/aspose.email.mapi/mapijournalflags/
 ---
 ## MapiJournalFlags enumeration

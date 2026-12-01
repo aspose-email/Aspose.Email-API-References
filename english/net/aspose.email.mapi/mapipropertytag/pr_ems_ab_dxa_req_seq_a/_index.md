@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DXA_REQ_SEQ_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_EMS_AB_DXA_REQ_SEQ. Property tag 0x8096001E PT_STRING8
 type: docs
-weight: 5090
+weight: 5110
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_a/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DXA_REQ_SEQ_A field

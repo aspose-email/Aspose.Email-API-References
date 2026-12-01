@@ -3,7 +3,7 @@ title: Class MapiObjectProperty
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiObjectProperty class. An object embedded in an attachment such as an attached Outlook message or an OLE document
 type: docs
-weight: 17380
+weight: 17500
 url: /net/aspose.email.mapi/mapiobjectproperty/
 ---
 ## MapiObjectProperty class

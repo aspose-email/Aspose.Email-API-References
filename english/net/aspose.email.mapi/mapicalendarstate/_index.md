@@ -3,7 +3,7 @@ title: Enum MapiCalendarState
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarState enum. Defines the state of a calendar item. The values can be combined
 type: docs
-weight: 16910
+weight: 17030
 url: /net/aspose.email.mapi/mapicalendarstate/
 ---
 ## MapiCalendarState enumeration

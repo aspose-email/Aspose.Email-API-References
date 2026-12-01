@@ -3,7 +3,7 @@ title: Aspose.Email.Mime
 second_title: Aspose.Email for .NET API Reference
 description: MIME building blocks  headers content types and transfer encodings  for finegrained control over message structure
 type: docs
-weight: 320
+weight: 330
 url: /net/aspose.email.mime/
 ---
 MIME building blocks - headers, content types and transfer encodings - for fine-grained control over message structure.

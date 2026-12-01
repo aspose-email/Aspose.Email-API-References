@@ -1,14 +1,14 @@
 ---
 title: PhoneNumberList.Add
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberList method. Adds an item to the list
+description: PhoneNumberList method. Adds a phone number to the end of the list
 type: docs
 weight: 220
 url: /net/aspose.email.personalinfo/phonenumberlist/add/
 ---
 ## PhoneNumberList.Add method
 
-Adds an item to the list.
+Adds a phone number to the end of the list.
 
 ```csharp
 public void Add(PhoneNumber value)
@@ -16,11 +16,7 @@ public void Add(PhoneNumber value)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | PhoneNumber | The Object to add to the list. |
-
-### Return Value
-
-The position into which the new element was inserted.
+| value | PhoneNumber | The phone number to add to the list. |
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Class MapiCalendarEventRecurrence
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarEventRecurrence class. The recurrence of a calendar event the pattern the time zone and the range of the series
 type: docs
-weight: 16770
+weight: 16890
 url: /net/aspose.email.mapi/mapicalendareventrecurrence/
 ---
 ## MapiCalendarEventRecurrence class

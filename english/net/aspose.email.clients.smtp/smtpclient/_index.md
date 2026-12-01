@@ -3,7 +3,7 @@ title: Class SmtpClient
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Clients.Smtp.SmtpClient class. Represents an SMTP Simple Mail Transfer Protocol client that sends email messages to the specified SMTP server
 type: docs
-weight: 15830
+weight: 15950
 url: /net/aspose.email.clients.smtp/smtpclient/
 ---
 ## SmtpClient class

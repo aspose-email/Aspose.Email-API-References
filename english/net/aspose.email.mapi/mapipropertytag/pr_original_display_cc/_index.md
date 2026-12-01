@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ORIGINAL_DISPLAY_CC
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the value of the PidTagDisplayCc propertysection 2.666 from the original message. Canonical name PidTagOriginalDisplayCc. Property tag 0x0073001E PT_STRING8
 type: docs
-weight: 14990
+weight: 15010
 url: /net/aspose.email.mapi/mapipropertytag/pr_original_display_cc/
 ---
 ## MapiPropertyTag.PR_ORIGINAL_DISPLAY_CC field

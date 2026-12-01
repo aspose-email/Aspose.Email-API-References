@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.ManagerValue
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory field. String value for Manager category
+description: AssociatedPersonCategory field. The string value for the Manager category
 type: docs
 weight: 290
 url: /net/aspose.email.personalinfo/associatedpersoncategory/managervalue/
 ---
 ## AssociatedPersonCategory.ManagerValue field
 
-String value for 'Manager' category
+The string value for the 'Manager' category.
 
 ```csharp
 public const string ManagerValue;

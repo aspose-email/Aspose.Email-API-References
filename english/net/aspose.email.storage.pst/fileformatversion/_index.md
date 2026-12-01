@@ -3,7 +3,7 @@ title: Enum FileFormatVersion
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.FileFormatVersion enum. Defines the version of a PST file Unicode used by Outlook 2003 and later or ANSI used by earlier versions
 type: docs
-weight: 19100
+weight: 19220
 url: /net/aspose.email.storage.pst/fileformatversion/
 ---
 ## FileFormatVersion enumeration

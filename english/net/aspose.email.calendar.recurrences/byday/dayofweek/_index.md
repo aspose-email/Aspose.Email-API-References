@@ -14,6 +14,10 @@ Gets or sets the day of the week.
 public DayOfWeek DayOfWeek { get; set; }
 ```
 
+### Property Value
+
+A DayOfWeek value, such as Monday.
+
 ### See Also
 
 * class [ByDay](../)

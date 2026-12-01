@@ -3,7 +3,7 @@ title: Class MapiNamedPropertyMappingStorage
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiNamedPropertyMappingStorage class. The mapping between the named properties of a message and the tags they are stored under
 type: docs
-weight: 17360
+weight: 17480
 url: /net/aspose.email.mapi/mapinamedpropertymappingstorage/
 ---
 ## MapiNamedPropertyMappingStorage class

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PUBLIC_FOLDER_ENTRYID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x663C0102 PT_BINARY
 type: docs
-weight: 17490
+weight: 17510
 url: /net/aspose.email.mapi/mapipropertytag/pr_public_folder_entryid/
 ---
 ## MapiPropertyTag.PR_PUBLIC_FOLDER_ENTRYID field

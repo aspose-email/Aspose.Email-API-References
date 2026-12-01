@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_POSTAL_CODE_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_POSTAL_CODE. Property tag 0x3A2A001F PT_UNICODE
 type: docs
-weight: 16180
+weight: 16200
 url: /net/aspose.email.mapi/mapipropertytag/pr_postal_code_w/
 ---
 ## MapiPropertyTag.PR_POSTAL_CODE_W field

@@ -3,7 +3,7 @@ title: Class MapiMessagePropertyStream
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiMessagePropertyStream class. The property stream of a message
 type: docs
-weight: 17330
+weight: 17450
 url: /net/aspose.email.mapi/mapimessagepropertystream/
 ---
 ## MapiMessagePropertyStream class

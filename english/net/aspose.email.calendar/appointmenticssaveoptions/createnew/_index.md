@@ -14,6 +14,21 @@ Gets or sets whether to create a new calendar (`true`, the default) or to add th
 public bool CreateNew { get; set; }
 ```
 
+### Property Value
+
+`true` to write a complete calendar that replaces the contents of the target; `false` to append the event to a calendar that is already there.
+
+## Examples
+
+This example writes two events into a single ICS file.
+
+[C#]
+
+```csharp
+first.Save("calendar.ics", new AppointmentIcsSaveOptions { CreateNew = true });
+second.Save("calendar.ics", new AppointmentIcsSaveOptions { CreateNew = false });
+```
+
 ### See Also
 
 * class [AppointmentIcsSaveOptions](../)

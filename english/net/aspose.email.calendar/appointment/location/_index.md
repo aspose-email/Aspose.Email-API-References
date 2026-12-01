@@ -14,6 +14,10 @@ Gets or sets the location of the event.
 public string Location { get; set; }
 ```
 
+### Property Value
+
+The place where the event is held, for example a room name or an address, written to the iCalendar LOCATION property.
+
 ### See Also
 
 * class [Appointment](../)

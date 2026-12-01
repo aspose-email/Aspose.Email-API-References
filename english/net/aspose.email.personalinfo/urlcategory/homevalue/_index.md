@@ -1,14 +1,14 @@
 ---
 title: UrlCategory.HomeValue
 second_title: Aspose.Email for .NET API Reference
-description: UrlCategory field. String value for Home category
+description: UrlCategory field. The string value for the Home category
 type: docs
 weight: 180
 url: /net/aspose.email.personalinfo/urlcategory/homevalue/
 ---
 ## UrlCategory.HomeValue field
 
-String value for 'Home' category
+The string value for the 'Home' category.
 
 ```csharp
 public const string HomeValue;

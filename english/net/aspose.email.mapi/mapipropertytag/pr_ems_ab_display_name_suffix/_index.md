@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DISPLAY_NAME_SUFFIX
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8C44001E PT_STRING8
 type: docs
-weight: 4340
+weight: 4360
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DISPLAY_NAME_SUFFIX field

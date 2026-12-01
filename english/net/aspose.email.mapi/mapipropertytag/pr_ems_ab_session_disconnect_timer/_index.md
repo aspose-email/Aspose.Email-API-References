@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_SESSION_DISCONNECT_TIMER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81360003 PT_LONG
 type: docs
-weight: 10050
+weight: 10070
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_session_disconnect_timer/
 ---
 ## MapiPropertyTag.PR_EMS_AB_SESSION_DISCONNECT_TIMER field

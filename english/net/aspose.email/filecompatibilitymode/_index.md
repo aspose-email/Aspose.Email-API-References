@@ -3,7 +3,7 @@ title: Enum FileCompatibilityMode
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.FileCompatibilityMode enum. Defines conversions applied while a message is loaded or saved. The values can be combined
 type: docs
-weight: 16190
+weight: 16310
 url: /net/aspose.email/filecompatibilitymode/
 ---
 ## FileCompatibilityMode enumeration

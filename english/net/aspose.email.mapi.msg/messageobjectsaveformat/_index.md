@@ -3,7 +3,7 @@ title: Enum MessageObjectSaveFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.Msg.MessageObjectSaveFormat enum. Represents available formats MessageObject could be saved to
 type: docs
-weight: 17760
+weight: 17880
 url: /net/aspose.email.mapi.msg/messageobjectsaveformat/
 ---
 ## MessageObjectSaveFormat enumeration

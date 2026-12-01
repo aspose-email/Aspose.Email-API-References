@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PROFILE_FAVFLD_COMMENT_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_PROFILE_FAVFLD_COMMENT. Property tag 0x6615001E PT_STRING8
 type: docs
-weight: 16710
+weight: 16730
 url: /net/aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_a/
 ---
 ## MapiPropertyTag.PR_PROFILE_FAVFLD_COMMENT_A field

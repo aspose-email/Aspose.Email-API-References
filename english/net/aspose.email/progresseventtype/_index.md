@@ -3,7 +3,7 @@ title: Enum ProgressEventType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ProgressEventType enum. Defines the stages of a conversion reported to a progress handler
 type: docs
-weight: 18760
+weight: 18880
 url: /net/aspose.email/progresseventtype/
 ---
 ## ProgressEventType enumeration

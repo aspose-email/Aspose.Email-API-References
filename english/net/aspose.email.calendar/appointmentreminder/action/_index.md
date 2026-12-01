@@ -14,6 +14,14 @@ Gets or sets what happens when the reminder triggers, such as showing a message 
 public ReminderAction Action { get; set; }
 ```
 
+### Property Value
+
+A [`ReminderAction`](../../reminderaction/) value; the default is None.
+
+## Remarks
+
+The action decides which of the other properties are used: Display needs [`Description`](../description/), Email needs [`Summary`](../summary/), [`Description`](../description/) and [`Attendees`](../attendees/), and Audio may use a sound file from [`Attachments`](../attachments/).
+
 ### See Also
 
 * enum [ReminderAction](../../reminderaction/)

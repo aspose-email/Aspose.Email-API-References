@@ -14,6 +14,10 @@ Sets the start and end time zones of the event to the local time zone of the com
 public void ResetTimeZone()
 ```
 
+## Remarks
+
+Any time zone already defined for the event is discarded. The values of [`StartDate`](../startdate/) and [`EndDate`](../enddate/) are not converted; only the time zone they are read in changes.
+
 ### See Also
 
 * class [Appointment](../)

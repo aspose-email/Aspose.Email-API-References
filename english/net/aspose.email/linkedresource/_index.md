@@ -3,7 +3,7 @@ title: Class LinkedResource
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.LinkedResource class. Represents an embedded resource such as an image or file that can be referenced by an AlternateView in an email message. Linked resources are typically used to embed images fonts or other assets directly into HTML email content using ContentID references
 type: docs
-weight: 16390
+weight: 16510
 url: /net/aspose.email/linkedresource/
 ---
 ## LinkedResource class

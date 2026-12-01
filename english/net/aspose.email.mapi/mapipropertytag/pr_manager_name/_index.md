@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_MANAGER_NAME
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the name of the mail users manager. Canonical name PidTagManagerName. Property tag 0x3A4E001E PT_STRING8
 type: docs
-weight: 13710
+weight: 13730
 url: /net/aspose.email.mapi/mapipropertytag/pr_manager_name/
 ---
 ## MapiPropertyTag.PR_MANAGER_NAME field

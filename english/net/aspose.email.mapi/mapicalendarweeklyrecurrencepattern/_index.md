@@ -3,7 +3,7 @@ title: Class MapiCalendarWeeklyRecurrencePattern
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarWeeklyRecurrencePattern class. A recurrence on selected days of every N weeks such as every two weeks on Monday and Friday
 type: docs
-weight: 16970
+weight: 17090
 url: /net/aspose.email.mapi/mapicalendarweeklyrecurrencepattern/
 ---
 ## MapiCalendarWeeklyRecurrencePattern class

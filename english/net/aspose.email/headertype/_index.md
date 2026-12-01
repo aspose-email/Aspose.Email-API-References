@@ -3,7 +3,7 @@ title: Class HeaderType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.HeaderType class. Identifies a standard header of an Internet message such as From Subject or ContentType
 type: docs
-weight: 16260
+weight: 16380
 url: /net/aspose.email/headertype/
 ---
 ## HeaderType class

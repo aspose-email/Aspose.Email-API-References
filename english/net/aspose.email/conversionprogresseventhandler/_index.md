@@ -3,7 +3,7 @@ title: Delegate ConversionProgressEventHandler
 second_title: Aspose.Email for .NET API Reference
 description: Represents the method that handles the progress events of a conversion
 type: docs
-weight: 15990
+weight: 16110
 url: /net/aspose.email/conversionprogresseventhandler/
 ---
 ## ConversionProgressEventHandler delegate

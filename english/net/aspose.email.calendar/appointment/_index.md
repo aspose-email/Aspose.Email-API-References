@@ -93,7 +93,13 @@ public class Appointment
 
 ## Remarks
 
-Use `Load` to read an event from an .ics file or stream and `Save` to write it. To send a meeting request, add the view returned by `RequestApointment` to a [`MailMessage`](../../aspose.email/mailmessage/), or call `ToMailMessage`.
+Use [`Load`](./load/) to read an event from an .ics file or stream and [`Save`](./save/) to write it. To send a meeting request, add the view returned by [`RequestApointment`](./requestapointment/) to a [`MailMessage`](../../aspose.email/mailmessage/), or call [`ToMailMessage`](./tomailmessage/).
+
+The lifetime of a meeting is covered by three methods: [`RequestApointment`](./requestapointment/) invites the attendees, [`UpdateAppointment`](./updateappointment/) tells them about a change, and [`CancelAppointment`](./cancelappointment/) calls the meeting off. Each of them raises the sequence number so that the recipients can tell the revisions apart.
+
+A calendar may hold more than one event. [`Load`](./load/) returns only the first one, so use [`CalendarReader`](../calendarreader/) to read them all and [`CalendarWriter`](../calendarwriter/) to write several events into a single file.
+
+Set [`Recurrence`](./recurrence/) to turn the event into a repeating series, and add [`AppointmentReminder`](../appointmentreminder/) objects to [`Reminders`](./reminders/) to have the calendar application alert the user before it starts.
 
 ## Examples
 

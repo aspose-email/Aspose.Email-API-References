@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CONTACT_DEFAULT_ADDRESS_INDEX
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x3A550003 PT_LONG
 type: docs
-weight: 1730
+weight: 1750
 url: /net/aspose.email.mapi/mapipropertytag/pr_contact_default_address_index/
 ---
 ## MapiPropertyTag.PR_CONTACT_DEFAULT_ADDRESS_INDEX field

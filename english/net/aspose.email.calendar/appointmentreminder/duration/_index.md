@@ -14,6 +14,14 @@ Gets or sets the interval between repetitions of the reminder. Use it together w
 public ReminderDuration Duration { get; set; }
 ```
 
+### Property Value
+
+A [`ReminderDuration`](../../reminderduration/) with the delay between two repetitions, or `null` when the reminder does not repeat.
+
+## Remarks
+
+The duration is written only when [`Repeat`](../repeat/) is greater than zero, since a repetition interval has no meaning on its own.
+
 ### See Also
 
 * class [ReminderDuration](../../reminderduration/)

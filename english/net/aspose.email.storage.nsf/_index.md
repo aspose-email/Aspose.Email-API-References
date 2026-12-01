@@ -3,7 +3,7 @@ title: Aspose.Email.Storage.Nsf
 second_title: Aspose.Email for .NET API Reference
 description: Extract messages and attachments from HCL IBM Notes NSF databases
 type: docs
-weight: 370
+weight: 380
 url: /net/aspose.email.storage.nsf/
 ---
 Extract messages and attachments from HCL (IBM) Notes NSF databases.

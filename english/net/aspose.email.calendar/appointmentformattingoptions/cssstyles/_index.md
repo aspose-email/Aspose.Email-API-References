@@ -18,6 +18,10 @@ public string CssStyles { get; set; }
 
 The markup, inserted as is. It is used only with the HTML templates.
 
+## Remarks
+
+This property is only used when formatting as HTML. It allows you to add custom CSS styles to the output.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

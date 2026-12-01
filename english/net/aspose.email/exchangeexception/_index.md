@@ -3,7 +3,7 @@ title: Class ExchangeException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ExchangeException class. The exception that is thrown when communication with Microsoft Exchange Server fails
 type: docs
-weight: 16180
+weight: 16300
 url: /net/aspose.email/exchangeexception/
 ---
 ## ExchangeException class

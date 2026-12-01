@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SUPERSEDES_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_SUPERSEDES. Property tag 0x103A001F PT_UNICODE
 type: docs
-weight: 19870
+weight: 19890
 url: /net/aspose.email.mapi/mapipropertytag/pr_supersedes_w/
 ---
 ## MapiPropertyTag.PR_SUPERSEDES_W field

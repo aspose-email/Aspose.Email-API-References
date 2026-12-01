@@ -3,7 +3,7 @@ title: Class EmlxLoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.EmlxLoadOptions class. Provides options for controlling how MailMessage instances are loaded from EMLX format. This class inherits from LoadOptions and is specifically designed for Apple Mail EMLX file format
 type: docs
-weight: 16070
+weight: 16190
 url: /net/aspose.email/emlxloadoptions/
 ---
 ## EmlxLoadOptions class

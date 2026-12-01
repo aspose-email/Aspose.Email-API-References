@@ -3,7 +3,7 @@ title: Class MboxrdStorageWriter
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Mbox.MboxrdStorageWriter class. Represents mboxrd format storage writer this format is being used by Thunderbird and other mail clients
 type: docs
-weight: 18960
+weight: 19080
 url: /net/aspose.email.storage.mbox/mboxrdstoragewriter/
 ---
 ## MboxrdStorageWriter class

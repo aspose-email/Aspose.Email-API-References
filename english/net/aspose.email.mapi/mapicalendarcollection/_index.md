@@ -3,7 +3,7 @@ title: Class MapiCalendarCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarCollection class. A collection of MapiCalendar items
 type: docs
-weight: 16740
+weight: 16860
 url: /net/aspose.email.mapi/mapicalendarcollection/
 ---
 ## MapiCalendarCollection class

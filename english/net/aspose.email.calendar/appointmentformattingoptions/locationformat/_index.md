@@ -18,6 +18,10 @@ public string LocationFormat { get; set; }
 
 A composite format string in which `{0}` is replaced by the location. The plain-text default is `Location: {0}`.
 
+## Remarks
+
+The location template should contain a single index placeholder `{0}` which will be replaced with the appointment's location. Set to `null` or an empty string to use the default.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

@@ -3,7 +3,7 @@ title: Class MapiCalendarMonthlyNthRecurrencePattern
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarMonthlyNthRecurrencePattern class. A recurrence on the Nth weekday of every N months such as the second Monday of every month
 type: docs
-weight: 16800
+weight: 16920
 url: /net/aspose.email.mapi/mapicalendarmonthlynthrecurrencepattern/
 ---
 ## MapiCalendarMonthlyNthRecurrencePattern class

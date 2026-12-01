@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_BODY_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_BODY. Property tag 0x1000001F PT_UNICODE
 type: docs
-weight: 1070
+weight: 1090
 url: /net/aspose.email.mapi/mapipropertytag/pr_body_w/
 ---
 ## MapiPropertyTag.PR_BODY_W field

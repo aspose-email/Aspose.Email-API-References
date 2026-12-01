@@ -3,7 +3,7 @@ title: Enum StandardIpmFolder
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.StandardIpmFolder enum. Defines the standard Outlook folders of a mailbox also known as interpersonal message IPM folders
 type: docs
-weight: 19340
+weight: 19460
 url: /net/aspose.email.storage.pst/standardipmfolder/
 ---
 ## StandardIpmFolder enumeration

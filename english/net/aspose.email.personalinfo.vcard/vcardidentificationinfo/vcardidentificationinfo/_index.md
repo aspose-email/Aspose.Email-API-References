@@ -1,14 +1,14 @@
 ---
 title: VCardIdentificationInfo.VCardIdentificationInfo
 second_title: Aspose.Email for .NET API Reference
-description: VCardIdentificationInfo constructor. Initializes a new instance of the VCardIdentificationInfo class
+description: VCardIdentificationInfo constructor. Initializes a new instance of the VCardIdentificationInfo class with no name and no photo
 type: docs
 weight: 10
 url: /net/aspose.email.personalinfo.vcard/vcardidentificationinfo/vcardidentificationinfo/
 ---
 ## VCardIdentificationInfo constructor
 
-Initializes a new instance of the [`VCardIdentificationInfo`](../) class
+Initializes a new instance of the [`VCardIdentificationInfo`](../) class with no name and no photo.
 
 ```csharp
 public VCardIdentificationInfo()

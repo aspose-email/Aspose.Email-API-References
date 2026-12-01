@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonsList.Add
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonsList method. Adds an item to the list
+description: AssociatedPersonsList method. Adds an associated person to the end of the list
 type: docs
 weight: 210
 url: /net/aspose.email.personalinfo/associatedpersonslist/add/
 ---
 ## AssociatedPersonsList.Add method
 
-Adds an item to the list.
+Adds an associated person to the end of the list.
 
 ```csharp
 public void Add(AssociatedPerson value)
@@ -16,11 +16,7 @@ public void Add(AssociatedPerson value)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | AssociatedPerson | The Object to add to the list. |
-
-### Return Value
-
-The position into which the new element was inserted.
+| value | AssociatedPerson | The associated person to add to the list. |
 
 ### See Also
 

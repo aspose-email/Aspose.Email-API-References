@@ -18,13 +18,33 @@ public sealed class TaskMsgSaveOptions : TaskSaveOptions
 
 | Name | Description |
 | --- | --- |
-| [TaskMsgSaveOptions](taskmsgsaveoptions/)() | Initializes a new instance of the `TaskMsgSaveOptions` class. |
+| [TaskMsgSaveOptions](taskmsgsaveoptions/)() | Initializes a new instance of the `TaskMsgSaveOptions` class with default settings. |
 
 ## Properties
 
 | Name | Description |
 | --- | --- |
-| [SaveFormat](../../aspose.email.calendar/tasksaveoptions/saveformat/) { get; } | Gets the format these options save to. |
+| [SaveFormat](../../aspose.email.calendar/tasksaveoptions/saveformat/) { get; } | Gets the format to which the task will be saved. |
+
+## Remarks
+
+Use this class when saving a [`Task`](../task/) to an Outlook MSG file. It inherits from [`TaskSaveOptions`](../tasksaveoptions/) and specifies the MSG format.
+
+This format preserves additional MAPI properties that are specific to Microsoft Outlook, so a task saved this way opens in Outlook with its reminder, owner and progress information intact.
+
+The class has no settings of its own beyond the inherited [`SaveFormat`](../tasksaveoptions/saveformat/); pass a new instance wherever a [`TaskSaveOptions`](../tasksaveoptions/) is expected.
+
+## Examples
+
+[C#]
+
+```csharp
+var task = new Task();
+task.Subject = "Review documentation";
+
+// Save task as MSG file
+task.Save("task.msg", new TaskMsgSaveOptions());
+```
 
 ### See Also
 

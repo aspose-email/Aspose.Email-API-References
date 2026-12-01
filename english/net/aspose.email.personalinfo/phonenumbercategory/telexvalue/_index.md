@@ -1,14 +1,14 @@
 ---
 title: PhoneNumberCategory.TelexValue
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory field. String value for Telex category
+description: PhoneNumberCategory field. The string value for the Telex category
 type: docs
 weight: 390
 url: /net/aspose.email.personalinfo/phonenumbercategory/telexvalue/
 ---
 ## PhoneNumberCategory.TelexValue field
 
-String value for 'Telex' category
+The string value for the 'Telex' category.
 
 ```csharp
 public const string TelexValue;

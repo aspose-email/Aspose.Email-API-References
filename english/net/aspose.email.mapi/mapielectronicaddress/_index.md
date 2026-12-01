@@ -3,7 +3,7 @@ title: Class MapiElectronicAddress
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiElectronicAddress class. An email address or fax number such as the organizer of a meeting
 type: docs
-weight: 17240
+weight: 17360
 url: /net/aspose.email.mapi/mapielectronicaddress/
 ---
 ## MapiElectronicAddress class

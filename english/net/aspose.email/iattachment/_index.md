@@ -3,7 +3,7 @@ title: Interface IAttachment
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.IAttachment interface. The common interface of attachments
 type: docs
-weight: 16320
+weight: 16440
 url: /net/aspose.email/iattachment/
 ---
 ## IAttachment interface

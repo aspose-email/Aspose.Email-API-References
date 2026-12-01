@@ -1,14 +1,14 @@
 ---
 title: Class AppointmentMsgSaveOptions
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.Calendar.AppointmentMsgSaveOptions class. Options for saving an appointment as an Outlook message MSG
+description: Aspose.Email.Calendar.AppointmentMsgSaveOptions class. Represents options for saving an appointment or meeting as an Outlook message MSG file
 type: docs
 weight: 500
 url: /net/aspose.email.calendar/appointmentmsgsaveoptions/
 ---
 ## AppointmentMsgSaveOptions class
 
-Options for saving an appointment as an Outlook message (MSG).
+Represents options for saving an appointment or meeting as an Outlook message (MSG) file.
 
 ```csharp
 public sealed class AppointmentMsgSaveOptions : AppointmentSaveOptions
@@ -18,17 +18,19 @@ public sealed class AppointmentMsgSaveOptions : AppointmentSaveOptions
 
 | Name | Description |
 | --- | --- |
-| [AppointmentMsgSaveOptions](appointmentmsgsaveoptions/)() | Initializes a new instance of the `AppointmentMsgSaveOptions` class. |
+| [AppointmentMsgSaveOptions](appointmentmsgsaveoptions/)() | Initializes a new instance of the `AppointmentMsgSaveOptions` class with the default settings. |
 
 ## Properties
 
 | Name | Description |
 | --- | --- |
-| [SaveFormat](../../aspose.email.calendar/appointmentsaveoptions/saveformat/) { get; } | Gets the format these options save to. |
+| [SaveFormat](../../aspose.email.calendar/appointmentsaveoptions/saveformat/) { get; } | Gets the format to which the appointment will be saved. |
 
 ## Remarks
 
-This can be useful for converting iCalendar events to Outlook-compatible message formats while preserving important event details.
+This class is useful for converting iCalendar events to Outlook-compatible message formats while preserving important event details, such as the organizer, the attendees and their response status, the recurrence pattern and the reminders.
+
+It has no settings of its own beyond the inherited [`SaveFormat`](../appointmentsaveoptions/saveformat/), which is always Msg. To save to iCalendar format instead, and to control how that file is written, use [`AppointmentIcsSaveOptions`](../appointmenticssaveoptions/).
 
 ## Examples
 

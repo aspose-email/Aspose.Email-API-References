@@ -3,7 +3,7 @@ title: Class MhtmlLoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MhtmlLoadOptions class. Provides options for controlling how MailMessage instances are loaded from MHTML format. This class allows you to customize the loading behavior for MHTML MIME HTML files particularly for handling TNEF attachments that may be embedded in the message
 type: docs
-weight: 18000
+weight: 18120
 url: /net/aspose.email/mhtmlloadoptions/
 ---
 ## MhtmlLoadOptions class

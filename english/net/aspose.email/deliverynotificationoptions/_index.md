@@ -3,7 +3,7 @@ title: Enum DeliveryNotificationOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.DeliveryNotificationOptions enum. Defines when the SMTP server sends a delivery status notification to the sender. The values can be combined
 type: docs
-weight: 16000
+weight: 16120
 url: /net/aspose.email/deliverynotificationoptions/
 ---
 ## DeliveryNotificationOptions enumeration

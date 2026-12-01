@@ -3,7 +3,7 @@ title: Enum MailPriority
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailPriority enum. Defines the priorities of a message
 type: docs
-weight: 16520
+weight: 16640
 url: /net/aspose.email/mailpriority/
 ---
 ## MailPriority enumeration

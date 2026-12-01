@@ -3,7 +3,7 @@ title: Class MailAddressCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailAddressCollection class. A list of email addresses such as the recipients of a message
 type: docs
-weight: 16470
+weight: 16590
 url: /net/aspose.email/mailaddresscollection/
 ---
 ## MailAddressCollection class

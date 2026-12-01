@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EFORMS_REGISTRY_ENTRYID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66210102 PT_BINARY
 type: docs
-weight: 2860
+weight: 2880
 url: /net/aspose.email.mapi/mapipropertytag/pr_eforms_registry_entryid/
 ---
 ## MapiPropertyTag.PR_EFORMS_REGISTRY_ENTRYID field

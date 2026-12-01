@@ -20,7 +20,11 @@ public virtual int CompareTo(CustomerEvent obj)
 
 ### Return Value
 
-This method returns: a value less than 0 if this is less than value 0 if this is equal to value a value greater than 0 if this is greater than value
+A value less than zero when this event is earlier than *obj*, zero when both fall on the same date, and a value greater than zero when this event is later or *obj* is `null`.
+
+## Remarks
+
+Only [`Date`](../date/) is taken into account, so two events of different categories that fall on the same date compare as equal.
 
 ### See Also
 

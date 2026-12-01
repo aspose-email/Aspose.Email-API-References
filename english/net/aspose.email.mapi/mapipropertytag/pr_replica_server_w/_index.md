@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_REPLICA_SERVER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_REPLICA_SERVER. Property tag 0x6644001F PT_UNICODE
 type: docs
-weight: 18180
+weight: 18200
 url: /net/aspose.email.mapi/mapipropertytag/pr_replica_server_w/
 ---
 ## MapiPropertyTag.PR_REPLICA_SERVER_W field

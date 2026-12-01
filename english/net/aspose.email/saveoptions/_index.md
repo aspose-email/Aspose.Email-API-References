@@ -3,7 +3,7 @@ title: Class SaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.SaveOptions class. Serves as the abstract base class for formatspecific options when saving MailMessage to various email formats EML EMLX MSG MHTML HTML etc.. This class provides common configuration properties such as custom progress handlers and save type configuration
 type: docs
-weight: 18810
+weight: 18930
 url: /net/aspose.email/saveoptions/
 ---
 ## SaveOptions class

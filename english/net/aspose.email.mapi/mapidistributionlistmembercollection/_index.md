@@ -3,7 +3,7 @@ title: Class MapiDistributionListMemberCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiDistributionListMemberCollection class. The members of a distribution list
 type: docs
-weight: 17220
+weight: 17340
 url: /net/aspose.email.mapi/mapidistributionlistmembercollection/
 ---
 ## MapiDistributionListMemberCollection class

@@ -3,7 +3,7 @@ title: Class MapiTaskCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskCollection class. A collection of MapiTask items
 type: docs
-weight: 17530
+weight: 17650
 url: /net/aspose.email.mapi/mapitaskcollection/
 ---
 ## MapiTaskCollection class

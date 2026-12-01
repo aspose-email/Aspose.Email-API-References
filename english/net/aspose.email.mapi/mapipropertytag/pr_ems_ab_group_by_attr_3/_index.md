@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_GROUP_BY_ATTR_3
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81B9001E PT_STRING8
 type: docs
-weight: 6310
+weight: 6330
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3/
 ---
 ## MapiPropertyTag.PR_EMS_AB_GROUP_BY_ATTR_3 field

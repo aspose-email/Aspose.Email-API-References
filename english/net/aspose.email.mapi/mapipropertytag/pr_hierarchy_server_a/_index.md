@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_HIERARCHY_SERVER_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_HIERARCHY_SERVER. Property tag 0x6623001E PT_STRING8
 type: docs
-weight: 12140
+weight: 12160
 url: /net/aspose.email.mapi/mapipropertytag/pr_hierarchy_server_a/
 ---
 ## MapiPropertyTag.PR_HIERARCHY_SERVER_A field

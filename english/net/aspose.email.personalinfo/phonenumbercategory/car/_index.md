@@ -1,18 +1,22 @@
 ---
 title: PhoneNumberCategory.Car
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory property. Car phone number
+description: PhoneNumberCategory property. Gets the category of a phone number in the car of the contact
 type: docs
 weight: 40
 url: /net/aspose.email.personalinfo/phonenumbercategory/car/
 ---
 ## PhoneNumberCategory.Car property
 
-Car phone number
+Gets the category of a phone number in the car of the contact.
 
 ```csharp
 public static PhoneNumberCategory Car { get; }
 ```
+
+### Property Value
+
+A [`PhoneNumberCategory`](../) whose [`Value`](../value/) is "Car".
 
 ### See Also
 

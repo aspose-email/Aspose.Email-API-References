@@ -1,18 +1,22 @@
 ---
 title: PhoneNumberCategory.Home
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory property. Home phone number
+description: PhoneNumberCategory property. Gets the category of a home phone number
 type: docs
 weight: 80
 url: /net/aspose.email.personalinfo/phonenumbercategory/home/
 ---
 ## PhoneNumberCategory.Home property
 
-Home phone number
+Gets the category of a home phone number.
 
 ```csharp
 public static PhoneNumberCategory Home { get; }
 ```
+
+### Property Value
+
+A [`PhoneNumberCategory`](../) whose [`Value`](../value/) is "Home".
 
 ### See Also
 

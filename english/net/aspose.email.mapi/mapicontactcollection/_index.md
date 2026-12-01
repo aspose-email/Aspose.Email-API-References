@@ -3,7 +3,7 @@ title: Class MapiContactCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactCollection class. A collection of MapiContact items
 type: docs
-weight: 17010
+weight: 17130
 url: /net/aspose.email.mapi/mapicontactcollection/
 ---
 ## MapiContactCollection class

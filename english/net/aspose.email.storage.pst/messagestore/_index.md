@@ -3,7 +3,7 @@ title: Class MessageStore
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.MessageStore class. The message store of a PST its toplevel object which holds the display name password and other settings of the file
 type: docs
-weight: 19240
+weight: 19360
 url: /net/aspose.email.storage.pst/messagestore/
 ---
 ## MessageStore class

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_OVERALL_AGE_LIMIT
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66990003 PT_LONG
 type: docs
-weight: 15840
+weight: 15860
 url: /net/aspose.email.mapi/mapipropertytag/pr_overall_age_limit/
 ---
 ## MapiPropertyTag.PR_OVERALL_AGE_LIMIT field

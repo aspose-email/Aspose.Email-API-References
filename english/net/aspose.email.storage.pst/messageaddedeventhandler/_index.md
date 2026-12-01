@@ -3,7 +3,7 @@ title: Delegate MessageAddedEventHandler
 second_title: Aspose.Email for .NET API Reference
 description: Represents the method that will handle a MessageAdded event
 type: docs
-weight: 19200
+weight: 19320
 url: /net/aspose.email.storage.pst/messageaddedeventhandler/
 ---
 ## MessageAddedEventHandler delegate

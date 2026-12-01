@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INITIALS_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_INITIALS. Property tag 0x3A0A001E PT_STRING8
 type: docs
-weight: 12620
+weight: 12640
 url: /net/aspose.email.mapi/mapipropertytag/pr_initials_a/
 ---
 ## MapiPropertyTag.PR_INITIALS_A field

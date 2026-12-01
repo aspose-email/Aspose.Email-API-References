@@ -1,14 +1,14 @@
 ---
 title: PhoneNumberCategory.op_Equality
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory method. Determines whether the specified objects are equal
+description: PhoneNumberCategory method. Determines whether the specified categories are equal
 type: docs
 weight: 430
 url: /net/aspose.email.personalinfo/phonenumbercategory/op_equality/
 ---
 ## PhoneNumberCategory Equality operator
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 ```csharp
 public static bool operator ==(PhoneNumberCategory a, PhoneNumberCategory b)
@@ -16,12 +16,12 @@ public static bool operator ==(PhoneNumberCategory a, PhoneNumberCategory b)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | PhoneNumberCategory | First object to compare |
-| b | PhoneNumberCategory | Second object to compare |
+| a | PhoneNumberCategory | The first category to compare. |
+| b | PhoneNumberCategory | The second category to compare. |
 
 ### Return Value
 
-Returns true if objects are equal, otherwise false.
+`true` if both categories have the same string representation, or both are `null`; otherwise, `false`.
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Class ObjectIdentifier
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ObjectIdentifier class. The identifiers of an object on the servers it came from
 type: docs
-weight: 18150
+weight: 18270
 url: /net/aspose.email/objectidentifier/
 ---
 ## ObjectIdentifier class

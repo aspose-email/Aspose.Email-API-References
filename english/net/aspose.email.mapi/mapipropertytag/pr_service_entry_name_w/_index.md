@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SERVICE_ENTRY_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_SERVICE_ENTRY_NAME. Property tag 0x3D0B001F PT_UNICODE
 type: docs
-weight: 19380
+weight: 19400
 url: /net/aspose.email.mapi/mapipropertytag/pr_service_entry_name_w/
 ---
 ## MapiPropertyTag.PR_SERVICE_ENTRY_NAME_W field

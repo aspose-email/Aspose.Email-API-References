@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.CustomValue
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory field. String value for Custom category
+description: AssociatedPersonCategory field. The string value for the Custom category
 type: docs
 weight: 250
 url: /net/aspose.email.personalinfo/associatedpersoncategory/customvalue/
 ---
 ## AssociatedPersonCategory.CustomValue field
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ```csharp
 public const string CustomValue;

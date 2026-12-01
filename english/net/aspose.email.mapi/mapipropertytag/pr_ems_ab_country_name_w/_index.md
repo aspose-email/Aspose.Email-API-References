@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_COUNTRY_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_COUNTRY_NAME. Property tag 0x8069001F PT_UNICODE
 type: docs
-weight: 4120
+weight: 4140
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_COUNTRY_NAME_W field

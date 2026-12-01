@@ -8,11 +8,15 @@ url: /net/aspose.email.calendar/reminderattachment/uri/
 ---
 ## ReminderAttachment.Uri property
 
-Gets or sets the location of the attachment content. Setting it clears `BinaryData`.
+Gets or sets the location of the attachment content. Setting it clears [`BinaryData`](../binarydata/).
 
 ```csharp
 public Uri Uri { get; set; }
 ```
+
+### Property Value
+
+A `Uri` representing the attachment location.
 
 ### Exceptions
 

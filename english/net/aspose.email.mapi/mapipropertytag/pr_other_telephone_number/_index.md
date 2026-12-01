@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_OTHER_TELEPHONE_NUMBER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains an alternate telephone number for the mail user. Canonical name PidTagOtherTelephoneNumber. Property tag 0x3A1F001E PT_STRING8
 type: docs
-weight: 15780
+weight: 15800
 url: /net/aspose.email.mapi/mapipropertytag/pr_other_telephone_number/
 ---
 ## MapiPropertyTag.PR_OTHER_TELEPHONE_NUMBER field

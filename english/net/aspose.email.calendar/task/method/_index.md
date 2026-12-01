@@ -14,6 +14,14 @@ Gets or sets the iTIP method of the task, such as a request or a publication.
 public TIPMethod Method { get; set; }
 ```
 
+### Property Value
+
+A [`TIPMethod`](../../tipmethod/) value; the default is `TIPMethod.None`.
+
+## Remarks
+
+The method tells the recipient what to do with the task: `TIPMethod.Request` assigns it, `TIPMethod.Reply` answers an assignment and `TIPMethod.Cancel` withdraws it. When the value is `TIPMethod.None`, saving the task writes PUBLISH as the iCalendar METHOD.
+
 ### See Also
 
 * enum [TIPMethod](../../tipmethod/)

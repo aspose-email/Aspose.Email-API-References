@@ -3,7 +3,7 @@ title: Class MapiCalendarTimeZoneInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarTimeZoneInfo class. A rule of a time zone its offsets and when daylight saving time begins and ends
 type: docs
-weight: 16940
+weight: 17060
 url: /net/aspose.email.mapi/mapicalendartimezoneinfo/
 ---
 ## MapiCalendarTimeZoneInfo class

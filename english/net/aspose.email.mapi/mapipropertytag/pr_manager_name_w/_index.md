@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_MANAGER_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_MANAGER_NAME. Property tag 0x3A4E001F PT_UNICODE
 type: docs
-weight: 13730
+weight: 13750
 url: /net/aspose.email.mapi/mapipropertytag/pr_manager_name_w/
 ---
 ## MapiPropertyTag.PR_MANAGER_NAME_W field

@@ -3,7 +3,7 @@ title: Class EmlLoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.EmlLoadOptions class. Provides options for controlling how MailMessage instances are loaded from EML format. This class allows you to customize the loading behavior for specific EML features such as TNEF attachment handling and embedded message preservation
 type: docs
-weight: 16020
+weight: 16140
 url: /net/aspose.email/emlloadoptions/
 ---
 ## EmlLoadOptions class

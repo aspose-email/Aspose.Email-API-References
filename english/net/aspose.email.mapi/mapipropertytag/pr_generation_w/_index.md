@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_GENERATION_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_GENERATION. Property tag 0x3A05001F PT_UNICODE
 type: docs
-weight: 11960
+weight: 11980
 url: /net/aspose.email.mapi/mapipropertytag/pr_generation_w/
 ---
 ## MapiPropertyTag.PR_GENERATION_W field

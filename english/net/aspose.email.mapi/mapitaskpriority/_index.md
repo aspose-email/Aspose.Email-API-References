@@ -3,7 +3,7 @@ title: Enum MapiTaskPriority
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskPriority enum. Defines the priorities of a task
 type: docs
-weight: 17580
+weight: 17700
 url: /net/aspose.email.mapi/mapitaskpriority/
 ---
 ## MapiTaskPriority enumeration

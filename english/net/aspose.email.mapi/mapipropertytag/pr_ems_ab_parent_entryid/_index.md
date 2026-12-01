@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_PARENT_ENTRYID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the EntryID of the parent container in a hierarchy of address book containers. Canonical name PidTagAddressBookParentEntryId. Property tag 0xFFFC0102 PT_BINARY
 type: docs
-weight: 8820
+weight: 8840
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_parent_entryid/
 ---
 ## MapiPropertyTag.PR_EMS_AB_PARENT_ENTRYID field

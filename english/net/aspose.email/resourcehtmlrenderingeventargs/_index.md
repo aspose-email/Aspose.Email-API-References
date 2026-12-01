@@ -3,7 +3,7 @@ title: Class ResourceHtmlRenderingEventArgs
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ResourceHtmlRenderingEventArgs class. Provides data for the ResourceHtmlRendering event what to render for an attachment in the HTML
 type: docs
-weight: 18780
+weight: 18900
 url: /net/aspose.email/resourcehtmlrenderingeventargs/
 ---
 ## ResourceHtmlRenderingEventArgs class

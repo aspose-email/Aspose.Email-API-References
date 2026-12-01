@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_AUTH_ORIG_BL_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8053000D PT_OBJECT
 type: docs
-weight: 3480
+weight: 3500
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_AUTH_ORIG_BL_O field

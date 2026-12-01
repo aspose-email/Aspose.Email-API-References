@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_GENERATION
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains a generational abbreviation that follows the full name of the mail user. Canonical name PidTagGeneration. Property tag 0x3A05001E PT_STRING8
 type: docs
-weight: 11940
+weight: 11960
 url: /net/aspose.email.mapi/mapipropertytag/pr_generation/
 ---
 ## MapiPropertyTag.PR_GENERATION field

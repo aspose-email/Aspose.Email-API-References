@@ -20,7 +20,11 @@ public virtual bool Equals(CalendarRecurrence other)
 
 ### Return Value
 
-`true` if the specified [`CalendarRecurrence`](../) is equal to this instance; otherwise, `false`.
+`true` if both recurrences have the same start date and the same rules and dates; otherwise, `false`.
+
+## Remarks
+
+The rules and the dates are compared as sets, so the order they were added in does not matter.
 
 ### See Also
 
@@ -32,7 +36,7 @@ public virtual bool Equals(CalendarRecurrence other)
 
 ## Equals(object) {#equals_1}
 
-Determines whether the specified Object is equal to the current Object.
+Determines whether the specified object is equal to the current object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -40,11 +44,11 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object | The Object to compare with the current Object. |
+| obj | Object | The object to compare with the current object. |
 
 ### Return Value
 
-Returns a boolean indicating if the passed in object obj is Equal to this.
+`true` if *obj* is a [`CalendarRecurrence`](../) equal to this instance; otherwise, `false`.
 
 ### See Also
 

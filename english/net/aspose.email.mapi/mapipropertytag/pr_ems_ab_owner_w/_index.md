@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_OWNER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_OWNER. Property tag 0x800C001F PT_UNICODE
 type: docs
-weight: 8810
+weight: 8830
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_OWNER_W field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_OUTBOUND_HOST_TYPE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81B0000B PT_BOOLEAN
 type: docs
-weight: 8650
+weight: 8670
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host_type/
 ---
 ## MapiPropertyTag.PR_EMS_AB_OUTBOUND_HOST_TYPE field

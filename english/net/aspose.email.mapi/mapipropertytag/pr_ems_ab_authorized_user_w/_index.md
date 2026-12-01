@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_AUTHORIZED_USER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_AUTHORIZED_USER. Property tag 0x8056001F PT_UNICODE
 type: docs
-weight: 3460
+weight: 3480
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_AUTHORIZED_USER_W field

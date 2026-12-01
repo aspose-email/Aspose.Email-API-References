@@ -3,7 +3,7 @@ title: Enum HtmlFormatOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.HtmlFormatOptions enum. Defines options for saving a message to HTML. The values can be combined
 type: docs
-weight: 16280
+weight: 16400
 url: /net/aspose.email/htmlformatoptions/
 ---
 ## HtmlFormatOptions enumeration

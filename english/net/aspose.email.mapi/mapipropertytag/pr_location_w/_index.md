@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_LOCATION_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_LOCATION. Property tag 0x3A0D001F PT_UNICODE
 type: docs
-weight: 13620
+weight: 13640
 url: /net/aspose.email.mapi/mapipropertytag/pr_location_w/
 ---
 ## MapiPropertyTag.PR_LOCATION_W field

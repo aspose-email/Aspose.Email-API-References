@@ -14,6 +14,10 @@ Gets or sets the plain-text body of the task.
 public string Body { get; set; }
 ```
 
+### Property Value
+
+The detailed description of the task, written to the iCalendar DESCRIPTION property.
+
 ### See Also
 
 * class [Task](../)

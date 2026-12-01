@@ -3,7 +3,7 @@ title: Class MessageInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.MessageInfo class. Summary information about a message in a PST such as its subject recipients and message class available without loading the whole message
 type: docs
-weight: 19210
+weight: 19330
 url: /net/aspose.email.storage.pst/messageinfo/
 ---
 ## MessageInfo class

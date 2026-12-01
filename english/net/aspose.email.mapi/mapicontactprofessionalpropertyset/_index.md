@@ -3,7 +3,7 @@ title: Class MapiContactProfessionalPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactProfessionalPropertySet class. The professional details of a contact company job title department office manager and assistant
 type: docs
-weight: 17130
+weight: 17250
 url: /net/aspose.email.mapi/mapicontactprofessionalpropertyset/
 ---
 ## MapiContactProfessionalPropertySet class

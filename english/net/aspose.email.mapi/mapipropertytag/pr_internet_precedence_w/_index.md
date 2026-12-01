@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_PRECEDENCE_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_INTERNET_PRECEDENCE. Property tag 0x1041001F PT_UNICODE
 type: docs
-weight: 13020
+weight: 13040
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_precedence_w/
 ---
 ## MapiPropertyTag.PR_INTERNET_PRECEDENCE_W field

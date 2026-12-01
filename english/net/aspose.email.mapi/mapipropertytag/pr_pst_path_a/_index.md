@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PST_PATH_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_PST_PATH. Property tag 0x6700001E PT_STRING8
 type: docs
-weight: 17400
+weight: 17420
 url: /net/aspose.email.mapi/mapipropertytag/pr_pst_path_a/
 ---
 ## MapiPropertyTag.PR_PST_PATH_A field

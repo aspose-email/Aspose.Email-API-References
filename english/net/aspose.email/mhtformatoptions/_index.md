@@ -3,7 +3,7 @@ title: Enum MhtFormatOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MhtFormatOptions enum. Defines options for saving a message to MHTML. The values can be combined
 type: docs
-weight: 17950
+weight: 18070
 url: /net/aspose.email/mhtformatoptions/
 ---
 ## MhtFormatOptions enumeration

@@ -1,14 +1,14 @@
 ---
 title: UrlCategory.op_Equality
 second_title: Aspose.Email for .NET API Reference
-description: UrlCategory method. Determines whether the specified objects are equal
+description: UrlCategory method. Determines whether the specified categories are equal
 type: docs
 weight: 210
 url: /net/aspose.email.personalinfo/urlcategory/op_equality/
 ---
 ## UrlCategory Equality operator
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 ```csharp
 public static bool operator ==(UrlCategory a, UrlCategory b)
@@ -16,12 +16,12 @@ public static bool operator ==(UrlCategory a, UrlCategory b)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | UrlCategory | First object to compare |
-| b | UrlCategory | Second object to compare |
+| a | UrlCategory | The first category to compare. |
+| b | UrlCategory | The second category to compare. |
 
 ### Return Value
 
-Returns true if objects are equal, otherwise false.
+`true` if both categories have the same string representation, or both are `null`; otherwise, `false`.
 
 ### See Also
 

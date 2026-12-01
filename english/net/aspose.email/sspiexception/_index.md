@@ -3,7 +3,7 @@ title: Class SSPIException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.SSPIException class. The exception that is thrown when Windows integrated authentication SSPI fails
 type: docs
-weight: 18800
+weight: 18920
 url: /net/aspose.email/sspiexception/
 ---
 ## SSPIException class

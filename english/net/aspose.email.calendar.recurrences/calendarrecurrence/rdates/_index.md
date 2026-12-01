@@ -1,14 +1,14 @@
 ---
 title: CalendarRecurrence.RDates
 second_title: Aspose.Email for .NET API Reference
-description: CalendarRecurrence property. Gets the R dates
+description: CalendarRecurrence property. Gets the single dates added to the series the iCalendar RDATE parts
 type: docs
 weight: 70
 url: /net/aspose.email.calendar.recurrences/calendarrecurrence/rdates/
 ---
 ## CalendarRecurrence.RDates property
 
-Gets the R dates.
+Gets the single dates added to the series (the iCalendar RDATE parts).
 
 ```csharp
 public DateCollection RDates { get; }
@@ -16,7 +16,11 @@ public DateCollection RDates { get; }
 
 ### Property Value
 
-The R dates.
+A [`DateCollection`](../../datecollection/), which is empty for a new recurrence.
+
+## Remarks
+
+Use this collection for occurrences that no rule covers, such as a meeting moved to an extra date.
 
 ### See Also
 

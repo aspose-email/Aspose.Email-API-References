@@ -3,7 +3,7 @@ title: Interface IMessageFormatter
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.IMessageFormatter interface. Formats a message for example by writing its headers into the body before it is saved
 type: docs
-weight: 16350
+weight: 16470
 url: /net/aspose.email/imessageformatter/
 ---
 ## IMessageFormatter interface

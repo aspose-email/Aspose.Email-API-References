@@ -31,6 +31,7 @@ is_root: true
 | [Aspose.Email.Clients.Graph](./aspose.email.clients.graph) | Access Microsoft 365 mail, calendars, contacts and notebooks through the Microsoft Graph REST API. |
 | [Aspose.Email.Clients.Imap](./aspose.email.clients.imap) | Read, search, flag, copy and move messages on an IMAP server. |
 | [Aspose.Email.Clients.Imap.Models](./aspose.email.clients.imap.models) | Option objects that fine-tune how IMAP client methods behave. |
+| [Aspose.Email.Clients.Jmap](./aspose.email.clients.jmap/) | Provides classes for accessing and manipulating messages using JSON Meta Application Protocol (JMAP) |
 | [Aspose.Email.Clients.Pop3](./aspose.email.clients.pop3) | Download and delete messages from a mailbox over POP3. |
 | [Aspose.Email.Clients.Pop3.Models](./aspose.email.clients.pop3.models) | Option objects that fine-tune how POP3 client methods behave. |
 | [Aspose.Email.Clients.Smtp](./aspose.email.clients.smtp) | Send single and bulk messages over SMTP with authentication and TLS support. |

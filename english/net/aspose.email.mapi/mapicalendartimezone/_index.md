@@ -3,7 +3,7 @@ title: Class MapiCalendarTimeZone
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarTimeZone class. The time zone of a calendar item with its standard and daylight time rules
 type: docs
-weight: 16920
+weight: 17040
 url: /net/aspose.email.mapi/mapicalendartimezone/
 ---
 ## MapiCalendarTimeZone class

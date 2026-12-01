@@ -3,7 +3,7 @@ title: Class SmimeResult
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.SmimeResult class. The result of verifying the signature of a message
 type: docs
-weight: 18840
+weight: 18960
 url: /net/aspose.email/smimeresult/
 ---
 ## SmimeResult class

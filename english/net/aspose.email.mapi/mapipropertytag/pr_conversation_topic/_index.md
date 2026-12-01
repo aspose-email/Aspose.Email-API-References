@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CONVERSATION_TOPIC
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains an unchanging copy of the original subject. Canonical name PidTagConversationTopic. Property tag 0x0070001E PT_STRING8
 type: docs
-weight: 2040
+weight: 2060
 url: /net/aspose.email.mapi/mapipropertytag/pr_conversation_topic/
 ---
 ## MapiPropertyTag.PR_CONVERSATION_TOPIC field

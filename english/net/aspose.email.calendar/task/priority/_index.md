@@ -14,6 +14,14 @@ Gets or sets the priority of the task.
 public MailPriority Priority { get; set; }
 ```
 
+### Property Value
+
+A [`MailPriority`](../../../aspose.email/mailpriority/) value; the default is `MailPriority.Normal`.
+
+## Remarks
+
+The value is mapped to the numeric iCalendar PRIORITY property, where a low number means high priority.
+
 ### See Also
 
 * enum [MailPriority](../../../aspose.email/mailpriority/)

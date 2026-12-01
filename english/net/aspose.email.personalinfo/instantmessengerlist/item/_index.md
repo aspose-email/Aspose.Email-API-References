@@ -1,17 +1,37 @@
 ---
 title: InstantMessengerList.Item
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerList property. Default instant messenger address for specified category
+description: InstantMessengerList property. Gets or sets the instant messenger address of the contact for the specified category
 type: docs
 weight: 70
 url: /net/aspose.email.personalinfo/instantmessengerlist/item/
 ---
 ## InstantMessengerList indexer (1 of 2)
 
-Default instant messenger address for specified category
+Gets or sets the instant messenger address of the contact for the specified category.
 
 ```csharp
 public string this[InstantMessengerCategory category] { get; set; }
+```
+
+| Parameter | Description |
+| --- | --- |
+| category | The messaging service to read or write the address for. |
+
+### Property Value
+
+The address of the preferred entry in that category, or `null` when the contact has none.
+
+## Remarks
+
+Use this indexer for a service that has no convenience property of its own, including a custom one. Setting it adds a new preferred [`InstantMessengerAddress`](../../instantmessengeraddress/) of that category to the list.
+
+## Examples
+
+[C#]
+
+```csharp
+contact.InstantMessengers[new InstantMessengerCategory("Matrix")] = "@john_doe:matrix.org";
 ```
 
 ### See Also

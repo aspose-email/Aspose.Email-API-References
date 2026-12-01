@@ -14,6 +14,25 @@ Represents a collection of DateTime values.
 public class DateCollection : List<DateTime>
 ```
 
+## Remarks
+
+Corresponds to the RDATE and EXDATE parts of a recurrence pattern, which list individual dates rather than describe a rule. [`RDates`](../calendarrecurrence/rdates/) holds the dates to add to the series and [`ExDates`](../calendarrecurrence/exdates/) the ones to leave out of it.
+
+It derives from List, so all list operations such as `Add`, `Remove`, `Count` and indexing are available. The collection cannot be created directly; take it from the property of [`CalendarRecurrence`](../calendarrecurrence/) you need.
+
+## Examples
+
+This example leaves one date out of a daily series.
+
+[C#]
+
+```csharp
+var recurrence = new CalendarRecurrence();
+var rule = recurrence.RRules.Add();
+rule.Frequency = Frequency.Daily;
+recurrence.ExDates.Add(new DateTime(2026, 11, 3));
+```
+
 ### See Also
 
 * namespace [Aspose.Email.Calendar.Recurrences](../../aspose.email.calendar.recurrences/)

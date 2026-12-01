@@ -14,6 +14,14 @@ Gets or sets the organizer of the event.
 public MailAddress Organizer { get; set; }
 ```
 
+### Property Value
+
+The [`MailAddress`](../../../aspose.email/mailaddress/) of the user who owns the event, written to the iCalendar ORGANIZER property.
+
+## Remarks
+
+The organizer receives the replies of the attendees and is the only participant allowed to send updates or cancellations for the event.
+
 ### See Also
 
 * class [MailAddress](../../../aspose.email/mailaddress/)

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_TRANSPORT_STATUS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x0E110003 PT_LONG
 type: docs
-weight: 20200
+weight: 20220
 url: /net/aspose.email.mapi/mapipropertytag/pr_transport_status/
 ---
 ## MapiPropertyTag.PR_TRANSPORT_STATUS field

@@ -42,7 +42,11 @@ public class CalendarReader
 
 ## Remarks
 
-The calendar is parsed when the reader is created. Call `NextEvent` until it returns `false` and take each event from `Current`, or call `LoadAsMultiple` to get all events at once. Only events (VEVENT components) are read.
+Use this class for calendars that hold more than one event, where [`Load`](../appointment/load/) would return only a single appointment.
+
+The calendar is parsed when the reader is created. Call [`NextEvent`](./nextevent/) until it returns `false` and take each event from [`Current`](./current/), or call [`LoadAsMultiple`](./loadasmultiple/) to get all events at once. Only events (VEVENT components) are read; tasks and free/busy components are ignored.
+
+The reader holds no open handle on the source: a file is read and closed inside the constructor, so there is nothing to dispose of afterwards.
 
 ## Examples
 

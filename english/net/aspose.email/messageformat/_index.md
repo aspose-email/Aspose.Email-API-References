@@ -3,7 +3,7 @@ title: Class MessageFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MessageFormat class. Defines the formats a message can be loaded from
 type: docs
-weight: 17930
+weight: 18050
 url: /net/aspose.email/messageformat/
 ---
 ## MessageFormat class

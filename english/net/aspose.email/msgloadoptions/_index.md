@@ -3,7 +3,7 @@ title: Class MsgLoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MsgLoadOptions class. Provides options for controlling how MailMessage instances are loaded from MSG format. This class allows you to customize the loading behavior for Outlook MSG files including TNEF attachment handling RTF body preservation email address preservation and timeout configuration
 type: docs
-weight: 18130
+weight: 18250
 url: /net/aspose.email/msgloadoptions/
 ---
 ## MsgLoadOptions class

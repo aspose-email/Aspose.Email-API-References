@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_HOME_MDB_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_HOME_MDB. Property tag 0x8006001F PT_UNICODE
 type: docs
-weight: 6650
+weight: 6670
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_HOME_MDB_W field

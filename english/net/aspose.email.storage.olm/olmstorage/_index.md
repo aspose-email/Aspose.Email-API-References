@@ -3,7 +3,7 @@ title: Class OlmStorage
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Olm.OlmStorage class. Represents an Outlook for Mac .OLM storage file and provides functionality to access and manipulate the data within the file such as emails contacts calendars tasks and notes
 type: docs
-weight: 19070
+weight: 19190
 url: /net/aspose.email.storage.olm/olmstorage/
 ---
 ## OlmStorage class

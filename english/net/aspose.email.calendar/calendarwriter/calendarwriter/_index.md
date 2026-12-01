@@ -18,6 +18,10 @@ public CalendarWriter(string path)
 | --- | --- | --- |
 | path | String | The path of the ICS file to create. An existing file is overwritten. |
 
+## Remarks
+
+The default options write a new calendar, so use `CalendarWriter` to append events to a file that already exists.
+
 ### See Also
 
 * class [CalendarWriter](../)

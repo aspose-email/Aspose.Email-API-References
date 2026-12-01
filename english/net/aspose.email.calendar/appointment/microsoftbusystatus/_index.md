@@ -14,6 +14,10 @@ Gets or sets how the time of the event is shown in the calendar of the organizer
 public MSBusyStatus MicrosoftBusyStatus { get; set; }
 ```
 
+### Property Value
+
+An [`MSBusyStatus`](../../msbusystatus/) value; the default for a new appointment is `MSBusyStatus.NotDefined`.
+
 ### See Also
 
 * enum [MSBusyStatus](../../msbusystatus/)

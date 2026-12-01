@@ -1,14 +1,14 @@
 ---
 title: PhoneNumberCategory.PrimaryValue
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory field. String value for Primary category
+description: PhoneNumberCategory field. The string value for the Primary category
 type: docs
 weight: 370
 url: /net/aspose.email.personalinfo/phonenumbercategory/primaryvalue/
 ---
 ## PhoneNumberCategory.PrimaryValue field
 
-String value for 'Primary' category
+The string value for the 'Primary' category.
 
 ```csharp
 public const string PrimaryValue;

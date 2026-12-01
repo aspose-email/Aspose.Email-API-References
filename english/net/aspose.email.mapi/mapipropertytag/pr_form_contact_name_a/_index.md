@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_FORM_CONTACT_NAME_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_FORM_CONTACT_NAME. Property tag 0x3303001E PT_STRING8
 type: docs
-weight: 11770
+weight: 11790
 url: /net/aspose.email.mapi/mapipropertytag/pr_form_contact_name_a/
 ---
 ## MapiPropertyTag.PR_FORM_CONTACT_NAME_A field

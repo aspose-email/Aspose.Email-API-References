@@ -14,6 +14,10 @@ Gets or sets the time zone for the end of the event. When set, it is assigned to
 public string EndTimeZone { get; set; }
 ```
 
+### Property Value
+
+The identifier of a time zone, such as "Pacific Standard Time", or `null` to keep the time zone of the appointment.
+
 ### See Also
 
 * class [AppointmentIcsSaveOptions](../)

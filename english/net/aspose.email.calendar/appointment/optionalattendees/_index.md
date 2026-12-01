@@ -16,7 +16,11 @@ public MailAddressCollection OptionalAttendees { get; }
 
 ### Property Value
 
-The address collection of optional attendees.
+A [`MailAddressCollection`](../../../aspose.email/mailaddresscollection/) with the participants whose presence is welcome but not required.
+
+## Remarks
+
+The collection is read-only as a property but its contents can be changed, so optional attendees are added to the collection returned here rather than by assigning a new one.
 
 ### See Also
 

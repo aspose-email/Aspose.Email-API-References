@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_RULE_STATE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains flags that specify the state of the rule. Canonical name PidTagRuleState. Property tag 0x66770003 PT_LONG
 type: docs
-weight: 18890
+weight: 18910
 url: /net/aspose.email.mapi/mapipropertytag/pr_rule_state/
 ---
 ## MapiPropertyTag.PR_RULE_STATE field

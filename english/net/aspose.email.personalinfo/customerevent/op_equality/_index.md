@@ -1,14 +1,14 @@
 ---
 title: CustomerEvent.op_Equality
 second_title: Aspose.Email for .NET API Reference
-description: CustomerEvent method. Determines whether the specified objects are equal
+description: CustomerEvent method. Determines whether the specified events are equal
 type: docs
 weight: 80
 url: /net/aspose.email.personalinfo/customerevent/op_equality/
 ---
 ## CustomerEvent Equality operator
 
-Determines whether the specified objects are equal.
+Determines whether the specified events are equal.
 
 ```csharp
 public static bool operator ==(CustomerEvent a, CustomerEvent b)
@@ -16,12 +16,12 @@ public static bool operator ==(CustomerEvent a, CustomerEvent b)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | CustomerEvent | First object to compare |
-| b | CustomerEvent | Second object to compare |
+| a | CustomerEvent | The first event to compare. |
+| b | CustomerEvent | The second event to compare. |
 
 ### Return Value
 
-Returns true if objects are equal, otherwise false.
+`true` if both events have the same category and date, or both are `null`; otherwise, `false`.
 
 ### See Also
 

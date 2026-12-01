@@ -3,7 +3,7 @@ title: Class MapiPropertyTag
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiPropertyTag class. Represents the MAPI property tags definition
 type: docs
-weight: 17440
+weight: 17560
 url: /net/aspose.email.mapi/mapipropertytag/
 ---
 ## MapiPropertyTag class
@@ -82,6 +82,8 @@ public static class MapiPropertyTag
 | static readonly [PR_ATTACH_CONTENT_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_location_w/) | The Unicode form of [`PR_ATTACH_CONTENT_LOCATION`](./pr_attach_content_location/). Property tag: 0x3713001F (PT_UNICODE). |
 | static readonly [PR_ATTACH_DATA_BIN](../../aspose.email.mapi/mapipropertytag/pr_attach_data_bin/) | Contains the contents of the file to be attached. Canonical name: PidTagAttachDataBinary. Property tag: 0x37010102 (PT_BINARY). |
 | static readonly [PR_ATTACH_DATA_OBJ](../../aspose.email.mapi/mapipropertytag/pr_attach_data_obj/) | Contains the binary representation of the Attachment object in an application-specific format. Canonical name: PidTagAttachDataObject. Property tag: 0x3701000D (PT_OBJECT). |
+| static readonly [PR_ATTACH_DISPOSITION](../../aspose.email.mapi/mapipropertytag/pr_attach_disposition/) | Contains the value of the Content-Disposition MIME header of the attachment. |
+| static readonly [PR_ATTACH_DISPOSITION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_disposition_w/) | The Unicode form of [`PR_ATTACH_DISPOSITION`](./pr_attach_disposition/). |
 | static readonly [PR_ATTACH_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_attach_encoding/) | Contains encoding information about the Attachment object. Canonical name: PidTagAttachEncoding. Property tag: 0x37020102 (PT_BINARY). |
 | static readonly [PR_ATTACH_EXTENSION](../../aspose.email.mapi/mapipropertytag/pr_attach_extension/) | Contains a file name extension that indicates the document type of an attachment. Canonical name: PidTagAttachExtension. Property tag: 0x3703001E (PT_STRING8). |
 | static readonly [PR_ATTACH_EXTENSION_A](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_a/) | The ANSI form of [`PR_ATTACH_EXTENSION`](./pr_attach_extension/). Property tag: 0x3703001E (PT_STRING8). |

@@ -3,7 +3,7 @@ title: Aspose.Email.Storage.Zimbra
 second_title: Aspose.Email for .NET API Reference
 description: Read mail contacts and calendar items from Zimbra TGZ export archives
 type: docs
-weight: 400
+weight: 410
 url: /net/aspose.email.storage.zimbra/
 ---
 Read mail, contacts and calendar items from Zimbra TGZ export archives.

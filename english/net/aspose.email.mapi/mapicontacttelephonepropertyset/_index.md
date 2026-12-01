@@ -3,7 +3,7 @@ title: Class MapiContactTelephonePropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactTelephonePropertySet class. The telephone numbers of a contact
 type: docs
-weight: 17160
+weight: 17280
 url: /net/aspose.email.mapi/mapicontacttelephonepropertyset/
 ---
 ## MapiContactTelephonePropertySet class

@@ -3,7 +3,7 @@ title: Class MailMessageEventArgs
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Clients.Smtp.MailMessageEventArgs class. Provides data for the MessageSending and MessageSent events
 type: docs
-weight: 15790
+weight: 15910
 url: /net/aspose.email.clients.smtp/mailmessageeventargs/
 ---
 ## MailMessageEventArgs class

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80170102 PT_BINARY
 type: docs
-weight: 2930
+weight: 2950
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table/
 ---
 ## MapiPropertyTag.PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE field

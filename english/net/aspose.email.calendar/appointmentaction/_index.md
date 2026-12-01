@@ -8,7 +8,7 @@ url: /net/aspose.email.calendar/appointmentaction/
 ---
 ## AppointmentAction enumeration
 
-Specifies whether a calendar message creates, updates or cancels an event.
+Specifies whether a calendar message creates, updates, or cancels an event.
 
 ```csharp
 public enum AppointmentAction
@@ -19,8 +19,12 @@ public enum AppointmentAction
 | Name | Value | Description |
 | --- | --- | --- |
 | Create | `0` | Creates the event: a meeting request. |
-| Update | `1` | Updates an existing event. |
+| Update | `1` | Updates an existing event with new changes. |
 | Cancel | `2` | Cancels an existing event. |
+
+## Remarks
+
+This enumeration is used with [`Action`](../appointmenticssaveoptions/action/) to control how an appointment is saved to an iCalendar file.
 
 ### See Also
 

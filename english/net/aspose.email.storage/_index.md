@@ -3,7 +3,7 @@ title: Aspose.Email.Storage
 second_title: Aspose.Email for .NET API Reference
 description: Convert mail storages between formats and copy messages from one storage to another
 type: docs
-weight: 350
+weight: 360
 url: /net/aspose.email.storage/
 ---
 Convert mail storages between formats and copy messages from one storage to another.

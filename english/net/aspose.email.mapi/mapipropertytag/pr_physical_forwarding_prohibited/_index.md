@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PHYSICAL_FORWARDING_PROHIBITED
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x0C0F000B PT_BOOLEAN
 type: docs
-weight: 16110
+weight: 16130
 url: /net/aspose.email.mapi/mapipropertytag/pr_physical_forwarding_prohibited/
 ---
 ## MapiPropertyTag.PR_PHYSICAL_FORWARDING_PROHIBITED field

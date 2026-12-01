@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SPOUSE_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_SPOUSE_NAME. Property tag 0x3A48001F PT_UNICODE
 type: docs
-weight: 19530
+weight: 19550
 url: /net/aspose.email.mapi/mapipropertytag/pr_spouse_name_w/
 ---
 ## MapiPropertyTag.PR_SPOUSE_NAME_W field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_P_SELECTOR
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81060102 PT_BINARY
 type: docs
-weight: 9180
+weight: 9200
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector/
 ---
 ## MapiPropertyTag.PR_EMS_AB_P_SELECTOR field

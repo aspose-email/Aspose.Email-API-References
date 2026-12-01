@@ -3,7 +3,7 @@ title: Interface IMapiMessageItem
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.IMapiMessageItem interface. The common interface of Outlook items messages appointments tasks contacts notes journal entries and distribution lists
 type: docs
-weight: 16610
+weight: 16730
 url: /net/aspose.email.mapi/imapimessageitem/
 ---
 ## IMapiMessageItem interface

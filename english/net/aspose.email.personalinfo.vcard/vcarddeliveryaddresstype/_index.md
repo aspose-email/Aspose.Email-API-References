@@ -1,14 +1,14 @@
 ---
 title: Enum VCardDeliveryAddressType
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.PersonalInfo.VCard.VCardDeliveryAddressType enum. Enumerates a vCard delivery address types
+description: Aspose.Email.PersonalInfo.VCard.VCardDeliveryAddressType enum. Enumerates the kinds of delivery address a vCard may hold
 type: docs
-weight: 18470
+weight: 18590
 url: /net/aspose.email.personalinfo.vcard/vcarddeliveryaddresstype/
 ---
 ## VCardDeliveryAddressType enumeration
 
-Enumerates a vCard delivery address types
+Enumerates the kinds of delivery address a vCard may hold.
 
 ```csharp
 [Flags]
@@ -19,14 +19,31 @@ public enum VCardDeliveryAddressType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | `0` | No values are set. |
-| POSTAL | `1` | A postal delivery address |
-| PREF | `2` | A preferred delivery address |
-| DOM | `4` | A domestic address |
-| PARCEL | `8` | A parcel delivery address |
-| HOME | `10` | A home delivery address |
-| WORK | `20` | A work delivery address |
-| INTL | `40` | An international address |
+| None | `0` | No type is specified. |
+| POSTAL | `1` | An address that post can be sent to. |
+| PREF | `2` | The address to use before all the others. |
+| DOM | `4` | An address within the country of the contact. |
+| PARCEL | `8` | An address that parcels can be delivered to. |
+| HOME | `10` | An address at the home of the contact. |
+| WORK | `20` | An address at the workplace of the contact. |
+| INTL | `40` | An address outside the country of the contact. |
+
+## Remarks
+
+This enumeration supports bitwise combinations, because one address is often of several kinds at once: a home address that is also the preferred postal one, for instance.
+
+Use it with [`AddressType`](../vcarddeliveryaddress/addresstype/). It corresponds to the TYPE parameter of the vCard ADR property.
+
+## Examples
+
+[C#]
+
+```csharp
+// The preferred home postal address
+var type = VCardDeliveryAddressType.HOME
+    | VCardDeliveryAddressType.POSTAL
+    | VCardDeliveryAddressType.PREF;
+```
 
 ### See Also
 

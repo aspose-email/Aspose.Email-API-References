@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_RECIPIENT_NUMBER_FOR_ADVICE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x0C14001E PT_STRING8
 type: docs
-weight: 17850
+weight: 17870
 url: /net/aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice/
 ---
 ## MapiPropertyTag.PR_RECIPIENT_NUMBER_FOR_ADVICE field

@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonsList.AssociatedPersonsList
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonsList constructor. The default constructor
+description: AssociatedPersonsList constructor. Initializes a new empty instance of the AssociatedPersonsList class
 type: docs
 weight: 10
 url: /net/aspose.email.personalinfo/associatedpersonslist/associatedpersonslist/
 ---
 ## AssociatedPersonsList constructor
 
-The default constructor.
+Initializes a new, empty instance of the [`AssociatedPersonsList`](../) class.
 
 ```csharp
 public AssociatedPersonsList()

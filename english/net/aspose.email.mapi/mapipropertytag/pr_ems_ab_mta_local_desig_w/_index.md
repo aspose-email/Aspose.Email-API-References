@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_MTA_LOCAL_DESIG_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_MTA_LOCAL_DESIG. Property tag 0x80F0001F PT_UNICODE
 type: docs
-weight: 8120
+weight: 8140
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_MTA_LOCAL_DESIG_W field

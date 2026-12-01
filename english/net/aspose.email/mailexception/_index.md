@@ -3,7 +3,7 @@ title: Class MailException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailException class. The exception that is thrown when a mail message cannot be processed
 type: docs
-weight: 16480
+weight: 16600
 url: /net/aspose.email/mailexception/
 ---
 ## MailException class

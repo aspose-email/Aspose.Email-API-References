@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CAR_TELEPHONE_NUMBER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the mail users car telephone number. Canonical name PidTagCarTelephoneNumber. Property tag 0x3A1E001E PT_STRING8
 type: docs
-weight: 1420
+weight: 1440
 url: /net/aspose.email.mapi/mapipropertytag/pr_car_telephone_number/
 ---
 ## MapiPropertyTag.PR_CAR_TELEPHONE_NUMBER field

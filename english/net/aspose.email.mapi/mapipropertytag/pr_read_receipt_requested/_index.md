@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_READ_RECEIPT_REQUESTED
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Specifies whether the email sender requests a read receipt from all recipients when this email message is read or opened. Canonical name PidTagReadReceiptRequested. Property tag 0x0029000B PT_BOOLEAN
 type: docs
-weight: 17660
+weight: 17680
 url: /net/aspose.email.mapi/mapipropertytag/pr_read_receipt_requested/
 ---
 ## MapiPropertyTag.PR_READ_RECEIPT_REQUESTED field

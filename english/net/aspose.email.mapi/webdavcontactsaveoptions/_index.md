@@ -3,7 +3,7 @@ title: Class WebDavContactSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.WebDavContactSaveOptions class. Options for saving a contact to the WebDAV XML format of Exchange Server
 type: docs
-weight: 17910
+weight: 18030
 url: /net/aspose.email.mapi/webdavcontactsaveoptions/
 ---
 ## WebDavContactSaveOptions class

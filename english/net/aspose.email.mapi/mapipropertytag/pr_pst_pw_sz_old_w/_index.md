@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PST_PW_SZ_OLD_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_PST_PW_SZ_OLD. Property tag 0x6703001F PT_UNICODE
 type: docs
-weight: 17470
+weight: 17490
 url: /net/aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_w/
 ---
 ## MapiPropertyTag.PR_PST_PW_SZ_OLD_W field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_MDB_PROVIDER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x34140102 PT_BINARY
 type: docs
-weight: 13750
+weight: 13770
 url: /net/aspose.email.mapi/mapipropertytag/pr_mdb_provider/
 ---
 ## MapiPropertyTag.PR_MDB_PROVIDER field

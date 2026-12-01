@@ -3,7 +3,7 @@ title: Aspose.Email.Tools
 second_title: Aspose.Email for .NET API Reference
 description: Helpers for detecting a files format and for building reply and forward messages
 type: docs
-weight: 420
+weight: 430
 url: /net/aspose.email.tools/
 ---
 Helpers for detecting a file's format and for building reply and forward messages.

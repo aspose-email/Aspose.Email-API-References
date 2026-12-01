@@ -3,7 +3,7 @@ title: Aspose.Email.Mapi
 second_title: Aspose.Email for .NET API Reference
 description: Work with Outlook items  messages contacts appointments tasks and notes  and their MAPI properties
 type: docs
-weight: 300
+weight: 310
 url: /net/aspose.email.mapi/
 ---
 Work with Outlook items - messages, contacts, appointments, tasks and notes - and their MAPI properties.

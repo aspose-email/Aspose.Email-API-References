@@ -3,7 +3,7 @@ title: Class MapiMessageReader
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiMessageReader class. Reads Outlook messages MSG files from a file or a stream
 type: docs
-weight: 17340
+weight: 17460
 url: /net/aspose.email.mapi/mapimessagereader/
 ---
 ## MapiMessageReader class

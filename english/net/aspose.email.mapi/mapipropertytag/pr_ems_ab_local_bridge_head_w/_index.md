@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_LOCAL_BRIDGE_HEAD_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_LOCAL_BRIDGE_HEAD. Property tag 0x80C6001F PT_UNICODE
 type: docs
-weight: 7410
+weight: 7430
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_LOCAL_BRIDGE_HEAD_W field

@@ -6,7 +6,7 @@ type: docs
 weight: 10
 url: /net/aspose.email.storage.zimbra.tgzbackup/tgzbackupbuilder/build/
 ---
-## TgzBackupBuilder.Build method
+## Build(string, string, string) {#build_1}
 
 Scans *inputDirectory* recursively for `*.eml` files and packages them into a Zimbra-importable TGZ archive at *outputArchive*.
 
@@ -42,6 +42,35 @@ Files that cannot be parsed are skipped; the error is recorded in [`Errors`](../
 ### See Also
 
 * class [BuildResult](../../buildresult/)
+* class [TgzBackupBuilder](../)
+* namespace [Aspose.Email.Storage.Zimbra.TgzBackup](../../tgzbackupbuilder/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## Build(MboxStorageReader, string, string) {#build}
+
+Reads all messages from *mboxStorageReader* and packages them into a Zimbra-importable TGZ archive at *outputArchive*.
+
+```csharp
+public static BuildResult Build(MboxStorageReader mboxStorageReader, string outputArchive, 
+    string rootFolderName)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| mboxStorageReader | MboxStorageReader | An open mbox reader positioned at the first message. |
+| outputArchive | String | Path of the `.tgz` file to create (overwritten if it exists). |
+| rootFolderName | String | Name of the Zimbra folder that receives the messages. |
+
+## Remarks
+
+An mbox file has no folder structure, so all messages are placed directly under *rootFolderName*. When a message has no Date header, the date from the mbox "From " separator line is used, or the current time if it cannot be parsed. The reader is not disposed by this method.
+
+### See Also
+
+* class [BuildResult](../../buildresult/)
+* class [MboxStorageReader](../../../aspose.email.storage.mbox/mboxstoragereader/)
 * class [TgzBackupBuilder](../)
 * namespace [Aspose.Email.Storage.Zimbra.TgzBackup](../../tgzbackupbuilder/)
 * assembly [Aspose.Email](../../../)

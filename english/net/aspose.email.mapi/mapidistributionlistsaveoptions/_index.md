@@ -3,7 +3,7 @@ title: Class MapiDistributionListSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiDistributionListSaveOptions class. Options for saving a distribution list
 type: docs
-weight: 17230
+weight: 17350
 url: /net/aspose.email.mapi/mapidistributionlistsaveoptions/
 ---
 ## MapiDistributionListSaveOptions class

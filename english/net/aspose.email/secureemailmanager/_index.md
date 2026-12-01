@@ -3,7 +3,7 @@ title: Class SecureEmailManager
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.SecureEmailManager class. Provides methods for working with secure emails including S/MIME signing and encryption operations. This class enables digital signature verification message decryption and signing of email messages using X.509 certificates and PKCS7/CMS standards
 type: docs
-weight: 18820
+weight: 18940
 url: /net/aspose.email/secureemailmanager/
 ---
 ## SecureEmailManager class

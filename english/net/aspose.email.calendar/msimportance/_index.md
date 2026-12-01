@@ -18,10 +18,26 @@ public enum MSImportance
 
 | Name | Value | Description |
 | --- | --- | --- |
-| NotDefined | `-1` | The importance is not set. |
-| Low | `0` | Low importance. |
-| Normal | `1` | Normal importance. |
-| High | `2` | High importance. |
+| NotDefined | `-1` | The importance is not set. The X-MICROSOFT-CDO-IMPORTANCE property is not written. |
+| Low | `0` | Low importance. Outlook marks the item with a low-priority arrow. |
+| Normal | `1` | Normal importance. This is the usual value for an event and is shown without a priority marker. |
+| High | `2` | High importance. Outlook marks the item with a high-priority exclamation mark. |
+
+## Remarks
+
+The importance is shown in Outlook as a high-priority or low-priority marker on the item. It does not affect the scheduling of the event in any way.
+
+This value is written only to formats that support the Microsoft calendar extensions, such as ICS files produced for Outlook and Exchange, and MSG files.
+
+## Examples
+
+[C#]
+
+```csharp
+var appointment = new Appointment("Room 112", new DateTime(2026, 10, 31, 14, 0, 0),
+    new DateTime(2026, 10, 31, 15, 0, 0), organizer, attendees);
+appointment.MicrosoftImportance = MSImportance.High;
+```
 
 ### See Also
 

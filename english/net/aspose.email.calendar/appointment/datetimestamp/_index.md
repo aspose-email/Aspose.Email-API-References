@@ -14,6 +14,14 @@ Gets or sets the date and time the iCalendar object was created (the iCalendar D
 public DateTime DateTimeStamp { get; set; }
 ```
 
+### Property Value
+
+The moment this revision of the event was produced, in UTC.
+
+## Remarks
+
+Together with [`SequenceId`](../sequenceid/), this value tells a recipient which of two messages about the same event is the more recent one.
+
 ### See Also
 
 * class [Appointment](../)

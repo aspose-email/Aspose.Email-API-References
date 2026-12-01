@@ -3,7 +3,7 @@ title: Delegate MessageAcceptanceCallback
 second_title: Aspose.Email for .NET API Reference
 description: Represents a method that decides whether a message is included in a conversion
 type: docs
-weight: 17920
+weight: 18040
 url: /net/aspose.email/messageacceptancecallback/
 ---
 ## MessageAcceptanceCallback delegate

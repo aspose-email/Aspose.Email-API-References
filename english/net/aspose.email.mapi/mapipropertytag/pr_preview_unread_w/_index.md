@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PREVIEW_UNREAD_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_PREVIEW_UNREAD. Property tag 0x3FD8001F PT_UNICODE
 type: docs
-weight: 16410
+weight: 16430
 url: /net/aspose.email.mapi/mapipropertytag/pr_preview_unread_w/
 ---
 ## MapiPropertyTag.PR_PREVIEW_UNREAD_W field

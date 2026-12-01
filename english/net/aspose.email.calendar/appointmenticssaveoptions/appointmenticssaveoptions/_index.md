@@ -34,6 +34,12 @@ public AppointmentIcsSaveOptions(AppointmentAction method)
 | --- | --- | --- |
 | method | AppointmentAction | Whether the event is saved as new, as an update or as a cancellation. |
 
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | *method* is not defined in [`AppointmentAction`](../../appointmentaction/). |
+
 ### See Also
 
 * enum [AppointmentAction](../../appointmentaction/)

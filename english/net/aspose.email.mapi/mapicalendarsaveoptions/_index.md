@@ -3,7 +3,7 @@ title: Class MapiCalendarSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarSaveOptions class. The base class for the options of saving a MapiCalendar. The derived class selects the format
 type: docs
-weight: 16900
+weight: 17020
 url: /net/aspose.email.mapi/mapicalendarsaveoptions/
 ---
 ## MapiCalendarSaveOptions class
@@ -18,7 +18,7 @@ public abstract class MapiCalendarSaveOptions
 
 | Name | Description |
 | --- | --- |
-| [ProductIdentifier](../../aspose.email.mapi/mapicalendarsaveoptions/productidentifier/) { get; set; } | Gets or sets the identifier of the product that created the iCalendar file, written to its `PRODID` property. |
+| [ProductId](../../aspose.email.mapi/mapicalendarsaveoptions/productid/) { get; set; } | Gets or sets the identifier of the product that created the iCalendar file, written to its `PRODID` property. |
 | [SaveFormat](../../aspose.email.mapi/mapicalendarsaveoptions/saveformat/) { get; } | Gets the format these options save to. |
 | static [DefaultIcs](../../aspose.email.mapi/mapicalendarsaveoptions/defaultics/) { get; } | Gets new iCalendar save options with the default settings. |
 | static [DefaultMsg](../../aspose.email.mapi/mapicalendarsaveoptions/defaultmsg/) { get; } | Gets new MSG save options with the default settings. |

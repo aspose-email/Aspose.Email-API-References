@@ -3,7 +3,7 @@ title: Class TimeoutException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.TimeoutException class. The exception that is thrown when an operation does not complete in the allotted time
 type: docs
-weight: 19430
+weight: 19550
 url: /net/aspose.email/timeoutexception/
 ---
 ## TimeoutException class

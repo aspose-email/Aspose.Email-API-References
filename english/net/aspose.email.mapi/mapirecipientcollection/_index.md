@@ -3,7 +3,7 @@ title: Class MapiRecipientCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiRecipientCollection class. The recipients of an Outlook item
 type: docs
-weight: 17470
+weight: 17590
 url: /net/aspose.email.mapi/mapirecipientcollection/
 ---
 ## MapiRecipientCollection class

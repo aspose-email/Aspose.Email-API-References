@@ -3,7 +3,7 @@ title: Class FileAccessViolationException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.FileAccessViolationException class. The exception that is thrown when a file cannot be opened because another process has opened and locked it
 type: docs
-weight: 16580
+weight: 16700
 url: /net/aspose.email.mapi/fileaccessviolationexception/
 ---
 ## FileAccessViolationException class

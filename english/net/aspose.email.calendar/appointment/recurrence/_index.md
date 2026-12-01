@@ -16,7 +16,22 @@ public RecurrencePattern Recurrence { get; set; }
 
 ### Property Value
 
-The recurrence pattern.
+A [`RecurrencePattern`](../../../aspose.email.calendar.recurrences/recurrencepattern/) that describes how the event repeats, or `null` for a single occurrence.
+
+## Remarks
+
+[`StartDate`](../startdate/) and [`EndDate`](../enddate/) define the first occurrence of the series; the pattern defines the ones that follow.
+
+## Examples
+
+This example makes the event repeat every week for ten weeks.
+
+[C#]
+
+```csharp
+// Repeat once a week, ten times in all
+appointment.Recurrence = new WeeklyRecurrencePattern(10, 1);
+```
 
 ### See Also
 

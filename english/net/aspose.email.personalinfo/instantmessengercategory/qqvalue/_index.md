@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.QQValue
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory field. String value for QQ category
+description: InstantMessengerCategory field. The string value for the QQ category
 type: docs
 weight: 280
 url: /net/aspose.email.personalinfo/instantmessengercategory/qqvalue/
 ---
 ## InstantMessengerCategory.QQValue field
 
-String value for 'QQ' category
+The string value for the 'QQ' category.
 
 ```csharp
 public const string QQValue;

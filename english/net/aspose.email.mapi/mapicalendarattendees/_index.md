@@ -3,7 +3,7 @@ title: Class MapiCalendarAttendees
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarAttendees class. The attendees of a meeting and the settings of their responses
 type: docs
-weight: 16710
+weight: 16830
 url: /net/aspose.email.mapi/mapicalendarattendees/
 ---
 ## MapiCalendarAttendees class

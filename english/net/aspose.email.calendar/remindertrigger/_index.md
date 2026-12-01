@@ -25,9 +25,33 @@ public class ReminderTrigger
 
 | Name | Description |
 | --- | --- |
-| [DateTime](../../aspose.email.calendar/remindertrigger/datetime/) { get; set; } | Gets or sets the absolute date and time of the trigger. Setting it clears `Duration`; `DateTime.MinValue` means it is not set. |
-| [Duration](../../aspose.email.calendar/remindertrigger/duration/) { get; set; } | Gets or sets the time of the trigger relative to the start or end of the event. Setting it clears `DateTime`. |
-| [Related](../../aspose.email.calendar/remindertrigger/related/) { get; set; } | Gets or sets whether `Duration` is measured from the start or from the end of the event. It is not used with an absolute `DateTime`. |
+| [DateTime](../../aspose.email.calendar/remindertrigger/datetime/) { get; set; } | Gets or sets the absolute date and time of the trigger. Setting it clears [`Duration`](./duration/); `DateTime.MinValue` means it is not set. |
+| [Duration](../../aspose.email.calendar/remindertrigger/duration/) { get; set; } | Gets or sets the time of the trigger relative to the start or end of the event. Setting it clears [`DateTime`](./datetime/). |
+| [Related](../../aspose.email.calendar/remindertrigger/related/) { get; set; } | Gets or sets whether [`Duration`](./duration/) is measured from the start or from the end of the event. It is not used with an absolute [`DateTime`](./datetime/). |
+
+## Remarks
+
+This class allows you to specify reminder triggers in two ways:
+
+* [`DateTime`](./datetime/) - Triggers at an absolute point in time
+* [`Duration`](./duration/) with [`Related`](./related/) - Triggers relative to the event's start or end time
+
+Use negative durations with Start to trigger before an event, or positive durations with End to trigger after an event.
+
+## Examples
+
+[C#]
+
+```csharp
+// Trigger 15 minutes before the event starts
+var trigger1 = new ReminderTrigger(new ReminderDuration(new TimeSpan(0, -15, 0)), ReminderRelated.Start);
+
+// Trigger 10 minutes after the event ends
+var trigger2 = new ReminderTrigger(new ReminderDuration(new TimeSpan(0, 10, 0)), ReminderRelated.End);
+
+// Trigger at a specific date and time
+var trigger3 = new ReminderTrigger(new DateTime(2026, 10, 31, 13, 45, 0));
+```
 
 ### See Also
 

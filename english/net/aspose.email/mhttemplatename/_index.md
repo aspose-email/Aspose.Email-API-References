@@ -3,7 +3,7 @@ title: Class MhtTemplateName
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MhtTemplateName class. The names of the headers that can be rendered when a message is saved to HTML or MHTML
 type: docs
-weight: 17970
+weight: 18090
 url: /net/aspose.email/mhttemplatename/
 ---
 ## MhtTemplateName class

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PROVIDER_DLL_NAME_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_PROVIDER_DLL_NAME. Property tag 0x300A001E PT_STRING8
 type: docs
-weight: 17320
+weight: 17340
 url: /net/aspose.email.mapi/mapipropertytag/pr_provider_dll_name_a/
 ---
 ## MapiPropertyTag.PR_PROVIDER_DLL_NAME_A field

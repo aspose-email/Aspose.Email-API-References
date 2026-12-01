@@ -3,7 +3,7 @@ title: Enum SaveStatus
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.SaveStatus enum. Defines how completely a damaged message could be saved
 type: docs
-weight: 19330
+weight: 19450
 url: /net/aspose.email.storage.pst/savestatus/
 ---
 ## SaveStatus enumeration

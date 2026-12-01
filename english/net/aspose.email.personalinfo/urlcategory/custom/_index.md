@@ -1,18 +1,26 @@
 ---
 title: UrlCategory.Custom
 second_title: Aspose.Email for .NET API Reference
-description: UrlCategory property. Custom page URL
+description: UrlCategory property. Gets the Custom category with an empty description
 type: docs
 weight: 30
 url: /net/aspose.email.personalinfo/urlcategory/custom/
 ---
 ## UrlCategory.Custom property
 
-Custom page URL
+Gets the 'Custom' category with an empty description.
 
 ```csharp
 public static UrlCategory Custom { get; }
 ```
+
+### Property Value
+
+A [`UrlCategory`](../) whose [`Value`](../value/) is "Custom".
+
+## Remarks
+
+To give the custom category a name of its own, create an instance with [`UrlCategory`](../urlcategory/) instead.
 
 ### See Also
 

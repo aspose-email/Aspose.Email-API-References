@@ -3,7 +3,7 @@ title: Class RestoredItemEntry
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.RestoredItemEntry class. A softdeleted message found in a PST with the folder it was in
 type: docs
-weight: 19310
+weight: 19430
 url: /net/aspose.email.storage.pst/restoreditementry/
 ---
 ## RestoredItemEntry class

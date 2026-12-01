@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ORIGINATOR_ADDR_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_ORIGINATOR_ADDR. Property tag 0x665C001F PT_UNICODE
 type: docs
-weight: 15440
+weight: 15460
 url: /net/aspose.email.mapi/mapipropertytag/pr_originator_addr_w/
 ---
 ## MapiPropertyTag.PR_ORIGINATOR_ADDR_W field

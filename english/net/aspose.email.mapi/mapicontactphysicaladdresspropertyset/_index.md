@@ -3,7 +3,7 @@ title: Class MapiContactPhysicalAddressPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactPhysicalAddressPropertySet class. The postal addresses of a contact home work and other. One of them can be marked as the mailing address
 type: docs
-weight: 17120
+weight: 17240
 url: /net/aspose.email.mapi/mapicontactphysicaladdresspropertyset/
 ---
 ## MapiContactPhysicalAddressPropertySet class

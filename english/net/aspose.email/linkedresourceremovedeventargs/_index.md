@@ -3,7 +3,7 @@ title: Class LinkedResourceRemovedEventArgs
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.LinkedResourceRemovedEventArgs class. Provides data for the event that is raised when a linked resource is removed from a message
 type: docs
-weight: 16410
+weight: 16530
 url: /net/aspose.email/linkedresourceremovedeventargs/
 ---
 ## LinkedResourceRemovedEventArgs class

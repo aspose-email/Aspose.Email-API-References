@@ -3,7 +3,7 @@ title: Class MapiTaskUsers
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskUsers class. The people involved in a task owner assigner delegator and the other users
 type: docs
-weight: 17610
+weight: 17730
 url: /net/aspose.email.mapi/mapitaskusers/
 ---
 ## MapiTaskUsers class

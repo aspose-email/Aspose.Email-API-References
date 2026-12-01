@@ -3,7 +3,7 @@ title: Enum MapiPropertyType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiPropertyType enum. Defines the data types of MAPI properties the loworder 16 bits of a property tag
 type: docs
-weight: 17450
+weight: 17570
 url: /net/aspose.email.mapi/mapipropertytype/
 ---
 ## MapiPropertyType enumeration

@@ -1,14 +1,14 @@
 ---
 title: VCardContact.LoadAsync
 second_title: Aspose.Email for .NET API Reference
-description: VCardContact method. Reads VCardContact from the specified stream containing vCard. The supported vCard versions are 2.1 and 3.0
+description: VCardContact method. Reads a VCardContact from the specified stream containing a vCard. The supported vCard versions are 2.1 and 3.0
 type: docs
 weight: 190
 url: /net/aspose.email.personalinfo.vcard/vcardcontact/loadasync/
 ---
 ## LoadAsync(Stream, CancellationToken) {#loadasync_1}
 
-Reads [`VCardContact`](../) from the specified stream containing vCard. The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified stream containing a vCard. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static Task<VCardContact> LoadAsync(Stream stream, CancellationToken token)
@@ -16,19 +16,19 @@ public static Task<VCardContact> LoadAsync(Stream stream, CancellationToken toke
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to read from |
+| stream | Stream | The stream to read from. |
 | token | CancellationToken | Propagates notification that operations should be canceled. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the stream.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* is `null` |
-| NotSupportedException | *stream* does not support reading |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support reading. |
 
 ### See Also
 
@@ -40,7 +40,7 @@ A read [`VCardContact`](../)
 
 ## LoadAsync(string, CancellationToken) {#loadasync_3}
 
-Reads [`VCardContact`](../) from the specified vCard file The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified vCard file. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static Task<VCardContact> LoadAsync(string filePath, CancellationToken token)
@@ -48,18 +48,18 @@ public static Task<VCardContact> LoadAsync(string filePath, CancellationToken to
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A file name to read from |
+| filePath | String | The path of the vCard file to read. |
 | token | CancellationToken | Propagates notification that operations should be canceled. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the file.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | *filePath* is `null` or `empty` |
+| ArgumentException | *filePath* is `null` or empty. |
 
 ### See Also
 
@@ -71,7 +71,7 @@ A read [`VCardContact`](../)
 
 ## LoadAsync(Stream, VCardLoadOptions, CancellationToken) {#loadasync}
 
-Reads [`VCardContact`](../) from the specified stream containing vCard. The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified stream containing a vCard. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static Task<VCardContact> LoadAsync(Stream stream, VCardLoadOptions options, 
@@ -80,20 +80,20 @@ public static Task<VCardContact> LoadAsync(Stream stream, VCardLoadOptions optio
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to read from |
-| options | VCardLoadOptions | Additional options when loading a VCardContact list |
+| stream | Stream | The stream to read from. |
+| options | VCardLoadOptions | The options that control how the contact is read. |
 | token | CancellationToken | Propagates notification that operations should be canceled. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the stream.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* is `null` |
-| NotSupportedException | *stream* does not support reading |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support reading. |
 
 ### See Also
 
@@ -106,7 +106,7 @@ A read [`VCardContact`](../)
 
 ## LoadAsync(string, VCardLoadOptions, CancellationToken) {#loadasync_2}
 
-Reads [`VCardContact`](../) from the specified vCard file The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified vCard file. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static Task<VCardContact> LoadAsync(string filePath, VCardLoadOptions options, 
@@ -115,19 +115,19 @@ public static Task<VCardContact> LoadAsync(string filePath, VCardLoadOptions opt
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A file name to read from |
-| token | VCardLoadOptions | Propagates notification that operations should be canceled. |
-| options | CancellationToken | Additional options when loading a VCardContact list |
+| filePath | String | The path of the vCard file to read. |
+| options | VCardLoadOptions | The options that control how the contact is read. |
+| token | CancellationToken | Propagates notification that operations should be canceled. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the file.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | *filePath* is `null` or `empty` |
+| ArgumentException | *filePath* is `null` or empty. |
 
 ### See Also
 

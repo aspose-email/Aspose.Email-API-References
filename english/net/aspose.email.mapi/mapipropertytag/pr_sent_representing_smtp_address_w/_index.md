@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SENT_REPRESENTING_SMTP_ADDRESS_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_SENT_REPRESENTING_SMTP_ADDRESS. Property tag 0x5D02001F PT_UNICODE
 type: docs
-weight: 19300
+weight: 19320
 url: /net/aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_w/
 ---
 ## MapiPropertyTag.PR_SENT_REPRESENTING_SMTP_ADDRESS_W field

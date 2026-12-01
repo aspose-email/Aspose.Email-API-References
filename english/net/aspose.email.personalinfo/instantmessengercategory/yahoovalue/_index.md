@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.YahooValue
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory field. String value for Yahoo category
+description: InstantMessengerCategory field. The string value for the Yahoo category
 type: docs
 weight: 300
 url: /net/aspose.email.personalinfo/instantmessengercategory/yahoovalue/
 ---
 ## InstantMessengerCategory.YahooValue field
 
-String value for 'Yahoo' category
+The string value for the 'Yahoo' category.
 
 ```csharp
 public const string YahooValue;

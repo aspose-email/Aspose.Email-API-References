@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ATTACH_LONG_PATHNAME
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the fullyqualified path and file name with extension. Canonical name PidTagAttachLongPathname. Property tag 0x370D001E PT_STRING8
 type: docs
-weight: 700
+weight: 720
 url: /net/aspose.email.mapi/mapipropertytag/pr_attach_long_pathname/
 ---
 ## MapiPropertyTag.PR_ATTACH_LONG_PATHNAME field

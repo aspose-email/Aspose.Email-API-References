@@ -14,6 +14,10 @@ Gets or sets the importance of the event (the X-MICROSOFT-CDO-IMPORTANCE propert
 public MSImportance MicrosoftImportance { get; set; }
 ```
 
+### Property Value
+
+An [`MSImportance`](../../msimportance/) value; the default for a new appointment is `MSImportance.NotDefined`.
+
 ### See Also
 
 * enum [MSImportance](../../msimportance/)

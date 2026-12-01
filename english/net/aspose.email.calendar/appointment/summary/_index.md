@@ -14,6 +14,10 @@ Gets or sets the summary (subject) of the event.
 public string Summary { get; set; }
 ```
 
+### Property Value
+
+A short title for the event, which calendar applications show in the day view and use as the subject of a meeting request. It is written to the iCalendar SUMMARY property.
+
 ### See Also
 
 * class [Appointment](../)

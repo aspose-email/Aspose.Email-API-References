@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_DELETED_MSG_COUNT
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66400003 PT_LONG
 type: docs
-weight: 2440
+weight: 2460
 url: /net/aspose.email.mapi/mapipropertytag/pr_deleted_msg_count/
 ---
 ## MapiPropertyTag.PR_DELETED_MSG_COUNT field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SERVICE_SUPPORT_FILES
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x3D0F101E PT_MV_STRING8
 type: docs
-weight: 19430
+weight: 19450
 url: /net/aspose.email.mapi/mapipropertytag/pr_service_support_files/
 ---
 ## MapiPropertyTag.PR_SERVICE_SUPPORT_FILES field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ATTACH_LONG_FILENAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_ATTACH_LONG_FILENAME. Property tag 0x3707001F PT_UNICODE
 type: docs
-weight: 690
+weight: 710
 url: /net/aspose.email.mapi/mapipropertytag/pr_attach_long_filename_w/
 ---
 ## MapiPropertyTag.PR_ATTACH_LONG_FILENAME_W field

@@ -3,7 +3,7 @@ title: Class MapiCalendarMsgSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarMsgSaveOptions class. Options for saving a MapiCalendar to Outlook MSG format
 type: docs
-weight: 16820
+weight: 16940
 url: /net/aspose.email.mapi/mapicalendarmsgsaveoptions/
 ---
 ## MapiCalendarMsgSaveOptions class
@@ -24,7 +24,7 @@ public class MapiCalendarMsgSaveOptions : MapiCalendarSaveOptions
 
 | Name | Description |
 | --- | --- |
-| [ProductIdentifier](../../aspose.email.mapi/mapicalendarsaveoptions/productidentifier/) { get; set; } | Gets or sets the identifier of the product that created the iCalendar file, written to its `PRODID` property. |
+| [ProductId](../../aspose.email.mapi/mapicalendarsaveoptions/productid/) { get; set; } | Gets or sets the identifier of the product that created the iCalendar file, written to its `PRODID` property. |
 | [SaveFormat](../../aspose.email.mapi/mapicalendarsaveoptions/saveformat/) { get; } | Gets the format these options save to. |
 
 ## Remarks

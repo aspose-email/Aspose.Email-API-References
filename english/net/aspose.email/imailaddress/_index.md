@@ -3,7 +3,7 @@ title: Interface IMailAddress
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.IMailAddress interface. The common interface of email addresses
 type: docs
-weight: 16330
+weight: 16450
 url: /net/aspose.email/imailaddress/
 ---
 ## IMailAddress interface

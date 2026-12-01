@@ -3,7 +3,7 @@ title: Enum MapiCalendarBusyStatus
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarBusyStatus enum. Defines how the time of an event is shown in the calendar
 type: docs
-weight: 16720
+weight: 16840
 url: /net/aspose.email.mapi/mapicalendarbusystatus/
 ---
 ## MapiCalendarBusyStatus enumeration

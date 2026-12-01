@@ -3,7 +3,7 @@ title: Class UserReaction
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.UserReaction class. A reaction of a user to a message who reacted how and when
 type: docs
-weight: 17900
+weight: 18020
 url: /net/aspose.email.mapi/userreaction/
 ---
 ## UserReaction class

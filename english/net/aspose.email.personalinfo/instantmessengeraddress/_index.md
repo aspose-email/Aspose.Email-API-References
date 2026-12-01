@@ -1,14 +1,14 @@
 ---
 title: Class InstantMessengerAddress
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.PersonalInfo.InstantMessengerAddress class. Represents an instant messanger address
+description: Aspose.Email.PersonalInfo.InstantMessengerAddress class. Represents an instant messenger address with properties for category and preference
 type: docs
-weight: 18300
+weight: 18420
 url: /net/aspose.email.personalinfo/instantmessengeraddress/
 ---
 ## InstantMessengerAddress class
 
-Represents an instant messanger address.
+Represents an instant messenger address with properties for category and preference.
 
 ```csharp
 public class InstantMessengerAddress : IComparable<InstantMessengerAddress>, 
@@ -25,9 +25,9 @@ public class InstantMessengerAddress : IComparable<InstantMessengerAddress>,
 
 | Name | Description |
 | --- | --- |
-| [Address](../../aspose.email.personalinfo/instantmessengeraddress/address/) { get; set; } | Gets or sets an instant messanger address |
-| [Category](../../aspose.email.personalinfo/instantmessengeraddress/category/) { get; set; } | Gets or sets an object category |
-| [Prefered](../../aspose.email.personalinfo/instantmessengeraddress/prefered/) { get; set; } | Gets or sets a value which defines whether object is preferred. |
+| [Address](../../aspose.email.personalinfo/instantmessengeraddress/address/) { get; set; } | Gets or sets the instant messenger address. |
+| [Category](../../aspose.email.personalinfo/instantmessengeraddress/category/) { get; set; } | Gets or sets the category of this entry. |
+| [Prefered](../../aspose.email.personalinfo/instantmessengeraddress/prefered/) { get; set; } | Gets or sets a value which defines whether this entry is the preferred one of its category. |
 
 ## Methods
 
@@ -42,6 +42,34 @@ public class InstantMessengerAddress : IComparable<InstantMessengerAddress>,
 | override [ToString](../../aspose.email.personalinfo/instantmessengeraddress/tostring/)() | Returns a string that represents the current object. |
 | [operator ==](../../aspose.email.personalinfo/instantmessengeraddress/op_equality/) | Determines whether the specified objects are equal. |
 | [operator !=](../../aspose.email.personalinfo/instantmessengeraddress/op_inequality/) | Determines whether the specified objects are not equal. |
+
+## Remarks
+
+This class stores instant messenger account information with properties to classify the service (e.g., Skype, ICQ, Windows Live) using [`Category`](./category/) and to mark the primary account using [`Prefered`](./prefered/).
+
+Use this class to manage instant messenger contacts in contact information, particularly when working with [`InstantMessengers`](../contact/instantmessengers/) or [`InstantMessengerList`](../instantmessengerlist/).
+
+## Examples
+
+[C#]
+
+```csharp
+// Create instant messenger addresses with different categories
+var skypeAccount = new InstantMessengerAddress();
+skypeAccount.Address = "john.doe.skype";
+skypeAccount.Category = InstantMessengerCategory.Skype;
+skypeAccount.Prefered = true;
+
+var windowsLive = new InstantMessengerAddress();
+windowsLive.Address = "john.doe@hotmail.com";
+windowsLive.Category = InstantMessengerCategory.WindowsLive;
+windowsLive.Prefered = false;
+
+// Add to contact
+var contact = new Contact();
+contact.InstantMessengers.Add(skypeAccount);
+contact.InstantMessengers.Add(windowsLive);
+```
 
 ### See Also
 

@@ -18,9 +18,13 @@ public enum EndType
 
 | Name | Value | Description |
 | --- | --- | --- |
-| None | `0` | Pattern does not have an end. |
-| Until | `1` | Pattern ends on a specified end date. |
-| Count | `2` | Pattern ends after specified number of occurrences. |
+| None | `0` | The pattern does not have an end, so the event repeats indefinitely. |
+| Until | `1` | The pattern ends on a specified end date, which is the last date an occurrence may fall on. |
+| Count | `2` | The pattern ends after a specified number of occurrences, counting the first one. |
+
+## Remarks
+
+A rule either runs forever, stops on a date, or stops after a number of occurrences. The two bounded forms are mutually exclusive, as defined in RFC 5545.
 
 ### See Also
 

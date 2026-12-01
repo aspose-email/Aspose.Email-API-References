@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CONTROL_FLAGS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x3F000003 PT_LONG
 type: docs
-weight: 1970
+weight: 1990
 url: /net/aspose.email.mapi/mapipropertytag/pr_control_flags/
 ---
 ## MapiPropertyTag.PR_CONTROL_FLAGS field

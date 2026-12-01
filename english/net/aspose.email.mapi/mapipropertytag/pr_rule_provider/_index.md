@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_RULE_PROVIDER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A string identifying the client application that owns a rule. Canonical name PidTagRuleProvider. Property tag 0x6681001E PT_STRING8
 type: docs
-weight: 18840
+weight: 18860
 url: /net/aspose.email.mapi/mapipropertytag/pr_rule_provider/
 ---
 ## MapiPropertyTag.PR_RULE_PROVIDER field

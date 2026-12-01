@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ORIGIN_CHECK
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x00270102 PT_BINARY
 type: docs
-weight: 15550
+weight: 15570
 url: /net/aspose.email.mapi/mapipropertytag/pr_origin_check/
 ---
 ## MapiPropertyTag.PR_ORIGIN_CHECK field

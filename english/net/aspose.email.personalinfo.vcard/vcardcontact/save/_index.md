@@ -1,14 +1,14 @@
 ---
 title: VCardContact.Save
 second_title: Aspose.Email for .NET API Reference
-description: VCardContact method. Saves this MapiContact to the vCard file with a default options. The supported vCard version is 2.1
+description: VCardContact method. Saves this VCardContact to a vCard file with the default options. The supported vCard version is 2.1
 type: docs
 weight: 150
 url: /net/aspose.email.personalinfo.vcard/vcardcontact/save/
 ---
 ## Save(string) {#save_3}
 
-Saves this [`MapiContact`](../../../aspose.email.mapi/mapicontact/) to the vCard file with a default options. The supported vCard version is 2.1
+Saves this [`VCardContact`](../) to a vCard file with the default options. The supported vCard version is 2.1.
 
 ```csharp
 public void Save(string filePath)
@@ -16,13 +16,17 @@ public void Save(string filePath)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A vCard file name |
+| filePath | String | The path of the file to create. An existing file is overwritten. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | *filePath* is `null` or `empty` |
+| ArgumentException | *filePath* is `null` or empty. |
+
+## Remarks
+
+Use `Save` with [`VCardSaveOptions`](../../vcardsaveoptions/) to write another version of the format.
 
 ### See Also
 
@@ -34,7 +38,7 @@ public void Save(string filePath)
 
 ## Save(string, ContactSaveFormat) {#save_4}
 
-Saves this [`MapiContact`](../../../aspose.email.mapi/mapicontact/) to the specified file with a format using the default options. The supported save format is vCard.
+Saves this [`VCardContact`](../) to the specified file in the given format, using the default options. The supported save format is vCard.
 
 ```csharp
 public void Save(string filePath, ContactSaveFormat saveFormat)
@@ -42,15 +46,15 @@ public void Save(string filePath, ContactSaveFormat saveFormat)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A vCard file name |
-| saveFormat | ContactSaveFormat | A save format |
+| filePath | String | The path of the file to create. An existing file is overwritten. |
+| saveFormat | ContactSaveFormat | The format to save the contact in. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | *filePath* is `null` or `empty` |
-| NotSupportedException | the specified format is not supported |
+| ArgumentException | *filePath* is `null` or empty. |
+| NotSupportedException | *saveFormat* is not a supported format. |
 
 ### See Also
 
@@ -63,7 +67,7 @@ public void Save(string filePath, ContactSaveFormat saveFormat)
 
 ## Save(string, ContactSaveOptions) {#save_5}
 
-Saves this [`MapiContact`](../../../aspose.email.mapi/mapicontact/) into file using specified save options. The supported save options is [`VCardSaveOptions`](../../vcardsaveoptions/)
+Saves this [`VCardContact`](../) to a file using the specified save options. The supported save options are [`VCardSaveOptions`](../../vcardsaveoptions/).
 
 ```csharp
 public void Save(string filePath, ContactSaveOptions saveOptions)
@@ -71,16 +75,24 @@ public void Save(string filePath, ContactSaveOptions saveOptions)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A vCard file name |
-| saveOptions | ContactSaveOptions | A save options |
+| filePath | String | The path of the file to create. An existing file is overwritten. |
+| saveOptions | ContactSaveOptions | The options that control how the contact is written. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | *filePath* is `null` or `empty` |
-| ArgumentNullException | *saveOptions* is `null` |
-| NotSupportedException | some save option is not supported |
+| ArgumentException | *filePath* is `null` or empty. |
+| ArgumentNullException | *saveOptions* is `null`. |
+| NotSupportedException | The specified save options are not supported. |
+
+## Examples
+
+[C#]
+
+```csharp
+contact.Save("john-doe.vcf", new VCardSaveOptions(VCardVersion.V40));
+```
 
 ### See Also
 
@@ -93,7 +105,7 @@ public void Save(string filePath, ContactSaveOptions saveOptions)
 
 ## Save(Stream) {#save}
 
-Saves this [`MapiContact`](../../../aspose.email.mapi/mapicontact/) into the given stream with vCard format. The supported vCard version is 2.1
+Saves this [`VCardContact`](../) to the given stream in vCard format. The supported vCard version is 2.1.
 
 ```csharp
 public void Save(Stream stream)
@@ -101,14 +113,14 @@ public void Save(Stream stream)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to save to |
+| stream | Stream | The stream to write to. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* is `null` |
-| NotSupportedException | *stream* does not support writing |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support writing. |
 
 ### See Also
 
@@ -120,7 +132,7 @@ public void Save(Stream stream)
 
 ## Save(Stream, ContactSaveFormat) {#save_1}
 
-Saves this [`MapiContact`](../../../aspose.email.mapi/mapicontact/) to the given stream with a format using the default options. The supported save format is vCard
+Saves this [`VCardContact`](../) to the given stream in the specified format, using the default options. The supported save format is vCard.
 
 ```csharp
 public void Save(Stream stream, ContactSaveFormat saveFormat)
@@ -128,16 +140,15 @@ public void Save(Stream stream, ContactSaveFormat saveFormat)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to save to |
-| saveFormat | ContactSaveFormat | A save format |
+| stream | Stream | The stream to write to. |
+| saveFormat | ContactSaveFormat | The format to save the contact in. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* is `null` |
-| NotSupportedException | *stream* does not support writing |
-| NotSupportedException | The specified format is not supported |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support writing, or *saveFormat* is not a supported format. |
 
 ### See Also
 
@@ -150,7 +161,7 @@ public void Save(Stream stream, ContactSaveFormat saveFormat)
 
 ## Save(Stream, ContactSaveOptions) {#save_2}
 
-Saves this [`MapiContact`](../../../aspose.email.mapi/mapicontact/) to the given stream using specified save options. The supported save options is [`VCardSaveOptions`](../../vcardsaveoptions/)
+Saves this [`VCardContact`](../) to the given stream using the specified save options. The supported save options are [`VCardSaveOptions`](../../vcardsaveoptions/).
 
 ```csharp
 public void Save(Stream stream, ContactSaveOptions saveOptions)
@@ -158,17 +169,16 @@ public void Save(Stream stream, ContactSaveOptions saveOptions)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to save to |
-| saveOptions | ContactSaveOptions | A save options |
+| stream | Stream | The stream to write to. |
+| saveOptions | ContactSaveOptions | The options that control how the contact is written. |
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* or *saveOptions* is `null` |
-| NotSupportedException | *stream* does not support writing |
-| ArgumentException | incorrect *saveOptions* |
-| NotSupportedException | some save option is not supported |
+| ArgumentNullException | *stream* or *saveOptions* is `null`. |
+| ArgumentException | *saveOptions* is not valid. |
+| NotSupportedException | *stream* does not support writing, or the specified save options are not supported. |
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Class MapiPropertyCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiPropertyCollection class. The MAPI properties of a message attachment or recipient keyed by tag
 type: docs
-weight: 17410
+weight: 17530
 url: /net/aspose.email.mapi/mapipropertycollection/
 ---
 ## MapiPropertyCollection class

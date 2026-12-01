@@ -14,6 +14,10 @@ Gets or sets the time zone of the end of the event.
 public string EndTimeZone { get; set; }
 ```
 
+### Property Value
+
+The identifier of the time zone [`EndDate`](../enddate/) is expressed in, or `null` when the event carries no time zone.
+
 ### Exceptions
 
 | exception | condition |
@@ -23,7 +27,9 @@ public string EndTimeZone { get; set; }
 
 ## Remarks
 
-Accepts an IANA time zone name, such as `America/New_York`, or a Windows time zone ID, such as `Eastern Standard Time`.
+Accepts an IANA time zone name, such as `America/New_York`, or a Windows time zone ID, such as `Eastern Standard Time`. Whichever form is assigned, the identifier is normalized, so the value read back may differ from the one that was set.
+
+Use [`SetTimeZone`](../settimezone/) to set the start and the end time zone at once, or [`ResetTimeZone`](../resettimezone/) to set both to the time zone of the computer.
 
 ### See Also
 

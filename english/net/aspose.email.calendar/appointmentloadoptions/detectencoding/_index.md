@@ -14,6 +14,14 @@ Gets or sets whether to detect the text encoding of the data from its byte order
 public bool DetectEncoding { get; set; }
 ```
 
+### Property Value
+
+`true` to take the encoding from the byte order mark; `false` to read the data as UTF-8.
+
+## Remarks
+
+Enable this option for files saved in a Unicode encoding other than UTF-8, such as UTF-16, so that non-ASCII characters in the subject, description or location are read correctly.
+
 ### See Also
 
 * class [AppointmentLoadOptions](../)

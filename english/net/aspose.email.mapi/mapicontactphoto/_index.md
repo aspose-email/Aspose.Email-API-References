@@ -3,7 +3,7 @@ title: Class MapiContactPhoto
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactPhoto class. The photo of a contact the image data and its format
 type: docs
-weight: 17090
+weight: 17210
 url: /net/aspose.email.mapi/mapicontactphoto/
 ---
 ## MapiContactPhoto class
@@ -25,7 +25,7 @@ public sealed class MapiContactPhoto : ContactPhoto
 | Name | Description |
 | --- | --- |
 | [Data](../../aspose.email.personalinfo/contactphoto/data/) { get; } | Gets an image data. |
-| [Id](../../aspose.email.personalinfo/contactphoto/id/) { get; } | Gets object identification information |
+| [Id](../../aspose.email.personalinfo/contactphoto/id/) { get; } | Gets the identification information of the object. |
 | [PhotoImageFormat](../../aspose.email.personalinfo/contactphoto/photoimageformat/) { get; } | Gets a photo type. |
 
 ### See Also

@@ -1,14 +1,14 @@
 ---
 title: MonthlyRecurrencePattern.StartDay
 second_title: Aspose.Email for .NET API Reference
-description: MonthlyRecurrencePattern property. Gets or sets the start day
+description: MonthlyRecurrencePattern property. Gets or sets the day of the week the event falls on
 type: docs
 weight: 20
 url: /net/aspose.email.calendar.recurrences/monthlyrecurrencepattern/startday/
 ---
 ## MonthlyRecurrencePattern.StartDay property
 
-Gets or sets the start day.
+Gets or sets the day of the week the event falls on.
 
 ```csharp
 public CalendarDay StartDay { get; set; }
@@ -16,7 +16,11 @@ public CalendarDay StartDay { get; set; }
 
 ### Property Value
 
-The start day.
+A [`CalendarDay`](../../calendarday/) value, which may be a group of days such as WeekDay.
+
+## Remarks
+
+Use this property together with [`StartPosition`](../startposition/), which says which occurrence of the day within the month to take. It is an alternative to [`StartOffset`](../startoffset/), not an addition to it.
 
 ### See Also
 

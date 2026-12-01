@@ -3,7 +3,7 @@ title: Class KnownPropertySets
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.KnownPropertySets class. The GUIDs of the commonly used property sets as listed in MSOXCDATA. A property set GUID together with a name or numeric ID identifies a named property
 type: docs
-weight: 16650
+weight: 16770
 url: /net/aspose.email.mapi/knownpropertysets/
 ---
 ## KnownPropertySets class

@@ -3,7 +3,7 @@ title: Interface IPreferredTextEncodingProvider
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.IPreferredTextEncodingProvider interface. An object with a preferred text encoding used for its text when no other encoding is specified
 type: docs
-weight: 16360
+weight: 16480
 url: /net/aspose.email/ipreferredtextencodingprovider/
 ---
 ## IPreferredTextEncodingProvider interface

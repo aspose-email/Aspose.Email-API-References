@@ -3,7 +3,7 @@ title: Class Proxy
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Clients.Proxy class. Base proxy client
 type: docs
-weight: 15740
+weight: 15860
 url: /net/aspose.email.clients/proxy/
 ---
 ## Proxy class

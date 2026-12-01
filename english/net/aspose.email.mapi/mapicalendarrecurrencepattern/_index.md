@@ -3,7 +3,7 @@ title: Class MapiCalendarRecurrencePattern
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarRecurrencePattern class. The base class of the recurrence patterns how often a series repeats from when and until when
 type: docs
-weight: 16870
+weight: 16990
 url: /net/aspose.email.mapi/mapicalendarrecurrencepattern/
 ---
 ## MapiCalendarRecurrencePattern class

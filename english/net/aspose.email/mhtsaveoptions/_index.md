@@ -3,7 +3,7 @@ title: Class MhtSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MhtSaveOptions class. Provides options for controlling how MailMessage instances are saved to MHTML format. This class allows you to customize MHTML output formatting attachment handling header preservation and resource rendering behavior when converting email messages to MHTML MIME HTML files
 type: docs
-weight: 17960
+weight: 18080
 url: /net/aspose.email/mhtsaveoptions/
 ---
 ## MhtSaveOptions class

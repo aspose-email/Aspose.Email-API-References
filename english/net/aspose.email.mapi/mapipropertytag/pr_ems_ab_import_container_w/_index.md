@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_IMPORT_CONTAINER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_IMPORT_CONTAINER. Property tag 0x80BA001F PT_UNICODE
 type: docs
-weight: 6880
+weight: 6900
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_IMPORT_CONTAINER_W field

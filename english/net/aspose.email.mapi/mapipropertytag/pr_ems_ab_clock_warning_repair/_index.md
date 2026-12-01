@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_CLOCK_WARNING_REPAIR
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8064000B PT_BOOLEAN
 type: docs
-weight: 3950
+weight: 3970
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_repair/
 ---
 ## MapiPropertyTag.PR_EMS_AB_CLOCK_WARNING_REPAIR field

@@ -3,7 +3,7 @@ title: Class MailAddress
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailAddress class. Represents an email address with support for display names encoding and address parsing. This class provides functionality for working with email addresses in email messages including properties for the display name user name host and raw address. It supports proper encoding of international characters in display names and validates email addresses against SMTP standards
 type: docs
-weight: 16460
+weight: 16580
 url: /net/aspose.email/mailaddress/
 ---
 ## MailAddress class

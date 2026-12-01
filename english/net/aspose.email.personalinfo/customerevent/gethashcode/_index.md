@@ -1,14 +1,14 @@
 ---
 title: CustomerEvent.GetHashCode
 second_title: Aspose.Email for .NET API Reference
-description: CustomerEvent method. GetHashCode returns a hash function for this object
+description: CustomerEvent method. Returns a hash code for this object
 type: docs
 weight: 60
 url: /net/aspose.email.personalinfo/customerevent/gethashcode/
 ---
 ## GetHashCode() {#gethashcode}
 
-GetHashCode returns a hash function for this object.
+Returns a hash code for this object.
 
 ```csharp
 public override int GetHashCode()
@@ -16,7 +16,7 @@ public override int GetHashCode()
 
 ### Return Value
 
-Returns a hash function for this object.
+A hash code calculated from the date of the event.
 
 ### See Also
 
@@ -28,7 +28,7 @@ Returns a hash function for this object.
 
 ## GetHashCode(CustomerEvent) {#gethashcode_1}
 
-GetHashCode returns a hash function for specified object.
+Returns a hash code for the specified event.
 
 ```csharp
 public int GetHashCode(CustomerEvent obj)
@@ -36,11 +36,17 @@ public int GetHashCode(CustomerEvent obj)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | CustomerEvent | The Object for which a hash code is to be returned. |
+| obj | CustomerEvent | The event for which a hash code is to be returned. |
 
 ### Return Value
 
-Returns a hash function for specified object.
+A hash code calculated from the date of the event.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *obj* is `null`. |
 
 ### See Also
 

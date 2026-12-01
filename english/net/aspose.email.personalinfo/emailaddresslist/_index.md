@@ -1,14 +1,14 @@
 ---
 title: Class EmailAddressList
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.PersonalInfo.EmailAddressList class. List of email addresses for a contact
+description: Aspose.Email.PersonalInfo.EmailAddressList class. A collection of EmailAddress objects for a contact
 type: docs
-weight: 18250
+weight: 18370
 url: /net/aspose.email.personalinfo/emailaddresslist/
 ---
 ## EmailAddressList class
 
-List of email addresses for a contact
+A collection of [`EmailAddress`](../emailaddress/) objects for a contact.
 
 ```csharp
 public class EmailAddressList : IList<EmailAddress>
@@ -18,7 +18,7 @@ public class EmailAddressList : IList<EmailAddress>
 
 | Name | Description |
 | --- | --- |
-| [EmailAddressList](emailaddresslist/)() | The default constructor. |
+| [EmailAddressList](emailaddresslist/)() | Initializes a new, empty instance of the `EmailAddressList` class. |
 
 ## Properties
 
@@ -39,15 +39,44 @@ public class EmailAddressList : IList<EmailAddress>
 
 | Name | Description |
 | --- | --- |
-| [Add](../../aspose.email.personalinfo/emailaddresslist/add/)(EmailAddress) | Adds an item to the list. |
+| [Add](../../aspose.email.personalinfo/emailaddresslist/add/)(EmailAddress) | Adds an email address to the end of the list. |
 | [Clear](../../aspose.email.personalinfo/emailaddresslist/clear/)() | Removes all items from the list. |
 | [Contains](../../aspose.email.personalinfo/emailaddresslist/contains/)(EmailAddress) | Determines whether the list contains a specific value. |
 | [CopyTo](../../aspose.email.personalinfo/emailaddresslist/copyto/)(EmailAddress[], int) | Copies the elements to an array, starting at a particular array index. |
 | [GetEnumerator](../../aspose.email.personalinfo/emailaddresslist/getenumerator/)() | Returns an enumerator that iterates through a collection. |
 | [IndexOf](../../aspose.email.personalinfo/emailaddresslist/indexof/)(EmailAddress) | Determines the index of a specific item in the list. |
 | [Insert](../../aspose.email.personalinfo/emailaddresslist/insert/)(int, EmailAddress) | Inserts an item to the list at the specified index. |
-| [Remove](../../aspose.email.personalinfo/emailaddresslist/remove/)(EmailAddress) | Removes the first occurrence of a specific object from the list. |
+| [Remove](../../aspose.email.personalinfo/emailaddresslist/remove/)(EmailAddress) | Removes the first occurrence of a specific email address from the list. |
 | [RemoveAt](../../aspose.email.personalinfo/emailaddresslist/removeat/)(int) | Removes the list item at the specified index. |
+
+## Remarks
+
+This class provides a strongly-typed list of email addresses with convenience properties for accessing common categories (Work, Home, Email1-3). Each category can have one preferred email address marked with [`Prefered`](../emailaddress/prefered/) set to `true`.
+
+Use [`EmailAddresses`](../contact/emailaddresses/) to access the email addresses collection of a contact.
+
+## Examples
+
+[C#]
+
+```csharp
+var contact = new Contact();
+
+// Set work email using convenience property
+contact.EmailAddresses.Work = new EmailAddress("john.doe@company.com");
+
+// Set home email using convenience property
+contact.EmailAddresses.Home = new EmailAddress("john.doe@gmail.com");
+
+// Add custom category email
+var customEmail = new EmailAddress("client@company.com");
+customEmail.Category = new EmailAddressCategory("Client");
+contact.EmailAddresses.Add(customEmail);
+
+// Access emails by category
+var workEmail = contact.EmailAddresses.Work;
+var homeEmail = contact.EmailAddresses.Home;
+```
 
 ### See Also
 

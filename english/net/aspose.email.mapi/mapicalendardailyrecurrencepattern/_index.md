@@ -3,7 +3,7 @@ title: Class MapiCalendarDailyRecurrencePattern
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarDailyRecurrencePattern class. A recurrence that repeats every N days or on selected days of the week
 type: docs
-weight: 16750
+weight: 16870
 url: /net/aspose.email.mapi/mapicalendardailyrecurrencepattern/
 ---
 ## MapiCalendarDailyRecurrencePattern class

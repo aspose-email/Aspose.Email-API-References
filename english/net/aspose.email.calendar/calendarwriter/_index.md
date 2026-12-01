@@ -32,7 +32,11 @@ public class CalendarWriter : IDisposable
 
 ## Remarks
 
-By default the writer starts a new calendar. With `AppointmentIcsSaveOptions.CreateNew` set to `false`, it adds the events to the end of an existing one. Dispose the writer when you are done; this also closes the stream.
+Use this class to build a calendar that holds several events, which [`Save`](../appointment/save/) cannot do because it writes a complete calendar every time.
+
+By default the writer starts a new calendar. With [`CreateNew`](../appointmenticssaveoptions/createnew/) set to `false`, it adds the events to the end of an existing one, so events can be appended to a calendar written earlier.
+
+Dispose of the writer when you are done; this also closes the stream, including a stream passed to the constructor.
 
 ## Examples
 

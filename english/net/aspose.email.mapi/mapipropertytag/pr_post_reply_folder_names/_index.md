@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_POST_REPLY_FOLDER_NAMES
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x103E001E PT_STRING8
 type: docs
-weight: 16280
+weight: 16300
 url: /net/aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names/
 ---
 ## MapiPropertyTag.PR_POST_REPLY_FOLDER_NAMES field

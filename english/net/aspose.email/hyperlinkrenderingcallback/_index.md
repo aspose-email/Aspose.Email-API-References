@@ -3,7 +3,7 @@ title: Delegate HyperlinkRenderingCallback
 second_title: Aspose.Email for .NET API Reference
 description: Represents a method that renders a hyperlink of the HTML body as text for GetHtmlBodyText
 type: docs
-weight: 16310
+weight: 16430
 url: /net/aspose.email/hyperlinkrenderingcallback/
 ---
 ## HyperlinkRenderingCallback delegate

@@ -3,7 +3,7 @@ title: Class FollowUpOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.FollowUpOptions class. The followup settings of a message flag dates reminder categories and voting buttons
 type: docs
-weight: 16600
+weight: 16720
 url: /net/aspose.email.mapi/followupoptions/
 ---
 ## FollowUpOptions class

@@ -3,7 +3,7 @@ title: Enum ParticipationStatus
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ParticipationStatus enum. Defines the responses of an attendee to a meeting request
 type: docs
-weight: 18160
+weight: 18280
 url: /net/aspose.email/participationstatus/
 ---
 ## ParticipationStatus enumeration

@@ -14,6 +14,10 @@ Gets or sets the text of the reminder: the message to show, or the body of an em
 public string Description { get; set; }
 ```
 
+### Property Value
+
+The text of the reminder, written to the iCalendar DESCRIPTION property.
+
 ### See Also
 
 * class [AppointmentReminder](../)

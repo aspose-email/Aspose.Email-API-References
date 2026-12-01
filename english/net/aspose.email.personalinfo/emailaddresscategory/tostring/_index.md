@@ -16,7 +16,7 @@ public override string ToString()
 
 ### Return Value
 
-Returns a string that represents the current object.
+The value of the category, followed by the description in parentheses when the category is 'Custom' and a description was given.
 
 ### See Also
 

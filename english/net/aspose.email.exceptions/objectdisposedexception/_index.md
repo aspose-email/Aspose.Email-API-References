@@ -3,7 +3,7 @@ title: Class ObjectDisposedException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Exceptions.ObjectDisposedException class. Represents errors that occur when an operation canceled
 type: docs
-weight: 16130
+weight: 16250
 url: /net/aspose.email.exceptions/objectdisposedexception/
 ---
 ## ObjectDisposedException class

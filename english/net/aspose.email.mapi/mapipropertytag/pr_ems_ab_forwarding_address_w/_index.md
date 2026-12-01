@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_FORWARDING_ADDRESS_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_FORWARDING_ADDRESS. Property tag 0x8C64001F PT_UNICODE
 type: docs
-weight: 6120
+weight: 6140
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_FORWARDING_ADDRESS_W field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_PERSONAL_TITLE_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_EMS_AB_PERSONAL_TITLE. Property tag 0x8C6B001E PT_STRING8
 type: docs
-weight: 8860
+weight: 8880
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_a/
 ---
 ## MapiPropertyTag.PR_EMS_AB_PERSONAL_TITLE_A field

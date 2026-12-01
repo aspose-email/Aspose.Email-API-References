@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_BRIDGEHEAD_SERVERS_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8174000D PT_OBJECT
 type: docs
-weight: 3610
+weight: 3630
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_BRIDGEHEAD_SERVERS_O field

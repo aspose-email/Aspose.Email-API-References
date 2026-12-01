@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_RESOURCE_PATH
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x3E07001E PT_STRING8
 type: docs
-weight: 18490
+weight: 18510
 url: /net/aspose.email.mapi/mapipropertytag/pr_resource_path/
 ---
 ## MapiPropertyTag.PR_RESOURCE_PATH field

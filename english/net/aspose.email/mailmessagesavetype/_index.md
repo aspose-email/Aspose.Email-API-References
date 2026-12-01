@@ -3,7 +3,7 @@ title: Class MailMessageSaveType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailMessageSaveType class. Defines the formats a message can be saved to. Pass one to CreateSaveOptions to get options for that format
 type: docs
-weight: 16510
+weight: 16630
 url: /net/aspose.email/mailmessagesavetype/
 ---
 ## MailMessageSaveType class

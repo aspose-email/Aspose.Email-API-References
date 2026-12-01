@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_OTHER_ADDRESS_STREET
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the mail users other street address. Canonical name PidTagOtherAddressStreet. Property tag 0x3A63001E PT_STRING8
 type: docs
-weight: 15750
+weight: 15770
 url: /net/aspose.email.mapi/mapipropertytag/pr_other_address_street/
 ---
 ## MapiPropertyTag.PR_OTHER_ADDRESS_STREET field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_GATEWAY_LOCAL_CRED_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_GATEWAY_LOCAL_CRED. Property tag 0x80B0001F PT_UNICODE
 type: docs
-weight: 6160
+weight: 6180
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_GATEWAY_LOCAL_CRED_W field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SENDER_ADDRTYPE_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_SENDER_ADDRTYPE. Property tag 0x0C1E001F PT_UNICODE
 type: docs
-weight: 19010
+weight: 19030
 url: /net/aspose.email.mapi/mapipropertytag/pr_sender_addrtype_w/
 ---
 ## MapiPropertyTag.PR_SENDER_ADDRTYPE_W field

@@ -14,6 +14,14 @@ Gets or sets the HTML body of the task.
 public string HtmlBody { get; set; }
 ```
 
+### Property Value
+
+The detailed description of the task as HTML markup.
+
+## Remarks
+
+Set [`Body`](../body/) as well, so that applications which cannot display HTML still show the description.
+
 ### See Also
 
 * class [Task](../)

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_BODY_CRC
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x0E1C0003 PT_LONG
 type: docs
-weight: 1030
+weight: 1050
 url: /net/aspose.email.mapi/mapipropertytag/pr_body_crc/
 ---
 ## MapiPropertyTag.PR_BODY_CRC field

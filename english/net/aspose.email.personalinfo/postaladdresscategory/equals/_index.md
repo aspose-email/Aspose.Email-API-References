@@ -1,14 +1,14 @@
 ---
 title: PostalAddressCategory.Equals
 second_title: Aspose.Email for .NET API Reference
-description: PostalAddressCategory method. Determines whether the specified Object is equal to the current Object
+description: PostalAddressCategory method. Determines whether the specified object is equal to the current object
 type: docs
 weight: 70
 url: /net/aspose.email.personalinfo/postaladdresscategory/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Determines whether the specified Object is equal to the current Object.
+Determines whether the specified object is equal to the current object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,11 +16,11 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object | The Object to compare with the current Object. |
+| obj | Object | The object to compare with the current object. |
 
 ### Return Value
 
-Returns a boolean indicating if the passed in object obj is Equal to this.
+`true` if *obj* is a [`PostalAddressCategory`](../) with the same string representation as this one; otherwise, `false`.
 
 ### See Also
 
@@ -32,7 +32,7 @@ Returns a boolean indicating if the passed in object obj is Equal to this.
 
 ## Equals(PostalAddressCategory) {#equals}
 
-Determines whether the specified object is equal to the current object.
+Determines whether the specified category is equal to the current one.
 
 ```csharp
 public virtual bool Equals(PostalAddressCategory other)
@@ -40,11 +40,15 @@ public virtual bool Equals(PostalAddressCategory other)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| other | PostalAddressCategory | The object to compare with the current object. |
+| other | PostalAddressCategory | The category to compare with the current one. |
 
 ### Return Value
 
-true if the specified object is equal to the current object; otherwise, false.
+`true` if both categories have the same string representation; otherwise, `false`.
+
+## Remarks
+
+Two 'Custom' categories are equal only when their descriptions are also equal, since the description is part of the string representation of a postal address category.
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Class MapiRecipient
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiRecipient class. A recipient of an Outlook message or of another item such as a meeting
 type: docs
-weight: 17460
+weight: 17580
 url: /net/aspose.email.mapi/mapirecipient/
 ---
 ## MapiRecipient class

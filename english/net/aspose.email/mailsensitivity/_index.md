@@ -3,7 +3,7 @@ title: Enum MailSensitivity
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailSensitivity enum. Defines the sensitivity of a message
 type: docs
-weight: 16530
+weight: 16650
 url: /net/aspose.email/mailsensitivity/
 ---
 ## MailSensitivity enumeration

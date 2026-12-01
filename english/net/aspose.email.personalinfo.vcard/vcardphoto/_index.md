@@ -1,14 +1,14 @@
 ---
 title: Class VCardPhoto
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.PersonalInfo.VCard.VCardPhoto class. Represents vCard photo property
+description: Aspose.Email.PersonalInfo.VCard.VCardPhoto class. Represents the photo property of a vCard a photograph of the contact or the logo of their organization
 type: docs
-weight: 18600
+weight: 18720
 url: /net/aspose.email.personalinfo.vcard/vcardphoto/
 ---
 ## VCardPhoto class
 
-Represents vCard photo property
+Represents the photo property of a vCard: a photograph of the contact, or the logo of their organization.
 
 ```csharp
 public sealed class VCardPhoto
@@ -18,16 +18,33 @@ public sealed class VCardPhoto
 
 | Name | Description |
 | --- | --- |
-| [VCardPhoto](vcardphoto/)() | Initializes a new instance of the `VCardPhoto` class |
+| [VCardPhoto](vcardphoto/)() | Initializes a new instance of the `VCardPhoto` class with no image. |
 
 ## Properties
 
 | Name | Description |
 | --- | --- |
-| [Data](../../aspose.email.personalinfo.vcard/vcardphoto/data/) { get; set; } | Gets or sets an image data (`null` if valueLocation is not `inline`) |
-| [PhotoType](../../aspose.email.personalinfo.vcard/vcardphoto/phototype/) { get; set; } | Gets or sets a photo type |
-| [Uri](../../aspose.email.personalinfo.vcard/vcardphoto/uri/) { get; set; } | Gets or sets a uri of photo (`null` if valueLocation is `inline`) |
-| [ValueLocation](../../aspose.email.personalinfo.vcard/vcardphoto/valuelocation/) { get; set; } | Gets or sets a value location |
+| [Data](../../aspose.email.personalinfo.vcard/vcardphoto/data/) { get; set; } | Gets or sets the image data embedded in the vCard. |
+| [PhotoType](../../aspose.email.personalinfo.vcard/vcardphoto/phototype/) { get; set; } | Gets or sets the image format of the photo. |
+| [Uri](../../aspose.email.personalinfo.vcard/vcardphoto/uri/) { get; set; } | Gets or sets the address the image is stored at. |
+| [ValueLocation](../../aspose.email.personalinfo.vcard/vcardphoto/valuelocation/) { get; set; } | Gets or sets whether the image is stored in the vCard or referenced from it. |
+
+## Remarks
+
+The photo of a contact is held in [`Photo`](../vcardidentificationinfo/photo/) and the logo of its organization in [`Logo`](../vcardorganization/logo/).
+
+The image is either embedded in the vCard, in which case it is in [`Data`](./data/), or left outside it and pointed at by [`Uri`](./uri/). [`ValueLocation`](./valuelocation/) says which of the two applies.
+
+## Examples
+
+[C#]
+
+```csharp
+var photo = new VCardPhoto();
+photo.PhotoType = VCardPhotoType.JPEG;
+photo.ValueLocation = VCardValueLocation.INLINE;
+photo.Data = File.ReadAllBytes("john-doe.jpg");
+```
 
 ### See Also
 

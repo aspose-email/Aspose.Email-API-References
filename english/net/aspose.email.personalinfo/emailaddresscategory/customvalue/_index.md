@@ -1,14 +1,14 @@
 ---
 title: EmailAddressCategory.CustomValue
 second_title: Aspose.Email for .NET API Reference
-description: EmailAddressCategory field. String value for Custom category
+description: EmailAddressCategory field. The string value for the Custom category
 type: docs
 weight: 140
 url: /net/aspose.email.personalinfo/emailaddresscategory/customvalue/
 ---
 ## EmailAddressCategory.CustomValue field
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ```csharp
 public const string CustomValue;

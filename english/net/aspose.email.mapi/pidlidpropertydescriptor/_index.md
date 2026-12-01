@@ -3,7 +3,7 @@ title: Class PidLidPropertyDescriptor
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.PidLidPropertyDescriptor class. Describes a named property identified by a numeric ID LID within a property set
 type: docs
-weight: 17820
+weight: 17940
 url: /net/aspose.email.mapi/pidlidpropertydescriptor/
 ---
 ## PidLidPropertyDescriptor class

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_X500_RDN_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_X500_RDN. Property tag 0x81A1001F PT_UNICODE
 type: docs
-weight: 11330
+weight: 11350
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_X500_RDN_W field
