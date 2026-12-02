@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_OPEN_RETRY_INTERVAL
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81000003 PT_LONG
 type: docs
-weight: 8580
+weight: 8600
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_open_retry_interval/
 ---
 ## MapiPropertyTag.PR_EMS_AB_OPEN_RETRY_INTERVAL field

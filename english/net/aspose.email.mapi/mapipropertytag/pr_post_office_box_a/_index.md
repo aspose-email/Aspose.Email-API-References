@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_POST_OFFICE_BOX_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_POST_OFFICE_BOX. Property tag 0x3A2B001E PT_STRING8
 type: docs
-weight: 16240
+weight: 16260
 url: /net/aspose.email.mapi/mapipropertytag/pr_post_office_box_a/
 ---
 ## MapiPropertyTag.PR_POST_OFFICE_BOX_A field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PROVIDER_DISPLAY_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_PROVIDER_DISPLAY. Property tag 0x3006001F PT_UNICODE
 type: docs
-weight: 17300
+weight: 17320
 url: /net/aspose.email.mapi/mapipropertytag/pr_provider_display_w/
 ---
 ## MapiPropertyTag.PR_PROVIDER_DISPLAY_W field

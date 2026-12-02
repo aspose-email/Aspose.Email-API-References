@@ -14,6 +14,14 @@ Gets the files attached to the event.
 public AttachmentCollection Attachments { get; }
 ```
 
+### Property Value
+
+An [`AttachmentCollection`](../../../aspose.email/attachmentcollection/) with the files that belong to the event.
+
+## Remarks
+
+The collection is read-only as a property but its contents can be changed, so attachments are added to the collection returned here rather than by assigning a new one.
+
 ### See Also
 
 * class [AttachmentCollection](../../../aspose.email/attachmentcollection/)

@@ -3,7 +3,7 @@ title: Enum MapiCalendarRecurrenceEndType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarRecurrenceEndType enum. Defines how a recurring series ends
 type: docs
-weight: 16850
+weight: 16970
 url: /net/aspose.email.mapi/mapicalendarrecurrenceendtype/
 ---
 ## MapiCalendarRecurrenceEndType enumeration

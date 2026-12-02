@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DOMAIN_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_DOMAIN_NAME. Property tag 0x8076001F PT_UNICODE
 type: docs
-weight: 4510
+weight: 4530
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DOMAIN_NAME_W field

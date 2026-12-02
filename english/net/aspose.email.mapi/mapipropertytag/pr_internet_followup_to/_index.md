@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_FOLLOWUP_TO
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x1033001E PT_STRING8
 type: docs
-weight: 12810
+weight: 12830
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_followup_to/
 ---
 ## MapiPropertyTag.PR_INTERNET_FOLLOWUP_TO field

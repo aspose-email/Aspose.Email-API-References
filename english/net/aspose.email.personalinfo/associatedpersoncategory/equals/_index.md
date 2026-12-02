@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.Equals
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory method. Determines whether the specified Object is equal to the current Object
+description: AssociatedPersonCategory method. Determines whether the specified object is equal to the current object
 type: docs
 weight: 190
 url: /net/aspose.email.personalinfo/associatedpersoncategory/equals/
 ---
 ## Equals(object) {#equals_1}
 
-Determines whether the specified Object is equal to the current Object.
+Determines whether the specified object is equal to the current object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,11 +16,11 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object | The Object to compare with the current Object. |
+| obj | Object | The object to compare with the current object. |
 
 ### Return Value
 
-Returns a boolean indicating if the passed in object obj is Equal to this.
+`true` if *obj* is a [`AssociatedPersonCategory`](../) with the same string representation as this one; otherwise, `false`.
 
 ### See Also
 
@@ -32,7 +32,7 @@ Returns a boolean indicating if the passed in object obj is Equal to this.
 
 ## Equals(AssociatedPersonCategory) {#equals}
 
-Determines whether the specified object is equal to the current object.
+Determines whether the specified category is equal to the current one.
 
 ```csharp
 public virtual bool Equals(AssociatedPersonCategory other)
@@ -40,11 +40,15 @@ public virtual bool Equals(AssociatedPersonCategory other)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| other | AssociatedPersonCategory | The object to compare with the current object. |
+| other | AssociatedPersonCategory | The category to compare with the current one. |
 
 ### Return Value
 
-true if the specified object is equal to the current object; otherwise, false.
+`true` if both categories have the same string representation; otherwise, `false`.
+
+## Remarks
+
+Two 'Custom' categories are equal only when their descriptions are also equal, since the description is part of the string representation of a person category.
 
 ### See Also
 

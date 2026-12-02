@@ -3,7 +3,7 @@ title: Class TgzBackupBuilder
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Zimbra.TgzBackup.TgzBackupBuilder class. Scans a directory tree of EML files and writes them into a GZipcompressed TAR archive in the format required by Zimbras mailbox import tool zmmailbox importMailbox
 type: docs
-weight: 19410
+weight: 19530
 url: /net/aspose.email.storage.zimbra.tgzbackup/tgzbackupbuilder/
 ---
 ## TgzBackupBuilder class
@@ -18,7 +18,8 @@ public static class TgzBackupBuilder
 
 | Name | Description |
 | --- | --- |
-| static [Build](../../aspose.email.storage.zimbra.tgzbackup/tgzbackupbuilder/build/)(string, string, string) | Scans *inputDirectory* recursively for `*.eml` files and packages them into a Zimbra-importable TGZ archive at *outputArchive*. |
+| static [Build](../../aspose.email.storage.zimbra.tgzbackup/tgzbackupbuilder/build/#build)(MboxStorageReader, string, string) | Reads all messages from *mboxStorageReader* and packages them into a Zimbra-importable TGZ archive at *outputArchive*. |
+| static [Build](../../aspose.email.storage.zimbra.tgzbackup/tgzbackupbuilder/build/#build_1)(string, string, string) | Scans *inputDirectory* recursively for `*.eml` files and packages them into a Zimbra-importable TGZ archive at *outputArchive*. |
 
 ## Remarks
 

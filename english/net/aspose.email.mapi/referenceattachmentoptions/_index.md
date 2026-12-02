@@ -3,7 +3,7 @@ title: Class ReferenceAttachmentOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.ReferenceAttachmentOptions class. Options of a reference attachment a link to a file in a cloud storage such as OneDrive instead of the file itself
 type: docs
-weight: 17880
+weight: 18000
 url: /net/aspose.email.mapi/referenceattachmentoptions/
 ---
 ## ReferenceAttachmentOptions class

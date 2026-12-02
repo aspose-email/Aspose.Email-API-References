@@ -18,8 +18,26 @@ public enum ReminderRelated
 
 | Name | Value | Description |
 | --- | --- | --- |
-| Start | `0` | The trigger is relative to the start of the event. |
-| End | `1` | The trigger is relative to the end of the event. |
+| Start | `0` | The trigger is relative to the start of the event. Use with negative durations to trigger before the event. |
+| End | `1` | The trigger is relative to the end of the event. Use with positive durations to trigger after the event. |
+
+## Remarks
+
+Use this enumeration with [`ReminderTrigger`](../remindertrigger/) to specify whether a reminder should trigger relative to the beginning or the end of an event.
+
+For example, to trigger a reminder 15 minutes before a meeting starts, use Start with a negative duration. To trigger 10 minutes after a meeting ends, use End with a positive duration.
+
+## Examples
+
+[C#]
+
+```csharp
+// Trigger 15 minutes before the meeting starts
+var trigger = new ReminderTrigger(new ReminderDuration(new TimeSpan(0, -15, 0)), ReminderRelated.Start);
+
+// Trigger 10 minutes after the meeting ends
+var trigger = new ReminderTrigger(new ReminderDuration(new TimeSpan(0, 10, 0)), ReminderRelated.End);
+```
 
 ### See Also
 

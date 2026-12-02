@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DXA_ADMIN_FORWARD
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8079000B PT_BOOLEAN
 type: docs
-weight: 4560
+weight: 4580
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_forward/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DXA_ADMIN_FORWARD field

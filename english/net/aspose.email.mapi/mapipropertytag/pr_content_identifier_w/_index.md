@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CONTENT_IDENTIFIER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_CONTENT_IDENTIFIER. Property tag 0x0008001F PT_UNICODE
 type: docs
-weight: 1910
+weight: 1930
 url: /net/aspose.email.mapi/mapipropertytag/pr_content_identifier_w/
 ---
 ## MapiPropertyTag.PR_CONTENT_IDENTIFIER_W field

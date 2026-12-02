@@ -3,7 +3,7 @@ title: Aspose.Email.Clients.Pop3
 second_title: Aspose.Email for .NET API Reference
 description: Download and delete messages from a mailbox over POP3
 type: docs
-weight: 230
+weight: 240
 url: /net/aspose.email.clients.pop3/
 ---
 Download and delete messages from a mailbox over POP3.

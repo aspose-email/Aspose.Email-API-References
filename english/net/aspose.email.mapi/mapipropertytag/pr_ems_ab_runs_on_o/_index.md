@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_RUNS_ON_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x812A000D PT_OBJECT
 type: docs
-weight: 9830
+weight: 9850
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_RUNS_ON_O field

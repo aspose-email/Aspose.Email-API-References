@@ -1,18 +1,26 @@
 ---
 title: PhoneNumberList.Isdn
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberList property. Default isdn phone number
+description: PhoneNumberList property. Gets or sets the ISDN phone number of the contact
 type: docs
 weight: 110
 url: /net/aspose.email.personalinfo/phonenumberlist/isdn/
 ---
 ## PhoneNumberList.Isdn property
 
-Default isdn phone number
+Gets or sets the ISDN phone number of the contact.
 
 ```csharp
 public string Isdn { get; set; }
 ```
+
+### Property Value
+
+The number of the preferred entry in the [`Isdn`](../../phonenumbercategory/isdn/) category, or `null` when the contact has none.
+
+## Remarks
+
+Setting this property adds a new preferred [`PhoneNumber`](../../phonenumber/) of that category to the list, so an entry that is already there is kept.
 
 ### See Also
 

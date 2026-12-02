@@ -3,7 +3,7 @@ title: Enum MapiCalendarRecurrencePatternType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarRecurrencePatternType enum. Defines the type of a recurrence pattern
 type: docs
-weight: 16890
+weight: 17010
 url: /net/aspose.email.mapi/mapicalendarrecurrencepatterntype/
 ---
 ## MapiCalendarRecurrencePatternType enumeration

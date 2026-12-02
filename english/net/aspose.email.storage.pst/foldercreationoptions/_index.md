@@ -3,7 +3,7 @@ title: Class FolderCreationOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.FolderCreationOptions class. Options for creating a subfolder with FolderInfo.AddSubFolder whether the name is a path how names are compared and the container class of the new folder
 type: docs
-weight: 19110
+weight: 19230
 url: /net/aspose.email.storage.pst/foldercreationoptions/
 ---
 ## FolderCreationOptions class

@@ -1,14 +1,14 @@
 ---
 title: AppointmentCollection.op_Implicit
 second_title: Aspose.Email for .NET API Reference
-description: AppointmentCollection method. Converts array of appointments to collection
+description: AppointmentCollection method. Converts an array of appointments to an AppointmentCollection
 type: docs
 weight: 20
 url: /net/aspose.email.calendar/appointmentcollection/op_implicit/
 ---
 ## AppointmentCollection Implicit operator
 
-Converts array of appointments to collection
+Converts an array of appointments to an [`AppointmentCollection`](../).
 
 ```csharp
 public static implicit operator AppointmentCollection(Appointment[] appointments)

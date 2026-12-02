@@ -14,6 +14,10 @@ Gets or sets how the organizer wants attendees to show the time of the meeting, 
 public MSIntendedStatus MicrosoftIntendedStatus { get; set; }
 ```
 
+### Property Value
+
+An [`MSIntendedStatus`](../../msintendedstatus/) value; the default for a new appointment is `MSIntendedStatus.NotDefined`.
+
 ### See Also
 
 * enum [MSIntendedStatus](../../msintendedstatus/)

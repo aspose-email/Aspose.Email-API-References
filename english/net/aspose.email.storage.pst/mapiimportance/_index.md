@@ -3,7 +3,7 @@ title: Enum MapiImportance
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.MapiImportance enum. Defines the importance of a message
 type: docs
-weight: 19170
+weight: 19290
 url: /net/aspose.email.storage.pst/mapiimportance/
 ---
 ## MapiImportance enumeration

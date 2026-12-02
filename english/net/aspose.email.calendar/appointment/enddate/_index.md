@@ -14,6 +14,10 @@ Gets or sets the end date and time of the event.
 public DateTime EndDate { get; set; }
 ```
 
+### Property Value
+
+The moment the event ends, in the time zone given by [`EndTimeZone`](../endtimezone/), written to the iCalendar DTEND property.
+
 ### See Also
 
 * class [Appointment](../)

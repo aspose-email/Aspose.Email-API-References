@@ -3,7 +3,7 @@ title: Interface INamedPropertyTagProvider
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.INamedPropertyTagProvider interface. Provides property tags for named properties so that a named property can be stored in a property collection
 type: docs
-weight: 16620
+weight: 16740
 url: /net/aspose.email.mapi/inamedpropertytagprovider/
 ---
 ## INamedPropertyTagProvider interface

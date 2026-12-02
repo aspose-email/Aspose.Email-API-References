@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_CHARACTER_SET_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_CHARACTER_SET. Property tag 0x8185001F PT_UNICODE
 type: docs
-weight: 3890
+weight: 3910
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_CHARACTER_SET_W field

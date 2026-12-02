@@ -16,7 +16,7 @@ public override string ToString()
 
 ### Return Value
 
-Returns a string that represents the current object.
+The category of the event and its date, separated by a colon.
 
 ### See Also
 

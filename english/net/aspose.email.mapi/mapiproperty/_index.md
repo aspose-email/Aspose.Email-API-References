@@ -3,7 +3,7 @@ title: Class MapiProperty
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiProperty class. A MAPI property a value identified by a tag that holds the property ID and the data type
 type: docs
-weight: 17400
+weight: 17520
 url: /net/aspose.email.mapi/mapiproperty/
 ---
 ## MapiProperty class

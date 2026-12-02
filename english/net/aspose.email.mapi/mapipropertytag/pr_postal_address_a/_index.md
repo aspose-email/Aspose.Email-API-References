@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_POSTAL_ADDRESS_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_POSTAL_ADDRESS. Property tag 0x3A15001E PT_STRING8
 type: docs
-weight: 16140
+weight: 16160
 url: /net/aspose.email.mapi/mapipropertytag/pr_postal_address_a/
 ---
 ## MapiPropertyTag.PR_POSTAL_ADDRESS_A field

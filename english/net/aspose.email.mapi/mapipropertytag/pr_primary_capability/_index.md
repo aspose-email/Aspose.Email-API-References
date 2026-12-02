@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PRIMARY_CAPABILITY
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x39040102 PT_BINARY
 type: docs
-weight: 16430
+weight: 16450
 url: /net/aspose.email.mapi/mapipropertytag/pr_primary_capability/
 ---
 ## MapiPropertyTag.PR_PRIMARY_CAPABILITY field

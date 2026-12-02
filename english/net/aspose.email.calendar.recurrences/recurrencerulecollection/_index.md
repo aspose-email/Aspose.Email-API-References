@@ -18,12 +18,25 @@ public class RecurrenceRuleCollection : Collection<RecurrenceRule>
 
 | Name | Description |
 | --- | --- |
-| [Add](../../aspose.email.calendar.recurrences/recurrencerulecollection/add/#add)() | Adds a [`RecurrenceRule`](../recurrencerule/) to the collection. |
-| [Add](../../aspose.email.calendar.recurrences/recurrencerulecollection/add/#add_1)(RecurrenceRule) | Adds a [`RecurrenceRule`](../recurrencerule/) to the collection. |
+| [Add](../../aspose.email.calendar.recurrences/recurrencerulecollection/add/#add)() | Creates a new [`RecurrenceRule`](../recurrencerule/), adds it to the collection and returns it. |
+| [Add](../../aspose.email.calendar.recurrences/recurrencerulecollection/add/#add_1)(RecurrenceRule) | Adds an existing [`RecurrenceRule`](../recurrencerule/) to the collection. |
 
 ## Remarks
 
 Corresponds to a collection of RRULE or EXRULE parts of a recurrence pattern.
+
+[`RRules`](../calendarrecurrence/rrules/) holds the rules that generate the occurrences of a series, and [`ExRules`](../calendarrecurrence/exrules/) the rules that take occurrences out of it. The collection is taken from the property of [`CalendarRecurrence`](../calendarrecurrence/) you need.
+
+## Examples
+
+[C#]
+
+```csharp
+var recurrence = new CalendarRecurrence();
+var rule = recurrence.RRules.Add();
+rule.Frequency = Frequency.Weekly;
+rule.Interval = 2;
+```
 
 ### See Also
 

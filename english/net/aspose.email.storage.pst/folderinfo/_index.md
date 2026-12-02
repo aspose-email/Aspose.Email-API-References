@@ -3,7 +3,7 @@ title: Class FolderInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.FolderInfo class. Represents a folder of a PST or OST file and gives access to its messages and subfolders
 type: docs
-weight: 19120
+weight: 19240
 url: /net/aspose.email.storage.pst/folderinfo/
 ---
 ## FolderInfo class

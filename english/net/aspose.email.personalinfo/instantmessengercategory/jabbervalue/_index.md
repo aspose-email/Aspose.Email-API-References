@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.JabberValue
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory field. String value for Jabber category
+description: InstantMessengerCategory field. The string value for the Jabber category
 type: docs
 weight: 260
 url: /net/aspose.email.personalinfo/instantmessengercategory/jabbervalue/
 ---
 ## InstantMessengerCategory.JabberValue field
 
-String value for 'Jabber' category
+The string value for the 'Jabber' category.
 
 ```csharp
 public const string JabberValue;

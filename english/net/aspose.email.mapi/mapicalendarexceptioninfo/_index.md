@@ -3,7 +3,7 @@ title: Class MapiCalendarExceptionInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarExceptionInfo class. An exception of a recurring series an occurrence whose time subject or other details differ from the series
 type: docs
-weight: 16780
+weight: 16900
 url: /net/aspose.email.mapi/mapicalendarexceptioninfo/
 ---
 ## MapiCalendarExceptionInfo class

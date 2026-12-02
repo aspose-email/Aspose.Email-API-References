@@ -16,7 +16,7 @@ public ReminderAttachment(byte[] binaryData)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| binaryData | Byte[] | The content of the attachment. |
+| binaryData | Byte[] | The content of the attachment as a byte array. |
 
 ### Exceptions
 
@@ -42,7 +42,7 @@ public ReminderAttachment(Uri uri)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uri | Uri | The location of the content. |
+| uri | Uri | The location of the attachment content as a URI. |
 
 ### Exceptions
 

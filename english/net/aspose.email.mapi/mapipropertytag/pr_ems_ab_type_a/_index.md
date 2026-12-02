@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_TYPE_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_EMS_AB_TYPE. Property tag 0x8C38001E PT_STRING8
 type: docs
-weight: 10670
+weight: 10690
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_type_a/
 ---
 ## MapiPropertyTag.PR_EMS_AB_TYPE_A field

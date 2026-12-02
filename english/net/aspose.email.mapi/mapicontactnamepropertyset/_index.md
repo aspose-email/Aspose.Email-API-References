@@ -3,7 +3,7 @@ title: Class MapiContactNamePropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactNamePropertySet class. The name of a contact given name surname title and so on
 type: docs
-weight: 17060
+weight: 17180
 url: /net/aspose.email.mapi/mapicontactnamepropertyset/
 ---
 ## MapiContactNamePropertySet class

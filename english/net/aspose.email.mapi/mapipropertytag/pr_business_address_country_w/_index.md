@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_BUSINESS_ADDRESS_COUNTRY_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_BUSINESS_ADDRESS_COUNTRY. Property tag 0x3A26001F PT_UNICODE
 type: docs
-weight: 1160
+weight: 1180
 url: /net/aspose.email.mapi/mapipropertytag/pr_business_address_country_w/
 ---
 ## MapiPropertyTag.PR_BUSINESS_ADDRESS_COUNTRY_W field

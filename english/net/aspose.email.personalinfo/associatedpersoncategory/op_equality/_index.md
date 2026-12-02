@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.op_Equality
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory method. Determines whether the specified objects are equal
+description: AssociatedPersonCategory method. Determines whether the specified categories are equal
 type: docs
 weight: 370
 url: /net/aspose.email.personalinfo/associatedpersoncategory/op_equality/
 ---
 ## AssociatedPersonCategory Equality operator
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 ```csharp
 public static bool operator ==(AssociatedPersonCategory a, AssociatedPersonCategory b)
@@ -16,12 +16,12 @@ public static bool operator ==(AssociatedPersonCategory a, AssociatedPersonCateg
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | AssociatedPersonCategory | First object to compare |
-| b | AssociatedPersonCategory | Second object to compare |
+| a | AssociatedPersonCategory | The first category to compare. |
+| b | AssociatedPersonCategory | The second category to compare. |
 
 ### Return Value
 
-Returns true if objects are equal, otherwise false.
+`true` if both categories have the same string representation, or both are `null`; otherwise, `false`.
 
 ### See Also
 

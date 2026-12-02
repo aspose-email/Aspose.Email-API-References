@@ -14,6 +14,10 @@ Gets or sets the start date and time of the event.
 public DateTime StartDate { get; set; }
 ```
 
+### Property Value
+
+The moment the event begins, in the time zone given by [`StartTimeZone`](../starttimezone/), written to the iCalendar DTSTART property.
+
 ### See Also
 
 * class [Appointment](../)

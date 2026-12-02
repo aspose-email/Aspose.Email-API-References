@@ -3,7 +3,7 @@ title: Enum MapiMessageFlags
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiMessageFlags enum. Defines the flags of a message such as read unsent or has attachments. The values can be combined
 type: docs
-weight: 17300
+weight: 17420
 url: /net/aspose.email.mapi/mapimessageflags/
 ---
 ## MapiMessageFlags enumeration

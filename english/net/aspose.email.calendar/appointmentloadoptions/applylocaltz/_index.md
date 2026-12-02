@@ -14,6 +14,14 @@ Gets or sets whether to convert the start and end times of the event to the loca
 public bool ApplyLocalTZ { get; set; }
 ```
 
+### Property Value
+
+`true` to convert the times to the local time zone; `false` to keep them as they are stored in the file.
+
+## Remarks
+
+When this option is `false`, times are returned as they are recorded in the file, which for most calendars means UTC. Enable it to show the event in the time zone of the current machine.
+
 ### See Also
 
 * class [AppointmentLoadOptions](../)

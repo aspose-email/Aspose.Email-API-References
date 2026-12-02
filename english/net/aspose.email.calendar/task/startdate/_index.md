@@ -14,6 +14,10 @@ Gets or sets the start date of the task.
 public DateTime StartDate { get; set; }
 ```
 
+### Property Value
+
+The date and time when work on the task begins, written to the iCalendar DTSTART property.
+
 ### See Also
 
 * class [Task](../)

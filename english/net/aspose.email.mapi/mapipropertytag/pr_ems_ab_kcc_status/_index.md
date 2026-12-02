@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_KCC_STATUS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80C21102 PT_MV_BINARY
 type: docs
-weight: 7180
+weight: 7200
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_kcc_status/
 ---
 ## MapiPropertyTag.PR_EMS_AB_KCC_STATUS field

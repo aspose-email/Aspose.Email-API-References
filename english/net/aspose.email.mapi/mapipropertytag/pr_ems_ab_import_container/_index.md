@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_IMPORT_CONTAINER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80BA001E PT_STRING8
 type: docs
-weight: 6850
+weight: 6870
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container/
 ---
 ## MapiPropertyTag.PR_EMS_AB_IMPORT_CONTAINER field

@@ -16,7 +16,11 @@ public bool NextEvent()
 
 ### Return Value
 
-`true` if an event was read; `false` if there are no more events.
+`true` if an event was read and can be taken from [`Current`](../current/); `false` if there are no more events.
+
+## Remarks
+
+The first call reads the event at [`EventIndex`](../../appointmentloadoptions/eventindex/), which makes it possible to skip the events at the beginning of the calendar.
 
 ### See Also
 

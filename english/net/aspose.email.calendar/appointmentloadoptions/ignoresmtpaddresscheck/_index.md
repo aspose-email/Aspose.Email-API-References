@@ -14,6 +14,14 @@ Gets or sets whether to skip the validation of attendee email addresses. When `f
 public bool IgnoreSmtpAddressCheck { get; set; }
 ```
 
+### Property Value
+
+`true` to accept any attendee address as it is stored in the file; `false` to reject addresses that are not valid SMTP addresses.
+
+## Remarks
+
+Keep the default value when loading files produced by other applications, since they may use addresses that are not SMTP ones, for example an Exchange distinguished name or a MAILTO URI with parameters.
+
 ### See Also
 
 * class [AppointmentLoadOptions](../)

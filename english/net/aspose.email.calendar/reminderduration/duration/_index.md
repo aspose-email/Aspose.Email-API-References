@@ -14,6 +14,10 @@ Gets the length of time. A negative value means a time before the start or end o
 public TimeSpan Duration { get; }
 ```
 
+### Property Value
+
+A TimeSpan value representing the duration.
+
 ### See Also
 
 * class [ReminderDuration](../)

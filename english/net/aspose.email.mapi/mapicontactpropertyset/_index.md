@@ -3,7 +3,7 @@ title: Class MapiContactPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactPropertySet class. The base class of the groups of contact properties such as names addresses and telephone numbers
 type: docs
-weight: 17140
+weight: 17260
 url: /net/aspose.email.mapi/mapicontactpropertyset/
 ---
 ## MapiContactPropertySet class

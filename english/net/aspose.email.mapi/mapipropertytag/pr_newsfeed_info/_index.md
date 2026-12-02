@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_NEWSFEED_INFO
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66A60102 PT_BINARY
 type: docs
-weight: 14250
+weight: 14270
 url: /net/aspose.email.mapi/mapipropertytag/pr_newsfeed_info/
 ---
 ## MapiPropertyTag.PR_NEWSFEED_INFO field

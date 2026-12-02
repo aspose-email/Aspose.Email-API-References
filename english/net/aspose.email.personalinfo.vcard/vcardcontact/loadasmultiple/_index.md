@@ -1,14 +1,14 @@
 ---
 title: VCardContact.LoadAsMultiple
 second_title: Aspose.Email for .NET API Reference
-description: VCardContact method. Loads list of contacts from multi contact stream
+description: VCardContact method. Reads every contact of a stream that holds several of them
 type: docs
 weight: 170
 url: /net/aspose.email.personalinfo.vcard/vcardcontact/loadasmultiple/
 ---
 ## LoadAsMultiple(Stream) {#loadasmultiple}
 
-Loads list of contacts from multi contact stream.
+Reads every contact of a stream that holds several of them.
 
 ```csharp
 public static List<VCardContact> LoadAsMultiple(Stream stream)
@@ -16,11 +16,11 @@ public static List<VCardContact> LoadAsMultiple(Stream stream)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Source stream |
+| stream | Stream | The stream to read from. |
 
 ### Return Value
 
-List of contacs
+The contacts read from the stream, in the order they appear in it.
 
 ### See Also
 
@@ -32,7 +32,7 @@ List of contacs
 
 ## LoadAsMultiple(Stream, VCardLoadOptions) {#loadasmultiple_1}
 
-Loads list of contacts from multi contact stream.
+Reads every contact of a stream that holds several of them, with the specified options.
 
 ```csharp
 public static List<VCardContact> LoadAsMultiple(Stream stream, VCardLoadOptions options)
@@ -40,19 +40,19 @@ public static List<VCardContact> LoadAsMultiple(Stream stream, VCardLoadOptions 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Source stream |
-| options | VCardLoadOptions | Additional options when loading a VCardContact |
+| stream | Stream | The stream to read from. |
+| options | VCardLoadOptions | The options that control how the contacts are read. |
 
 ### Return Value
 
-List of contacts
+The contacts read from the stream, in the order they appear in it.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | Throws if stream is null |
-| NotSupportedException | Throws if the stream is not readable |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support reading. |
 
 ### See Also
 
@@ -65,7 +65,7 @@ List of contacts
 
 ## LoadAsMultiple(string) {#loadasmultiple_2}
 
-Loads list of contacts from multi contact file.
+Reads every contact of a vCard file that holds several of them.
 
 ```csharp
 public static List<VCardContact> LoadAsMultiple(string filePath)
@@ -73,11 +73,22 @@ public static List<VCardContact> LoadAsMultiple(string filePath)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | Source file |
+| filePath | String | The path of the vCard file to read. |
 
 ### Return Value
 
-List of contacts
+The contacts read from the file, in the order they appear in it.
+
+## Examples
+
+[C#]
+
+```csharp
+foreach (VCardContact contact in VCardContact.LoadAsMultiple("contacts.vcf"))
+{
+    Console.WriteLine(contact.IdentificationInfo.DisplayName);
+}
+```
 
 ### See Also
 
@@ -89,24 +100,26 @@ List of contacts
 
 ## LoadAsMultiple(string, VCardLoadOptions) {#loadasmultiple_3}
 
+Reads every contact of a vCard file that holds several of them, with the specified options.
+
 ```csharp
 public static List<VCardContact> LoadAsMultiple(string filePath, VCardLoadOptions options)
 ```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | Source file |
-| options | VCardLoadOptions | Additional options when loading a VCardContact |
+| filePath | String | The path of the vCard file to read. |
+| options | VCardLoadOptions | The options that control how the contacts are read. |
 
 ### Return Value
 
-List of contacts
+The contacts read from the file, in the order they appear in it.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | Throws if filePath is null or empty |
+| ArgumentException | *filePath* is `null` or empty. |
 
 ### See Also
 

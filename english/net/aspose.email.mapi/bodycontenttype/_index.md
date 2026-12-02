@@ -3,7 +3,7 @@ title: Enum BodyContentType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.BodyContentType enum. Specifies the format of a message body
 type: docs
-weight: 16550
+weight: 16670
 url: /net/aspose.email.mapi/bodycontenttype/
 ---
 ## BodyContentType enumeration

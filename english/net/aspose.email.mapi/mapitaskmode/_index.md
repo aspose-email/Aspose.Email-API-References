@@ -3,7 +3,7 @@ title: Enum MapiTaskMode
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskMode enum. Defines the assignment status of a task
 type: docs
-weight: 17560
+weight: 17680
 url: /net/aspose.email.mapi/mapitaskmode/
 ---
 ## MapiTaskMode enumeration

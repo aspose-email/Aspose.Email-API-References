@@ -14,6 +14,14 @@ Gets or sets how much of the task is complete, in percent.
 public float PercentComplete { get; set; }
 ```
 
+### Property Value
+
+A value between 0 and 100, where 0 means that no work has been done and 100 that the task is finished.
+
+## Remarks
+
+This value is independent of [`Status`](../status/), so set both when the progress changes, for example 100 together with `TaskStatus.Complete`.
+
 ### See Also
 
 * class [Task](../)

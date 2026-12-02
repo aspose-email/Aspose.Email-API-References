@@ -3,7 +3,7 @@ title: Class SignatureOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.SignatureOptions class. Options for signing a message
 type: docs
-weight: 18830
+weight: 18950
 url: /net/aspose.email/signatureoptions/
 ---
 ## SignatureOptions class

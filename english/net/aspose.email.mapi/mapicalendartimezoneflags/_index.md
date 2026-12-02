@@ -3,7 +3,7 @@ title: Enum MapiCalendarTimeZoneFlags
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarTimeZoneFlags enum. Defines flags of a time zone rule. The values can be combined
 type: docs
-weight: 16930
+weight: 17050
 url: /net/aspose.email.mapi/mapicalendartimezoneflags/
 ---
 ## MapiCalendarTimeZoneFlags enumeration

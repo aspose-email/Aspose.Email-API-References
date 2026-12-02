@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_AUTHORITY_REVOCATION_LIST
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80261102 PT_MV_BINARY
 type: docs
-weight: 3380
+weight: 3400
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_authority_revocation_list/
 ---
 ## MapiPropertyTag.PR_EMS_AB_AUTHORITY_REVOCATION_LIST field

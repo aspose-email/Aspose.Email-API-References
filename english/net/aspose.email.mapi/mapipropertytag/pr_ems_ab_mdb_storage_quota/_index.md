@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_MDB_STORAGE_QUOTA
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80D20003 PT_LONG
 type: docs
-weight: 7630
+weight: 7650
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_storage_quota/
 ---
 ## MapiPropertyTag.PR_EMS_AB_MDB_STORAGE_QUOTA field

@@ -3,7 +3,7 @@ title: Enum MapiTaskOwnership
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskOwnership enum. Defines the role of the current user in a task
 type: docs
-weight: 17570
+weight: 17690
 url: /net/aspose.email.mapi/mapitaskownership/
 ---
 ## MapiTaskOwnership enumeration

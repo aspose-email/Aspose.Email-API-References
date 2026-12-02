@@ -3,7 +3,7 @@ title: Class License
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.License class. Provides methods to license the component
 type: docs
-weight: 16380
+weight: 16500
 url: /net/aspose.email/license/
 ---
 ## License class

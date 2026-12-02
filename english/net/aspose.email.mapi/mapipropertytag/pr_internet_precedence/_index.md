@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_PRECEDENCE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x1041001E PT_STRING8
 type: docs
-weight: 13000
+weight: 13020
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_precedence/
 ---
 ## MapiPropertyTag.PR_INTERNET_PRECEDENCE field

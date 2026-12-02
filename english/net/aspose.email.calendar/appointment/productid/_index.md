@@ -14,6 +14,10 @@ Gets or sets the identifier of the product that created the event (the iCalendar
 public string ProductId { get; set; }
 ```
 
+### Property Value
+
+A string that names the application which produced the calendar, for example "-//Aspose Ltd//iCalendar Builder//EN".
+
 ### See Also
 
 * class [Appointment](../)

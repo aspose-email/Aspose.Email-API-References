@@ -3,7 +3,7 @@ title: Class HtmlSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.HtmlSaveOptions class. Provides options for controlling how MailMessage instances are saved to HTML format. This class allows you to customize HTML output formatting resource rendering modes and encoding behavior when converting email messages to HTML files
 type: docs
-weight: 16300
+weight: 16420
 url: /net/aspose.email/htmlsaveoptions/
 ---
 ## HtmlSaveOptions class

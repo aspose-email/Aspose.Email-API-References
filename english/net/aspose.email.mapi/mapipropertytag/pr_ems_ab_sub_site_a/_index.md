@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_SUB_SITE_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_EMS_AB_SUB_SITE. Property tag 0x817B001E PT_STRING8
 type: docs
-weight: 10290
+weight: 10310
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_a/
 ---
 ## MapiPropertyTag.PR_EMS_AB_SUB_SITE_A field

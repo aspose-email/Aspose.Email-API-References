@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_HOME2_TELEPHONE_NUMBER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_HOME2_TELEPHONE_NUMBER. Property tag 0x3A2F001F PT_UNICODE
 type: docs
-weight: 12220
+weight: 12240
 url: /net/aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_w/
 ---
 ## MapiPropertyTag.PR_HOME2_TELEPHONE_NUMBER_W field

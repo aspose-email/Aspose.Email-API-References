@@ -14,6 +14,14 @@ Gets or sets whether the event blocks time in free/busy searches (the iCalendar 
 public AppointmentTransparency Transparency { get; set; }
 ```
 
+### Property Value
+
+`AppointmentTransparency.Opaque` to take up the time, or `AppointmentTransparency.Transparent` to leave it available.
+
+## Remarks
+
+This is the standard iCalendar way of showing availability. Microsoft Outlook and Exchange use [`MicrosoftBusyStatus`](../microsoftbusystatus/) instead, which distinguishes further states such as tentative and out of office.
+
 ### See Also
 
 * enum [AppointmentTransparency](../../appointmenttransparency/)

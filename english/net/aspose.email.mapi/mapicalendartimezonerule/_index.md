@@ -3,7 +3,7 @@ title: Class MapiCalendarTimeZoneRule
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarTimeZoneRule class. The moment at which standard or daylight saving time begins
 type: docs
-weight: 16960
+weight: 17080
 url: /net/aspose.email.mapi/mapicalendartimezonerule/
 ---
 ## MapiCalendarTimeZoneRule class

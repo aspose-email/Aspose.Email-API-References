@@ -3,7 +3,7 @@ title: Enum MapiItemType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiItemType enum. Defines the type of an Outlook item which determines the class ToMapiMessageItem converts it to
 type: docs
-weight: 17250
+weight: 17370
 url: /net/aspose.email.mapi/mapiitemtype/
 ---
 ## MapiItemType enumeration

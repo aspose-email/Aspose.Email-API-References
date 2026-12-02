@@ -3,7 +3,7 @@ title: Class MapiMessageParseException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiMessageParseException class. The exception that is thrown when a message cannot be parsed
 type: docs
-weight: 17320
+weight: 17440
 url: /net/aspose.email.mapi/mapimessageparseexception/
 ---
 ## MapiMessageParseException class

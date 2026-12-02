@@ -3,7 +3,7 @@ title: Class SaveResult
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.SaveResult class. The result of saving a message with TryToSaveMessage
 type: docs
-weight: 19320
+weight: 19440
 url: /net/aspose.email.storage.pst/saveresult/
 ---
 ## SaveResult class

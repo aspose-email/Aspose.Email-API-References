@@ -3,7 +3,7 @@ title: Class PstItemCategory
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.PstItemCategory class. A category used in a PST with its name and color
 type: docs
-weight: 19290
+weight: 19410
 url: /net/aspose.email.storage.pst/pstitemcategory/
 ---
 ## PstItemCategory class

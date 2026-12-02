@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CUSTOMER_ID_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_CUSTOMER_ID. Property tag 0x3A4A001F PT_UNICODE
 type: docs
-weight: 2260
+weight: 2280
 url: /net/aspose.email.mapi/mapipropertytag/pr_customer_id_w/
 ---
 ## MapiPropertyTag.PR_CUSTOMER_ID_W field

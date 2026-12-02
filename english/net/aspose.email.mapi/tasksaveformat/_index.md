@@ -3,7 +3,7 @@ title: Enum TaskSaveFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.TaskSaveFormat enum. Defines the formats of a task
 type: docs
-weight: 17890
+weight: 18010
 url: /net/aspose.email.mapi/tasksaveformat/
 ---
 ## TaskSaveFormat enumeration

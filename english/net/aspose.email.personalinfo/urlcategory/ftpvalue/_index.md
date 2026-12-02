@@ -1,14 +1,14 @@
 ---
 title: UrlCategory.FtpValue
 second_title: Aspose.Email for .NET API Reference
-description: UrlCategory field. String value for Ftp category
+description: UrlCategory field. The string value for the Ftp category
 type: docs
 weight: 160
 url: /net/aspose.email.personalinfo/urlcategory/ftpvalue/
 ---
 ## UrlCategory.FtpValue field
 
-String value for 'Ftp' category
+The string value for the 'Ftp' category.
 
 ```csharp
 public const string FtpValue;

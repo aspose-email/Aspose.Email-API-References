@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PROFILE_MOAB
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x667B001E PT_STRING8
 type: docs
-weight: 16870
+weight: 16890
 url: /net/aspose.email.mapi/mapipropertytag/pr_profile_moab/
 ---
 ## MapiPropertyTag.PR_PROFILE_MOAB field

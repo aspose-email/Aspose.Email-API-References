@@ -3,7 +3,7 @@ title: Class ProgressEventHandlerInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ProgressEventHandlerInfo class. Information about the progress of a conversion passed to a ConversionProgressEventHandler
 type: docs
-weight: 18750
+weight: 18870
 url: /net/aspose.email/progresseventhandlerinfo/
 ---
 ## ProgressEventHandlerInfo class

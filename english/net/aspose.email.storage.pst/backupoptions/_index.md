@@ -3,7 +3,7 @@ title: Enum BackupOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.BackupOptions enum. Options for backing up mail folders to a PST file
 type: docs
-weight: 19080
+weight: 19200
 url: /net/aspose.email.storage.pst/backupoptions/
 ---
 ## BackupOptions enumeration

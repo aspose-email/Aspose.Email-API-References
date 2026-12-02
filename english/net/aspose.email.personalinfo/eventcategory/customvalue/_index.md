@@ -1,14 +1,14 @@
 ---
 title: EventCategory.CustomValue
 second_title: Aspose.Email for .NET API Reference
-description: EventCategory field. String value for Custom category
+description: EventCategory field. The string value for the Custom category
 type: docs
 weight: 120
 url: /net/aspose.email.personalinfo/eventcategory/customvalue/
 ---
 ## EventCategory.CustomValue field
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ```csharp
 public const string CustomValue;

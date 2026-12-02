@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_X500_NC
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81A2001E PT_STRING8
 type: docs
-weight: 11280
+weight: 11300
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc/
 ---
 ## MapiPropertyTag.PR_EMS_AB_X500_NC field

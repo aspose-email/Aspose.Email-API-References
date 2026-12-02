@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_VIEW_CONTAINER_2_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_VIEW_CONTAINER_2. Property tag 0x81C0001F PT_UNICODE
 type: docs
-weight: 10900
+weight: 10920
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_VIEW_CONTAINER_2_W field

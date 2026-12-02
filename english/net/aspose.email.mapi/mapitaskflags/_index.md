@@ -3,7 +3,7 @@ title: Enum MapiTaskFlags
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskFlags enum. Defines the flags of a task. The values can be combined
 type: docs
-weight: 17540
+weight: 17660
 url: /net/aspose.email.mapi/mapitaskflags/
 ---
 ## MapiTaskFlags enumeration

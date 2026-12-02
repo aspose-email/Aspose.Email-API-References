@@ -3,7 +3,7 @@ title: Class PersonalStorageQueryBuilder
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.PersonalStorageQueryBuilder class. Builds search queries for the messages and folders of a PST
 type: docs
-weight: 19280
+weight: 19400
 url: /net/aspose.email.storage.pst/personalstoragequerybuilder/
 ---
 ## PersonalStorageQueryBuilder class

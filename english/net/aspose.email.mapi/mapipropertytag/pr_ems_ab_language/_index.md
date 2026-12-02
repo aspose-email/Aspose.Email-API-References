@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_LANGUAGE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81780003 PT_LONG
 type: docs
-weight: 7270
+weight: 7290
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_language/
 ---
 ## MapiPropertyTag.PR_EMS_AB_LANGUAGE field

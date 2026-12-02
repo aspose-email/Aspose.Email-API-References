@@ -3,7 +3,7 @@ title: Class PidNamePropertyDescriptor
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.PidNamePropertyDescriptor class. Describes a named property identified by a string name within a property set
 type: docs
-weight: 17830
+weight: 17950
 url: /net/aspose.email.mapi/pidnamepropertydescriptor/
 ---
 ## PidNamePropertyDescriptor class

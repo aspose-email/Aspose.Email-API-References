@@ -1,18 +1,22 @@
 ---
 title: Contact.MiddleName
 second_title: Aspose.Email for .NET API Reference
-description: Contact property. Gets or sets a middle name that is a part of a persons full name. In some countries people have an additional middle name
+description: Contact property. Gets or sets the middle name that is a part of the full name of a person. In some countries people have an additional middle name
 type: docs
 weight: 250
 url: /net/aspose.email.personalinfo/contact/middlename/
 ---
 ## Contact.MiddleName property
 
-Gets or sets a middle name that is a part of a person's full name. In some countries people have an additional (middle) name.
+Gets or sets the middle name that is a part of the full name of a person. In some countries people have an additional (middle) name.
 
 ```csharp
 public string MiddleName { get; set; }
 ```
+
+### Property Value
+
+The middle name of the person, or `null` when they have none.
 
 ### See Also
 

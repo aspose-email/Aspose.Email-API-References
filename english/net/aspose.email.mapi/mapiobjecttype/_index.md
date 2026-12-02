@@ -3,7 +3,7 @@ title: Enum MapiObjectType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiObjectType enum. Defines the types of MAPI objects
 type: docs
-weight: 17390
+weight: 17510
 url: /net/aspose.email.mapi/mapiobjecttype/
 ---
 ## MapiObjectType enumeration

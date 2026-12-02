@@ -3,7 +3,7 @@ title: Class FileCorruptedException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.FileCorruptedException class. The exception that is thrown when a file is corrupted and cannot be read
 type: docs
-weight: 16200
+weight: 16320
 url: /net/aspose.email/filecorruptedexception/
 ---
 ## FileCorruptedException class

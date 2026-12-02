@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x808A001E PT_STRING8
 type: docs
-weight: 4810
+weight: 4830
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE field

@@ -3,7 +3,7 @@ title: Class MailboxInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailboxInfo class. Identifies a message in a mailbox on a server
 type: docs
-weight: 16540
+weight: 16660
 url: /net/aspose.email/mailboxinfo/
 ---
 ## MailboxInfo class

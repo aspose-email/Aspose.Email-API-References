@@ -3,7 +3,7 @@ title: Aspose.Email.Tools.Logging
 second_title: Aspose.Email for .NET API Reference
 description: Log client and protocol operations to a file console or debug output for troubleshooting
 type: docs
-weight: 430
+weight: 440
 url: /net/aspose.email.tools.logging/
 ---
 Log client and protocol operations to a file, console or debug output for troubleshooting.

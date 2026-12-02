@@ -3,7 +3,7 @@ title: Class ElementProcessingException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ElementProcessingException class. The exception recorded when one element of a batch operation fails such as one message of a set being fetched the other elements are still processed
 type: docs
-weight: 16010
+weight: 16130
 url: /net/aspose.email/elementprocessingexception/
 ---
 ## ElementProcessingException class

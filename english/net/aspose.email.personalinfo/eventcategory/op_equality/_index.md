@@ -1,14 +1,14 @@
 ---
 title: EventCategory.op_Equality
 second_title: Aspose.Email for .NET API Reference
-description: EventCategory method. Determines whether the specified objects are equal
+description: EventCategory method. Determines whether the specified categories are equal
 type: docs
 weight: 130
 url: /net/aspose.email.personalinfo/eventcategory/op_equality/
 ---
 ## EventCategory Equality operator
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 ```csharp
 public static bool operator ==(EventCategory a, EventCategory b)
@@ -16,12 +16,12 @@ public static bool operator ==(EventCategory a, EventCategory b)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | EventCategory | First object to compare |
-| b | EventCategory | Second object to compare |
+| a | EventCategory | The first category to compare. |
+| b | EventCategory | The second category to compare. |
 
 ### Return Value
 
-Returns true if objects are equal, otherwise false.
+`true` if both categories have the same string representation, or both are `null`; otherwise, `false`.
 
 ### See Also
 

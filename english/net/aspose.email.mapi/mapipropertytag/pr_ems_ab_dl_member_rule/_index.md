@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DL_MEMBER_RULE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80741102 PT_MV_BINARY
 type: docs
-weight: 4370
+weight: 4390
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_member_rule/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DL_MEMBER_RULE field

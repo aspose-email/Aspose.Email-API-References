@@ -3,7 +3,7 @@ title: Class MapiCalendar
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendar class. Represents an Outlook calendar item an appointment or a meeting
 type: docs
-weight: 16700
+weight: 16820
 url: /net/aspose.email.mapi/mapicalendar/
 ---
 ## MapiCalendar class

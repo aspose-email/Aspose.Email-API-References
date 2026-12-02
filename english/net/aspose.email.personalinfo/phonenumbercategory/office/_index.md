@@ -1,18 +1,22 @@
 ---
 title: PhoneNumberCategory.Office
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory property. Office phone number
+description: PhoneNumberCategory property. Gets the category of a phone number in the office of the contact
 type: docs
 weight: 120
 url: /net/aspose.email.personalinfo/phonenumbercategory/office/
 ---
 ## PhoneNumberCategory.Office property
 
-Office phone number
+Gets the category of a phone number in the office of the contact.
 
 ```csharp
 public static PhoneNumberCategory Office { get; }
 ```
+
+### Property Value
+
+A [`PhoneNumberCategory`](../) whose [`Value`](../value/) is "Office".
 
 ### See Also
 

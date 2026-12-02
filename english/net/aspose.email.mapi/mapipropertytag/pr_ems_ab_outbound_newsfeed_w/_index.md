@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_OUTBOUND_NEWSFEED_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_OUTBOUND_NEWSFEED. Property tag 0x8195001F PT_UNICODE
 type: docs
-weight: 8680
+weight: 8700
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_OUTBOUND_NEWSFEED_W field

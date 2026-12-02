@@ -3,7 +3,7 @@ title: Class MapiAttachmentPropertyStream
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiAttachmentPropertyStream class. The property stream of an attachment
 type: docs
-weight: 16690
+weight: 16810
 url: /net/aspose.email.mapi/mapiattachmentpropertystream/
 ---
 ## MapiAttachmentPropertyStream class

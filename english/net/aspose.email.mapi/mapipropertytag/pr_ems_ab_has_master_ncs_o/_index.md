@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_HAS_MASTER_NCS_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80B6000D PT_OBJECT
 type: docs
-weight: 6480
+weight: 6500
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_HAS_MASTER_NCS_O field

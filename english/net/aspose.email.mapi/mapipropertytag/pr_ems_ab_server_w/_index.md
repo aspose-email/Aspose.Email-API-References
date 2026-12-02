@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_SERVER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_SERVER. Property tag 0xFFFE001F PT_UNICODE
 type: docs
-weight: 9970
+weight: 9990
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_server_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_SERVER_W field

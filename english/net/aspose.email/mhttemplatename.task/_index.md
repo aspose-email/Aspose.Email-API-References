@@ -3,7 +3,7 @@ title: Class MhtTemplateName.Task
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MhtTemplateNameTask class. The names of the task fields that can be rendered when a task is saved to MHTML
 type: docs
-weight: 17990
+weight: 18110
 url: /net/aspose.email/mhttemplatename.task/
 ---
 ## MhtTemplateName.Task class

@@ -18,6 +18,10 @@ public string EndDateFormat { get; set; }
 
 A composite format string in which `{0}` is replaced by the end date and time. The plain-text default is `EndTime: {0}`.
 
+## Remarks
+
+The end date template should contain a single index placeholder `{0}` which will be replaced with the appointment's end date and time. Set to `null` or an empty string to use the default.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

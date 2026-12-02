@@ -14,6 +14,14 @@ Gets or sets the date by which the user expects work on the task to be complete.
 public DateTime DueDate { get; set; }
 ```
 
+### Property Value
+
+The deadline of the task, written to the iCalendar DUE property.
+
+## Remarks
+
+The due date should not be earlier than [`StartDate`](../startdate/). Calendar applications typically show a task as overdue once this date has passed and [`Status`](../status/) is not `TaskStatus.Complete`.
+
 ### See Also
 
 * class [Task](../)

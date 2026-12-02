@@ -14,11 +14,26 @@ Gets or sets how many more times the reminder repeats after it first triggers. U
 public int Repeat { get; set; }
 ```
 
+### Property Value
+
+The number of additional times the reminder triggers; the default is 0.
+
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| InvalidOperationException | *value* is negative. |
+| InvalidOperationException | The value assigned is negative. |
+
+## Examples
+
+This example repeats the reminder three more times, five minutes apart.
+
+[C#]
+
+```csharp
+reminder.Repeat = 3;
+reminder.Duration = new ReminderDuration(new TimeSpan(0, 5, 0));
+```
 
 ### See Also
 

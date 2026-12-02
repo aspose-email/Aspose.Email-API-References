@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EXPLICIT_CONVERSION
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x0C010003 PT_LONG
 type: docs
-weight: 11470
+weight: 11490
 url: /net/aspose.email.mapi/mapipropertytag/pr_explicit_conversion/
 ---
 ## MapiPropertyTag.PR_EXPLICIT_CONVERSION field

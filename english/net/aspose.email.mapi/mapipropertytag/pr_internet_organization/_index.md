@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_ORGANIZATION
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x1037001E PT_STRING8
 type: docs
-weight: 12970
+weight: 12990
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_organization/
 ---
 ## MapiPropertyTag.PR_INTERNET_ORGANIZATION field

@@ -14,6 +14,10 @@ Gets or sets the location of the task.
 public string Location { get; set; }
 ```
 
+### Property Value
+
+The place where the work is carried out, written to the iCalendar LOCATION property.
+
 ### See Also
 
 * class [Task](../)

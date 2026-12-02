@@ -3,7 +3,7 @@ title: Aspose.Email.Storage.Mbox
 second_title: Aspose.Email for .NET API Reference
 description: Read and write Mbox archives used by Thunderbird and other mail clients
 type: docs
-weight: 360
+weight: 370
 url: /net/aspose.email.storage.mbox/
 ---
 Read and write Mbox archives used by Thunderbird and other mail clients.

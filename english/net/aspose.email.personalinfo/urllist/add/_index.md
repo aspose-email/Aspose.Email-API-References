@@ -1,14 +1,14 @@
 ---
 title: UrlList.Add
 second_title: Aspose.Email for .NET API Reference
-description: UrlList method. Adds an item to the list
+description: UrlList method. Adds a URL to the end of the list
 type: docs
 weight: 100
 url: /net/aspose.email.personalinfo/urllist/add/
 ---
 ## UrlList.Add method
 
-Adds an item to the list.
+Adds a URL to the end of the list.
 
 ```csharp
 public void Add(Url value)
@@ -16,11 +16,7 @@ public void Add(Url value)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Url | The Object to add to the list. |
-
-### Return Value
-
-The position into which the new element was inserted.
+| value | Url | The URL to add to the list. |
 
 ### See Also
 

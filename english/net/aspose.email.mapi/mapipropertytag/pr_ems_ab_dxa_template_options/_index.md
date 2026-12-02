@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DXA_TEMPLATE_OPTIONS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x809E0003 PT_LONG
 type: docs
-weight: 5190
+weight: 5210
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_options/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DXA_TEMPLATE_OPTIONS field

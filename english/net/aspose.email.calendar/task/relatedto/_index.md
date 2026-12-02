@@ -14,6 +14,14 @@ Gets or sets the unique identifier of a related calendar item (the iCalendar REL
 public string RelatedTo { get; set; }
 ```
 
+### Property Value
+
+The [`UniqueId`](../uniqueid/) of the related item, or `null` when the task stands on its own.
+
+## Remarks
+
+Use this property to link a task to the item it belongs to, for example the parent task of a subtask or the appointment the work was agreed at.
+
 ### See Also
 
 * class [Task](../)

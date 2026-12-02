@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_LOCATION
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the location of the mail user. Canonical name PidTagLocation. Property tag 0x3A0D001E PT_STRING8
 type: docs
-weight: 13600
+weight: 13620
 url: /net/aspose.email.mapi/mapipropertytag/pr_location/
 ---
 ## MapiPropertyTag.PR_LOCATION field

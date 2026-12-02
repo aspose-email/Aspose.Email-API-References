@@ -18,6 +18,10 @@ public string DescriptionFormat { get; set; }
 
 A composite format string in which `{0}` is replaced by the description.
 
+## Remarks
+
+The description template should contain a single index placeholder `{0}` which will be replaced with the appointment's description text. Set to `null` or an empty string to use the default.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

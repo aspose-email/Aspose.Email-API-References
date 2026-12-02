@@ -3,7 +3,7 @@ title: Class MapiContactEventPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactEventPropertySet class. The dates associated with a contact
 type: docs
-weight: 17040
+weight: 17160
 url: /net/aspose.email.mapi/mapicontacteventpropertyset/
 ---
 ## MapiContactEventPropertySet class

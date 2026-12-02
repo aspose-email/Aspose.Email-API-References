@@ -3,7 +3,7 @@ title: Class MapiMessageItemBase
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiMessageItemBase class. The base class of Outlook items messages appointments tasks contacts and so on. Holds their properties attachments and recipients
 type: docs
-weight: 17310
+weight: 17430
 url: /net/aspose.email.mapi/mapimessageitembase/
 ---
 ## MapiMessageItemBase class

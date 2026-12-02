@@ -14,6 +14,10 @@ Gets or sets when the reminder triggers.
 public ReminderTrigger Trigger { get; set; }
 ```
 
+### Property Value
+
+A [`ReminderTrigger`](../../remindertrigger/) that specifies either an absolute moment or an offset from the start or the end of the event.
+
 ### See Also
 
 * class [ReminderTrigger](../../remindertrigger/)

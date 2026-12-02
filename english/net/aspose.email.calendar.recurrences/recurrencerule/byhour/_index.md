@@ -1,14 +1,14 @@
 ---
 title: RecurrenceRule.ByHour
 second_title: Aspose.Email for .NET API Reference
-description: RecurrenceRule property. Gets the by hour
+description: RecurrenceRule property. Gets the hours of the day the occurrences fall on the iCalendar BYHOUR rule part
 type: docs
 weight: 30
 url: /net/aspose.email.calendar.recurrences/recurrencerule/byhour/
 ---
 ## RecurrenceRule.ByHour property
 
-Gets the by hour.
+Gets the hours of the day the occurrences fall on (the iCalendar BYHOUR rule part).
 
 ```csharp
 public ByNumberCollection ByHour { get; }
@@ -16,7 +16,7 @@ public ByNumberCollection ByHour { get; }
 
 ### Property Value
 
-The by hour.
+A [`ByNumberCollection`](../../bynumbercollection/) that accepts values from 0 to 23.
 
 ### See Also
 

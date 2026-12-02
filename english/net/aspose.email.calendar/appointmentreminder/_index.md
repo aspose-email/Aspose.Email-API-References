@@ -18,7 +18,7 @@ public class AppointmentReminder
 
 | Name | Description |
 | --- | --- |
-| [AppointmentReminder](appointmentreminder/)() | Initializes a new instance of the `AppointmentReminder` class. |
+| [AppointmentReminder](appointmentreminder/)() | Initializes a new instance of the `AppointmentReminder` class with empty attendee and attachment collections. |
 
 ## Properties
 
@@ -33,6 +33,33 @@ public class AppointmentReminder
 | [Repeat](../../aspose.email.calendar/appointmentreminder/repeat/) { get; set; } | Gets or sets how many more times the reminder repeats after it first triggers. Use it together with `Duration`. |
 | [Summary](../../aspose.email.calendar/appointmentreminder/summary/) { get; set; } | Gets or sets a short summary of the reminder, used as the subject of an email reminder. |
 | [Trigger](../../aspose.email.calendar/appointmentreminder/trigger/) { get; set; } | Gets or sets when the reminder triggers. |
+
+## Remarks
+
+A reminder tells a calendar application to do something at a given moment before or after an event, such as display a message, play a sound or send an email. Add reminders to [`Reminders`](../appointment/reminders/); an event may carry several of them.
+
+Two properties define a reminder: [`Action`](./action/), which says what happens, and [`Trigger`](./trigger/), which says when it happens. Set [`Duration`](./duration/) and [`Repeat`](./repeat/) together to make the reminder fire more than once.
+
+Use [`Default15MinReminder`](./default15minreminder/) for the common case of a message shown a quarter of an hour before the start of the event.
+
+## Examples
+
+This example adds a reminder that sends an email one hour before the event starts.
+
+[C#]
+
+```csharp
+var reminder = new AppointmentReminder();
+reminder.Action = ReminderAction.Email;
+reminder.Summary = "Monthly meeting";
+reminder.Description = "The monthly meeting starts in one hour.";
+reminder.Trigger = new ReminderTrigger(
+    new ReminderDuration(new TimeSpan(-1, 0, 0)),
+    ReminderRelated.Start);
+reminder.Attendees.Add(new ReminderAttendee("attendee@domain.com"));
+
+appointment.Reminders.Add(reminder);
+```
 
 ### See Also
 

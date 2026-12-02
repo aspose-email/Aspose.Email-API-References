@@ -54,6 +54,36 @@ public class Task : IDisposable
 | virtual [Save](../../aspose.email.calendar/task/save/#save_1)(Stream, TaskSaveOptions) | Saves the task to a stream with the specified options. |
 | virtual [Save](../../aspose.email.calendar/task/save/#save_4)(string, TaskSaveOptions) | Saves the task to a file with the specified options. |
 
+## Remarks
+
+A task describes a piece of work to be done: what it is about, when it starts, when it is due, who is responsible for it and how far it has progressed. Unlike an [`Appointment`](../appointment/), it does not occupy a period in a calendar and does not make the owner busy.
+
+Use [`Load`](./load/) to read a task from an ICS file and [`Save`](./save/) to write it back, either as iCalendar ([`TaskIcsSaveOptions`](../taskicssaveoptions/)) or as an Outlook message ([`TaskMsgSaveOptions`](../taskmsgsaveoptions/)). To send the task by email, add the [`AlternateView`](../../aspose.email/alternateview/) returned by [`Request`](./request/) to a [`MailMessage`](../../aspose.email/mailmessage/).
+
+The class owns its [`Attachments`](./attachments/), so dispose of an instance when it is no longer needed.
+
+## Examples
+
+This example creates a task, assigns it, and saves it to an ICS file.
+
+[C#]
+
+```csharp
+using (var task = new Task())
+{
+    task.Subject = "Review the API documentation";
+    task.StartDate = new DateTime(2026, 10, 31);
+    task.DueDate = new DateTime(2026, 11, 7);
+    task.Status = TaskStatus.InProgress;
+    task.PercentComplete = 25;
+    task.Organizer = new MailAddress("organizer@domain.com");
+    task.Attendees = new MailAddressCollection();
+    task.Attendees.Add(new MailAddress("assignee@domain.com"));
+
+    task.Save("task.ics", new TaskIcsSaveOptions());
+}
+```
+
 ### See Also
 
 * namespace [Aspose.Email.Calendar](../../aspose.email.calendar/)

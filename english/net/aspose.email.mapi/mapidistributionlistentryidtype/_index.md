@@ -3,7 +3,7 @@ title: Enum MapiDistributionListEntryIdType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiDistributionListEntryIdType enum. Defines what the EntryID of a distribution list member refers to
 type: docs
-weight: 17200
+weight: 17320
 url: /net/aspose.email.mapi/mapidistributionlistentryidtype/
 ---
 ## MapiDistributionListEntryIdType enumeration

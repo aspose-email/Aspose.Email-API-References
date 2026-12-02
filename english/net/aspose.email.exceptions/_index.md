@@ -3,7 +3,7 @@ title: Aspose.Email.Exceptions
 second_title: Aspose.Email for .NET API Reference
 description: Exception types raised by the library and helpers for handling them
 type: docs
-weight: 280
+weight: 290
 url: /net/aspose.email.exceptions/
 ---
 Exception types raised by the library and helpers for handling them.

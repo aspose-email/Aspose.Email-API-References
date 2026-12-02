@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_OWNER_APPT_ID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Specifies a quasiunique value among all of the Calendar objects in a users mailbox. Canonical name PidTagOwnerAppointmentId. Property tag 0x00620003 PT_LONG
 type: docs
-weight: 15890
+weight: 15910
 url: /net/aspose.email.mapi/mapipropertytag/pr_owner_appt_id/
 ---
 ## MapiPropertyTag.PR_OWNER_APPT_ID field

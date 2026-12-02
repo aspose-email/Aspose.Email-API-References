@@ -14,6 +14,14 @@ Gets or sets the HTML version of the description.
 public string HtmlDescription { get; set; }
 ```
 
+### Property Value
+
+The body text of the event as HTML markup.
+
+## Remarks
+
+When this property is set, [`GetAppointmentHtml`](../getappointmenthtml/) returns it unchanged instead of building the details from the other properties. Set [`Description`](../description/) as well, so that applications which cannot display HTML still show the text.
+
 ### See Also
 
 * class [Appointment](../)

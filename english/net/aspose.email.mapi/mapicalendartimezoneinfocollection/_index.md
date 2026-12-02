@@ -3,7 +3,7 @@ title: Class MapiCalendarTimeZoneInfoCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarTimeZoneInfoCollection class. A collection of the rules of a time zone
 type: docs
-weight: 16950
+weight: 17070
 url: /net/aspose.email.mapi/mapicalendartimezoneinfocollection/
 ---
 ## MapiCalendarTimeZoneInfoCollection class

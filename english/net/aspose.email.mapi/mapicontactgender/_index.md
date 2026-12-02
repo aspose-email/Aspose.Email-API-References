@@ -3,7 +3,7 @@ title: Enum MapiContactGender
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactGender enum. Defines the gender of a contact
 type: docs
-weight: 17050
+weight: 17170
 url: /net/aspose.email.mapi/mapicontactgender/
 ---
 ## MapiContactGender enumeration

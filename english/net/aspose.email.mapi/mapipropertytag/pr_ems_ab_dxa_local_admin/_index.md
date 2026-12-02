@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DXA_LOCAL_ADMIN
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8088001E PT_STRING8
 type: docs
-weight: 4760
+weight: 4780
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DXA_LOCAL_ADMIN field

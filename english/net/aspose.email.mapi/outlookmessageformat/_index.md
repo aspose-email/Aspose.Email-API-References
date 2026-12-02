@@ -3,7 +3,7 @@ title: Enum OutlookMessageFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.OutlookMessageFormat enum. Defines the string formats of an Outlook message
 type: docs
-weight: 17810
+weight: 17930
 url: /net/aspose.email.mapi/outlookmessageformat/
 ---
 ## OutlookMessageFormat enumeration

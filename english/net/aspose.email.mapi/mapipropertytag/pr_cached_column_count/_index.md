@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CACHED_COLUMN_COUNT
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66AC0003 PT_LONG
 type: docs
-weight: 1380
+weight: 1400
 url: /net/aspose.email.mapi/mapipropertytag/pr_cached_column_count/
 ---
 ## MapiPropertyTag.PR_CACHED_COLUMN_COUNT field

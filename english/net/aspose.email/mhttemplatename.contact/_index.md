@@ -3,7 +3,7 @@ title: Class MhtTemplateName.Contact
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MhtTemplateNameContact class. The names of the contact fields that can be rendered when a contact is saved to MHTML
 type: docs
-weight: 17980
+weight: 18100
 url: /net/aspose.email/mhttemplatename.contact/
 ---
 ## MhtTemplateName.Contact class

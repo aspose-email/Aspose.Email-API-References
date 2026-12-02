@@ -3,7 +3,7 @@ title: Enum MapiRecipientTrackStatus
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiRecipientTrackStatus enum. Defines the responses of an attendee to a meeting request
 type: docs
-weight: 17490
+weight: 17610
 url: /net/aspose.email.mapi/mapirecipienttrackstatus/
 ---
 ## MapiRecipientTrackStatus enumeration

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_DISPLAY_CC_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_DISPLAY_CC. Property tag 0x0E03001F PT_UNICODE
 type: docs
-weight: 2700
+weight: 2720
 url: /net/aspose.email.mapi/mapipropertytag/pr_display_cc_w/
 ---
 ## MapiPropertyTag.PR_DISPLAY_CC_W field

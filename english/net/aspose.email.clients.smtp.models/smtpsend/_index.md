@@ -3,7 +3,7 @@ title: Class SmtpSend
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Clients.Smtp.Models.SmtpSend class. SendAsync method parameter set
 type: docs
-weight: 15810
+weight: 15930
 url: /net/aspose.email.clients.smtp.models/smtpsend/
 ---
 ## SmtpSend class

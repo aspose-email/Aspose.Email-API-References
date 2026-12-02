@@ -14,6 +14,14 @@ Gets the Microsoft-specific properties of the event (those whose names start wit
 public Dictionary<string, string> MSProperties { get; }
 ```
 
+### Property Value
+
+A dictionary whose keys are property names, such as "X-MICROSOFT-CDO-ALLDAYEVENT", and whose values are the raw property values read from the calendar.
+
+## Remarks
+
+The properties that have a counterpart in this class, such as [`MicrosoftBusyStatus`](../microsoftbusystatus/) and [`MicrosoftImportance`](../microsoftimportance/), are easier to read and write through those members. Use this dictionary for the extensions that have none.
+
 ### See Also
 
 * class [Appointment](../)

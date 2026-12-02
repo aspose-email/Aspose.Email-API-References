@@ -3,7 +3,7 @@ title: Class GoogleClientException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.GoogleClientException class. The exception that is thrown when a request to a Google service fails
 type: docs
-weight: 16250
+weight: 16370
 url: /net/aspose.email/googleclientexception/
 ---
 ## GoogleClientException class

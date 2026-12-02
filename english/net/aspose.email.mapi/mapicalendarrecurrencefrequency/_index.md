@@ -3,7 +3,7 @@ title: Enum MapiCalendarRecurrenceFrequency
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarRecurrenceFrequency enum. Defines how often a recurring series repeats
 type: docs
-weight: 16860
+weight: 16980
 url: /net/aspose.email.mapi/mapicalendarrecurrencefrequency/
 ---
 ## MapiCalendarRecurrenceFrequency enumeration

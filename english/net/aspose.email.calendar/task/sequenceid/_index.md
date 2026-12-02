@@ -16,7 +16,11 @@ public int SequenceId { get; set; }
 
 ### Property Value
 
-The sequence id.
+The revision number of the task; the default is 0.
+
+## Remarks
+
+Increase this number every time an updated task is sent out, so that recipients can tell which revision is the most recent one.
 
 ### See Also
 

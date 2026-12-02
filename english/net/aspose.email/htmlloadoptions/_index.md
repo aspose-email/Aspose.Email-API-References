@@ -3,7 +3,7 @@ title: Class HtmlLoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.HtmlLoadOptions class. Provides options for controlling how MailMessage instances are loaded from HTML format. This class allows you to specify resource paths and control the generation of plain text views when converting HTML messages to MailMessage objects
 type: docs
-weight: 16290
+weight: 16410
 url: /net/aspose.email/htmlloadoptions/
 ---
 ## HtmlLoadOptions class

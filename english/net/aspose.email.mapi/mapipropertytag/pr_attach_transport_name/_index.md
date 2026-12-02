@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ATTACH_TRANSPORT_NAME
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the name of an attachment file modified so that it can be correlated with TNEF messages. Canonical name PidTagAttachTransportName. Property tag 0x370C001E PT_STRING8
 type: docs
-weight: 860
+weight: 880
 url: /net/aspose.email.mapi/mapipropertytag/pr_attach_transport_name/
 ---
 ## MapiPropertyTag.PR_ATTACH_TRANSPORT_NAME field

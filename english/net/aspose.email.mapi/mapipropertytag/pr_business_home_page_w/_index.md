@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_BUSINESS_HOME_PAGE_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_BUSINESS_HOME_PAGE. Property tag 0x3A51001F PT_UNICODE
 type: docs
-weight: 1340
+weight: 1360
 url: /net/aspose.email.mapi/mapipropertytag/pr_business_home_page_w/
 ---
 ## MapiPropertyTag.PR_BUSINESS_HOME_PAGE_W field

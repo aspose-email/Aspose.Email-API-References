@@ -3,7 +3,7 @@ title: MapiPropertyTag.GetPropertyName
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag method. Gets the name of the property
 type: docs
-weight: 20390
+weight: 20410
 url: /net/aspose.email.mapi/mapipropertytag/getpropertyname/
 ---
 ## MapiPropertyTag.GetPropertyName method

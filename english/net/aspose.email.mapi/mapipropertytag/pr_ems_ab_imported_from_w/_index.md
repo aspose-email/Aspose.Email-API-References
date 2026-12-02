@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_IMPORTED_FROM_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_IMPORTED_FROM. Property tag 0x8042001F PT_UNICODE
 type: docs
-weight: 6840
+weight: 6860
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_IMPORTED_FROM_W field

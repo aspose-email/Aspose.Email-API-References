@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_BEEPER_TELEPHONE_NUMBER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_BEEPER_TELEPHONE_NUMBER. Property tag 0x3A21001F PT_UNICODE
 type: docs
-weight: 980
+weight: 1000
 url: /net/aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_w/
 ---
 ## MapiPropertyTag.PR_BEEPER_TELEPHONE_NUMBER_W field

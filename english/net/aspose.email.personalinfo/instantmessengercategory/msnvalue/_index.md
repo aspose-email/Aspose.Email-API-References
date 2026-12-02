@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.MSNValue
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory field. String value for  category
+description: InstantMessengerCategory field. The string value for the MSN category
 type: docs
 weight: 270
 url: /net/aspose.email.personalinfo/instantmessengercategory/msnvalue/
 ---
 ## InstantMessengerCategory.MSNValue field
 
-String value for '' category
+The string value for the 'MSN' category.
 
 ```csharp
 public const string MSNValue;

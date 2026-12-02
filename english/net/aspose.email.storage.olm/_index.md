@@ -3,7 +3,7 @@ title: Aspose.Email.Storage.Olm
 second_title: Aspose.Email for .NET API Reference
 description: Browse folders and read items from Outlook for Mac OLM archives
 type: docs
-weight: 380
+weight: 390
 url: /net/aspose.email.storage.olm/
 ---
 Browse folders and read items from Outlook for Mac (OLM) archives.

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x815A0102 PT_BINARY
 type: docs
-weight: 11170
+weight: 11190
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_outgoing/
 ---
 ## MapiPropertyTag.PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING field

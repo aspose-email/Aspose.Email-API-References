@@ -3,7 +3,7 @@ title: Class EmlValidationErrorCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.EmlValidationErrorCollection class. A collection of EmlValidationError objects
 type: docs
-weight: 16050
+weight: 16170
 url: /net/aspose.email/emlvalidationerrorcollection/
 ---
 ## EmlValidationErrorCollection class

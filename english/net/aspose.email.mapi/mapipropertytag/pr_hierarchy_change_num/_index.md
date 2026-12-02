@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_HIERARCHY_CHANGE_NUM
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains a number that monotonically increases every time a subfolder is added to or deleted from this folder. Canonical name PidTagHierarchyChangeNumber. Property tag 0x663E0003 PT_LONG
 type: docs
-weight: 12120
+weight: 12140
 url: /net/aspose.email.mapi/mapipropertytag/pr_hierarchy_change_num/
 ---
 ## MapiPropertyTag.PR_HIERARCHY_CHANGE_NUM field

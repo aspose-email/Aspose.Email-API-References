@@ -1,14 +1,14 @@
 ---
 title: EmailAddressList.EmailAddressList
 second_title: Aspose.Email for .NET API Reference
-description: EmailAddressList constructor. The default constructor
+description: EmailAddressList constructor. Initializes a new empty instance of the EmailAddressList class
 type: docs
 weight: 10
 url: /net/aspose.email.personalinfo/emailaddresslist/emailaddresslist/
 ---
 ## EmailAddressList constructor
 
-The default constructor.
+Initializes a new, empty instance of the [`EmailAddressList`](../) class.
 
 ```csharp
 public EmailAddressList()

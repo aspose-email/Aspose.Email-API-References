@@ -3,7 +3,7 @@ title: Aspose.Email.Mapi.Msg
 second_title: Aspose.Email for .NET API Reference
 description: Lowlevel access to the raw MSG file structure and its property streams
 type: docs
-weight: 310
+weight: 320
 url: /net/aspose.email.mapi.msg/
 ---
 Low-level access to the raw MSG file structure and its property streams.

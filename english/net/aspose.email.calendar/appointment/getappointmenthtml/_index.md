@@ -16,7 +16,11 @@ public string GetAppointmentHtml()
 
 ### Return Value
 
-`HtmlDescription` if it is set; otherwise the title, organizer, start and end time, time zone, location and description, formatted with the templates of `AppointmentFormattingOptions.CreateAsHtml`.
+[`HtmlDescription`](../htmldescription/) if it is set; otherwise the title, organizer, start and end time, time zone, location and description, formatted with the templates of [`CreateAsHtml`](../../appointmentformattingoptions/createashtml/).
+
+## Remarks
+
+Use this method to show the details of the event in a web page or in the HTML body of a message. For plain text, use [`GetAppointmentText`](../getappointmenttext/).
 
 ### See Also
 

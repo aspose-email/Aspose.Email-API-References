@@ -14,6 +14,14 @@ Gets the recipients of an email reminder.
 public ReminderAttendeeCollection Attendees { get; }
 ```
 
+### Property Value
+
+A [`ReminderAttendeeCollection`](../../reminderattendeecollection/) to which recipients can be added.
+
+## Remarks
+
+The collection is read-only as a property but its contents can be changed. It is used only when [`Action`](../action/) is Email.
+
 ### See Also
 
 * class [ReminderAttendeeCollection](../../reminderattendeecollection/)

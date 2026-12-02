@@ -22,6 +22,10 @@ public int Add(ByDay byDay)
 
 The zero-based index of the newly added item.
 
+## Remarks
+
+This overload hides Add so that the index of the new item is returned.
+
 ### See Also
 
 * class [ByDay](../../byday/)
@@ -33,7 +37,7 @@ The zero-based index of the newly added item.
 
 ## Add(DayOfWeek) {#add_2}
 
-Creates and adds a [`ByDay`](../../byday/) that represents all occurrences of the day of the week to the collection.
+Creates a [`ByDay`](../../byday/) that represents all occurrences of the specified day of the week and adds it to the collection.
 
 ```csharp
 public int Add(DayOfWeek dayOfWeek)
@@ -47,6 +51,16 @@ public int Add(DayOfWeek dayOfWeek)
 
 The zero-based index of the newly added item.
 
+## Examples
+
+[C#]
+
+```csharp
+// Every Monday and every Thursday of the period
+rule.ByDay.Add(DayOfWeek.Monday);
+rule.ByDay.Add(DayOfWeek.Thursday);
+```
+
 ### See Also
 
 * class [ByDayCollection](../)
@@ -57,7 +71,7 @@ The zero-based index of the newly added item.
 
 ## Add(int, DayOfWeek) {#add_1}
 
-Creates and adds a [`ByDay`](../../byday/) to the collection.
+Creates a [`ByDay`](../../byday/) for the specified occurrence of a day of the week and adds it to the collection.
 
 ```csharp
 public int Add(int nthOccurrence, DayOfWeek dayOfWeek)
@@ -65,12 +79,18 @@ public int Add(int nthOccurrence, DayOfWeek dayOfWeek)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| nthOccurrence | Int32 | The nth occurrence of the day of the week. |
+| nthOccurrence | Int32 | The occurrence of the day of the week, from -53 to 53; 0 means all occurrences. |
 | dayOfWeek | DayOfWeek | A day of the week. |
 
 ### Return Value
 
 The zero-based index of the newly added item.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| InvalidOperationException | *nthOccurrence* is less than -53 or greater than 53. |
 
 ### See Also
 

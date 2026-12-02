@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_LOCALITY_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_LOCALITY. Property tag 0x3A27001F PT_UNICODE
 type: docs
-weight: 13590
+weight: 13610
 url: /net/aspose.email.mapi/mapipropertytag/pr_locality_w/
 ---
 ## MapiPropertyTag.PR_LOCALITY_W field

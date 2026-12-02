@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_CAN_CREATE_PF_BL_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8059000D PT_OBJECT
 type: docs
-weight: 3660
+weight: 3680
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_CAN_CREATE_PF_BL_O field

@@ -1,14 +1,14 @@
 ---
 title: CustomerEvent.Equals
 second_title: Aspose.Email for .NET API Reference
-description: CustomerEvent method. Determines whether the specified Object is equal to the current Object
+description: CustomerEvent method. Determines whether the specified object is equal to the current object
 type: docs
 weight: 50
 url: /net/aspose.email.personalinfo/customerevent/equals/
 ---
 ## Equals(object) {#equals_2}
 
-Determines whether the specified Object is equal to the current Object.
+Determines whether the specified object is equal to the current object.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,11 +16,11 @@ public override bool Equals(object obj)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object | The Object to compare with the current Object. |
+| obj | Object | The object to compare with the current object. |
 
 ### Return Value
 
-Returns a boolean indicating if the passed in object obj is Equal to this.
+`true` if *obj* is a [`CustomerEvent`](../) with the same category and date; otherwise, `false`.
 
 ### See Also
 
@@ -32,7 +32,7 @@ Returns a boolean indicating if the passed in object obj is Equal to this.
 
 ## Equals(CustomerEvent) {#equals}
 
-Determines whether the specified Object is equal to the current Object.
+Determines whether the specified event is equal to the current one.
 
 ```csharp
 public bool Equals(CustomerEvent obj)
@@ -40,11 +40,11 @@ public bool Equals(CustomerEvent obj)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | CustomerEvent | The Object to compare with the current Object. |
+| obj | CustomerEvent | The event to compare with the current one. |
 
 ### Return Value
 
-Returns a boolean indicating if the passed in object obj is Equal to this.
+`true` if both events have the same category and date; otherwise, `false`.
 
 ### See Also
 
@@ -56,7 +56,7 @@ Returns a boolean indicating if the passed in object obj is Equal to this.
 
 ## Equals(CustomerEvent, CustomerEvent) {#equals_1}
 
-Determines whether the specified object instances are considered equal.
+Determines whether the specified events are considered equal.
 
 ```csharp
 public bool Equals(CustomerEvent x, CustomerEvent y)
@@ -64,12 +64,12 @@ public bool Equals(CustomerEvent x, CustomerEvent y)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| x | CustomerEvent | The first object to compare. |
-| y | CustomerEvent | The second object to compare. |
+| x | CustomerEvent | The first event to compare. |
+| y | CustomerEvent | The second event to compare. |
 
 ### Return Value
 
-true if the objects are considered equal; otherwise, false. If both objA and objB are null, the method returns true.
+`true` if the events are considered equal, or both are `null`; otherwise, `false`.
 
 ### See Also
 

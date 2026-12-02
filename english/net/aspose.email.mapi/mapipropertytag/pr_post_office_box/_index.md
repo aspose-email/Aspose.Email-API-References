@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_POST_OFFICE_BOX
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the number or identifier of the mail users post office box. Canonical name PidTagPostOfficeBox. Property tag 0x3A2B001E PT_STRING8
 type: docs
-weight: 16230
+weight: 16250
 url: /net/aspose.email.mapi/mapipropertytag/pr_post_office_box/
 ---
 ## MapiPropertyTag.PR_POST_OFFICE_BOX field

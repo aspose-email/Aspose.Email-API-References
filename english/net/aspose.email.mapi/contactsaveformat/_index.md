@@ -3,7 +3,7 @@ title: Enum ContactSaveFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.ContactSaveFormat enum. Defines the formats a contact can be saved to
 type: docs
-weight: 16560
+weight: 16680
 url: /net/aspose.email.mapi/contactsaveformat/
 ---
 ## ContactSaveFormat enumeration

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_DXA_REQ_SEQ_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_DXA_REQ_SEQ. Property tag 0x8096001F PT_UNICODE
 type: docs
-weight: 5120
+weight: 5140
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_DXA_REQ_SEQ_W field

@@ -3,7 +3,7 @@ title: Class PropertyDescriptor
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.PropertyDescriptor class. The base class of property descriptors the identity and data type of a MAPI property
 type: docs
-weight: 17860
+weight: 17980
 url: /net/aspose.email.mapi/propertydescriptor/
 ---
 ## PropertyDescriptor class

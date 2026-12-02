@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_ADMIN_EXTENSION_DLL
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x804C001E PT_STRING8
 type: docs
-weight: 3080
+weight: 3100
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll/
 ---
 ## MapiPropertyTag.PR_EMS_AB_ADMIN_EXTENSION_DLL field

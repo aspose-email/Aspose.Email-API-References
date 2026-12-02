@@ -16,7 +16,7 @@ public override string ToString()
 
 ### Return Value
 
-A string that represents the current object.
+The pattern as an iCalendar recurrence rule, for example "FREQ=WEEKLY;COUNT=10;WKST=MO".
 
 ### See Also
 

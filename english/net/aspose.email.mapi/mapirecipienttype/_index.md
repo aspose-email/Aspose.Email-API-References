@@ -3,7 +3,7 @@ title: Enum MapiRecipientType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiRecipientType enum. Defines the types of message recipients the PR_RECIPIENT_TYPE property
 type: docs
-weight: 17500
+weight: 17620
 url: /net/aspose.email.mapi/mapirecipienttype/
 ---
 ## MapiRecipientType enumeration

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_LINES
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x10340003 PT_LONG
 type: docs
-weight: 12840
+weight: 12860
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_lines/
 ---
 ## MapiPropertyTag.PR_INTERNET_LINES field

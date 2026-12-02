@@ -16,7 +16,17 @@ public string SequenceId { get; }
 
 ### Property Value
 
-The sequence id.
+The revision number of the event, as a string, or `null` when the source had none.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| FormatException | The value read from the source is not a number. |
+
+## Remarks
+
+The property is read-only for callers; the number written to a file or a message is chosen by the save options or by the overload of [`RequestApointment`](../requestapointment/) that takes a sequence number.
 
 ### See Also
 

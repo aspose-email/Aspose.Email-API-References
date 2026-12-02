@@ -16,7 +16,7 @@ public override string ToString()
 
 ### Return Value
 
-A string that represents the current object.
+The given, middle and family names separated by spaces, or `null` when every part of the name is unset.
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Enum MapiTaskAcceptanceState
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskAcceptanceState enum. Defines whether the assignee has accepted a task
 type: docs
-weight: 17520
+weight: 17640
 url: /net/aspose.email.mapi/mapitaskacceptancestate/
 ---
 ## MapiTaskAcceptanceState enumeration

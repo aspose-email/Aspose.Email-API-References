@@ -3,7 +3,7 @@ title: Class InlineAttachmentExtractor
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.InlineAttachmentExtractor class. Extracts the files packed into an MSO package such as the oledata.mso attachment that Outlook adds to messages with embedded images or objects
 type: docs
-weight: 16630
+weight: 16750
 url: /net/aspose.email.mapi/inlineattachmentextractor/
 ---
 ## InlineAttachmentExtractor class

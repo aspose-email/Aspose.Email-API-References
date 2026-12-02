@@ -14,6 +14,14 @@ Gets or sets the status of the user's progress on the task.
 public TaskStatus Status { get; set; }
 ```
 
+### Property Value
+
+A [`TaskStatus`](../../taskstatus/) value describing how far the work has got.
+
+## Remarks
+
+Update [`PercentComplete`](../percentcomplete/) together with the status to keep the two consistent.
+
 ### See Also
 
 * enum [TaskStatus](../../taskstatus/)

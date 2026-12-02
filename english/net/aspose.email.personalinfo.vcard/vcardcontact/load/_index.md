@@ -1,14 +1,14 @@
 ---
 title: VCardContact.Load
 second_title: Aspose.Email for .NET API Reference
-description: VCardContact method. Reads VCardContact from the specified vCard file The supported vCard versions are 2.1 and 3.0
+description: VCardContact method. Reads a VCardContact from the specified vCard file. The supported vCard versions are 2.1 and 3.0
 type: docs
 weight: 20
 url: /net/aspose.email.personalinfo.vcard/vcardcontact/load/
 ---
 ## Load(string) {#load_2}
 
-Reads [`VCardContact`](../) from the specified vCard file The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified vCard file. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static VCardContact Load(string filePath)
@@ -16,17 +16,29 @@ public static VCardContact Load(string filePath)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A file name to read from |
+| filePath | String | The path of the vCard file to read. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the file.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | *filePath* is `null` or `empty` |
+| ArgumentException | *filePath* is `null` or empty. |
+
+## Remarks
+
+A file that holds several contacts yields only the first one; use [`LoadAsMultiple`](../loadasmultiple/) to read them all.
+
+## Examples
+
+[C#]
+
+```csharp
+var contact = VCardContact.Load("john-doe.vcf");
+```
 
 ### See Also
 
@@ -38,7 +50,7 @@ A read [`VCardContact`](../)
 
 ## Load(string, VCardLoadOptions) {#load_3}
 
-Reads [`VCardContact`](../) from the specified vCard file The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified vCard file. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static VCardContact Load(string filePath, VCardLoadOptions options)
@@ -46,18 +58,18 @@ public static VCardContact Load(string filePath, VCardLoadOptions options)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | Source file |
-| options | VCardLoadOptions | Additional options when loading a VCardContact |
+| filePath | String | The path of the vCard file to read. |
+| options | VCardLoadOptions | The options that control how the contact is read. |
 
 ### Return Value
 
-List of contacts
+The contact read from the file.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | Throws if filePath is null or empty |
+| ArgumentException | *filePath* is `null` or empty. |
 
 ### See Also
 
@@ -70,7 +82,7 @@ List of contacts
 
 ## Load(Stream) {#load}
 
-Reads [`VCardContact`](../) from the specified stream containing vCard. The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified stream containing a vCard. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static VCardContact Load(Stream stream)
@@ -78,18 +90,22 @@ public static VCardContact Load(Stream stream)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to read from |
+| stream | Stream | The stream to read from. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the stream.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* is `null` |
-| NotSupportedException | *stream* does not support reading |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support reading. |
+
+## Remarks
+
+A stream that holds several contacts yields only the first one; use [`LoadAsMultiple`](../loadasmultiple/) to read them all.
 
 ### See Also
 
@@ -101,7 +117,7 @@ A read [`VCardContact`](../)
 
 ## Load(Stream, VCardLoadOptions) {#load_1}
 
-Reads [`VCardContact`](../) from the specified stream containing vCard. The supported vCard versions are 2.1 and 3.0
+Reads a [`VCardContact`](../) from the specified stream containing a vCard. The supported vCard versions are 2.1 and 3.0.
 
 ```csharp
 public static VCardContact Load(Stream stream, VCardLoadOptions options)
@@ -109,19 +125,19 @@ public static VCardContact Load(Stream stream, VCardLoadOptions options)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | A stream to read from |
-| options | VCardLoadOptions | Additional options when loading a VCardContact |
+| stream | Stream | The stream to read from. |
+| options | VCardLoadOptions | The options that control how the contact is read. |
 
 ### Return Value
 
-A read [`VCardContact`](../)
+The contact read from the stream.
 
 ### Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | *stream* is `null` |
-| NotSupportedException | *stream* does not support reading |
+| ArgumentNullException | *stream* is `null`. |
+| NotSupportedException | *stream* does not support reading. |
 
 ### See Also
 

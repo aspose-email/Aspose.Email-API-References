@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PREVIEW_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_PREVIEW. Property tag 0x3FD9001F PT_UNICODE
 type: docs
-weight: 16420
+weight: 16440
 url: /net/aspose.email.mapi/mapipropertytag/pr_preview_w/
 ---
 ## MapiPropertyTag.PR_PREVIEW_W field

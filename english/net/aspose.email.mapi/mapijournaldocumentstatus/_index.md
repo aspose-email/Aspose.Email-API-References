@@ -3,7 +3,7 @@ title: Enum MapiJournalDocumentStatus
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiJournalDocumentStatus enum. Defines what happened to a document during a journaled activity. The values can be combined
 type: docs
-weight: 17270
+weight: 17390
 url: /net/aspose.email.mapi/mapijournaldocumentstatus/
 ---
 ## MapiJournalDocumentStatus enumeration

@@ -14,6 +14,14 @@ Gets or sets the files attached to the task.
 public AttachmentCollection Attachments { get; set; }
 ```
 
+### Property Value
+
+An [`AttachmentCollection`](../../../aspose.email/attachmentcollection/) with the files that belong to the task.
+
+## Remarks
+
+The collection is owned by the task and is released by [`Dispose`](../dispose/), so do not keep using the attachments after the task has been disposed of.
+
 ### See Also
 
 * class [AttachmentCollection](../../../aspose.email/attachmentcollection/)

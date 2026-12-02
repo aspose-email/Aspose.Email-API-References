@@ -1,14 +1,14 @@
 ---
 title: Class AssociatedPerson
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.PersonalInfo.AssociatedPerson class. Describes organization which is associated with a person
+description: Aspose.Email.PersonalInfo.AssociatedPerson class. Represents a person associated with a contact such as a spouse partner or assistant
 type: docs
-weight: 18170
+weight: 18290
 url: /net/aspose.email.personalinfo/associatedperson/
 ---
 ## AssociatedPerson class
 
-Describes organization which is associated with a person.
+Represents a person associated with a contact, such as a spouse, partner, or assistant.
 
 ```csharp
 public class AssociatedPerson : IComparable<AssociatedPerson>, IEquatable<AssociatedPerson>
@@ -24,9 +24,9 @@ public class AssociatedPerson : IComparable<AssociatedPerson>, IEquatable<Associ
 
 | Name | Description |
 | --- | --- |
-| [Category](../../aspose.email.personalinfo/associatedperson/category/) { get; set; } | Gets or sets an object category |
-| [Name](../../aspose.email.personalinfo/associatedperson/name/) { get; set; } | Gets or sets a name of a person |
-| [Prefered](../../aspose.email.personalinfo/associatedperson/prefered/) { get; set; } | Gets or sets a value which defines whether object is preferred. |
+| [Category](../../aspose.email.personalinfo/associatedperson/category/) { get; set; } | Gets or sets the category of this entry. |
+| [Name](../../aspose.email.personalinfo/associatedperson/name/) { get; set; } | Gets or sets the name of the associated person. |
+| [Prefered](../../aspose.email.personalinfo/associatedperson/prefered/) { get; set; } | Gets or sets a value which defines whether this entry is the preferred one of its category. |
 
 ## Methods
 
@@ -41,6 +41,34 @@ public class AssociatedPerson : IComparable<AssociatedPerson>, IEquatable<Associ
 | override [ToString](../../aspose.email.personalinfo/associatedperson/tostring/)() | Returns a string that represents the current object. |
 | [operator ==](../../aspose.email.personalinfo/associatedperson/op_equality/) | Determines whether the specified objects are equal. |
 | [operator !=](../../aspose.email.personalinfo/associatedperson/op_inequality/) | Determines whether the specified objects are not equal. |
+
+## Remarks
+
+This class stores information about people associated with a contact. Use [`Category`](./category/) to specify the relationship type (e.g., Spouse, Partner, Assistant) and [`Name`](./name/) to store the person's name.
+
+Use [`AssociatedPersons`](../contact/associatedpersons/) to access the associated persons collection of a contact.
+
+## Examples
+
+[C#]
+
+```csharp
+var contact = new Contact();
+contact.GivenName = "John";
+contact.Surname = "Doe";
+
+// Add spouse
+var spouse = new AssociatedPerson();
+spouse.Name = "Jane Doe";
+spouse.Category = AssociatedPersonCategory.Spouse;
+contact.AssociatedPersons.Add(spouse);
+
+// Add assistant
+var assistant = new AssociatedPerson();
+assistant.Name = "Bob Smith";
+assistant.Category = AssociatedPersonCategory.Assistant;
+contact.AssociatedPersons.Add(assistant);
+```
 
 ### See Also
 

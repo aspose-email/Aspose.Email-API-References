@@ -1,14 +1,14 @@
 ---
 title: AssociatedPersonCategory.BrotherValue
 second_title: Aspose.Email for .NET API Reference
-description: AssociatedPersonCategory field. String value for Brother category
+description: AssociatedPersonCategory field. The string value for the Brother category
 type: docs
 weight: 230
 url: /net/aspose.email.personalinfo/associatedpersoncategory/brothervalue/
 ---
 ## AssociatedPersonCategory.BrotherValue field
 
-String value for 'Brother' category
+The string value for the 'Brother' category.
 
 ```csharp
 public const string BrotherValue;

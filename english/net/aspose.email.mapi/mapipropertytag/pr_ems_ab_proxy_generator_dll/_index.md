@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_PROXY_GENERATOR_DLL
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x810F001E PT_STRING8
 type: docs
-weight: 9090
+weight: 9110
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll/
 ---
 ## MapiPropertyTag.PR_EMS_AB_PROXY_GENERATOR_DLL field

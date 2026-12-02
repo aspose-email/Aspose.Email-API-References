@@ -1,14 +1,14 @@
 ---
 title: EmailAddressCategory.WorkValue
 second_title: Aspose.Email for .NET API Reference
-description: EmailAddressCategory field. String value for Work category
+description: EmailAddressCategory field. The string value for the Work category
 type: docs
 weight: 200
 url: /net/aspose.email.personalinfo/emailaddresscategory/workvalue/
 ---
 ## EmailAddressCategory.WorkValue field
 
-String value for 'Work' category
+The string value for the 'Work' category.
 
 ```csharp
 public const string WorkValue;

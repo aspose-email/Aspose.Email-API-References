@@ -3,7 +3,7 @@ title: Class OleDocumentFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.OleDocumentFormat class. The format of an OLE document embedded in an attachment identified by its class GUID
 type: docs
-weight: 17800
+weight: 17920
 url: /net/aspose.email.mapi/oledocumentformat/
 ---
 ## OleDocumentFormat class

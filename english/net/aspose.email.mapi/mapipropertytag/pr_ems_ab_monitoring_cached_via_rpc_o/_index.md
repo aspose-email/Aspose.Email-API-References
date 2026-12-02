@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80E1000D PT_OBJECT
 type: docs
-weight: 7880
+weight: 7900
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O field

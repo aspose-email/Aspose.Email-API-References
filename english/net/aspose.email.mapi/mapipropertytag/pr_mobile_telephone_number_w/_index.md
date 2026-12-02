@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_MOBILE_TELEPHONE_NUMBER_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_MOBILE_TELEPHONE_NUMBER. Property tag 0x3A1C001F PT_UNICODE
 type: docs
-weight: 14140
+weight: 14160
 url: /net/aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_w/
 ---
 ## MapiPropertyTag.PR_MOBILE_TELEPHONE_NUMBER_W field

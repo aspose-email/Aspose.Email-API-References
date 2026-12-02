@@ -3,7 +3,7 @@ title: Class MapiContactSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactSaveOptions class. Options for saving a contact to Outlook MSG format
 type: docs
-weight: 17150
+weight: 17270
 url: /net/aspose.email.mapi/mapicontactsaveoptions/
 ---
 ## MapiContactSaveOptions class

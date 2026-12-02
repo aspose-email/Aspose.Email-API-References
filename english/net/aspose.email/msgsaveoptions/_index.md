@@ -3,7 +3,7 @@ title: Class MsgSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MsgSaveOptions class. Options for saving a MailMessage to Outlook MSG format with ANSI or Unicode strings or to an Outlook template OFT
 type: docs
-weight: 18140
+weight: 18260
 url: /net/aspose.email/msgsaveoptions/
 ---
 ## MsgSaveOptions class

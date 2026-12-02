@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.AIMValue
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory field. String value for AIM category
+description: InstantMessengerCategory field. The string value for the AIM category
 type: docs
 weight: 190
 url: /net/aspose.email.personalinfo/instantmessengercategory/aimvalue/
 ---
 ## InstantMessengerCategory.AIMValue field
 
-String value for 'AIM' category
+The string value for the 'AIM' category.
 
 ```csharp
 public const string AIMValue;

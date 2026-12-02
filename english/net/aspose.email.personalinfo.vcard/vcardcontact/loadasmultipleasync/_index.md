@@ -1,14 +1,14 @@
 ---
 title: VCardContact.LoadAsMultipleAsync
 second_title: Aspose.Email for .NET API Reference
-description: VCardContact method. Loads list of contacts from multi contact stream
+description: VCardContact method. Reads every contact of a vCard file that holds several of them
 type: docs
 weight: 180
 url: /net/aspose.email.personalinfo.vcard/vcardcontact/loadasmultipleasync/
 ---
 ## LoadAsMultipleAsync(string, VCardLoadOptions, CancellationToken) {#loadasmultipleasync_1}
 
-Loads list of contacts from multi contact stream.
+Reads every contact of a vCard file that holds several of them.
 
 ```csharp
 public static Task<List<VCardContact>> LoadAsMultipleAsync(string filePath, 
@@ -17,13 +17,13 @@ public static Task<List<VCardContact>> LoadAsMultipleAsync(string filePath,
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | A file name to read from |
-| options | VCardLoadOptions | Additional options when loading a VCardContact list |
+| filePath | String | The path of the vCard file to read. |
+| options | VCardLoadOptions | The options that control how the contacts are read. |
 | token | CancellationToken | Propagates notification that operations should be canceled. |
 
 ### Return Value
 
-List of contacs
+The contacts read from the file, in the order they appear in it.
 
 ### See Also
 
@@ -36,7 +36,7 @@ List of contacs
 
 ## LoadAsMultipleAsync(Stream, VCardLoadOptions, CancellationToken) {#loadasmultipleasync}
 
-Loads list of contacts from multi contact stream.
+Reads every contact of a stream that holds several of them.
 
 ```csharp
 public static Task<List<VCardContact>> LoadAsMultipleAsync(Stream stream, VCardLoadOptions options, 
@@ -45,13 +45,13 @@ public static Task<List<VCardContact>> LoadAsMultipleAsync(Stream stream, VCardL
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | Stream | Source stream |
-| options | VCardLoadOptions | Additional options when loading a VCardContact list |
+| stream | Stream | The stream to read from. |
+| options | VCardLoadOptions | The options that control how the contacts are read. |
 | token | CancellationToken | Propagates notification that operations should be canceled. |
 
 ### Return Value
 
-List of contacs
+The contacts read from the stream, in the order they appear in it.
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_REFERENCES_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_INTERNET_REFERENCES. Property tag 0x1039001F PT_UNICODE
 type: docs
-weight: 13050
+weight: 13070
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_references_w/
 ---
 ## MapiPropertyTag.PR_INTERNET_REFERENCES_W field

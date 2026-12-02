@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_COMPANY_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_COMPANY_NAME. Property tag 0x3A16001F PT_UNICODE
 type: docs
-weight: 1660
+weight: 1680
 url: /net/aspose.email.mapi/mapipropertytag/pr_company_name_w/
 ---
 ## MapiPropertyTag.PR_COMPANY_NAME_W field

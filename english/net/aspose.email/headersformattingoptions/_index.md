@@ -3,7 +3,7 @@ title: Class HeadersFormattingOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.HeadersFormattingOptions class. The base class of the options for saving a message to HTML or MHTML how the headers are formatted which are shown and how embedded resources are rendered
 type: docs
-weight: 16270
+weight: 16390
 url: /net/aspose.email/headersformattingoptions/
 ---
 ## HeadersFormattingOptions class

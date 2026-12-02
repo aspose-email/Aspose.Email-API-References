@@ -14,6 +14,10 @@ Gets the iCalendar METHOD of the calendar.
 public AppointmentMethodType Method { get; }
 ```
 
+### Property Value
+
+An [`AppointmentMethodType`](../../appointmentmethodtype/) value that says what the calendar is for, for example `AppointmentMethodType.Request` for a meeting invitation, or `AppointmentMethodType.None` when the METHOD property is absent.
+
 ### See Also
 
 * enum [AppointmentMethodType](../../appointmentmethodtype/)

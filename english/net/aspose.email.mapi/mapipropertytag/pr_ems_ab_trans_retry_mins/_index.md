@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_TRANS_RETRY_MINS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81470003 PT_LONG
 type: docs
-weight: 10610
+weight: 10630
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_retry_mins/
 ---
 ## MapiPropertyTag.PR_EMS_AB_TRANS_RETRY_MINS field

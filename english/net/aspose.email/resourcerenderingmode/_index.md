@@ -3,7 +3,7 @@ title: Enum ResourceRenderingMode
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ResourceRenderingMode enum. Defines how attachments and other resources are rendered into HTML
 type: docs
-weight: 18790
+weight: 18910
 url: /net/aspose.email/resourcerenderingmode/
 ---
 ## ResourceRenderingMode enumeration

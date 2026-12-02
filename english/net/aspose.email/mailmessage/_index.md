@@ -3,7 +3,7 @@ title: Class MailMessage
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailMessage class. Represents an email message its headers body attachments and recipients. Load it from or save it to EML MSG MHTML HTML and other formats and send it with the mail clients
 type: docs
-weight: 16490
+weight: 16610
 url: /net/aspose.email/mailmessage/
 ---
 ## MailMessage class

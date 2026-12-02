@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SYNCHRONIZE_FLAGS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x65E40003 PT_LONG
 type: docs
-weight: 19980
+weight: 20000
 url: /net/aspose.email.mapi/mapipropertytag/pr_synchronize_flags/
 ---
 ## MapiPropertyTag.PR_SYNCHRONIZE_FLAGS field

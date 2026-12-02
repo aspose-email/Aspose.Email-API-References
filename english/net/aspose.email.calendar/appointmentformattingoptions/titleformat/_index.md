@@ -18,6 +18,10 @@ public string TitleFormat { get; set; }
 
 A composite format string in which `{0}` is replaced by the title. The plain-text default is `Title: {0}`.
 
+## Remarks
+
+The title template should contain a single index placeholder `{0}` which will be replaced with the appointment's summary. Set to `null` or an empty string to use the default.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

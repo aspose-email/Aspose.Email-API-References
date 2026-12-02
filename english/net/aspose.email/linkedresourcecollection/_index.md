@@ -3,7 +3,7 @@ title: Class LinkedResourceCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.LinkedResourceCollection class. The resources embedded in an alternate view or a message
 type: docs
-weight: 16400
+weight: 16520
 url: /net/aspose.email/linkedresourcecollection/
 ---
 ## LinkedResourceCollection class

@@ -3,7 +3,7 @@ title: Class MapiAttachmentCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiAttachmentCollection class. The attachments of an Outlook item
 type: docs
-weight: 16680
+weight: 16800
 url: /net/aspose.email.mapi/mapiattachmentcollection/
 ---
 ## MapiAttachmentCollection class

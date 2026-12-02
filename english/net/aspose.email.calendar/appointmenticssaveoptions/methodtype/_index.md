@@ -14,6 +14,14 @@ Gets or sets the iCalendar METHOD to write. `AppointmentMethodType.None`, the de
 public AppointmentMethodType MethodType { get; set; }
 ```
 
+### Property Value
+
+An [`AppointmentMethodType`](../../appointmentmethodtype/) value, or `AppointmentMethodType.None` to keep the value of [`MethodType`](../../appointment/methodtype/).
+
+## Remarks
+
+Set this property to `AppointmentMethodType.Request` to write a meeting invitation that calendar applications add to the calendar of each attendee.
+
 ### See Also
 
 * enum [AppointmentMethodType](../../appointmentmethodtype/)

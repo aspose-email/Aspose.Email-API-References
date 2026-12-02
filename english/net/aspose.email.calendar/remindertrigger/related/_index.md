@@ -8,11 +8,15 @@ url: /net/aspose.email.calendar/remindertrigger/related/
 ---
 ## ReminderTrigger.Related property
 
-Gets or sets whether `Duration` is measured from the start or from the end of the event. It is not used with an absolute `DateTime`.
+Gets or sets whether [`Duration`](../duration/) is measured from the start or from the end of the event. It is not used with an absolute [`DateTime`](../datetime/).
 
 ```csharp
 public ReminderRelated Related { get; set; }
 ```
+
+### Property Value
+
+A [`ReminderRelated`](../../reminderrelated/) value indicating the reference point for the duration.
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: Enum MapiDistributionListContactAddressType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiDistributionListContactAddressType enum. Defines which address of a contact a member of a distribution list refers to
 type: docs
-weight: 17190
+weight: 17310
 url: /net/aspose.email.mapi/mapidistributionlistcontactaddresstype/
 ---
 ## MapiDistributionListContactAddressType enumeration

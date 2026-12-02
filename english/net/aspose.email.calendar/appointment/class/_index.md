@@ -14,6 +14,10 @@ Gets or sets the access classification of the event (the iCalendar CLASS propert
 public AppointmentClass Class { get; set; }
 ```
 
+### Property Value
+
+An [`AppointmentClass`](../../appointmentclass/) value that says how widely the event may be shared; the default for a new appointment is `AppointmentClass.NotDefined`.
+
 ### See Also
 
 * enum [AppointmentClass](../../appointmentclass/)

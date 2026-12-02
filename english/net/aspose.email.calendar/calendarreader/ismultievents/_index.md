@@ -14,6 +14,10 @@ Gets a value indicating whether the calendar contains more than one event.
 public bool IsMultiEvents { get; }
 ```
 
+### Property Value
+
+`true` when [`Count`](../count/) is greater than one; otherwise, `false`.
+
 ### See Also
 
 * class [CalendarReader](../)

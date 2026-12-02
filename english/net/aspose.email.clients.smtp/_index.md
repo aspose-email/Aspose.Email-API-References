@@ -3,7 +3,7 @@ title: Aspose.Email.Clients.Smtp
 second_title: Aspose.Email for .NET API Reference
 description: Send single and bulk messages over SMTP with authentication and TLS support
 type: docs
-weight: 250
+weight: 260
 url: /net/aspose.email.clients.smtp/
 ---
 Send single and bulk messages over SMTP with authentication and TLS support.

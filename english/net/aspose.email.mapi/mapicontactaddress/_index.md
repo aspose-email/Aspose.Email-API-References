@@ -3,7 +3,7 @@ title: Class MapiContactAddress
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactAddress class. The base class of the addresses of a contact email and fax addresses MapiContactElectronicAddress and postal addresses MapiContactPhysicalAddress
 type: docs
-weight: 17000
+weight: 17120
 url: /net/aspose.email.mapi/mapicontactaddress/
 ---
 ## MapiContactAddress class

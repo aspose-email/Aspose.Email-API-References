@@ -3,7 +3,7 @@ title: Class Pop3MailboxInfo
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Clients.Pop3.Pop3MailboxInfo class. Represents the status of the mailbox
 type: docs
-weight: 15710
+weight: 15830
 url: /net/aspose.email.clients.pop3/pop3mailboxinfo/
 ---
 ## Pop3MailboxInfo class

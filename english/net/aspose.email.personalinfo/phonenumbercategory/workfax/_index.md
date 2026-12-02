@@ -1,18 +1,22 @@
 ---
 title: PhoneNumberCategory.WorkFax
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory property. Work fax number
+description: PhoneNumberCategory property. Gets the category of a fax number at the workplace of the contact
 type: docs
 weight: 190
 url: /net/aspose.email.personalinfo/phonenumbercategory/workfax/
 ---
 ## PhoneNumberCategory.WorkFax property
 
-Work fax number
+Gets the category of a fax number at the workplace of the contact.
 
 ```csharp
 public static PhoneNumberCategory WorkFax { get; }
 ```
+
+### Property Value
+
+A [`PhoneNumberCategory`](../) whose [`Value`](../value/) is "WorkFax".
 
 ### See Also
 

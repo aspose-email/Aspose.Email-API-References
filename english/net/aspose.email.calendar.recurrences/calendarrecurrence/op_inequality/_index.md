@@ -1,14 +1,14 @@
 ---
 title: CalendarRecurrence.op_Inequality
 second_title: Aspose.Email for .NET API Reference
-description: CalendarRecurrence method. Implements the operator 
+description: CalendarRecurrence method. Determines whether two recurrences are not equal
 type: docs
 weight: 150
 url: /net/aspose.email.calendar.recurrences/calendarrecurrence/op_inequality/
 ---
 ## CalendarRecurrence Inequality operator
 
-Implements the operator !=.
+Determines whether two recurrences are not equal.
 
 ```csharp
 public static bool operator !=(CalendarRecurrence left, CalendarRecurrence right)
@@ -16,12 +16,12 @@ public static bool operator !=(CalendarRecurrence left, CalendarRecurrence right
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| left | CalendarRecurrence | The left. |
-| right | CalendarRecurrence | The right. |
+| left | CalendarRecurrence | The first recurrence to compare. |
+| right | CalendarRecurrence | The second recurrence to compare. |
 
 ### Return Value
 
-The result of the operator.
+`true` if the recurrences differ; otherwise, `false`.
 
 ### See Also
 

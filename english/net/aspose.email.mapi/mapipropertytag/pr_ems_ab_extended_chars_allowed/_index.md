@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_EXTENDED_CHARS_ALLOWED
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80A7000B PT_BOOLEAN
 type: docs
-weight: 5500
+weight: 5520
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_extended_chars_allowed/
 ---
 ## MapiPropertyTag.PR_EMS_AB_EXTENDED_CHARS_ALLOWED field

@@ -3,7 +3,7 @@ title: Enum RestoreOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.RestoreOptions enum. Options for restoring mail folders from a PST file
 type: docs
-weight: 19300
+weight: 19420
 url: /net/aspose.email.storage.pst/restoreoptions/
 ---
 ## RestoreOptions enumeration

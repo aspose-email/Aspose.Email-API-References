@@ -1,14 +1,14 @@
 ---
 title: CalendarRecurrence.FromRecurrence
 second_title: Aspose.Email for .NET API Reference
-description: CalendarRecurrence method. Gets a recurrence pattern from XML pattern string
+description: CalendarRecurrence method. Creates a recurrence from the XML recurrence pattern used by Microsoft Exchange Web Services
 type: docs
 weight: 30
 url: /net/aspose.email.calendar.recurrences/calendarrecurrence/fromrecurrence/
 ---
 ## FromRecurrence(string) {#fromrecurrence}
 
-Gets a recurrence pattern from XML pattern string.
+Creates a recurrence from the XML recurrence pattern used by Microsoft Exchange Web Services.
 
 ```csharp
 public static CalendarRecurrence FromRecurrence(string xmlString)
@@ -16,11 +16,17 @@ public static CalendarRecurrence FromRecurrence(string xmlString)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| xmlString | String | XML stringString of pattern. |
+| xmlString | String | The XML text of the pattern. |
 
 ### Return Value
 
-Recurrence pattern[`CalendarRecurrence`](../).
+The [`CalendarRecurrence`](../) the XML describes.
+
+### Exceptions
+
+| exception | condition |
+| --- | --- |
+| XmlException | *xmlString* is not well-formed XML. |
 
 ### See Also
 
@@ -32,7 +38,7 @@ Recurrence pattern[`CalendarRecurrence`](../).
 
 ## FromRecurrence(XmlElement) {#fromrecurrence_1}
 
-Gets a recurrence pattern from XmlElement.
+Creates a recurrence from an XmlElement that holds the XML recurrence pattern used by Microsoft Exchange Web Services.
 
 ```csharp
 public static CalendarRecurrence FromRecurrence(XmlElement xmlElement)
@@ -40,11 +46,15 @@ public static CalendarRecurrence FromRecurrence(XmlElement xmlElement)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| xmlElement | XmlElement | XmlElementXmlElement of pattern. |
+| xmlElement | XmlElement | The element that holds the pattern. |
 
 ### Return Value
 
-Recurrence pattern[`CalendarRecurrence`](../).
+The [`CalendarRecurrence`](../) the element describes.
+
+## Remarks
+
+Use this overload when the pattern is already part of a larger XML document that has been parsed.
 
 ### See Also
 

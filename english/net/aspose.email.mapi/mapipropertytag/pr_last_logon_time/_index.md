@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_LAST_LOGON_TIME
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66A20040 PT_SYSTIME
 type: docs
-weight: 13470
+weight: 13490
 url: /net/aspose.email.mapi/mapipropertytag/pr_last_logon_time/
 ---
 ## MapiPropertyTag.PR_LAST_LOGON_TIME field

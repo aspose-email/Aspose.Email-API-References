@@ -1,16 +1,26 @@
 ---
 title: PostalAddress.Equals
 second_title: Aspose.Email for .NET API Reference
-description: PostalAddress method. 
+description: PostalAddress method. Determines whether the specified address is equal to the current one
 type: docs
 weight: 140
 url: /net/aspose.email.personalinfo/postaladdress/equals/
 ---
 ## Equals(PostalAddress) {#equals}
 
+Determines whether the specified address is equal to the current one.
+
 ```csharp
 public bool Equals(PostalAddress obj)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | PostalAddress | The address to compare with the current one. |
+
+### Return Value
+
+`true` if both addresses have the same string representation; otherwise, `false`.
 
 ### See Also
 

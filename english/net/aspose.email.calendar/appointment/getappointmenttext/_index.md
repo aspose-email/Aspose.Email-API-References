@@ -16,7 +16,7 @@ public string GetAppointmentText(AppointmentFormattingOptions formattingOptions)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| formattingOptions | AppointmentFormattingOptions | The templates to format the details with. Use `AppointmentFormattingOptions.CreateAsHtml` to get HTML. |
+| formattingOptions | AppointmentFormattingOptions | The templates to format the details with. Use [`CreateAsHtml`](../../appointmentformattingoptions/createashtml/) to get HTML. |
 
 ### Return Value
 

@@ -3,7 +3,7 @@ title: Enum MapiContactPhotoImageFormat
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactPhotoImageFormat enum. Defines the image formats of a contact photo
 type: docs
-weight: 17100
+weight: 17220
 url: /net/aspose.email.mapi/mapicontactphotoimageformat/
 ---
 ## MapiContactPhotoImageFormat enumeration

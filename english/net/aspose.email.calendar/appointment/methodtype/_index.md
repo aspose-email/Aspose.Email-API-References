@@ -14,6 +14,14 @@ Gets or sets the iCalendar METHOD of the event, such as a request or a cancellat
 public AppointmentMethodType MethodType { get; set; }
 ```
 
+### Property Value
+
+An [`AppointmentMethodType`](../../appointmentmethodtype/) value that says what the event is for.
+
+## Remarks
+
+A method set in [`MethodType`](../../appointmenticssaveoptions/methodtype/) takes precedence over this value when the event is saved.
+
 ### See Also
 
 * enum [AppointmentMethodType](../../appointmentmethodtype/)

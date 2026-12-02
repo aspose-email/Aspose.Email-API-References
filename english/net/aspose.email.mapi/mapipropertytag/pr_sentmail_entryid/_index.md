@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_SENTMAIL_ENTRYID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x0E0A0102 PT_BINARY
 type: docs
-weight: 19160
+weight: 19180
 url: /net/aspose.email.mapi/mapipropertytag/pr_sentmail_entryid/
 ---
 ## MapiPropertyTag.PR_SENTMAIL_ENTRYID field

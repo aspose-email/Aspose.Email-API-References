@@ -14,6 +14,14 @@ Gets or sets the organizer of the task.
 public MailAddress Organizer { get; set; }
 ```
 
+### Property Value
+
+The [`MailAddress`](../../../aspose.email/mailaddress/) of the user who owns the task and assigns it.
+
+## Remarks
+
+The organizer receives the replies of the [`Attendees`](../attendees/) and is the only participant allowed to send updates for the task.
+
 ### See Also
 
 * class [MailAddress](../../../aspose.email/mailaddress/)

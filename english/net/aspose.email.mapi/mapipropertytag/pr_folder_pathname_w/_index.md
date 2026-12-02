@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_FOLDER_PATHNAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_FOLDER_PATHNAME. Property tag 0x66B5001F PT_UNICODE
 type: docs
-weight: 11640
+weight: 11660
 url: /net/aspose.email.mapi/mapipropertytag/pr_folder_pathname_w/
 ---
 ## MapiPropertyTag.PR_FOLDER_PATHNAME_W field

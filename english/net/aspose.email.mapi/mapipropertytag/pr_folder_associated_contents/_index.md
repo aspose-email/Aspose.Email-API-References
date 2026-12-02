@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_FOLDER_ASSOCIATED_CONTENTS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Identifies all FAI messages in the current folder. Canonical name PidTagFolderAssociatedContents. Property tag 0x3610000D PT_OBJECT
 type: docs
-weight: 11580
+weight: 11600
 url: /net/aspose.email.mapi/mapipropertytag/pr_folder_associated_contents/
 ---
 ## MapiPropertyTag.PR_FOLDER_ASSOCIATED_CONTENTS field

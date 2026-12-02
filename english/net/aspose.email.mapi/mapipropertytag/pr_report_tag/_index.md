@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_REPORT_TAG
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the data that is used to correlate the report and the original message. Canonical name PidTagReportTag. Property tag 0x00310102 PT_BINARY
 type: docs
-weight: 18400
+weight: 18420
 url: /net/aspose.email.mapi/mapipropertytag/pr_report_tag/
 ---
 ## MapiPropertyTag.PR_REPORT_TAG field

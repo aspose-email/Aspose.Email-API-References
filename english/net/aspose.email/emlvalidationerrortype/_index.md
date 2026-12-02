@@ -3,7 +3,7 @@ title: Enum EmlValidationErrorType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.EmlValidationErrorType enum. Defines the types of errors in the MIME structure of a message
 type: docs
-weight: 16060
+weight: 16180
 url: /net/aspose.email/emlvalidationerrortype/
 ---
 ## EmlValidationErrorType enumeration

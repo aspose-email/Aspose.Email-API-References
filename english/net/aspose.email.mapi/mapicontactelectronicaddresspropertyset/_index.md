@@ -3,7 +3,7 @@ title: Class MapiContactElectronicAddressPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactElectronicAddressPropertySet class. The email addresses Email1 Email2 Email3 and fax numbers primary business home of a contact
 type: docs
-weight: 17030
+weight: 17150
 url: /net/aspose.email.mapi/mapicontactelectronicaddresspropertyset/
 ---
 ## MapiContactElectronicAddressPropertySet class

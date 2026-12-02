@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_REPLY_RECIPIENT_SMTP_PROXIES_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_REPLY_RECIPIENT_SMTP_PROXIES. Property tag 0x3FFC001F PT_UNICODE
 type: docs
-weight: 18260
+weight: 18280
 url: /net/aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_w/
 ---
 ## MapiPropertyTag.PR_REPLY_RECIPIENT_SMTP_PROXIES_W field

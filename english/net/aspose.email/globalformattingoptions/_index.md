@@ -3,7 +3,7 @@ title: Class GlobalFormattingOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.GlobalFormattingOptions class. The default header formats for every new HtmlSaveOptions and MhtSaveOptions object
 type: docs
-weight: 16240
+weight: 16360
 url: /net/aspose.email/globalformattingoptions/
 ---
 ## GlobalFormattingOptions class

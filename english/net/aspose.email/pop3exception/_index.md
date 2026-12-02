@@ -3,7 +3,7 @@ title: Class Pop3Exception
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Pop3Exception class. The exception that is thrown when a POP3 client cannot complete an operation
 type: docs
-weight: 18740
+weight: 18860
 url: /net/aspose.email/pop3exception/
 ---
 ## Pop3Exception class

@@ -14,6 +14,10 @@ Gets or sets the subject of the task.
 public string Subject { get; set; }
 ```
 
+### Property Value
+
+A short description of the work to be done, written to the iCalendar SUMMARY property.
+
 ### See Also
 
 * class [Task](../)

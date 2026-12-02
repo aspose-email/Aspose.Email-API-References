@@ -14,6 +14,10 @@ Gets the number of events (VEVENT components) in the calendar.
 public int Count { get; }
 ```
 
+### Property Value
+
+The total number of events in the source, whether they have been read yet or not.
+
 ### See Also
 
 * class [CalendarReader](../)

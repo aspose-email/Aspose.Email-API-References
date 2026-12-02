@@ -3,7 +3,7 @@ title: Enum MapiCalendarOverrideFlags
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiCalendarOverrideFlags enum. Defines which details of an exception differ from the recurring series. The values can be combined
 type: docs
-weight: 16830
+weight: 16950
 url: /net/aspose.email.mapi/mapicalendaroverrideflags/
 ---
 ## MapiCalendarOverrideFlags enumeration

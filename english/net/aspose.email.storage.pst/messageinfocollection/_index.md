@@ -3,7 +3,7 @@ title: Class MessageInfoCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.MessageInfoCollection class. A list of MessageInfo objects
 type: docs
-weight: 19220
+weight: 19340
 url: /net/aspose.email.storage.pst/messageinfocollection/
 ---
 ## MessageInfoCollection class

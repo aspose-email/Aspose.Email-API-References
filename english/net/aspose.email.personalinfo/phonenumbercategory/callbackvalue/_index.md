@@ -1,14 +1,14 @@
 ---
 title: PhoneNumberCategory.CallbackValue
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory field. String value for Callback category
+description: PhoneNumberCategory field. The string value for the Callback category
 type: docs
 weight: 260
 url: /net/aspose.email.personalinfo/phonenumbercategory/callbackvalue/
 ---
 ## PhoneNumberCategory.CallbackValue field
 
-String value for 'Callback' category
+The string value for the 'Callback' category.
 
 ```csharp
 public const string CallbackValue;

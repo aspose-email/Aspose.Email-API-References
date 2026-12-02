@@ -3,7 +3,7 @@ title: Class MapiContactPhysicalAddress
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactPhysicalAddress class. A postal address of a contact street city state or province postal code and country
 type: docs
-weight: 17110
+weight: 17230
 url: /net/aspose.email.mapi/mapicontactphysicaladdress/
 ---
 ## MapiContactPhysicalAddress class

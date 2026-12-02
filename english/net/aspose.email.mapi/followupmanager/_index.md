@@ -3,7 +3,7 @@ title: Class FollowUpManager
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.FollowUpManager class. Manages Outlook followup flags reminders categories and voting buttons of a message
 type: docs
-weight: 16590
+weight: 16710
 url: /net/aspose.email.mapi/followupmanager/
 ---
 ## FollowUpManager class

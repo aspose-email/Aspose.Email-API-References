@@ -3,7 +3,7 @@ title: Delegate StorageProcessedEventHandler
 second_title: Aspose.Email for .NET API Reference
 description: Represents the method that will handle a StorageProcessed event
 type: docs
-weight: 19360
+weight: 19480
 url: /net/aspose.email.storage.pst/storageprocessedeventhandler/
 ---
 ## StorageProcessedEventHandler delegate

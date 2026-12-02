@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PROVIDER_DLL_NAME
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x300A001E PT_STRING8
 type: docs
-weight: 17310
+weight: 17330
 url: /net/aspose.email.mapi/mapipropertytag/pr_provider_dll_name/
 ---
 ## MapiPropertyTag.PR_PROVIDER_DLL_NAME field

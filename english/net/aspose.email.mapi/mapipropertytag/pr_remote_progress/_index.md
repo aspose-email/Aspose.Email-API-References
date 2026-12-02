@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_REMOTE_PROGRESS
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x3E0B0003 PT_LONG
 type: docs
-weight: 18040
+weight: 18060
 url: /net/aspose.email.mapi/mapipropertytag/pr_remote_progress/
 ---
 ## MapiPropertyTag.PR_REMOTE_PROGRESS field

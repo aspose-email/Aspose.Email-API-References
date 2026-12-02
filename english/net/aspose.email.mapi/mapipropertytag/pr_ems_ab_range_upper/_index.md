@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_RANGE_UPPER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x81140003 PT_LONG
 type: docs
-weight: 9230
+weight: 9250
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_range_upper/
 ---
 ## MapiPropertyTag.PR_EMS_AB_RANGE_UPPER field

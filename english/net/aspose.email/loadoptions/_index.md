@@ -3,7 +3,7 @@ title: Class LoadOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.LoadOptions class. Serves as the abstract base class for formatspecific options when loading MailMessage from various email formats EML EMLX HTML MHTML etc.. This class provides common configuration properties such as text encoding embedded message format preservation and signature handling
 type: docs
-weight: 16420
+weight: 16540
 url: /net/aspose.email/loadoptions/
 ---
 ## LoadOptions class

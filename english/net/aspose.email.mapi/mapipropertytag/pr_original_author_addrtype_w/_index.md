@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ORIGINAL_AUTHOR_ADDRTYPE_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_ORIGINAL_AUTHOR_ADDRTYPE. Property tag 0x0079001F PT_UNICODE
 type: docs
-weight: 14860
+weight: 14880
 url: /net/aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_w/
 ---
 ## MapiPropertyTag.PR_ORIGINAL_AUTHOR_ADDRTYPE_W field

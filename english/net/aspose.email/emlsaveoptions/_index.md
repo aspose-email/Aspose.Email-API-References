@@ -3,7 +3,7 @@ title: Class EmlSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.EmlSaveOptions class. Provides options for controlling how MailMessage instances are saved to EML and EMLX format. This class allows you to customize the saving behavior for features such as embedded message format preservation TNEF handling signed message integrity and boundary template configuration
 type: docs
-weight: 16030
+weight: 16150
 url: /net/aspose.email/emlsaveoptions/
 ---
 ## EmlSaveOptions class

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_PROFILE_UNRESOLVED_NAME_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_PROFILE_UNRESOLVED_NAME. Property tag 0x6607001E PT_STRING8
 type: docs
-weight: 17140
+weight: 17160
 url: /net/aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_a/
 ---
 ## MapiPropertyTag.PR_PROFILE_UNRESOLVED_NAME_A field

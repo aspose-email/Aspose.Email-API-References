@@ -14,6 +14,14 @@ Gets or sets the zero-based index of the event (VEVENT) to load when the calenda
 public int EventIndex { get; set; }
 ```
 
+### Property Value
+
+The zero-based index of the event to load.
+
+## Remarks
+
+[`Load`](../../appointment/load/) returns a single appointment, so this option selects which event of a multi-event calendar it returns. To read every event of such a calendar, use [`CalendarReader`](../../calendarreader/) instead.
+
 ### See Also
 
 * class [AppointmentLoadOptions](../)

@@ -3,7 +3,7 @@ title: Enum ContactFieldsSet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ContactFieldsSet enum. Defines the groups of contact fields written when a contact is saved to MHTML. The values can be combined
 type: docs
-weight: 15980
+weight: 16100
 url: /net/aspose.email/contactfieldsset/
 ---
 ## ContactFieldsSet enumeration

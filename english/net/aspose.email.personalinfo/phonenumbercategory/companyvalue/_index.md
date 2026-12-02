@@ -1,14 +1,14 @@
 ---
 title: PhoneNumberCategory.CompanyValue
 second_title: Aspose.Email for .NET API Reference
-description: PhoneNumberCategory field. String value for Company category
+description: PhoneNumberCategory field. The string value for the Company category
 type: docs
 weight: 280
 url: /net/aspose.email.personalinfo/phonenumbercategory/companyvalue/
 ---
 ## PhoneNumberCategory.CompanyValue field
 
-String value for 'Company' category
+The string value for the 'Company' category.
 
 ```csharp
 public const string CompanyValue;

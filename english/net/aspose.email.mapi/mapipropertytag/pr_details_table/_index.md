@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_DETAILS_TABLE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x3605000D PT_OBJECT
 type: docs
-weight: 2570
+weight: 2590
 url: /net/aspose.email.mapi/mapipropertytag/pr_details_table/
 ---
 ## MapiPropertyTag.PR_DETAILS_TABLE field

@@ -3,7 +3,7 @@ title: Enum NoteColor
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.NoteColor enum. Defines the background colors of a note
 type: docs
-weight: 17780
+weight: 17900
 url: /net/aspose.email.mapi/notecolor/
 ---
 ## NoteColor enumeration

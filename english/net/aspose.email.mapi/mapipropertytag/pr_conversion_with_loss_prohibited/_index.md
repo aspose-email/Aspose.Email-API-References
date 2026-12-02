@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_CONVERSION_WITH_LOSS_PROHIBITED
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x000D000B PT_BOOLEAN
 type: docs
-weight: 2090
+weight: 2110
 url: /net/aspose.email.mapi/mapipropertytag/pr_conversion_with_loss_prohibited/
 ---
 ## MapiPropertyTag.PR_CONVERSION_WITH_LOSS_PROHIBITED field

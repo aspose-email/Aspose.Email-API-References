@@ -3,7 +3,7 @@ title: Class MapiNamedProperty
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiNamedProperty class. A named property a MAPI property identified by a property set GUID and a name or numeric ID rather than by a fixed tag
 type: docs
-weight: 17350
+weight: 17470
 url: /net/aspose.email.mapi/mapinamedproperty/
 ---
 ## MapiNamedProperty class

@@ -1,14 +1,14 @@
 ---
 title: Class PhoneNumber
 second_title: Aspose.Email for .NET API Reference
-description: Aspose.Email.PersonalInfo.PhoneNumber class. Represents a phone number
+description: Aspose.Email.PersonalInfo.PhoneNumber class. Represents a phone number with additional properties such as category and preference
 type: docs
-weight: 18330
+weight: 18450
 url: /net/aspose.email.personalinfo/phonenumber/
 ---
 ## PhoneNumber class
 
-Represents a phone number.
+Represents a phone number with additional properties such as category and preference.
 
 ```csharp
 public class PhoneNumber : IComparable<PhoneNumber>, IEquatable<PhoneNumber>
@@ -24,9 +24,9 @@ public class PhoneNumber : IComparable<PhoneNumber>, IEquatable<PhoneNumber>
 
 | Name | Description |
 | --- | --- |
-| [Category](../../aspose.email.personalinfo/phonenumber/category/) { get; set; } | Gets or sets an object category |
-| [Number](../../aspose.email.personalinfo/phonenumber/number/) { get; set; } | Gets or sets a phone number |
-| [Prefered](../../aspose.email.personalinfo/phonenumber/prefered/) { get; set; } | Gets or sets a value which defines whether phone number is preferred. |
+| [Category](../../aspose.email.personalinfo/phonenumber/category/) { get; set; } | Gets or sets the category of this entry. |
+| [Number](../../aspose.email.personalinfo/phonenumber/number/) { get; set; } | Gets or sets the phone number. |
+| [Prefered](../../aspose.email.personalinfo/phonenumber/prefered/) { get; set; } | Gets or sets a value which defines whether this entry is the preferred one of its category. |
 
 ## Methods
 
@@ -41,6 +41,34 @@ public class PhoneNumber : IComparable<PhoneNumber>, IEquatable<PhoneNumber>
 | override [ToString](../../aspose.email.personalinfo/phonenumber/tostring/)() | Returns a string that represents the current object. |
 | [operator ==](../../aspose.email.personalinfo/phonenumber/op_equality/) | Determines whether the specified objects are equal. |
 | [operator !=](../../aspose.email.personalinfo/phonenumber/op_inequality/) | Determines whether the specified objects are not equal. |
+
+## Remarks
+
+This class provides properties to classify phone numbers by category (e.g., work, home, mobile, fax) and to mark a phone number as preferred. Use [`Number`](./number/) to store the actual phone number and [`Category`](./category/) to specify its type.
+
+Use this class to manage phone numbers in contact information, particularly when working with [`PhoneNumbers`](../contact/phonenumbers/) or [`PhoneNumberList`](../phonenumberlist/).
+
+## Examples
+
+[C#]
+
+```csharp
+// Create phone numbers with different categories
+var workPhone = new PhoneNumber();
+workPhone.Number = "+1 (555) 123-4567";
+workPhone.Category = PhoneNumberCategory.Work;
+workPhone.Prefered = true;
+
+var mobilePhone = new PhoneNumber();
+mobilePhone.Number = "+1 (555) 987-6543";
+mobilePhone.Category = PhoneNumberCategory.Mobile;
+mobilePhone.Prefered = false;
+
+// Add to contact
+var contact = new Contact();
+contact.PhoneNumbers.Add(workPhone);
+contact.PhoneNumbers.Add(mobilePhone);
+```
 
 ### See Also
 

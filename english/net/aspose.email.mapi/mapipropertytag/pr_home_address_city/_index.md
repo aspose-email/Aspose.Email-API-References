@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_HOME_ADDRESS_CITY
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the name of the mail users home locality such as the town or city. Canonical name PidTagHomeAddressCity. Property tag 0x3A59001E PT_STRING8
 type: docs
-weight: 12230
+weight: 12250
 url: /net/aspose.email.mapi/mapipropertytag/pr_home_address_city/
 ---
 ## MapiPropertyTag.PR_HOME_ADDRESS_CITY field

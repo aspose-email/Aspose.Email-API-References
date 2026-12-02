@@ -8,11 +8,15 @@ url: /net/aspose.email.personalinfo/contact/fileasmapping/
 ---
 ## Contact.FileAsMapping property
 
-Gets or sets a value which specifies how to generate and recompute the value of the FileAs property when other contact name properties change.
+Gets or sets a value which specifies how to generate and recompute the value of the [`FileAs`](../fileas/) property when other contact name properties change.
 
 ```csharp
 public FileAsMapping FileAsMapping { get; set; }
 ```
+
+### Property Value
+
+A `FileAsMapping` value that names the parts to combine, or `FileAsMapping.Empty` to leave [`FileAs`](../fileas/) as it was set.
 
 ### See Also
 

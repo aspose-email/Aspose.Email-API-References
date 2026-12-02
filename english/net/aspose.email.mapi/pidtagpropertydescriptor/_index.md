@@ -3,7 +3,7 @@ title: Class PidTagPropertyDescriptor
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.PidTagPropertyDescriptor class. Describes a tagged property a property with a fixed 16bit ID and a 16bit data type
 type: docs
-weight: 17840
+weight: 17960
 url: /net/aspose.email.mapi/pidtagpropertydescriptor/
 ---
 ## PidTagPropertyDescriptor class

@@ -3,7 +3,7 @@ title: Class MapiPropertyContainer
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiPropertyContainer class. The base class of the objects that consist of MAPI properties messages attachments and recipients
 type: docs
-weight: 17420
+weight: 17540
 url: /net/aspose.email.mapi/mapipropertycontainer/
 ---
 ## MapiPropertyContainer class

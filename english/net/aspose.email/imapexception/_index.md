@@ -3,7 +3,7 @@ title: Class ImapException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ImapException class. The exception that is thrown when an IMAP client cannot complete an operation
 type: docs
-weight: 16370
+weight: 16490
 url: /net/aspose.email/imapexception/
 ---
 ## ImapException class

@@ -3,7 +3,7 @@ title: Enum FolderKind
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.FolderKind enum. Defines kinds of PST folders. The values can be combined
 type: docs
-weight: 19140
+weight: 19260
 url: /net/aspose.email.storage.pst/folderkind/
 ---
 ## FolderKind enumeration

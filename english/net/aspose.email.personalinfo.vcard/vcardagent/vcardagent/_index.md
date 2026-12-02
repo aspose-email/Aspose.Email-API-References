@@ -1,14 +1,14 @@
 ---
 title: VCardAgent.VCardAgent
 second_title: Aspose.Email for .NET API Reference
-description: VCardAgent constructor. Initializes a new instance of the VCardAgent class
+description: VCardAgent constructor. Initializes a new instance of the VCardAgent class with no agent set
 type: docs
 weight: 10
 url: /net/aspose.email.personalinfo.vcard/vcardagent/vcardagent/
 ---
 ## VCardAgent constructor
 
-Initializes a new instance of the [`VCardAgent`](../) class
+Initializes a new instance of the [`VCardAgent`](../) class with no agent set.
 
 ```csharp
 public VCardAgent()

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_INTERNET_NEWSGROUP_NAME_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_INTERNET_NEWSGROUP_NAME. Property tag 0x66A7001F PT_UNICODE
 type: docs
-weight: 12930
+weight: 12950
 url: /net/aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_w/
 ---
 ## MapiPropertyTag.PR_INTERNET_NEWSGROUP_NAME_W field

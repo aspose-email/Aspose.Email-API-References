@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_AUTOREPLY_MESSAGE_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_AUTOREPLY_MESSAGE. Property tag 0x800A001F PT_UNICODE
 type: docs
-weight: 3520
+weight: 3540
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_AUTOREPLY_MESSAGE_W field

@@ -3,7 +3,7 @@ title: Class ReferenceAttachment
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.ReferenceAttachment class. An attachment that is a link to a file in a cloud storage such as OneDrive instead of the file itself
 type: docs
-weight: 18770
+weight: 18890
 url: /net/aspose.email/referenceattachment/
 ---
 ## ReferenceAttachment class

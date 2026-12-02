@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_GENERATION_QUALIFIER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8C53001E PT_STRING8
 type: docs
-weight: 6220
+weight: 6240
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier/
 ---
 ## MapiPropertyTag.PR_EMS_AB_GENERATION_QUALIFIER field

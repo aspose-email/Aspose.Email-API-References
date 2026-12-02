@@ -3,7 +3,7 @@ title: Enum TokenType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Clients.TokenType enum. Defines OAuth token types
 type: docs
-weight: 15950
+weight: 16070
 url: /net/aspose.email.clients/tokentype/
 ---
 ## TokenType enumeration

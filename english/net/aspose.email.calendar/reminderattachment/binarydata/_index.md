@@ -8,11 +8,15 @@ url: /net/aspose.email.calendar/reminderattachment/binarydata/
 ---
 ## ReminderAttachment.BinaryData property
 
-Gets or sets the content of the attachment, embedded in the calendar. Setting it clears `Uri`.
+Gets or sets the content of the attachment, embedded in the calendar. Setting it clears [`Uri`](../uri/).
 
 ```csharp
 public byte[] BinaryData { get; set; }
 ```
+
+### Property Value
+
+A byte array containing the attachment data.
 
 ### Exceptions
 

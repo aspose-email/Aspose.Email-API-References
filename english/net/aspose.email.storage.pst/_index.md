@@ -3,7 +3,7 @@ title: Aspose.Email.Storage.Pst
 second_title: Aspose.Email for .NET API Reference
 description: Create read search and modify Outlook PST and OST files including their folders messages and attachments and split merge or convert them
 type: docs
-weight: 390
+weight: 400
 url: /net/aspose.email.storage.pst/
 ---
 Create, read, search and modify Outlook PST and OST files, including their folders, messages and attachments, and split, merge or convert them.

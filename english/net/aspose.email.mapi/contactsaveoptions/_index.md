@@ -3,7 +3,7 @@ title: Class ContactSaveOptions
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.ContactSaveOptions class. The base class for the options that control how a contact is saved. The derived classes select the format VCardSaveOptions for vCard WebDavContactSaveOptions for WebDAV and MapiContactSaveOptions for MSG
 type: docs
-weight: 16570
+weight: 16690
 url: /net/aspose.email.mapi/contactsaveoptions/
 ---
 ## ContactSaveOptions class

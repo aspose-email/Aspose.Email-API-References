@@ -3,7 +3,7 @@ title: Class MapiContactOtherPropertySet
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiContactOtherPropertySet class. Other fields of a contact reminder privacy journaling and four userdefined fields
 type: docs
-weight: 17070
+weight: 17190
 url: /net/aspose.email.mapi/mapicontactotherpropertyset/
 ---
 ## MapiContactOtherPropertySet class

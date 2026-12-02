@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_HOME_ADDRESS_COUNTRY
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the name of the mail users home country/region. Canonical name PidTagHomeAddressCountry. Property tag 0x3A5A001E PT_STRING8
 type: docs
-weight: 12260
+weight: 12280
 url: /net/aspose.email.mapi/mapipropertytag/pr_home_address_country/
 ---
 ## MapiPropertyTag.PR_HOME_ADDRESS_COUNTRY field

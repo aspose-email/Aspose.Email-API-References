@@ -14,6 +14,10 @@ Gets or sets the email address of the recipient.
 public string Address { get; set; }
 ```
 
+### Property Value
+
+A string containing the email address.
+
 ### Exceptions
 
 | exception | condition |

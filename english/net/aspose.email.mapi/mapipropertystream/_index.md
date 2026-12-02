@@ -3,7 +3,7 @@ title: Class MapiPropertyStream
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiPropertyStream class. The base class of the property streams of messages attachments and recipients the storage that holds their fixedsize properties
 type: docs
-weight: 17430
+weight: 17550
 url: /net/aspose.email.mapi/mapipropertystream/
 ---
 ## MapiPropertyStream class

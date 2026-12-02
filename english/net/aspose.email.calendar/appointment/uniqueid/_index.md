@@ -16,7 +16,11 @@ public string UniqueId { get; set; }
 
 ### Property Value
 
-The unique id.
+A globally unique identifier of the event.
+
+## Remarks
+
+All copies of the same event share this identifier, which is how an update or a cancellation is matched to the event it refers to. Keep it unchanged when resending an event, and give a new event an identifier of its own.
 
 ### See Also
 

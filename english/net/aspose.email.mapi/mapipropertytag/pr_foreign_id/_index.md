@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_FOREIGN_ID
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x66670102 PT_BINARY
 type: docs
-weight: 11660
+weight: 11680
 url: /net/aspose.email.mapi/mapipropertytag/pr_foreign_id/
 ---
 ## MapiPropertyTag.PR_FOREIGN_ID field

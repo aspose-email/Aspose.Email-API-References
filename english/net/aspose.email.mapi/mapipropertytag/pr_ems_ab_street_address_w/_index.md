@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_STREET_ADDRESS_W
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The Unicode form of PR_EMS_AB_STREET_ADDRESS. Property tag 0x813A001F PT_UNICODE
 type: docs
-weight: 10240
+weight: 10260
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_w/
 ---
 ## MapiPropertyTag.PR_EMS_AB_STREET_ADDRESS_W field

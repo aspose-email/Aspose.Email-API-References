@@ -1,14 +1,14 @@
 ---
 title: InstantMessengerCategory.CustomValue
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory field. String value for Custom category
+description: InstantMessengerCategory field. The string value for the Custom category
 type: docs
 weight: 200
 url: /net/aspose.email.personalinfo/instantmessengercategory/customvalue/
 ---
 ## InstantMessengerCategory.CustomValue field
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ```csharp
 public const string CustomValue;

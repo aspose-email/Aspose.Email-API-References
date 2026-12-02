@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_DEPARTMENT_NAME_A
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. The ANSI form of PR_DEPARTMENT_NAME. Property tag 0x3A18001E PT_STRING8
 type: docs
-weight: 2530
+weight: 2550
 url: /net/aspose.email.mapi/mapipropertytag/pr_department_name_a/
 ---
 ## MapiPropertyTag.PR_DEPARTMENT_NAME_A field

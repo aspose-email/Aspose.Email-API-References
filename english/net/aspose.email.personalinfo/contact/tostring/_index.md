@@ -16,7 +16,7 @@ public override string ToString()
 
 ### Return Value
 
-A string that represents the current object.
+The value of [`DisplayName`](../displayname/).
 
 ### See Also
 

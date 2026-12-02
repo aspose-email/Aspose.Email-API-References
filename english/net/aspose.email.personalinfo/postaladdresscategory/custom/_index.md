@@ -1,18 +1,26 @@
 ---
 title: PostalAddressCategory.Custom
 second_title: Aspose.Email for .NET API Reference
-description: PostalAddressCategory property. Defines a type of an address as an address of type other
+description: PostalAddressCategory property. Gets the Custom category which marks an address that is neither a home nor a work address
 type: docs
 weight: 20
 url: /net/aspose.email.personalinfo/postaladdresscategory/custom/
 ---
 ## PostalAddressCategory.Custom property
 
-Defines a type of an address as an address of type other.
+Gets the 'Custom' category, which marks an address that is neither a home nor a work address.
 
 ```csharp
 public static PostalAddressCategory Custom { get; }
 ```
+
+### Property Value
+
+A [`PostalAddressCategory`](../) whose [`Value`](../value/) is "Custom".
+
+## Remarks
+
+To give the custom category a name of its own, create an instance with [`PostalAddressCategory`](../postaladdresscategory/) instead.
 
 ### See Also
 

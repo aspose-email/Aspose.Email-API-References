@@ -3,7 +3,7 @@ title: Class MailMessageCollection
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.MailMessageCollection class. A collection of MailMessage objects
 type: docs
-weight: 16500
+weight: 16620
 url: /net/aspose.email/mailmessagecollection/
 ---
 ## MailMessageCollection class

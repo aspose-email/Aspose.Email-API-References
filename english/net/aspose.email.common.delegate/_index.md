@@ -3,7 +3,7 @@ title: Aspose.Email.Common.Delegate
 second_title: Aspose.Email for .NET API Reference
 description: Callbacks for observing and controlling the processing of individual items during bulk operations
 type: docs
-weight: 270
+weight: 280
 url: /net/aspose.email.common.delegate/
 ---
 Callbacks for observing and controlling the processing of individual items during bulk operations.

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_GENDER
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains a value that represents the mail users gender. Canonical name PidTagGender. Property tag 0x3A4D0002 PT_SHORT
 type: docs
-weight: 11930
+weight: 11950
 url: /net/aspose.email.mapi/mapipropertytag/pr_gender/
 ---
 ## MapiPropertyTag.PR_GENDER field

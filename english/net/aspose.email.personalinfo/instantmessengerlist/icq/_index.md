@@ -1,18 +1,26 @@
 ---
 title: InstantMessengerList.ICQ
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerList property. Default ICQ id
+description: InstantMessengerList property. Gets or sets the ICQ address of the contact
 type: docs
 weight: 50
 url: /net/aspose.email.personalinfo/instantmessengerlist/icq/
 ---
 ## InstantMessengerList.ICQ property
 
-Default ICQ id
+Gets or sets the ICQ address of the contact.
 
 ```csharp
 public string ICQ { get; set; }
 ```
+
+### Property Value
+
+The address of the preferred entry in the [`ICQ`](../../instantmessengercategory/icq/) category, or `null` when the contact has none.
+
+## Remarks
+
+Setting this property adds a new preferred [`InstantMessengerAddress`](../../instantmessengeraddress/) of that category to the list, so an entry that is already there is kept.
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_KNOWLEDGE_INFORMATION
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80C3101E PT_MV_STRING8
 type: docs
-weight: 7230
+weight: 7250
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_knowledge_information/
 ---
 ## MapiPropertyTag.PR_EMS_AB_KNOWLEDGE_INFORMATION field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_COST
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80680003 PT_LONG
 type: docs
-weight: 4090
+weight: 4110
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_cost/
 ---
 ## MapiPropertyTag.PR_EMS_AB_COST field

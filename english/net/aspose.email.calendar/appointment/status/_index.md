@@ -14,6 +14,14 @@ Gets or sets the status of the event, such as tentative or confirmed (the iCalen
 public AppointmentStatus Status { get; set; }
 ```
 
+### Property Value
+
+An [`AppointmentStatus`](../../appointmentstatus/) value describing the state of the event itself.
+
+## Remarks
+
+[`CancelAppointment`](../cancelappointment/) sets the status to `AppointmentStatus.Cancelled` in the cancellation it produces, so there is no need to set it by hand when calling off a meeting.
+
 ### See Also
 
 * enum [AppointmentStatus](../../appointmentstatus/)

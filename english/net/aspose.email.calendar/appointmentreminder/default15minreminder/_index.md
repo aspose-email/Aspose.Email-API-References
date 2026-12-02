@@ -14,6 +14,22 @@ Gets a new reminder that shows a message 15 minutes before the event starts.
 public static AppointmentReminder Default15MinReminder { get; }
 ```
 
+### Property Value
+
+An [`AppointmentReminder`](../) whose [`Action`](../action/) is Display and whose [`Trigger`](../trigger/) is 15 minutes before the start of the event.
+
+## Remarks
+
+Every call returns a new instance, so the reminder returned here can be changed without affecting any other event.
+
+## Examples
+
+[C#]
+
+```csharp
+appointment.Reminders.Add(AppointmentReminder.Default15MinReminder);
+```
+
 ### See Also
 
 * class [AppointmentReminder](../)

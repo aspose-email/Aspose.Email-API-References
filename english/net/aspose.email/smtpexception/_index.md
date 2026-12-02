@@ -3,7 +3,7 @@ title: Class SmtpException
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.SmtpException class. The exception that is thrown when an SMTP client cannot complete an operation
 type: docs
-weight: 18850
+weight: 18970
 url: /net/aspose.email/smtpexception/
 ---
 ## SmtpException class

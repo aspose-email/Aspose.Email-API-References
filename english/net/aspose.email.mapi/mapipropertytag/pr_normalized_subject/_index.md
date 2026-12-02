@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_NORMALIZED_SUBJECT
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the normalized subject of the message. Canonical name PidTagNormalizedSubject. Property tag 0x0E1D001E PT_STRING8
 type: docs
-weight: 14450
+weight: 14470
 url: /net/aspose.email.mapi/mapipropertytag/pr_normalized_subject/
 ---
 ## MapiPropertyTag.PR_NORMALIZED_SUBJECT field

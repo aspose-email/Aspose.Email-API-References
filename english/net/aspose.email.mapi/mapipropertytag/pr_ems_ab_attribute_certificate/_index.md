@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_ATTRIBUTE_CERTIFICATE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8C451102 PT_MV_BINARY
 type: docs
-weight: 3340
+weight: 3360
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_attribute_certificate/
 ---
 ## MapiPropertyTag.PR_EMS_AB_ATTRIBUTE_CERTIFICATE field

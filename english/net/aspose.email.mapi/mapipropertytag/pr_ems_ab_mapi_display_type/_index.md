@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_MAPI_DISPLAY_TYPE
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80CD0003 PT_LONG
 type: docs
-weight: 7570
+weight: 7590
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_display_type/
 ---
 ## MapiPropertyTag.PR_EMS_AB_MAPI_DISPLAY_TYPE field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_MDB_UNREAD_LIMIT
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x80D30003 PT_LONG
 type: docs
-weight: 7640
+weight: 7660
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_unread_limit/
 ---
 ## MapiPropertyTag.PR_EMS_AB_MDB_UNREAD_LIMIT field

@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_EMS_AB_HOME_MDB_BL_O
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. A Microsoft Exchange property used by Exchange Server and the Exchange Client that has no canonical name in MSOXPROPS. Property tag 0x8014000D PT_OBJECT
 type: docs
-weight: 6630
+weight: 6650
 url: /net/aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl_o/
 ---
 ## MapiPropertyTag.PR_EMS_AB_HOME_MDB_BL_O field

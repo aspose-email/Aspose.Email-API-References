@@ -3,7 +3,7 @@ title: Enum MapiTaskStatus
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Mapi.MapiTaskStatus enum. Defines the progress status of a task
 type: docs
-weight: 17600
+weight: 17720
 url: /net/aspose.email.mapi/mapitaskstatus/
 ---
 ## MapiTaskStatus enumeration

@@ -1,14 +1,14 @@
 ---
 title: RecurrenceRuleCollection.Add
 second_title: Aspose.Email for .NET API Reference
-description: RecurrenceRuleCollection method. Adds a RecurrenceRule to the collection
+description: RecurrenceRuleCollection method. Creates a new RecurrenceRule adds it to the collection and returns it
 type: docs
 weight: 10
 url: /net/aspose.email.calendar.recurrences/recurrencerulecollection/add/
 ---
 ## Add() {#add}
 
-Adds a [`RecurrenceRule`](../../recurrencerule/) to the collection.
+Creates a new [`RecurrenceRule`](../../recurrencerule/), adds it to the collection and returns it.
 
 ```csharp
 public RecurrenceRule Add()
@@ -16,7 +16,11 @@ public RecurrenceRule Add()
 
 ### Return Value
 
-The zero-based index of the newly added item.
+The rule that was added, ready to be configured.
+
+## Remarks
+
+This is the shortest way of adding a rule, since the new rule is both put in the collection and handed back for configuring.
 
 ### See Also
 
@@ -29,7 +33,7 @@ The zero-based index of the newly added item.
 
 ## Add(RecurrenceRule) {#add_1}
 
-Adds a [`RecurrenceRule`](../../recurrencerule/) to the collection.
+Adds an existing [`RecurrenceRule`](../../recurrencerule/) to the collection.
 
 ```csharp
 public int Add(RecurrenceRule rule)
@@ -42,6 +46,10 @@ public int Add(RecurrenceRule rule)
 ### Return Value
 
 The zero-based index of the newly added item.
+
+## Remarks
+
+This overload hides Add so that the index of the new item is returned.
 
 ### See Also
 

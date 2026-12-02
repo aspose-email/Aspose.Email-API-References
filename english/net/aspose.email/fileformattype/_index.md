@@ -3,7 +3,7 @@ title: Enum FileFormatType
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.FileFormatType enum. Defines the file formats that can be detected
 type: docs
-weight: 16220
+weight: 16340
 url: /net/aspose.email/fileformattype/
 ---
 ## FileFormatType enumeration

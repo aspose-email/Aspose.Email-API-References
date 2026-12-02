@@ -3,7 +3,7 @@ title: MapiPropertyTag.PR_ORIGINAL_DELIVERY_TIME
 second_title: Aspose.Email for .NET API Reference
 description: MapiPropertyTag field. Contains the delivery time in UTC from the original message. Canonical name PidTagOriginalDeliveryTime. Property tag 0x00550040 PT_SYSTIME
 type: docs
-weight: 14950
+weight: 14970
 url: /net/aspose.email.mapi/mapipropertytag/pr_original_delivery_time/
 ---
 ## MapiPropertyTag.PR_ORIGINAL_DELIVERY_TIME field

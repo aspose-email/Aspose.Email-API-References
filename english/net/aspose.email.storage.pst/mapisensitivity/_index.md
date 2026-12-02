@@ -3,7 +3,7 @@ title: Enum MapiSensitivity
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Storage.Pst.MapiSensitivity enum. Defines the sensitivity of a message
 type: docs
-weight: 19180
+weight: 19300
 url: /net/aspose.email.storage.pst/mapisensitivity/
 ---
 ## MapiSensitivity enumeration

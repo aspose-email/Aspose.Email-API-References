@@ -18,6 +18,10 @@ public string StartDateFormat { get; set; }
 
 A composite format string in which `{0}` is replaced by the start date and time. The plain-text default is `StartTime: {0}`.
 
+## Remarks
+
+The start date template should contain a single index placeholder `{0}` which will be replaced with the appointment's start date and time. Set to `null` or an empty string to use the default.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

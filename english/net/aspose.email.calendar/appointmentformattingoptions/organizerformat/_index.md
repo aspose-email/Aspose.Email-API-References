@@ -18,6 +18,10 @@ public string OrganizerFormat { get; set; }
 
 A composite format string in which `{0}` is replaced by the organizer. The plain-text default is `Organizer: {0}`.
 
+## Remarks
+
+The organizer template should contain a single index placeholder `{0}` which will be replaced with the organizer's email address. Set to `null` or an empty string to use the default.
+
 ### See Also
 
 * class [AppointmentFormattingOptions](../)

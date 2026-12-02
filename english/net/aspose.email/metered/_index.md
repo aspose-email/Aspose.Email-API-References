@@ -3,7 +3,7 @@ title: Class Metered
 second_title: Aspose.Email for .NET API Reference
 description: Aspose.Email.Metered class. Licenses the product with a metered payperuse key and reports the consumption
 type: docs
-weight: 17940
+weight: 18060
 url: /net/aspose.email/metered/
 ---
 ## Metered class

@@ -3,7 +3,7 @@ title: Aspose.Email.Tools.Search
 second_title: Aspose.Email for .NET API Reference
 description: Compose search queries to find messages by subject date sender flags and other criteria
 type: docs
-weight: 450
+weight: 460
 url: /net/aspose.email.tools.search/
 ---
 Compose search queries to find messages by subject, date, sender, flags and other criteria.

@@ -14,6 +14,10 @@ Gets the version of the calendar: 2.0 for iCalendar, 1.0 for vCalendar.
 public string Version { get; }
 ```
 
+### Property Value
+
+The value of the iCalendar VERSION property, for example "2.0".
+
 ### See Also
 
 * class [CalendarReader](../)

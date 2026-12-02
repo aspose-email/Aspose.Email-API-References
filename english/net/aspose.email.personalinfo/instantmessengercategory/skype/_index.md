@@ -1,18 +1,22 @@
 ---
 title: InstantMessengerCategory.Skype
 second_title: Aspose.Email for .NET API Reference
-description: InstantMessengerCategory property. Skype
+description: InstantMessengerCategory property. Gets the category of a Skype account
 type: docs
 weight: 120
 url: /net/aspose.email.personalinfo/instantmessengercategory/skype/
 ---
 ## InstantMessengerCategory.Skype property
 
-Skype
+Gets the category of a Skype account.
 
 ```csharp
 public static InstantMessengerCategory Skype { get; }
 ```
+
+### Property Value
+
+An [`InstantMessengerCategory`](../) whose [`Value`](../value/) is "Skype".
 
 ### See Also
 

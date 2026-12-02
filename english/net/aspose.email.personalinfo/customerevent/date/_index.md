@@ -14,6 +14,10 @@ Gets or sets a date and time for an event.
 public DateTime Date { get; set; }
 ```
 
+### Property Value
+
+The date the event falls on. The time part is usually left unset.
+
 ### See Also
 
 * class [CustomerEvent](../)
