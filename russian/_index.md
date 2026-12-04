@@ -2,6 +2,9 @@
 title: Aspose.Email Product Family
 additionalTitle: Ссылки на API Aspose
 type: docs
+layout: family
+family: email
+family_translated: [net]
 is_root: true
 weight: 10
 description: "Разработайте приложение для обработки электронной почты с минимумом кода для собственных или облачных платформ. Aspose.Email позволяет обрабатывать, конвертировать и проверять форматы Microsoft Outlook."
