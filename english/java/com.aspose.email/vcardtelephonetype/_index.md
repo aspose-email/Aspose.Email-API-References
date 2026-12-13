@@ -1,9 +1,9 @@
 ---
 title: VCardTelephoneType
 second_title: Aspose.Email for Java API Reference
-description: Enumerates a vCard telephone types
+description: Enumerates the kinds of telephone number a vCard may hold.
 type: docs
-weight: 755
+weight: 766
 url: /java/com.aspose.email/vcardtelephonetype/
 ---
 
@@ -13,7 +13,18 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardTelephoneType extends System.Enum
 ```
 
-Enumerates a vCard telephone types
+Enumerates the kinds of telephone number a vCard may hold.
+
+This enumeration supports bitwise combinations, because one number is often of several kinds at once: a mobile number that is also the preferred one, for instance.
+
+Use it with [VCardTelephoneNumber.getTelephoneType()](../../com.aspose.email/vcardtelephonenumber\#getTelephoneType--). It corresponds to the TYPE parameter of the vCard TEL property.
+
+```
+
+ // A work mobile number that is the preferred one
+ int type = VCardTelephoneType.CELL | VCardTelephoneType.WORK | VCardTelephoneType.PREF;
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -23,26 +34,26 @@ Enumerates a vCard telephone types
 
 | Field | Description |
 | --- | --- |
-| [ASSISTANT](#ASSISTANT) | An assistant phone number |
-| [BBS](#BBS) | A bulletin board service number |
-| [CAR](#CAR) | A car-phone number |
-| [CELL](#CELL) | A cellular number |
+| [ASSISTANT](#ASSISTANT) | The number of the assistant of the contact. |
+| [BBS](#BBS) | A bulletin board service number. |
+| [CAR](#CAR) | A number of a telephone in a car. |
+| [CELL](#CELL) | A mobile (cellular) number. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [FAX](#FAX) | A facsimile number |
-| [HOME](#HOME) | A home number |
-| [ISDN](#ISDN) | An ISDN number |
-| [MAIN](#MAIN) | Main phone number |
-| [MODEM](#MODEM) | A modem number |
-| [MSG](#MSG) | A messaging service on the number |
-| [None](#None) | No values are set. |
-| [OTHER](#OTHER) | Other phone number |
-| [PAGER](#PAGER) | A pager number |
-| [PCS](#PCS) | A personal communication services telephone number |
-| [PREF](#PREF) | A preferred number |
-| [RADIO](#RADIO) | A radio-phone number |
-| [VIDEO](#VIDEO) | A video-phone number |
-| [VOICE](#VOICE) | A voice number |
-| [WORK](#WORK) | A work number |
+| [FAX](#FAX) | A facsimile (fax) number. |
+| [HOME](#HOME) | A number at the home of the contact. |
+| [ISDN](#ISDN) | An ISDN number. |
+| [MAIN](#MAIN) | The main number of the organization of the contact. |
+| [MODEM](#MODEM) | A number answered by a modem. |
+| [MSG](#MSG) | A number with a messaging service on it. |
+| [None](#None) | No type is specified. |
+| [OTHER](#OTHER) | A number that none of the other types describes. |
+| [PAGER](#PAGER) | A pager number. |
+| [PCS](#PCS) | A personal communication services (PCS) number. |
+| [PREF](#PREF) | The number to use before all the others. |
+| [RADIO](#RADIO) | A radio telephone number. |
+| [VIDEO](#VIDEO) | A number that takes video calls. |
+| [VOICE](#VOICE) | A number that takes voice calls. |
+| [WORK](#WORK) | A number at the workplace of the contact. |
 ## Methods
 
 | Method | Description |
@@ -96,7 +107,7 @@ public static final int ASSISTANT
 ```
 
 
-An assistant phone number
+The number of the assistant of the contact.
 
 ### BBS {#BBS}
 ```
@@ -104,7 +115,7 @@ public static final int BBS
 ```
 
 
-A bulletin board service number
+A bulletin board service number.
 
 ### CAR {#CAR}
 ```
@@ -112,7 +123,7 @@ public static final int CAR
 ```
 
 
-A car-phone number
+A number of a telephone in a car.
 
 ### CELL {#CELL}
 ```
@@ -120,7 +131,7 @@ public static final int CELL
 ```
 
 
-A cellular number
+A mobile (cellular) number.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -134,7 +145,7 @@ public static final int FAX
 ```
 
 
-A facsimile number
+A facsimile (fax) number.
 
 ### HOME {#HOME}
 ```
@@ -142,7 +153,7 @@ public static final int HOME
 ```
 
 
-A home number
+A number at the home of the contact.
 
 ### ISDN {#ISDN}
 ```
@@ -150,7 +161,7 @@ public static final int ISDN
 ```
 
 
-An ISDN number
+An ISDN number.
 
 ### MAIN {#MAIN}
 ```
@@ -158,7 +169,7 @@ public static final int MAIN
 ```
 
 
-Main phone number
+The main number of the organization of the contact.
 
 ### MODEM {#MODEM}
 ```
@@ -166,7 +177,7 @@ public static final int MODEM
 ```
 
 
-A modem number
+A number answered by a modem.
 
 ### MSG {#MSG}
 ```
@@ -174,7 +185,7 @@ public static final int MSG
 ```
 
 
-A messaging service on the number
+A number with a messaging service on it.
 
 ### None {#None}
 ```
@@ -182,7 +193,7 @@ public static final int None
 ```
 
 
-No values are set.
+No type is specified.
 
 ### OTHER {#OTHER}
 ```
@@ -190,7 +201,7 @@ public static final int OTHER
 ```
 
 
-Other phone number
+A number that none of the other types describes.
 
 ### PAGER {#PAGER}
 ```
@@ -198,7 +209,7 @@ public static final int PAGER
 ```
 
 
-A pager number
+A pager number.
 
 ### PCS {#PCS}
 ```
@@ -206,7 +217,7 @@ public static final int PCS
 ```
 
 
-A personal communication services telephone number
+A personal communication services (PCS) number.
 
 ### PREF {#PREF}
 ```
@@ -214,7 +225,7 @@ public static final int PREF
 ```
 
 
-A preferred number
+The number to use before all the others.
 
 ### RADIO {#RADIO}
 ```
@@ -222,7 +233,7 @@ public static final int RADIO
 ```
 
 
-A radio-phone number
+A radio telephone number.
 
 ### VIDEO {#VIDEO}
 ```
@@ -230,7 +241,7 @@ public static final int VIDEO
 ```
 
 
-A video-phone number
+A number that takes video calls.
 
 ### VOICE {#VOICE}
 ```
@@ -238,7 +249,7 @@ public static final int VOICE
 ```
 
 
-A voice number
+A number that takes voice calls.
 
 ### WORK {#WORK}
 ```
@@ -246,7 +257,7 @@ public static final int WORK
 ```
 
 
-A work number
+A number at the workplace of the contact.
 
 ### Clone() {#Clone--}
 ```

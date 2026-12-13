@@ -1,9 +1,9 @@
 ---
 title: Frequency
 second_title: Aspose.Email for Java API Reference
-description: Specifies frequency of the recurrence rule.
+description: Specifies the frequency of the recurrence rule the unit of time its interval is counted in.
 type: docs
-weight: 272
+weight: 275
 url: /java/com.aspose.email/frequency/
 ---
 
@@ -13,7 +13,11 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class Frequency extends System.Enum
 ```
 
-Specifies frequency of the recurrence rule.
+Specifies the frequency of the recurrence rule: the unit of time its interval is counted in.
+
+The frequency and the interval together say how often an event repeats: a frequency of \#Weekly.Weekly with an interval of two means every second week.
+
+The sub-daily frequencies \#Secondly.Secondly, \#Minutely.Minutely and \#Hourly.Hourly are defined by RFC 5545 but are rarely supported by calendar applications.
 ## Fields
 
 | Field | Description |
@@ -23,7 +27,7 @@ Specifies frequency of the recurrence rule.
 | [Hourly](#Hourly) | Occurrences repeat based on an interval of an hour or more. |
 | [Minutely](#Minutely) | Occurrences repeat based on an interval of a minute or more. |
 | [Monthly](#Monthly) | Occurrences repeat based on an interval of a month or more. |
-| [None](#None) | No values are set. |
+| [None](#None) | No frequency is set, so the rule does not repeat. |
 | [Secondly](#Secondly) | Occurrences repeat based on an interval of a second or more. |
 | [Weekly](#Weekly) | Occurrences repeat based on an interval of a week or more. |
 | [Yearly](#Yearly) | Occurrences repeat based on an interval of a year or more. |
@@ -110,7 +114,7 @@ public static final int None
 ```
 
 
-No values are set.
+No frequency is set, so the rule does not repeat.
 
 ### Secondly {#Secondly}
 ```

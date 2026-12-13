@@ -1,9 +1,9 @@
 ---
 title: PostalAddressCategory
 second_title: Aspose.Email for Java API Reference
-description: Represents category for a postal address
+description: Represents a category for a postal address such as Home or Work.
 type: docs
-weight: 605
+weight: 609
 url: /java/com.aspose.email/postaladdresscategory/
 ---
 
@@ -16,36 +16,62 @@ com.aspose.ms.System.IEquatable
 public class PostalAddressCategory implements System.IEquatable<PostalAddressCategory>
 ```
 
-Represents category for a postal address
+Represents a category for a postal address, such as Home or Work.
+
+This class provides predefined category values (Home, Work) and supports custom categories through the constructor. Use the [PostalAddress.getCategory()](../../com.aspose.email/postaladdress\#getCategory--) property to specify the category of a postal address in a contact.
+
+The predefined categories correspond to common address types used by Microsoft Exchange and other contact management applications.
+
+```
+
+ // Create postal addresses with different categories
+ PostalAddress workAddress = new PostalAddress();
+ workAddress.setStreet("123 Main Street");
+ workAddress.setCity("New York");
+ workAddress.setCategory(PostalAddressCategory.getWork());
+
+ PostalAddress homeAddress = new PostalAddress();
+ homeAddress.setStreet("456 Oak Avenue");
+ homeAddress.setCity("Los Angeles");
+ homeAddress.setCategory(PostalAddressCategory.getHome());
+
+ // Create a custom category
+ PostalAddressCategory customCategory = new PostalAddressCategory("Vacation");
+ PostalAddress vacationAddress = new PostalAddress();
+ vacationAddress.setStreet("789 Beach Road");
+ vacationAddress.setCity("Miami");
+ vacationAddress.setCategory(customCategory);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [PostalAddressCategory(String description)](#PostalAddressCategory-java.lang.String-) | Initializes a new instance of the [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) class with 'Custom' category. |
+| [PostalAddressCategory(String description)](#PostalAddressCategory-java.lang.String-) | Initializes a new instance of the [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) class with the 'Custom' category and the specified description. |
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [CUSTOM_VALUE](#CUSTOM-VALUE) | String value for 'Custom' category |
-| [HOME_VALUE](#HOME-VALUE) | String value for 'Home' category |
-| [WORK_VALUE](#WORK-VALUE) | String value for 'Work' category |
+| [CUSTOM_VALUE](#CUSTOM-VALUE) | The string value for the 'Custom' category. |
+| [HOME_VALUE](#HOME-VALUE) | The string value for the 'Home' category. |
+| [WORK_VALUE](#WORK-VALUE) | The string value for the 'Work' category. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [equals(PostalAddressCategory other)](#equals-com.aspose.email.PostalAddressCategory-) | Determines whether the specified object is equal to the current object. |
-| [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified Object is equal to the current Object. |
+| [equals(PostalAddressCategory other)](#equals-com.aspose.email.PostalAddressCategory-) | Determines whether the specified category is equal to the current one. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified object is equal to the current object. |
 | [getClass()](#getClass--) |  |
-| [getCustom()](#getCustom--) | Defines a type of an address as an address of type other. |
-| [getDescription()](#getDescription--) | Gets description for the 'Custom' category of a postal address |
-| [getHome()](#getHome--) | Defines a type of an address as a home address. |
-| [getValue()](#getValue--) | Gets category of a postal address |
-| [getWork()](#getWork--) | Defines a type of an address as a work address. |
-| [hashCode()](#hashCode--) | GetHashCode returns a hash function for this object. |
+| [getCustom()](#getCustom--) | Gets the 'Custom' category, which marks an address that is neither a home nor a work address. |
+| [getDescription()](#getDescription--) | Gets the description for the 'Custom' category of a postal address. |
+| [getHome()](#getHome--) | Gets the category of the home address of the contact. |
+| [getValue()](#getValue--) | Gets the category of a postal address. |
+| [getWork()](#getWork--) | Gets the category of the work address of the contact. |
+| [hashCode()](#hashCode--) | Returns a hash code for this object. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(PostalAddressCategory a, PostalAddressCategory b)](#op-Equality-com.aspose.email.PostalAddressCategory-com.aspose.email.PostalAddressCategory-) | Determines whether the specified objects are equal. |
-| [op_Inequality(PostalAddressCategory a, PostalAddressCategory b)](#op-Inequality-com.aspose.email.PostalAddressCategory-com.aspose.email.PostalAddressCategory-) | Determines whether the specified objects are not equal. |
+| [op_Equality(PostalAddressCategory a, PostalAddressCategory b)](#op-Equality-com.aspose.email.PostalAddressCategory-com.aspose.email.PostalAddressCategory-) | Determines whether the specified categories are equal. |
+| [op_Inequality(PostalAddressCategory a, PostalAddressCategory b)](#op-Inequality-com.aspose.email.PostalAddressCategory-com.aspose.email.PostalAddressCategory-) | Determines whether the specified categories are not equal. |
 | [toString()](#toString--) | Returns a string that represents the current object. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -56,12 +82,14 @@ public PostalAddressCategory(String description)
 ```
 
 
-Initializes a new instance of the [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) class with 'Custom' category.
+Initializes a new instance of the [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) class with the 'Custom' category and the specified description.
+
+Use this constructor for a kind of address that neither \#getHome().getHome() nor \#getWork().getWork() covers, for example "Holiday home".
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| description | java.lang.String | Description for the 'Custom' category of a postal address |
+| description | java.lang.String | The description for the 'Custom' category of a postal address. |
 
 ### CUSTOM_VALUE {#CUSTOM-VALUE}
 ```
@@ -69,7 +97,7 @@ public static final String CUSTOM_VALUE
 ```
 
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ### HOME_VALUE {#HOME-VALUE}
 ```
@@ -77,7 +105,7 @@ public static final String HOME_VALUE
 ```
 
 
-String value for 'Home' category
+The string value for the 'Home' category.
 
 ### WORK_VALUE {#WORK-VALUE}
 ```
@@ -85,11 +113,28 @@ public static final String WORK_VALUE
 ```
 
 
-String value for 'Work' category
+The string value for the 'Work' category.
 
 ### equals(PostalAddressCategory other) {#equals-com.aspose.email.PostalAddressCategory-}
 ```
 public boolean equals(PostalAddressCategory other)
+```
+
+
+Determines whether the specified category is equal to the current one.
+
+Two 'Custom' categories are equal only when their descriptions are also equal, since the description is part of the string representation of a postal address category.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | The category to compare with the current one. |
+
+**Returns:**
+boolean -  true  if both categories have the same string representation; otherwise,  false .
+### equals(Object obj) {#equals-java.lang.Object-}
+```
+public boolean equals(Object obj)
 ```
 
 
@@ -98,25 +143,10 @@ Determines whether the specified object is equal to the current object.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| other | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | The object to compare with the current object. |
+| obj | java.lang.Object | The object to compare with the current object. |
 
 **Returns:**
-boolean - true if the specified object is equal to the current object; otherwise, false.
-### equals(Object obj) {#equals-java.lang.Object-}
-```
-public boolean equals(Object obj)
-```
-
-
-Determines whether the specified Object is equal to the current Object.
-
-**Parameters:**
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | java.lang.Object | The Object to compare with the current Object. |
-
-**Returns:**
-boolean - Returns a boolean indicating if the passed in object obj is Equal to this.
+boolean -  true  if  obj  is a [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) with the same string representation as this one; otherwise,  false .
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -133,60 +163,62 @@ public static PostalAddressCategory getCustom()
 ```
 
 
-Defines a type of an address as an address of type other.
+Gets the 'Custom' category, which marks an address that is neither a home nor a work address.
+
+To give the custom category a name of its own, create an instance with [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) instead.
 
 **Returns:**
-[PostalAddressCategory](../../com.aspose.email/postaladdresscategory)
+[PostalAddressCategory](../../com.aspose.email/postaladdresscategory) - A [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) whose \#getValue().getValue() is "Custom".
 ### getDescription() {#getDescription--}
 ```
 public final String getDescription()
 ```
 
 
-Gets description for the 'Custom' category of a postal address
+Gets the description for the 'Custom' category of a postal address.
 
 **Returns:**
-java.lang.String
+java.lang.String - The name given to a custom category, or an empty string for one of the predefined categories.
 ### getHome() {#getHome--}
 ```
 public static PostalAddressCategory getHome()
 ```
 
 
-Defines a type of an address as a home address.
+Gets the category of the home address of the contact.
 
 **Returns:**
-[PostalAddressCategory](../../com.aspose.email/postaladdresscategory)
+[PostalAddressCategory](../../com.aspose.email/postaladdresscategory) - A [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) whose \#getValue().getValue() is "Home".
 ### getValue() {#getValue--}
 ```
 public final String getValue()
 ```
 
 
-Gets category of a postal address
+Gets the category of a postal address.
 
 **Returns:**
-java.lang.String
+java.lang.String - One of the predefined values, such as "Home" or "Work", or "Custom" for a category created with [PostalAddressCategory](../../com.aspose.email/postaladdresscategory).
 ### getWork() {#getWork--}
 ```
 public static PostalAddressCategory getWork()
 ```
 
 
-Defines a type of an address as a work address.
+Gets the category of the work address of the contact.
 
 **Returns:**
-[PostalAddressCategory](../../com.aspose.email/postaladdresscategory)
+[PostalAddressCategory](../../com.aspose.email/postaladdresscategory) - A [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) whose \#getValue().getValue() is "Work".
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
 ```
 
 
-GetHashCode returns a hash function for this object.
+Returns a hash code for this object.
 
 **Returns:**
-int - Returns a hash function for this object.
+int - A hash code calculated from the string representation of the category.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -209,32 +241,32 @@ public static boolean op_Equality(PostalAddressCategory a, PostalAddressCategory
 ```
 
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | First object to compare |
-| b | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | Second object to compare |
+| a | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | The first category to compare. |
+| b | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | The second category to compare. |
 
 **Returns:**
-boolean - Returns true if objects are equal, otherwise false.
+boolean -  true  if both categories have the same string representation, or both are  null ; otherwise,  false .
 ### op_Inequality(PostalAddressCategory a, PostalAddressCategory b) {#op-Inequality-com.aspose.email.PostalAddressCategory-com.aspose.email.PostalAddressCategory-}
 ```
 public static boolean op_Inequality(PostalAddressCategory a, PostalAddressCategory b)
 ```
 
 
-Determines whether the specified objects are not equal.
+Determines whether the specified categories are not equal.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | First object to compare |
-| b | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | Second object to compare |
+| a | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | The first category to compare. |
+| b | [PostalAddressCategory](../../com.aspose.email/postaladdresscategory) | The second category to compare. |
 
 **Returns:**
-boolean - Returns true if objects are not equal, otherwise false.
+boolean -  true  if the categories have different string representations; otherwise,  false .
 ### toString() {#toString--}
 ```
 public String toString()
@@ -244,7 +276,7 @@ public String toString()
 Returns a string that represents the current object.
 
 **Returns:**
-java.lang.String - Returns a string that represents the current object.
+java.lang.String - The value of the category, followed by the description in parentheses when the category is 'Custom' and a description was given.
 ### wait() {#wait--}
 ```
 public final void wait()

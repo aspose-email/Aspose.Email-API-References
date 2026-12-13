@@ -1,9 +1,9 @@
 ---
 title: UrlList
 second_title: Aspose.Email for Java API Reference
-description: List of urls for contact
+description: A collection of  objects for a contact.
 type: docs
-weight: 725
+weight: 735
 url: /java/com.aspose.email/urllist/
 ---
 
@@ -16,7 +16,27 @@ com.aspose.ms.System.Collections.Generic.IGenericList
 public class UrlList implements System.Collections.Generic.IGenericList<Url>
 ```
 
-List of urls for contact
+A collection of [Url](../../com.aspose.email/url) objects for a contact.
+
+This class provides a strongly-typed list of URLs with convenience properties for accessing common categories (Home, Work, Blog, Profile, Ftp). Each category can have one preferred URL marked with [Url.getPrefered()](../../com.aspose.email/url\#getPrefered--) set to  true .
+
+Use [Contact.getUrls()](../../com.aspose.email/contact\#getUrls--) to access the URLs collection of a contact.
+
+```
+
+ Contact contact = new Contact();
+
+ // Set home page using convenience property
+ contact.getUrls().setHomePage("https://www.johndoe.com");
+
+ // Set blog using convenience property
+ contact.getUrls().setBlog("https://blog.johndoe.com");
+
+ // Access URLs by category
+ String homePage = contact.getUrls().getHomePage();
+ String blog = contact.getUrls().getBlog();
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -26,7 +46,7 @@ List of urls for contact
 
 | Method | Description |
 | --- | --- |
-| [add(Url value)](#add-com.aspose.email.Url-) | Adds an item to the list. |
+| [add(Url value)](#add-com.aspose.email.Url-) | Adds a URL to the end of the list. |
 | [addItem(Url value)](#addItem-com.aspose.email.Url-) |  |
 | [clear()](#clear--) | Removes all items from the list. |
 | [contains(Url value)](#contains-com.aspose.email.Url-) | Determines whether the list contains a specific value. |
@@ -34,32 +54,32 @@ List of urls for contact
 | [copyTo(Url[] array, int index)](#copyTo-com.aspose.email.Url---int-) | Copies the elements to an array, starting at a particular array index. |
 | [copyToTArray(Url[] array, int index)](#copyToTArray-com.aspose.email.Url---int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getBlog()](#getBlog--) | Default blog page |
-| [getBusinessHomePage()](#getBusinessHomePage--) | Default work page |
+| [getBlog()](#getBlog--) | Gets the address of the blog of the contact. |
+| [getBusinessHomePage()](#getBusinessHomePage--) | Gets the address of the work-related site of the contact. |
 | [getClass()](#getClass--) |  |
-| [getFtp()](#getFtp--) | Default ftp page |
-| [getHomePage()](#getHomePage--) | Default home page |
-| [getProfile()](#getProfile--) | Default profile page |
-| [get_Item(int index)](#get-Item-int-) | Gets or sets the element at the specified index. |
+| [getFtp()](#getFtp--) | Gets the FTP address of the contact. |
+| [getHomePage()](#getHomePage--) | Gets the address of the home page of the contact. |
+| [getProfile()](#getProfile--) | Gets the address of the profile page of the contact. |
+| [get_Item(int index)](#get-Item-int-) | Gets the element at the specified index. |
 | [hashCode()](#hashCode--) |  |
 | [indexOf(Url value)](#indexOf-com.aspose.email.Url-) | Determines the index of a specific item in the list. |
 | [indexOfItem(Url value)](#indexOfItem-com.aspose.email.Url-) |  |
 | [insert(int index, Url value)](#insert-int-com.aspose.email.Url-) | Inserts an item to the list at the specified index. |
 | [insertItem(int index, Url value)](#insertItem-int-com.aspose.email.Url-) |  |
-| [isReadOnly()](#isReadOnly--) |  |
+| [isReadOnly()](#isReadOnly--) | Gets a value indicating whether the list is read-only. |
 | [iterator()](#iterator--) | Returns an enumerator that iterates through a collection. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [remove(Url value)](#remove-com.aspose.email.Url-) | Removes the first occurrence of a specific object from the list. |
+| [remove(Url value)](#remove-com.aspose.email.Url-) | Removes the first occurrence of a specific URL from the list. |
 | [removeAt(int index)](#removeAt-int-) | Removes the list item at the specified index. |
 | [removeItem(Url value)](#removeItem-com.aspose.email.Url-) |  |
-| [setBlog(String value)](#setBlog-java.lang.String-) | Default blog page |
-| [setBusinessHomePage(String value)](#setBusinessHomePage-java.lang.String-) | Default work page |
-| [setFtp(String value)](#setFtp-java.lang.String-) | Default ftp page |
-| [setHomePage(String value)](#setHomePage-java.lang.String-) | Default home page |
-| [setProfile(String value)](#setProfile-java.lang.String-) | Default profile page |
-| [set_Item(int index, Url value)](#set-Item-int-com.aspose.email.Url-) | Gets or sets the element at the specified index. |
-| [size()](#size--) | Gets the number of elements contained in the ICollection. |
+| [setBlog(String value)](#setBlog-java.lang.String-) | Sets the address of the blog of the contact. |
+| [setBusinessHomePage(String value)](#setBusinessHomePage-java.lang.String-) | Sets the address of the work-related site of the contact. |
+| [setFtp(String value)](#setFtp-java.lang.String-) | Sets the FTP address of the contact. |
+| [setHomePage(String value)](#setHomePage-java.lang.String-) | Sets the address of the home page of the contact. |
+| [setProfile(String value)](#setProfile-java.lang.String-) | Sets the address of the profile page of the contact. |
+| [set_Item(int index, Url value)](#set-Item-int-com.aspose.email.Url-) | Sets the element at the specified index. |
+| [size()](#size--) | Gets the number of elements contained in the collection. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -76,12 +96,12 @@ public final void add(Url value)
 ```
 
 
-Adds an item to the list.
+Adds a URL to the end of the list.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [Url](../../com.aspose.email/url) | The Object to add to the list. |
+| value | [Url](../../com.aspose.email/url) | The URL to add to the list. |
 
 ### addItem(Url value) {#addItem-com.aspose.email.Url-}
 ```
@@ -118,7 +138,7 @@ Determines whether the list contains a specific value.
 | value | [Url](../../com.aspose.email/url) | The object to locate in the list. |
 
 **Returns:**
-boolean - true if the object is found in the list; otherwise, false.
+boolean -  true  if the object is found in the list; otherwise,  false .
 ### containsItem(Url value) {#containsItem-com.aspose.email.Url-}
 ```
 public boolean containsItem(Url value)
@@ -146,7 +166,7 @@ Copies the elements to an array, starting at a particular array index.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | array | [Url\[\]](../../com.aspose.email/url) | The one-dimensional array that is the destination of the elements copied from collections. The array must have zero-based indexing. |
-| index | int | The zero-based index in array at which copying begins. |
+| index | int | The zero-based index in  array  at which copying begins. |
 
 ### copyToTArray(Url[] array, int index) {#copyToTArray-com.aspose.email.Url---int-}
 ```
@@ -183,20 +203,24 @@ public final String getBlog()
 ```
 
 
-Default blog page
+Gets the address of the blog of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [UrlCategory.getBlog()](../../com.aspose.email/urlcategory\#getBlog--) category, or  null  when the contact has none.
 ### getBusinessHomePage() {#getBusinessHomePage--}
 ```
 public final String getBusinessHomePage()
 ```
 
 
-Default work page
+Gets the address of the work-related site of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [UrlCategory.getWork()](../../com.aspose.email/urlcategory\#getWork--) category, or  null  when the contact has none.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -213,37 +237,43 @@ public final String getFtp()
 ```
 
 
-Default ftp page
+Gets the FTP address of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [UrlCategory.getFtp()](../../com.aspose.email/urlcategory\#getFtp--) category, or  null  when the contact has none.
 ### getHomePage() {#getHomePage--}
 ```
 public final String getHomePage()
 ```
 
 
-Default home page
+Gets the address of the home page of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [UrlCategory.getHomePage()](../../com.aspose.email/urlcategory\#getHomePage--) category, or  null  when the contact has none.
 ### getProfile() {#getProfile--}
 ```
 public final String getProfile()
 ```
 
 
-Default profile page
+Gets the address of the profile page of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [UrlCategory.getProfile()](../../com.aspose.email/urlcategory\#getProfile--) category, or  null  when the contact has none.
 ### get_Item(int index) {#get-Item-int-}
 ```
 public final Url get_Item(int index)
 ```
 
 
-Gets or sets the element at the specified index.
+Gets the element at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -326,10 +356,10 @@ public final boolean isReadOnly()
 ```
 
 
-
+Gets a value indicating whether the list is read-only.
 
 **Returns:**
-boolean
+boolean -  true  if the list is read-only; otherwise,  false .
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<Url> iterator()
@@ -339,7 +369,7 @@ public final System.Collections.Generic.IGenericEnumerator<Url> iterator()
 Returns an enumerator that iterates through a collection.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.email.Url> - An Enumerator object that can be used to iterate through the collection.
+com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.email.Url> - An iterator that can be used to iterate through the collection.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -362,15 +392,15 @@ public final boolean remove(Url value)
 ```
 
 
-Removes the first occurrence of a specific object from the list.
+Removes the first occurrence of a specific URL from the list.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [Url](../../com.aspose.email/url) | The Object to remove from the list. |
+| value | [Url](../../com.aspose.email/url) | The URL to remove from the list. |
 
 **Returns:**
-boolean
+boolean -  true  if the URL was found and removed; otherwise,  false .
 ### removeAt(int index) {#removeAt-int-}
 ```
 public final void removeAt(int index)
@@ -405,12 +435,14 @@ public final void setBlog(String value)
 ```
 
 
-Default blog page
+Sets the address of the blog of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [UrlCategory.getBlog()](../../com.aspose.email/urlcategory\#getBlog--) category, or  null  when the contact has none. |
 
 ### setBusinessHomePage(String value) {#setBusinessHomePage-java.lang.String-}
 ```
@@ -418,12 +450,14 @@ public final void setBusinessHomePage(String value)
 ```
 
 
-Default work page
+Sets the address of the work-related site of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [UrlCategory.getWork()](../../com.aspose.email/urlcategory\#getWork--) category, or  null  when the contact has none. |
 
 ### setFtp(String value) {#setFtp-java.lang.String-}
 ```
@@ -431,12 +465,14 @@ public final void setFtp(String value)
 ```
 
 
-Default ftp page
+Sets the FTP address of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [UrlCategory.getFtp()](../../com.aspose.email/urlcategory\#getFtp--) category, or  null  when the contact has none. |
 
 ### setHomePage(String value) {#setHomePage-java.lang.String-}
 ```
@@ -444,12 +480,14 @@ public final void setHomePage(String value)
 ```
 
 
-Default home page
+Sets the address of the home page of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [UrlCategory.getHomePage()](../../com.aspose.email/urlcategory\#getHomePage--) category, or  null  when the contact has none. |
 
 ### setProfile(String value) {#setProfile-java.lang.String-}
 ```
@@ -457,12 +495,14 @@ public final void setProfile(String value)
 ```
 
 
-Default profile page
+Sets the address of the profile page of the contact.
+
+Setting this property adds a new preferred [Url](../../com.aspose.email/url) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [UrlCategory.getProfile()](../../com.aspose.email/urlcategory\#getProfile--) category, or  null  when the contact has none. |
 
 ### set_Item(int index, Url value) {#set-Item-int-com.aspose.email.Url-}
 ```
@@ -470,13 +510,13 @@ public final void set_Item(int index, Url value)
 ```
 
 
-Gets or sets the element at the specified index.
+Sets the element at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero-based index of the element to get or set. |
-| value | [Url](../../com.aspose.email/url) |  |
+| value | [Url](../../com.aspose.email/url) | The value to set. |
 
 ### size() {#size--}
 ```
@@ -484,10 +524,10 @@ public final int size()
 ```
 
 
-Gets the number of elements contained in the ICollection.
+Gets the number of elements contained in the collection.
 
 **Returns:**
-int - The number of elements contained in the ICollection.
+int - The number of elements contained in the collection.
 ### toString() {#toString--}
 ```
 public String toString()

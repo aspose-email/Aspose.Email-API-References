@@ -3,7 +3,7 @@ title: DateCollection
 second_title: Aspose.Email for Java API Reference
 description: Represents a collection of java.util.Date values.
 type: docs
-weight: 144
+weight: 145
 url: /java/com.aspose.email/datecollection/
 ---
 
@@ -15,13 +15,25 @@ public class DateCollection extends System.Collections.ObjectModel.Collection<Sy
 
 Represents a collection of java.util.Date values.
 
---------------------
+Corresponds to the RDATE and EXDATE parts of a recurrence pattern, which list individual dates rather than describe a rule. [CalendarRecurrence.getRDates()](../../com.aspose.email/calendarrecurrence\#getRDates--) holds the dates to add to the series and [CalendarRecurrence.getExDates()](../../com.aspose.email/calendarrecurrence\#getExDates--) the ones to leave out of it.
+
+It is a list, so all list operations such as adding (\#add\_Item(java.util.Date).add\_Item(java.util.Date)), removing, counting and indexing are available. The collection cannot be created directly; take it from the property of [CalendarRecurrence](../../com.aspose.email/calendarrecurrence) you need.
+
+This example leaves one date out of a daily series.
+
+```
+
+ CalendarRecurrence recurrence = new CalendarRecurrence();
+ RecurrenceRule rule = recurrence.getRRules().add();
+ rule.setFrequency(Frequency.Daily);
+ recurrence.getExDates().add_Item(new java.util.GregorianCalendar(2026, java.util.Calendar.NOVEMBER, 3).getTime());
+ 
+```
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [addItem(T arg0)](#addItem-T-) |  |
-| [addRange(System.Collections.ObjectModel.Collection c)](#addRange-com.aspose.ms.System.Collections.ObjectModel.Collection-) | Adds the elements of an System.Collections.ICollection to the end of exiting collection. |
 | [addRange(Iterable c)](#addRange-java.lang.Iterable-) | Adds the elements of an System.Collections.ICollection to the end of exiting collection. |
 | [add_Item(Date value)](#add-Item-java.util.Date-) | Adds the element to the end of exiting collection. |
 | [clear()](#clear--) |  |
@@ -64,19 +76,6 @@ public void addItem(T arg0)
 | Parameter | Type | Description |
 | --- | --- | --- |
 | arg0 | T |  |
-
-### addRange(System.Collections.ObjectModel.Collection c) {#addRange-com.aspose.ms.System.Collections.ObjectModel.Collection-}
-```
-public void addRange(System.Collections.ObjectModel.Collection c)
-```
-
-
-Adds the elements of an System.Collections.ICollection to the end of exiting collection.
-
-**Parameters:**
-| Parameter | Type | Description |
-| --- | --- | --- |
-| c | com.aspose.ms.System.Collections.ObjectModel.Collection | The ICollection whose elements should be added to the end of this collection. |
 
 ### addRange(Iterable c) {#addRange-java.lang.Iterable-}
 ```

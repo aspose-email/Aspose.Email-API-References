@@ -1,43 +1,61 @@
 ---
 title: VCardFullName
 second_title: Aspose.Email for Java API Reference
-description: Represents vCard contact full name N property
+description: Represents the structured name property of a vCard N the name of the contact split into its parts.
 type: docs
-weight: 740
+weight: 750
 url: /java/com.aspose.email/vcardfullname/
 ---
 
 **Inheritance:**
-java.lang.Object
+java.lang.Object, [com.aspose.email.VCardHeaderInfo](../../com.aspose.email/vcardheaderinfo)
 ```
-public final class VCardFullName
+public final class VCardFullName extends VCardHeaderInfo
 ```
 
-Represents vCard contact full name (N property)
+Represents the structured name property of a vCard (N): the name of the contact split into its parts.
+
+The name of a contact is held in [VCardIdentificationInfo.getFullName()](../../com.aspose.email/vcardidentificationinfo\#getFullName--). For the same name as a single string, ready to be shown to a user, see [VCardIdentificationInfo.getDisplayName()](../../com.aspose.email/vcardidentificationinfo\#getDisplayName--).
+
+Every part is optional, so a vCard may carry a family name alone.
+
+```
+
+ VCardFullName name = new VCardFullName();
+ name.setHonorificPrefixes("Dr.");
+ name.setGivenName("John");
+ name.setMiddleName("Michael");
+ name.setFamilyName("Doe");
+ name.setHonorificPostfixes("Jr.");
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardFullName()](#VCardFullName--) | Initializes a new instance of the [VCardFullName](../../com.aspose.email/vcardfullname) class |
+| [VCardFullName()](#VCardFullName--) | Initializes a new instance of the [VCardFullName](../../com.aspose.email/vcardfullname) class with all its parts unset. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFamilyName()](#getFamilyName--) | Gets or sets a family name |
-| [getGivenName()](#getGivenName--) | Gets or sets a given name |
-| [getHonorificPostfixes()](#getHonorificPostfixes--) | Gets or sets a honorific postfixes |
-| [getHonorificPrefixes()](#getHonorificPrefixes--) | Gets or sets a honorific prefixes |
-| [getMiddleName()](#getMiddleName--) | Gets or sets a middle name |
+| [getFamilyName()](#getFamilyName--) | Gets the family name of the contact. |
+| [getGivenName()](#getGivenName--) | Gets the given name of the contact. |
+| [getHonorificPostfixes()](#getHonorificPostfixes--) | Gets the honorific postfixes of the contact. |
+| [getHonorificPrefixes()](#getHonorificPrefixes--) | Gets the honorific prefixes of the contact. |
+| [getMiddleName()](#getMiddleName--) | Gets the middle name of the contact. |
+| [getParameters()](#getParameters--) | Gets the parameters of the property. |
+| [getValueLocation()](#getValueLocation--) | Gets whether the value of the property is stored in the vCard or referenced from it. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setFamilyName(String value)](#setFamilyName-java.lang.String-) | Gets or sets a family name |
-| [setGivenName(String value)](#setGivenName-java.lang.String-) | Gets or sets a given name |
-| [setHonorificPostfixes(String value)](#setHonorificPostfixes-java.lang.String-) | Gets or sets a honorific postfixes |
-| [setHonorificPrefixes(String value)](#setHonorificPrefixes-java.lang.String-) | Gets or sets a honorific prefixes |
-| [setMiddleName(String value)](#setMiddleName-java.lang.String-) | Gets or sets a middle name |
+| [setFamilyName(String value)](#setFamilyName-java.lang.String-) | Sets the family name of the contact. |
+| [setGivenName(String value)](#setGivenName-java.lang.String-) | Sets the given name of the contact. |
+| [setHonorificPostfixes(String value)](#setHonorificPostfixes-java.lang.String-) | Sets the honorific postfixes of the contact. |
+| [setHonorificPrefixes(String value)](#setHonorificPrefixes-java.lang.String-) | Sets the honorific prefixes of the contact. |
+| [setMiddleName(String value)](#setMiddleName-java.lang.String-) | Sets the middle name of the contact. |
+| [setValueLocation(int value)](#setValueLocation-int-) | Sets whether the value of the property is stored in the vCard or referenced from it. |
 | [toString()](#toString--) | Returns a string that represents the current object. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -48,7 +66,7 @@ public VCardFullName()
 ```
 
 
-Initializes a new instance of the [VCardFullName](../../com.aspose.email/vcardfullname) class
+Initializes a new instance of the [VCardFullName](../../com.aspose.email/vcardfullname) class with all its parts unset.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -81,50 +99,72 @@ public final String getFamilyName()
 ```
 
 
-Gets or sets a family name
+Gets the family name of the contact.
 
 **Returns:**
-java.lang.String
+java.lang.String - The surname of the contact, for example "Doe".
 ### getGivenName() {#getGivenName--}
 ```
 public final String getGivenName()
 ```
 
 
-Gets or sets a given name
+Gets the given name of the contact.
 
 **Returns:**
-java.lang.String
+java.lang.String - The first name of the contact, for example "John".
 ### getHonorificPostfixes() {#getHonorificPostfixes--}
 ```
 public final String getHonorificPostfixes()
 ```
 
 
-Gets or sets a honorific postfixes
+Gets the honorific postfixes of the contact.
 
 **Returns:**
-java.lang.String
+java.lang.String - The qualifiers that come after the name, such as "Jr." or "PhD".
 ### getHonorificPrefixes() {#getHonorificPrefixes--}
 ```
 public final String getHonorificPrefixes()
 ```
 
 
-Gets or sets a honorific prefixes
+Gets the honorific prefixes of the contact.
 
 **Returns:**
-java.lang.String
+java.lang.String - The titles that come before the name, such as "Mr." or "Dr.".
 ### getMiddleName() {#getMiddleName--}
 ```
 public final String getMiddleName()
 ```
 
 
-Gets or sets a middle name
+Gets the middle name of the contact.
 
 **Returns:**
-java.lang.String
+java.lang.String - The additional name of the contact, or  null  when they have none.
+### getParameters() {#getParameters--}
+```
+public final List<String> getParameters()
+```
+
+
+Gets the parameters of the property.
+
+The collection has no setter, but its contents can be changed. Use it for the parameters that have no member of their own, such as a language or an encoding.
+
+**Returns:**
+java.util.List<java.lang.String> - A list of the parameters as they appear in the vCard file, which is empty for a new property.
+### getValueLocation() {#getValueLocation--}
+```
+public final int getValueLocation()
+```
+
+
+Gets whether the value of the property is stored in the vCard or referenced from it.
+
+**Returns:**
+int - A [VCardValueLocation](../../com.aspose.email/vcardvaluelocation) value; the default is [VCardValueLocation.INLINE](../../com.aspose.email/vcardvaluelocation\#INLINE).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -157,12 +197,12 @@ public final void setFamilyName(String value)
 ```
 
 
-Gets or sets a family name
+Sets the family name of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The surname of the contact, for example "Doe". |
 
 ### setGivenName(String value) {#setGivenName-java.lang.String-}
 ```
@@ -170,12 +210,12 @@ public final void setGivenName(String value)
 ```
 
 
-Gets or sets a given name
+Sets the given name of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The first name of the contact, for example "John". |
 
 ### setHonorificPostfixes(String value) {#setHonorificPostfixes-java.lang.String-}
 ```
@@ -183,12 +223,12 @@ public final void setHonorificPostfixes(String value)
 ```
 
 
-Gets or sets a honorific postfixes
+Sets the honorific postfixes of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The qualifiers that come after the name, such as "Jr." or "PhD". |
 
 ### setHonorificPrefixes(String value) {#setHonorificPrefixes-java.lang.String-}
 ```
@@ -196,12 +236,12 @@ public final void setHonorificPrefixes(String value)
 ```
 
 
-Gets or sets a honorific prefixes
+Sets the honorific prefixes of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The titles that come before the name, such as "Mr." or "Dr.". |
 
 ### setMiddleName(String value) {#setMiddleName-java.lang.String-}
 ```
@@ -209,12 +249,25 @@ public final void setMiddleName(String value)
 ```
 
 
-Gets or sets a middle name
+Sets the middle name of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The additional name of the contact, or  null  when they have none. |
+
+### setValueLocation(int value) {#setValueLocation-int-}
+```
+public final void setValueLocation(int value)
+```
+
+
+Sets whether the value of the property is stored in the vCard or referenced from it.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | A [VCardValueLocation](../../com.aspose.email/vcardvaluelocation) value; the default is [VCardValueLocation.INLINE](../../com.aspose.email/vcardvaluelocation\#INLINE). |
 
 ### toString() {#toString--}
 ```
@@ -225,7 +278,7 @@ public String toString()
 Returns a string that represents the current object.
 
 **Returns:**
-java.lang.String - A string that represents the current object.
+java.lang.String - The given, middle and family names separated by spaces, or  null  when every part of the name is unset.
 ### wait() {#wait--}
 ```
 public final void wait()

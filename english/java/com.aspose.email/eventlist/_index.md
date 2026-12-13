@@ -1,9 +1,9 @@
 ---
 title: EventList
 second_title: Aspose.Email for Java API Reference
-description: List of events for a contact
+description: A collection of  objects for a contact.
 type: docs
-weight: 184
+weight: 187
 url: /java/com.aspose.email/eventlist/
 ---
 
@@ -16,7 +16,27 @@ com.aspose.ms.System.Collections.Generic.IGenericList
 public class EventList implements System.Collections.Generic.IGenericList<CustomerEvent>
 ```
 
-List of events for a contact
+A collection of [CustomerEvent](../../com.aspose.email/customerevent) objects for a contact.
+
+This class provides a strongly-typed list of personal events with convenience properties for the two most common ones, \#getBirthday().getBirthday() and \#getAnniversary().getAnniversary(). Any other kind of event is added as a [CustomerEvent](../../com.aspose.email/customerevent) with a category of its own.
+
+Use [Contact.getEvents()](../../com.aspose.email/contact\#getEvents--) to access the events of a contact.
+
+```
+
+ Contact contact = new Contact();
+
+ // Set the birthday and the wedding anniversary
+ contact.getEvents().setBirthday(new java.util.GregorianCalendar(1980, java.util.Calendar.MAY, 17).getTime());
+ contact.getEvents().setAnniversary(new java.util.GregorianCalendar(2005, java.util.Calendar.AUGUST, 2).getTime());
+
+ // Add an event of a custom kind
+ CustomerEvent graduation = new CustomerEvent();
+ graduation.setCategory(new EventCategory("Graduation"));
+ graduation.setDate(new java.util.GregorianCalendar(2003, java.util.Calendar.JUNE, 20).getTime());
+ contact.getEvents().add(graduation);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -26,7 +46,7 @@ List of events for a contact
 
 | Method | Description |
 | --- | --- |
-| [add(CustomerEvent value)](#add-com.aspose.email.CustomerEvent-) | Adds an item to the list. |
+| [add(CustomerEvent value)](#add-com.aspose.email.CustomerEvent-) | Adds an event to the end of the list. |
 | [addItem(CustomerEvent value)](#addItem-com.aspose.email.CustomerEvent-) |  |
 | [clear()](#clear--) | Removes all items from the list. |
 | [contains(CustomerEvent value)](#contains-com.aspose.email.CustomerEvent-) | Determines whether the list contains a specific value. |
@@ -34,26 +54,26 @@ List of events for a contact
 | [copyTo(CustomerEvent[] array, int index)](#copyTo-com.aspose.email.CustomerEvent---int-) | Copies the elements to an array, starting at a particular array index. |
 | [copyToTArray(CustomerEvent[] array, int index)](#copyToTArray-com.aspose.email.CustomerEvent---int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAnniversary()](#getAnniversary--) | Wedding anniversary |
-| [getBirthday()](#getBirthday--) | Birthday |
+| [getAnniversary()](#getAnniversary--) | Gets the wedding anniversary of the contact. |
+| [getBirthday()](#getBirthday--) | Gets the birthday of the contact. |
 | [getClass()](#getClass--) |  |
-| [get_Item(int index)](#get-Item-int-) | Gets or sets the element at the specified index. |
+| [get_Item(int index)](#get-Item-int-) | Gets the element at the specified index. |
 | [hashCode()](#hashCode--) |  |
 | [indexOf(CustomerEvent value)](#indexOf-com.aspose.email.CustomerEvent-) | Determines the index of a specific item in the list. |
 | [indexOfItem(CustomerEvent value)](#indexOfItem-com.aspose.email.CustomerEvent-) |  |
 | [insert(int index, CustomerEvent value)](#insert-int-com.aspose.email.CustomerEvent-) | Inserts an item to the list at the specified index. |
 | [insertItem(int index, CustomerEvent value)](#insertItem-int-com.aspose.email.CustomerEvent-) |  |
 | [isReadOnly()](#isReadOnly--) | Gets a value indicating whether the list is read-only. |
-| [iterator()](#iterator--) | Returns an enumerator that iterates through a collection. |
+| [iterator()](#iterator--) | Returns an iterator that iterates through a collection. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [remove(CustomerEvent value)](#remove-com.aspose.email.CustomerEvent-) | Removes the first occurrence of a specific object from the list. |
+| [remove(CustomerEvent value)](#remove-com.aspose.email.CustomerEvent-) | Removes the first occurrence of a specific event from the list. |
 | [removeAt(int index)](#removeAt-int-) | Removes the list item at the specified index. |
 | [removeItem(CustomerEvent value)](#removeItem-com.aspose.email.CustomerEvent-) |  |
-| [setAnniversary(Date value)](#setAnniversary-java.util.Date-) | Wedding anniversary |
-| [setBirthday(Date value)](#setBirthday-java.util.Date-) | Birthday |
-| [set_Item(int index, CustomerEvent value)](#set-Item-int-com.aspose.email.CustomerEvent-) | Gets or sets the element at the specified index. |
-| [size()](#size--) | Gets the number of elements contained in the ICollection. |
+| [setAnniversary(Date value)](#setAnniversary-java.util.Date-) | Sets the wedding anniversary of the contact. |
+| [setBirthday(Date value)](#setBirthday-java.util.Date-) | Sets the birthday of the contact. |
+| [set_Item(int index, CustomerEvent value)](#set-Item-int-com.aspose.email.CustomerEvent-) | Sets the element at the specified index. |
+| [size()](#size--) | Gets the number of elements contained in the collection. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -70,12 +90,12 @@ public final void add(CustomerEvent value)
 ```
 
 
-Adds an item to the list.
+Adds an event to the end of the list.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [CustomerEvent](../../com.aspose.email/customerevent) | The object to add to the list. |
+| value | [CustomerEvent](../../com.aspose.email/customerevent) | The event to add to the list. |
 
 ### addItem(CustomerEvent value) {#addItem-com.aspose.email.CustomerEvent-}
 ```
@@ -112,7 +132,7 @@ Determines whether the list contains a specific value.
 | value | [CustomerEvent](../../com.aspose.email/customerevent) | The object to locate in the list. |
 
 **Returns:**
-boolean - true if the object is found in the list; otherwise, false.
+boolean -  true  if the object is found in the list; otherwise,  false .
 ### containsItem(CustomerEvent value) {#containsItem-com.aspose.email.CustomerEvent-}
 ```
 public boolean containsItem(CustomerEvent value)
@@ -177,20 +197,24 @@ public final Date getAnniversary()
 ```
 
 
-Wedding anniversary
+Gets the wedding anniversary of the contact.
+
+Setting a date replaces the anniversary already in the list and moves it to the front; assigning  null  removes it.
 
 **Returns:**
-java.util.Date
+java.util.Date - The date of the first event in the [EventCategory.getAnniversary()](../../com.aspose.email/eventcategory\#getAnniversary--) category, or  null  when the contact has none.
 ### getBirthday() {#getBirthday--}
 ```
 public final Date getBirthday()
 ```
 
 
-Birthday
+Gets the birthday of the contact.
+
+Setting a date replaces the birthday already in the list and moves it to the front; assigning  null  removes it.
 
 **Returns:**
-java.util.Date
+java.util.Date - The date of the first event in the [EventCategory.getBirthday()](../../com.aspose.email/eventcategory\#getBirthday--) category, or  null  when the contact has none.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -207,12 +231,12 @@ public final CustomerEvent get_Item(int index)
 ```
 
 
-Gets or sets the element at the specified index.
+Gets the element at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the element to get or set. |
+| index | int | The zero-based index of the element to get. |
 
 **Returns:**
 [CustomerEvent](../../com.aspose.email/customerevent) - The element at the specified index.
@@ -237,7 +261,7 @@ Determines the index of a specific item in the list.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [CustomerEvent](../../com.aspose.email/customerevent) | The Object to locate in the list. |
+| value | [CustomerEvent](../../com.aspose.email/customerevent) | The object to locate in the list. |
 
 **Returns:**
 int - The index of  value  if found in the list; otherwise, -1.
@@ -268,7 +292,7 @@ Inserts an item to the list at the specified index.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero-based index at which  value  should be inserted. |
-| value | [CustomerEvent](../../com.aspose.email/customerevent) | The Object to insert into the list. |
+| value | [CustomerEvent](../../com.aspose.email/customerevent) | The object to insert into the list. |
 
 ### insertItem(int index, CustomerEvent value) {#insertItem-int-com.aspose.email.CustomerEvent-}
 ```
@@ -293,17 +317,17 @@ public final boolean isReadOnly()
 Gets a value indicating whether the list is read-only.
 
 **Returns:**
-boolean - true if the list is read-only; otherwise, false.
+boolean -  true  if the list is read-only; otherwise,  false .
 ### iterator() {#iterator--}
 ```
 public final System.Collections.Generic.IGenericEnumerator<CustomerEvent> iterator()
 ```
 
 
-Returns an enumerator that iterates through a collection.
+Returns an iterator that iterates through a collection.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.email.CustomerEvent> - An IEnumerator object that can be used to iterate through the collection.
+com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.email.CustomerEvent> - An iterator that can be used to iterate through the collection.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -326,15 +350,15 @@ public final boolean remove(CustomerEvent value)
 ```
 
 
-Removes the first occurrence of a specific object from the list.
+Removes the first occurrence of a specific event from the list.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [CustomerEvent](../../com.aspose.email/customerevent) | The Object to remove from the list. |
+| value | [CustomerEvent](../../com.aspose.email/customerevent) | The event to remove from the list. |
 
 **Returns:**
-boolean
+boolean -  true  if the event was found and removed; otherwise,  false .
 ### removeAt(int index) {#removeAt-int-}
 ```
 public final void removeAt(int index)
@@ -369,12 +393,14 @@ public final void setAnniversary(Date value)
 ```
 
 
-Wedding anniversary
+Sets the wedding anniversary of the contact.
+
+Setting a date replaces the anniversary already in the list and moves it to the front; assigning  null  removes it.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.util.Date |  |
+| value | java.util.Date | The date of the first event in the [EventCategory.getAnniversary()](../../com.aspose.email/eventcategory\#getAnniversary--) category, or  null  when the contact has none. |
 
 ### setBirthday(Date value) {#setBirthday-java.util.Date-}
 ```
@@ -382,12 +408,14 @@ public final void setBirthday(Date value)
 ```
 
 
-Birthday
+Sets the birthday of the contact.
+
+Setting a date replaces the birthday already in the list and moves it to the front; assigning  null  removes it.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.util.Date |  |
+| value | java.util.Date | The date of the first event in the [EventCategory.getBirthday()](../../com.aspose.email/eventcategory\#getBirthday--) category, or  null  when the contact has none. |
 
 ### set_Item(int index, CustomerEvent value) {#set-Item-int-com.aspose.email.CustomerEvent-}
 ```
@@ -395,13 +423,13 @@ public final void set_Item(int index, CustomerEvent value)
 ```
 
 
-Gets or sets the element at the specified index.
+Sets the element at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero-based index of the element to get or set. |
-| value | [CustomerEvent](../../com.aspose.email/customerevent) |  |
+| index | int | The zero-based index of the element to set. |
+| value | [CustomerEvent](../../com.aspose.email/customerevent) | The element at the specified index. |
 
 ### size() {#size--}
 ```
@@ -409,10 +437,10 @@ public final int size()
 ```
 
 
-Gets the number of elements contained in the ICollection.
+Gets the number of elements contained in the collection.
 
 **Returns:**
-int - The number of elements contained in the ICollection.
+int - The number of elements contained in the collection.
 ### toString() {#toString--}
 ```
 public String toString()

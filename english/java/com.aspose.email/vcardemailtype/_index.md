@@ -1,9 +1,9 @@
 ---
 title: VCardEmailType
 second_title: Aspose.Email for Java API Reference
-description: Enumerates vCard email types
+description: Enumerates the kinds of email address a vCard may hold.
 type: docs
-weight: 738
+weight: 748
 url: /java/com.aspose.email/vcardemailtype/
 ---
 
@@ -13,7 +13,18 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardEmailType extends System.Enum
 ```
 
-Enumerates vCard email types
+Enumerates the kinds of email address a vCard may hold.
+
+This enumeration supports bitwise combinations, so an address can be marked both as an internet one and as the preferred one.
+
+Use it with [VCardEmail.getEmailType()](../../com.aspose.email/vcardemail\#getEmailType--). It corresponds to the TYPE parameter of the vCard EMAIL property. Most of the values name the online services of the 1990s and are kept for the sake of old files; \#INTERNET.INTERNET is the one in use today.
+
+```
+
+ // The preferred internet address
+ int type = VCardEmailType.INTERNET | VCardEmailType.PREF;
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -23,22 +34,22 @@ Enumerates vCard email types
 
 | Field | Description |
 | --- | --- |
-| [AOL](#AOL) | An america On-Line |
-| [APPLELINK](#APPLELINK) | An AppleLink |
-| [ATTMAIL](#ATTMAIL) | An AT&T Mail |
-| [CIS](#CIS) | A CompuServe Information Service |
-| [EWORLD](#EWORLD) | An eWorld type |
+| [AOL](#AOL) | An America Online address. |
+| [APPLELINK](#APPLELINK) | An AppleLink address. |
+| [ATTMAIL](#ATTMAIL) | An AT&T Mail address. |
+| [CIS](#CIS) | A CompuServe Information Service address. |
+| [EWORLD](#EWORLD) | An eWorld address. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [IBMMAIL](#IBMMAIL) | An IBM Mail |
-| [IM](#IM) | An instant messaging address |
-| [INTERNET](#INTERNET) | An internet |
-| [MCIMAIL](#MCIMAIL) | A MCI Mail |
-| [None](#None) | No values are set. |
-| [POWERSHARE](#POWERSHARE) | A PowerShare |
-| [PREF](#PREF) | An prefered address |
-| [PRODIGY](#PRODIGY) | A prodigy information service |
-| [TLX](#TLX) | A telex number |
-| [X400](#X400) | A X.400 service |
+| [IBMMAIL](#IBMMAIL) | An IBM Mail address. |
+| [IM](#IM) | An instant messaging address. |
+| [INTERNET](#INTERNET) | An ordinary internet email address. |
+| [MCIMAIL](#MCIMAIL) | An MCI Mail address. |
+| [None](#None) | No type is specified. |
+| [POWERSHARE](#POWERSHARE) | A PowerShare address. |
+| [PREF](#PREF) | The address to use before all the others. |
+| [PRODIGY](#PRODIGY) | A Prodigy Information Service address. |
+| [TLX](#TLX) | A telex number. |
+| [X400](#X400) | An X.400 service address. |
 ## Methods
 
 | Method | Description |
@@ -92,7 +103,7 @@ public static final int AOL
 ```
 
 
-An america On-Line
+An America Online address.
 
 ### APPLELINK {#APPLELINK}
 ```
@@ -100,7 +111,7 @@ public static final int APPLELINK
 ```
 
 
-An AppleLink
+An AppleLink address.
 
 ### ATTMAIL {#ATTMAIL}
 ```
@@ -108,7 +119,7 @@ public static final int ATTMAIL
 ```
 
 
-An AT&T Mail
+An AT&T Mail address.
 
 ### CIS {#CIS}
 ```
@@ -116,7 +127,7 @@ public static final int CIS
 ```
 
 
-A CompuServe Information Service
+A CompuServe Information Service address.
 
 ### EWORLD {#EWORLD}
 ```
@@ -124,7 +135,7 @@ public static final int EWORLD
 ```
 
 
-An eWorld type
+An eWorld address.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -138,7 +149,7 @@ public static final int IBMMAIL
 ```
 
 
-An IBM Mail
+An IBM Mail address.
 
 ### IM {#IM}
 ```
@@ -146,7 +157,7 @@ public static final int IM
 ```
 
 
-An instant messaging address
+An instant messaging address.
 
 ### INTERNET {#INTERNET}
 ```
@@ -154,7 +165,7 @@ public static final int INTERNET
 ```
 
 
-An internet
+An ordinary internet email address.
 
 ### MCIMAIL {#MCIMAIL}
 ```
@@ -162,7 +173,7 @@ public static final int MCIMAIL
 ```
 
 
-A MCI Mail
+An MCI Mail address.
 
 ### None {#None}
 ```
@@ -170,7 +181,7 @@ public static final int None
 ```
 
 
-No values are set.
+No type is specified.
 
 ### POWERSHARE {#POWERSHARE}
 ```
@@ -178,7 +189,7 @@ public static final int POWERSHARE
 ```
 
 
-A PowerShare
+A PowerShare address.
 
 ### PREF {#PREF}
 ```
@@ -186,7 +197,7 @@ public static final int PREF
 ```
 
 
-An prefered address
+The address to use before all the others.
 
 ### PRODIGY {#PRODIGY}
 ```
@@ -194,7 +205,7 @@ public static final int PRODIGY
 ```
 
 
-A prodigy information service
+A Prodigy Information Service address.
 
 ### TLX {#TLX}
 ```
@@ -202,7 +213,7 @@ public static final int TLX
 ```
 
 
-A telex number
+A telex number.
 
 ### X400 {#X400}
 ```
@@ -210,7 +221,7 @@ public static final int X400
 ```
 
 
-A X.400 service
+An X.400 service address.
 
 ### Clone() {#Clone--}
 ```

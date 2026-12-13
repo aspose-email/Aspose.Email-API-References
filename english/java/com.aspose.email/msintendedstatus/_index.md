@@ -1,9 +1,9 @@
 ---
 title: MSIntendedStatus
 second_title: Aspose.Email for Java API Reference
-description: Specifies the INTENDED status of an appointment.
+description: Defines how the organizer wants attendees to show the time of a meeting as used by Microsoft Outlook and Exchange the X-MICROSOFT-CDO-INTENDEDSTATUS property.
 type: docs
-weight: 381
+weight: 384
 url: /java/com.aspose.email/msintendedstatus/
 ---
 
@@ -13,18 +13,32 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class MSIntendedStatus extends System.Enum
 ```
 
-Specifies the INTENDED status of an appointment.
+Defines how the organizer wants attendees to show the time of a meeting, as used by Microsoft Outlook and Exchange (the X-MICROSOFT-CDO-INTENDEDSTATUS property).
+
+This property indicates the organizer's intention for how the meeting time should appear in attendees' calendars. It allows the organizer to suggest how attendees should mark their availability for the meeting.
+
+For example, an organizer may set this to \#Busy.Busy to suggest that attendees block their calendars, even if the attendee's default is to show tentative events as tentative.
+
+```
+
+ Appointment appointment = new Appointment("Room 112",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+ appointment.setMicrosoftIntendedStatus(MSIntendedStatus.Busy);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Busy](#Busy) | Busy |
+| [Busy](#Busy) | The time is shown as busy. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [Free](#Free) | Free |
-| [NotDefined](#NotDefined) | Property is not set |
-| [Oof](#Oof) | Out of office |
-| [Tentative](#Tentative) | Tentative |
-| [WorkingElsewhere](#WorkingElsewhere) | Working in a location away from the office |
+| [Free](#Free) | The time is shown as free. |
+| [NotDefined](#NotDefined) | The status is not set. |
+| [Oof](#Oof) | The time is shown as out of office. |
+| [Tentative](#Tentative) | The time is shown as tentative. |
+| [WorkingElsewhere](#WorkingElsewhere) | The time is shown as working elsewhere. |
 ## Methods
 
 | Method | Description |
@@ -70,7 +84,7 @@ public static final int Busy
 ```
 
 
-Busy
+The time is shown as busy. The period has a confirmed appointment or meeting.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -84,7 +98,7 @@ public static final int Free
 ```
 
 
-Free
+The time is shown as free. The period is available and not scheduled.
 
 ### NotDefined {#NotDefined}
 ```
@@ -92,7 +106,7 @@ public static final int NotDefined
 ```
 
 
-Property is not set
+The status is not set. The calendar application will use the attendee's default behavior.
 
 ### Oof {#Oof}
 ```
@@ -100,7 +114,7 @@ public static final int Oof
 ```
 
 
-Out of office
+The time is shown as out of office. The period represents out-of-office status (OOF).
 
 ### Tentative {#Tentative}
 ```
@@ -108,7 +122,7 @@ public static final int Tentative
 ```
 
 
-Tentative
+The time is shown as tentative. The period has a tentative commitment that may change.
 
 ### WorkingElsewhere {#WorkingElsewhere}
 ```
@@ -116,7 +130,7 @@ public static final int WorkingElsewhere
 ```
 
 
-Working in a location away from the office
+The time is shown as working elsewhere. The period represents remote work or work at a different location.
 
 ### Clone() {#Clone--}
 ```

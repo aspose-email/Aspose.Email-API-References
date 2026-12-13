@@ -3,7 +3,7 @@ title: EndType
 second_title: Aspose.Email for Java API Reference
 description: Specifies how the recurrence rule ends.
 type: docs
-weight: 180
+weight: 183
 url: /java/com.aspose.email/endtype/
 ---
 
@@ -14,14 +14,16 @@ public final class EndType extends System.Enum
 ```
 
 Specifies how the recurrence rule ends.
+
+A rule either runs forever, stops on a date, or stops after a number of occurrences. The two bounded forms are mutually exclusive, as defined in RFC 5545.
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Count](#Count) | Pattern ends after specified number of occurrences. |
+| [Count](#Count) | The pattern ends after a specified number of occurrences, counting the first one. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [None](#None) | Pattern does not have an end. |
-| [Until](#Until) | Pattern ends on a specified end date. |
+| [None](#None) | The pattern does not have an end, so the event repeats indefinitely. |
+| [Until](#Until) | The pattern ends on a specified end date, which is the last date an occurrence may fall on. |
 ## Methods
 
 | Method | Description |
@@ -67,7 +69,7 @@ public static final int Count
 ```
 
 
-Pattern ends after specified number of occurrences.
+The pattern ends after a specified number of occurrences, counting the first one.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -81,7 +83,7 @@ public static final int None
 ```
 
 
-Pattern does not have an end.
+The pattern does not have an end, so the event repeats indefinitely.
 
 ### Until {#Until}
 ```
@@ -89,7 +91,7 @@ public static final int Until
 ```
 
 
-Pattern ends on a specified end date.
+The pattern ends on a specified end date, which is the last date an occurrence may fall on.
 
 ### Clone() {#Clone--}
 ```

@@ -1,9 +1,9 @@
 ---
 title: VCardValueLocation
 second_title: Aspose.Email for Java API Reference
-description: Enumerates the vCard property parameter ValueLocation.
+description: Enumerates the ways the value of a vCard property can be stored in the file itself or as a reference to it.
 type: docs
-weight: 759
+weight: 770
 url: /java/com.aspose.email/vcardvaluelocation/
 ---
 
@@ -13,7 +13,9 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardValueLocation extends System.Enum
 ```
 
-Enumerates the vCard property parameter ValueLocation.
+Enumerates the ways the value of a vCard property can be stored: in the file itself or as a reference to it.
+
+This corresponds to the VALUE parameter of a vCard property. It matters for the properties that carry binary data, such as [VCardPhoto](../../com.aspose.email/vcardphoto) and [VCardSound](../../com.aspose.email/vcardsound), where the data may be embedded in the file or left outside it and pointed at by an address.
 ## Constructors
 
 | Constructor | Description |
@@ -23,11 +25,11 @@ Enumerates the vCard property parameter ValueLocation.
 
 | Field | Description |
 | --- | --- |
-| [CID](#CID) | Content id value location. |
+| [CID](#CID) | The value is a content identifier that refers to a MIME part of the message the vCard came with. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [INLINE](#INLINE) | Inline value location (default). |
-| [URI](#URI) | Uri value location. |
-| [URL](#URL) | Url value location. |
+| [INLINE](#INLINE) | The value is stored in the vCard itself, which is the default. |
+| [URI](#URI) | The value is a URI that points at the data; this is the form vCard 4.0 uses. |
+| [URL](#URL) | The value is a URL that points at the data. |
 ## Methods
 
 | Method | Description |
@@ -81,7 +83,7 @@ public static final int CID
 ```
 
 
-Content id value location.
+The value is a content identifier that refers to a MIME part of the message the vCard came with.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -95,7 +97,7 @@ public static final int INLINE
 ```
 
 
-Inline value location (default).
+The value is stored in the vCard itself, which is the default.
 
 ### URI {#URI}
 ```
@@ -103,7 +105,7 @@ public static final int URI
 ```
 
 
-Uri value location.
+The value is a URI that points at the data; this is the form vCard 4.0 uses.
 
 ### URL {#URL}
 ```
@@ -111,7 +113,7 @@ public static final int URL
 ```
 
 
-Url value location.
+The value is a URL that points at the data.
 
 ### Clone() {#Clone--}
 ```

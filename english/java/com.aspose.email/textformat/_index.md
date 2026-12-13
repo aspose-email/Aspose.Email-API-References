@@ -1,9 +1,9 @@
 ---
 title: TextFormat
 second_title: Aspose.Email for Java API Reference
-description: Defines format of a text.
+description: Specifies the format of text content such as contact notes.
 type: docs
-weight: 707
+weight: 716
 url: /java/com.aspose.email/textformat/
 ---
 
@@ -13,14 +13,32 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class TextFormat extends System.Enum
 ```
 
-Defines format of a text.
+Specifies the format of text content, such as contact notes.
+
+Use the [Contact.getNotesFormat()](../../com.aspose.email/contact\#getNotesFormat--) property to specify whether text content should be treated as plain text or HTML. This affects how the text is rendered and displayed in contact management applications.
+
+```
+
+ Contact contact = new Contact();
+ contact.setGivenName("John");
+ contact.setSurname("Doe");
+
+ // Set notes as plain text
+ contact.setNotes("Regular text notes");
+ contact.setNotesFormat(TextFormat.Text);
+
+ // Set notes as HTML
+ contact.setNotes("<p>HTML <strong>formatted</strong> notes</p>");
+ contact.setNotesFormat(TextFormat.Html);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [Html](#Html) | The html format. |
-| [Text](#Text) | The plain text. |
+| [Html](#Html) | The HTML format. |
+| [Text](#Text) | The plain text format. |
 ## Methods
 
 | Method | Description |
@@ -72,7 +90,7 @@ public static final int Html
 ```
 
 
-The html format.
+The HTML format. Text content is stored as HTML and can include formatting tags.
 
 ### Text {#Text}
 ```
@@ -80,7 +98,7 @@ public static final int Text
 ```
 
 
-The plain text.
+The plain text format. Text content is stored and displayed as plain text without any formatting.
 
 ### Clone() {#Clone--}
 ```

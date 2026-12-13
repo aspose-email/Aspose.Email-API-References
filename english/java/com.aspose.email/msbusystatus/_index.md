@@ -1,9 +1,9 @@
 ---
 title: MSBusyStatus
 second_title: Aspose.Email for Java API Reference
-description: Specifies the BUSY status of an appointment.
+description: Defines how the time of an event is shown in a calendar as used by Microsoft Outlook and Exchange the X-MICROSOFT-CDO-BUSYSTATUS property.
 type: docs
-weight: 379
+weight: 382
 url: /java/com.aspose.email/msbusystatus/
 ---
 
@@ -13,18 +13,32 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class MSBusyStatus extends System.Enum
 ```
 
-Specifies the BUSY status of an appointment.
+Defines how the time of an event is shown in a calendar, as used by Microsoft Outlook and Exchange (the X-MICROSOFT-CDO-BUSYSTATUS property).
+
+This value controls the availability that other users see for the period of the event when they look at free/busy information, for example while scheduling a meeting.
+
+It describes how the owner of the calendar shows the time. To suggest how attendees should show the time of a meeting, the organizer uses [MSIntendedStatus](../../com.aspose.email/msintendedstatus) instead. To describe the state of the event itself, use [AppointmentStatus](../../com.aspose.email/appointmentstatus).
+
+```
+
+ Appointment appointment = new Appointment("Room 112",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+ appointment.setMicrosoftBusyStatus(MSBusyStatus.Busy);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Busy](#Busy) | Busy |
+| [Busy](#Busy) | The time is shown as busy. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [Free](#Free) | Free |
-| [NotDefined](#NotDefined) | Value is not defined |
-| [Oof](#Oof) | Out of office |
-| [Tentative](#Tentative) | Tentative |
-| [WorkingElsewhere](#WorkingElsewhere) | Working in a location away from the office |
+| [Free](#Free) | The time is shown as free. |
+| [NotDefined](#NotDefined) | The status is not set. |
+| [Oof](#Oof) | The time is shown as out of office. |
+| [Tentative](#Tentative) | The time is shown as tentative. |
+| [WorkingElsewhere](#WorkingElsewhere) | The time is shown as working elsewhere. |
 ## Methods
 
 | Method | Description |
@@ -70,7 +84,7 @@ public static final int Busy
 ```
 
 
-Busy
+The time is shown as busy. The period is taken and other meetings should not be scheduled in it.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -84,7 +98,7 @@ public static final int Free
 ```
 
 
-Free
+The time is shown as free. The period stays available for other meetings.
 
 ### NotDefined {#NotDefined}
 ```
@@ -92,7 +106,7 @@ public static final int NotDefined
 ```
 
 
-Value is not defined
+The status is not set. The X-MICROSOFT-CDO-BUSYSTATUS property is not written.
 
 ### Oof {#Oof}
 ```
@@ -100,7 +114,7 @@ public static final int Oof
 ```
 
 
-Out of office
+The time is shown as out of office. The user is away and unavailable for the period.
 
 ### Tentative {#Tentative}
 ```
@@ -108,7 +122,7 @@ public static final int Tentative
 ```
 
 
-Tentative
+The time is shown as tentative. The period has a provisional commitment that may still change.
 
 ### WorkingElsewhere {#WorkingElsewhere}
 ```
@@ -116,7 +130,7 @@ public static final int WorkingElsewhere
 ```
 
 
-Working in a location away from the office
+The time is shown as working elsewhere. The user is working, but not at the usual location.
 
 ### Clone() {#Clone--}
 ```

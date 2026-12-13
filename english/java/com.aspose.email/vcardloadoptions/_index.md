@@ -1,9 +1,9 @@
 ---
 title: VCardLoadOptions
 second_title: Aspose.Email for Java API Reference
-description: This is class that allow the user to specify additional options when loading a VCardContact.
+description: Represents additional options for loading a .
 type: docs
-weight: 745
+weight: 756
 url: /java/com.aspose.email/vcardloadoptions/
 ---
 
@@ -13,7 +13,18 @@ java.lang.Object
 public class VCardLoadOptions
 ```
 
-This is class that allow the user to specify additional options when loading a VCardContact.
+Represents additional options for loading a [VCardContact](../../com.aspose.email/vcardcontact).
+
+Pass an instance of this class to one of the  load  methods of [VCardContact](../../com.aspose.email/vcardcontact). At present the only setting is \#getPreferredEncoding().getPreferredEncoding(), which is needed for files that hold non-ASCII text without saying which encoding they use.
+
+```
+
+ VCardLoadOptions loadOptions = new VCardLoadOptions();
+ loadOptions.setPreferredEncoding(java.nio.charset.StandardCharsets.UTF_8);
+
+ VCardContact contact = VCardContact.load("john-doe.vcf", loadOptions);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -25,11 +36,11 @@ This is class that allow the user to specify additional options when loading a V
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getPreferredEncoding()](#getPreferredEncoding--) | File encoding. |
+| [getPreferredEncoding()](#getPreferredEncoding--) | Gets the encoding to read the vCard file in. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setPreferredEncoding(Charset value)](#setPreferredEncoding-java.nio.charset.Charset-) | File encoding. |
+| [setPreferredEncoding(Charset value)](#setPreferredEncoding-java.nio.charset.Charset-) | Sets the encoding to read the vCard file in. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -71,10 +82,12 @@ public final Charset getPreferredEncoding()
 ```
 
 
-File encoding.
+Gets the encoding to read the vCard file in.
+
+Set this property for a file whose text is not ASCII and that carries no encoding of its own, which is common in vCard 2.1 files written by older applications.
 
 **Returns:**
-java.nio.charset.Charset
+java.nio.charset.Charset - The  java.nio.charset.Charset  to use, or  null  to let the loader work the encoding out from the file.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -107,12 +120,14 @@ public final void setPreferredEncoding(Charset value)
 ```
 
 
-File encoding.
+Sets the encoding to read the vCard file in.
+
+Set this property for a file whose text is not ASCII and that carries no encoding of its own, which is common in vCard 2.1 files written by older applications.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.nio.charset.Charset |  |
+| value | java.nio.charset.Charset | The  java.nio.charset.Charset  to use, or  null  to let the loader work the encoding out from the file. |
 
 ### toString() {#toString--}
 ```

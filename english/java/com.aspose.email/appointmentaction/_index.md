@@ -1,7 +1,7 @@
 ---
 title: AppointmentAction
 second_title: Aspose.Email for Java API Reference
-description: Enumerates appointments methods
+description: Specifies whether a calendar message creates updates or cancels an event.
 type: docs
 weight: 34
 url: /java/com.aspose.email/appointmentaction/
@@ -13,15 +13,17 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class AppointmentAction extends System.Enum
 ```
 
-Enumerates appointments methods
+Specifies whether a calendar message creates, updates, or cancels an event.
+
+This enumeration is used with [AppointmentIcsSaveOptions.getAction()](../../com.aspose.email/appointmenticssaveoptions\#getAction--) to control how an appointment is saved to an iCalendar file.
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Cancel](#Cancel) | Cancel method |
-| [Create](#Create) | Create method |
+| [Cancel](#Cancel) | Cancels an existing event. |
+| [Create](#Create) | Creates the event: a meeting request. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [Update](#Update) | Update method |
+| [Update](#Update) | Updates an existing event with new changes. |
 ## Methods
 
 | Method | Description |
@@ -67,7 +69,9 @@ public static final int Cancel
 ```
 
 
-Cancel method
+Cancels an existing event.
+
+Use this value when canceling an appointment. The iCalendar STATUS property is set to CANCELLED.
 
 ### Create {#Create}
 ```
@@ -75,7 +79,9 @@ public static final int Create
 ```
 
 
-Create method
+Creates the event: a meeting request.
+
+Use this value when saving a new appointment to an iCalendar file.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -89,7 +95,9 @@ public static final int Update
 ```
 
 
-Update method
+Updates an existing event with new changes.
+
+Use this value when updating an existing appointment in an iCalendar file. The SEQUENCE property is incremented.
 
 ### Clone() {#Clone--}
 ```

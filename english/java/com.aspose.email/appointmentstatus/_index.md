@@ -1,7 +1,7 @@
 ---
 title: AppointmentStatus
 second_title: Aspose.Email for Java API Reference
-description: Defines the overall status or confirmation for the appointment.
+description: Defines the overall confirmation status of an event the iCalendar STATUS property.
 type: docs
 weight: 49
 url: /java/com.aspose.email/appointmentstatus/
@@ -13,16 +13,30 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class AppointmentStatus extends System.Enum
 ```
 
-Defines the overall status or confirmation for the appointment.
+Defines the overall confirmation status of an event (the iCalendar STATUS property).
+
+The status describes whether the event has been confirmed by the organizer, is still tentative, or has been called off. It is stored in the STATUS property of the VEVENT component, as defined in RFC 5545.
+
+Unlike [MSBusyStatus](../../com.aspose.email/msbusystatus), which controls how the time is displayed in a calendar, this value describes the state of the event itself.
+
+```
+
+ Appointment appointment = new Appointment("Room 112",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+ appointment.setStatus(AppointmentStatus.Confirmed);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Cancelled](#Cancelled) | Indicates journal is removed. |
-| [Confirmed](#Confirmed) | Indicates event is definite. |
+| [Cancelled](#Cancelled) | The event is cancelled. |
+| [Confirmed](#Confirmed) | The event is confirmed. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [NotDefined](#NotDefined) | Value is not defined |
-| [Tentative](#Tentative) | Indicates event is tentative. |
+| [NotDefined](#NotDefined) | The status is not set. |
+| [Tentative](#Tentative) | The event is tentative. |
 ## Methods
 
 | Method | Description |
@@ -68,7 +82,7 @@ public static final int Cancelled
 ```
 
 
-Indicates journal is removed. or Indicates to-do was cancelled. or Indicates event was cancelled.
+The event is cancelled. It is kept in the calendar so that attendees are notified that it will not take place.
 
 ### Confirmed {#Confirmed}
 ```
@@ -76,7 +90,7 @@ public static final int Confirmed
 ```
 
 
-Indicates event is definite.
+The event is confirmed. The organizer has committed to it and it is expected to take place as scheduled.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -90,7 +104,7 @@ public static final int NotDefined
 ```
 
 
-Value is not defined
+The status is not set. The STATUS property is not written to the iCalendar file.
 
 ### Tentative {#Tentative}
 ```
@@ -98,7 +112,7 @@ public static final int Tentative
 ```
 
 
-Indicates event is tentative.
+The event is tentative. The organizer has not confirmed it yet, so it may still be changed or cancelled.
 
 ### Clone() {#Clone--}
 ```

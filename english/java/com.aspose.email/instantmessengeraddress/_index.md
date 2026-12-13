@@ -1,9 +1,9 @@
 ---
 title: InstantMessengerAddress
 second_title: Aspose.Email for Java API Reference
-description: Represents an instant messanger address.
+description: Represents an instant messenger address with properties for category and preference.
 type: docs
-weight: 353
+weight: 356
 url: /java/com.aspose.email/instantmessengeraddress/
 ---
 
@@ -16,7 +16,31 @@ java.lang.Comparable, com.aspose.ms.System.IEquatable
 public class InstantMessengerAddress implements Comparable<InstantMessengerAddress>, System.IEquatable<InstantMessengerAddress>
 ```
 
-Represents an instant messanger address.
+Represents an instant messenger address with properties for category and preference.
+
+This class stores instant messenger account information with properties to classify the service (e.g., Skype, ICQ, Windows Live) using \#getCategory().getCategory() and to mark the primary account using \#getPrefered().getPrefered().
+
+Use this class to manage instant messenger contacts in contact information, particularly when working with [Contact.getInstantMessengers()](../../com.aspose.email/contact\#getInstantMessengers--) or [InstantMessengerList](../../com.aspose.email/instantmessengerlist).
+
+```
+
+ // Create instant messenger addresses with different categories
+ InstantMessengerAddress skypeAccount = new InstantMessengerAddress();
+ skypeAccount.setAddress("john.doe.skype");
+ skypeAccount.setCategory(InstantMessengerCategory.getSkype());
+ skypeAccount.setPrefered(true);
+
+ InstantMessengerAddress windowsLive = new InstantMessengerAddress();
+ windowsLive.setAddress("john.doe@hotmail.com");
+ windowsLive.setCategory(InstantMessengerCategory.getMSN());
+ windowsLive.setPrefered(false);
+
+ // Add to contact
+ Contact contact = new Contact();
+ contact.getInstantMessengers().add(skypeAccount);
+ contact.getInstantMessengers().add(windowsLive);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -30,19 +54,19 @@ Represents an instant messanger address.
 | [equals(InstantMessengerAddress obj)](#equals-com.aspose.email.InstantMessengerAddress-) | Determines whether the specified Object is equal to the current Object. |
 | [equals(InstantMessengerAddress x, InstantMessengerAddress y)](#equals-com.aspose.email.InstantMessengerAddress-com.aspose.email.InstantMessengerAddress-) | Determines whether the specified object instances are considered equal. |
 | [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified Object is equal to the current Object. |
-| [getAddress()](#getAddress--) | Gets or sets an instant messanger address |
-| [getCategory()](#getCategory--) | Gets or sets an object category |
+| [getAddress()](#getAddress--) | Gets the instant messenger address. |
+| [getCategory()](#getCategory--) | Gets the category of this entry. |
 | [getClass()](#getClass--) |  |
-| [getPrefered()](#getPrefered--) | Gets or sets a value which defines whether object is preferred. |
+| [getPrefered()](#getPrefered--) | Gets a value which defines whether this entry is the preferred one of its category. |
 | [hashCode()](#hashCode--) | GetHashCode returns a hash function for this object. |
 | [hashCode(InstantMessengerAddress obj)](#hashCode-com.aspose.email.InstantMessengerAddress-) | GetHashCode returns a hash function for specified object. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [op_Equality(InstantMessengerAddress a, InstantMessengerAddress b)](#op-Equality-com.aspose.email.InstantMessengerAddress-com.aspose.email.InstantMessengerAddress-) | Determines whether the specified objects are equal. |
 | [op_Inequality(InstantMessengerAddress a, InstantMessengerAddress b)](#op-Inequality-com.aspose.email.InstantMessengerAddress-com.aspose.email.InstantMessengerAddress-) | Determines whether the specified objects are not equal. |
-| [setAddress(String value)](#setAddress-java.lang.String-) | Gets or sets an instant messanger address |
-| [setCategory(InstantMessengerCategory value)](#setCategory-com.aspose.email.InstantMessengerCategory-) | Gets or sets an object category |
-| [setPrefered(boolean value)](#setPrefered-boolean-) | Gets or sets a value which defines whether object is preferred. |
+| [setAddress(String value)](#setAddress-java.lang.String-) | Sets the instant messenger address. |
+| [setCategory(InstantMessengerCategory value)](#setCategory-com.aspose.email.InstantMessengerCategory-) | Sets the category of this entry. |
+| [setPrefered(boolean value)](#setPrefered-boolean-) | Sets a value which defines whether this entry is the preferred one of its category. |
 | [toString()](#toString--) | Returns a string that represents the current object. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -67,7 +91,7 @@ Compares the current instance with another object of the same type and returns a
 | obj | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | An object to compare with this instance, or null. |
 
 **Returns:**
-int - This method returns: a value less than 0 if this is less than value 0 if this is equal to value a value greater than 0 if this is greater than value
+int - This method returns: a value less than 0 if this is less than value 0 if this is equal to value a value greater than 0 if this is greater than value.
 ### equals(InstantMessengerAddress obj) {#equals-com.aspose.email.InstantMessengerAddress-}
 ```
 public final boolean equals(InstantMessengerAddress obj)
@@ -120,20 +144,20 @@ public final String getAddress()
 ```
 
 
-Gets or sets an instant messanger address
+Gets the instant messenger address.
 
 **Returns:**
-java.lang.String
+java.lang.String - The identifier of the contact with the messaging service, such as a Skype name or a Jabber ID.
 ### getCategory() {#getCategory--}
 ```
 public final InstantMessengerCategory getCategory()
 ```
 
 
-Gets or sets an object category
+Gets the category of this entry.
 
 **Returns:**
-[InstantMessengerCategory](../../com.aspose.email/instantmessengercategory)
+[InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) - A [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) that says what this entry is for, such as a home or a work one.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -150,10 +174,12 @@ public final boolean getPrefered()
 ```
 
 
-Gets or sets a value which defines whether object is preferred.
+Gets a value which defines whether this entry is the preferred one of its category.
+
+The convenience properties of the containing list return the preferred entry of each category.
 
 **Returns:**
-boolean
+boolean -  true  when this is the entry to use before the others of the same category; otherwise,  false .
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -206,8 +232,8 @@ Determines whether the specified objects are equal.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | First object to compare |
-| b | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | Second object to compare |
+| a | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | First object to compare. |
+| b | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | Second object to compare. |
 
 **Returns:**
 boolean - Returns true if objects are equal, otherwise false.
@@ -222,8 +248,8 @@ Determines whether the specified objects are not equal.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | First object to compare |
-| b | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | Second object to compare |
+| a | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | First object to compare. |
+| b | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | Second object to compare. |
 
 **Returns:**
 boolean - Returns true if objects are not equal, otherwise false.
@@ -233,12 +259,12 @@ public final void setAddress(String value)
 ```
 
 
-Gets or sets an instant messanger address
+Sets the instant messenger address.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The identifier of the contact with the messaging service, such as a Skype name or a Jabber ID. |
 
 ### setCategory(InstantMessengerCategory value) {#setCategory-com.aspose.email.InstantMessengerCategory-}
 ```
@@ -246,12 +272,12 @@ public final void setCategory(InstantMessengerCategory value)
 ```
 
 
-Gets or sets an object category
+Sets the category of this entry.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) |  |
+| value | [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) | A [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) that says what this entry is for, such as a home or a work one. |
 
 ### setPrefered(boolean value) {#setPrefered-boolean-}
 ```
@@ -259,12 +285,14 @@ public final void setPrefered(boolean value)
 ```
 
 
-Gets or sets a value which defines whether object is preferred.
+Sets a value which defines whether this entry is the preferred one of its category.
+
+The convenience properties of the containing list return the preferred entry of each category.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | boolean |  |
+| value | boolean |  true  when this is the entry to use before the others of the same category; otherwise,  false . |
 
 ### toString() {#toString--}
 ```

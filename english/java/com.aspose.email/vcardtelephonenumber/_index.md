@@ -1,37 +1,50 @@
 ---
 title: VCardTelephoneNumber
 second_title: Aspose.Email for Java API Reference
-description: Represents a vCard telephone number
+description: Represents the telephone number property of a vCard TEL.
 type: docs
-weight: 753
+weight: 764
 url: /java/com.aspose.email/vcardtelephonenumber/
 ---
 
 **Inheritance:**
-java.lang.Object
+java.lang.Object, [com.aspose.email.VCardHeaderInfo](../../com.aspose.email/vcardheaderinfo)
 ```
-public final class VCardTelephoneNumber
+public final class VCardTelephoneNumber extends VCardHeaderInfo
 ```
 
-Represents a vCard telephone number
+Represents the telephone number property of a vCard (TEL).
+
+The telephone numbers of a contact are held in [VCardContact.getTelephoneNumbers()](../../com.aspose.email/vcardcontact\#getTelephoneNumbers--). Set \#getTelephoneType().getTelephoneType() to say what kind of number it is; the value may combine several kinds.
+
+```
+
+ VCardTelephoneNumber number = new VCardTelephoneNumber();
+ number.setTelephoneNumber("+1 555 0100");
+ number.setTelephoneType(VCardTelephoneType.CELL | VCardTelephoneType.WORK);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardTelephoneNumber()](#VCardTelephoneNumber--) | Initializes a new instance of the [VCardTelephoneNumber](../../com.aspose.email/vcardtelephonenumber) class |
+| [VCardTelephoneNumber()](#VCardTelephoneNumber--) | Initializes a new instance of the [VCardTelephoneNumber](../../com.aspose.email/vcardtelephonenumber) class with no number and no type. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getTelephoneNumber()](#getTelephoneNumber--) | Gets or sets a telephone number |
-| [getTelephoneType()](#getTelephoneType--) | Gets or sets a telephone numer type |
+| [getParameters()](#getParameters--) | Gets the parameters of the property. |
+| [getTelephoneNumber()](#getTelephoneNumber--) | Gets the telephone number. |
+| [getTelephoneType()](#getTelephoneType--) | Gets the kind of the telephone number. |
+| [getValueLocation()](#getValueLocation--) | Gets whether the value of the property is stored in the vCard or referenced from it. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setTelephoneNumber(String value)](#setTelephoneNumber-java.lang.String-) | Gets or sets a telephone number |
-| [setTelephoneType(int value)](#setTelephoneType-int-) | Gets or sets a telephone numer type |
+| [setTelephoneNumber(String value)](#setTelephoneNumber-java.lang.String-) | Sets the telephone number. |
+| [setTelephoneType(int value)](#setTelephoneType-int-) | Sets the kind of the telephone number. |
+| [setValueLocation(int value)](#setValueLocation-int-) | Sets whether the value of the property is stored in the vCard or referenced from it. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -42,7 +55,7 @@ public VCardTelephoneNumber()
 ```
 
 
-Initializes a new instance of the [VCardTelephoneNumber](../../com.aspose.email/vcardtelephonenumber) class
+Initializes a new instance of the [VCardTelephoneNumber](../../com.aspose.email/vcardtelephonenumber) class with no number and no type.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -69,26 +82,48 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getParameters() {#getParameters--}
+```
+public final List<String> getParameters()
+```
+
+
+Gets the parameters of the property.
+
+The collection has no setter, but its contents can be changed. Use it for the parameters that have no member of their own, such as a language or an encoding.
+
+**Returns:**
+java.util.List<java.lang.String> - A list of the parameters as they appear in the vCard file, which is empty for a new property.
 ### getTelephoneNumber() {#getTelephoneNumber--}
 ```
 public final String getTelephoneNumber()
 ```
 
 
-Gets or sets a telephone number
+Gets the telephone number.
 
 **Returns:**
-java.lang.String
+java.lang.String - The number as it is dialled, for example "+1 555 0100".
 ### getTelephoneType() {#getTelephoneType--}
 ```
 public final int getTelephoneType()
 ```
 
 
-Gets or sets a telephone numer type
+Gets the kind of the telephone number.
 
 **Returns:**
-int
+int - A combination of [VCardTelephoneType](../../com.aspose.email/vcardtelephonetype) values, for example a mobile number that is also the preferred one.
+### getValueLocation() {#getValueLocation--}
+```
+public final int getValueLocation()
+```
+
+
+Gets whether the value of the property is stored in the vCard or referenced from it.
+
+**Returns:**
+int - A [VCardValueLocation](../../com.aspose.email/vcardvaluelocation) value; the default is [VCardValueLocation.INLINE](../../com.aspose.email/vcardvaluelocation\#INLINE).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -121,12 +156,12 @@ public final void setTelephoneNumber(String value)
 ```
 
 
-Gets or sets a telephone number
+Sets the telephone number.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The number as it is dialled, for example "+1 555 0100". |
 
 ### setTelephoneType(int value) {#setTelephoneType-int-}
 ```
@@ -134,12 +169,25 @@ public final void setTelephoneType(int value)
 ```
 
 
-Gets or sets a telephone numer type
+Sets the kind of the telephone number.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | A combination of [VCardTelephoneType](../../com.aspose.email/vcardtelephonetype) values, for example a mobile number that is also the preferred one. |
+
+### setValueLocation(int value) {#setValueLocation-int-}
+```
+public final void setValueLocation(int value)
+```
+
+
+Sets whether the value of the property is stored in the vCard or referenced from it.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | A [VCardValueLocation](../../com.aspose.email/vcardvaluelocation) value; the default is [VCardValueLocation.INLINE](../../com.aspose.email/vcardvaluelocation\#INLINE). |
 
 ### toString() {#toString--}
 ```

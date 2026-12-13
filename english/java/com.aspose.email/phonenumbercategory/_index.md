@@ -1,9 +1,9 @@
 ---
 title: PhoneNumberCategory
 second_title: Aspose.Email for Java API Reference
-description: Represents category for a phone number
+description: Represents a category for a phone number such as Home Work Mobile or Fax.
 type: docs
-weight: 590
+weight: 594
 url: /java/com.aspose.email/phonenumbercategory/
 ---
 
@@ -16,7 +16,30 @@ com.aspose.ms.System.IEquatable
 public class PhoneNumberCategory implements System.IEquatable<PhoneNumberCategory>
 ```
 
-Represents category for a phone number
+Represents a category for a phone number, such as Home, Work, Mobile, or Fax.
+
+This class provides predefined category values for various phone number types (Home, Work, Mobile, Fax, Pager, etc.) and supports custom categories through the constructor. Use the [PhoneNumber.getCategory()](../../com.aspose.email/phonenumber\#getCategory--) property to specify the category of a phone number in a contact.
+
+The predefined categories correspond to common phone number types used by Microsoft Exchange and other contact management applications.
+
+```
+
+ // Create phone numbers with different categories
+ PhoneNumber workPhone = new PhoneNumber();
+ workPhone.setNumber("+1 (555) 123-4567");
+ workPhone.setCategory(PhoneNumberCategory.getWork());
+
+ PhoneNumber mobilePhone = new PhoneNumber();
+ mobilePhone.setNumber("+1 (555) 987-6543");
+ mobilePhone.setCategory(PhoneNumberCategory.getMobile());
+
+ // Create a custom category
+ PhoneNumberCategory customCategory = new PhoneNumberCategory("Voyager");
+ PhoneNumber satellitePhone = new PhoneNumber();
+ satellitePhone.setNumber("+1 (555) 555-1234");
+ satellitePhone.setCategory(customCategory);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -26,56 +49,56 @@ Represents category for a phone number
 
 | Field | Description |
 | --- | --- |
-| [ASSISTANT_VALUE](#ASSISTANT-VALUE) | String value for 'Assistant' category |
-| [CALLBACK_VALUE](#CALLBACK-VALUE) | String value for 'Callback' category |
-| [CAR_VALUE](#CAR-VALUE) | String value for 'Car' category |
-| [COMPANY_VALUE](#COMPANY-VALUE) | String value for 'Company' category |
-| [CUSTOM_VALUE](#CUSTOM-VALUE) | String value for 'Custom' category |
-| [FAX_VALUE](#FAX-VALUE) | String value for 'Fax' category |
-| [HOME_FAX_VALUE](#HOME-FAX-VALUE) | String value for 'Fax' category |
-| [HOME_VALUE](#HOME-VALUE) | String value for 'Home' category |
-| [ISDN_VALUE](#ISDN-VALUE) | String value for 'Isdn' category |
-| [MOBILE_VALUE](#MOBILE-VALUE) | String value for 'Mobile' category |
-| [OFFICE_VALUE](#OFFICE-VALUE) | String value for 'Office' category |
-| [PAGER_VALUE](#PAGER-VALUE) | String value for 'Pager' category |
-| [PRIMARY_VALUE](#PRIMARY-VALUE) | String value for 'Primary' category |
-| [RADIO_VALUE](#RADIO-VALUE) | String value for 'Radio' category |
-| [TELEX_VALUE](#TELEX-VALUE) | String value for 'Telex' category |
-| [TTY_TDD_VALUE](#TTY-TDD-VALUE) | String value for 'TtyTdd' category |
-| [WORK_FAX_VALUE](#WORK-FAX-VALUE) | String value for 'Fax' category |
-| [WORK_VALUE](#WORK-VALUE) | String value for 'Work' category |
+| [ASSISTANT_VALUE](#ASSISTANT-VALUE) | The string value for the 'Assistant' category. |
+| [CALLBACK_VALUE](#CALLBACK-VALUE) | The string value for the 'Callback' category. |
+| [CAR_VALUE](#CAR-VALUE) | The string value for the 'Car' category. |
+| [COMPANY_VALUE](#COMPANY-VALUE) | The string value for the 'Company' category. |
+| [CUSTOM_VALUE](#CUSTOM-VALUE) | The string value for the 'Custom' category. |
+| [FAX_VALUE](#FAX-VALUE) | The string value for the 'Fax' category. |
+| [HOME_FAX_VALUE](#HOME-FAX-VALUE) | The string value for the 'HomeFax' category. |
+| [HOME_VALUE](#HOME-VALUE) | The string value for the 'Home' category. |
+| [ISDN_VALUE](#ISDN-VALUE) | The string value for the 'Isdn' category. |
+| [MOBILE_VALUE](#MOBILE-VALUE) | The string value for the 'Mobile' category. |
+| [OFFICE_VALUE](#OFFICE-VALUE) | The string value for the 'Office' category. |
+| [PAGER_VALUE](#PAGER-VALUE) | The string value for the 'Pager' category. |
+| [PRIMARY_VALUE](#PRIMARY-VALUE) | The string value for the 'Primary' category. |
+| [RADIO_VALUE](#RADIO-VALUE) | The string value for the 'Radio' category. |
+| [TELEX_VALUE](#TELEX-VALUE) | The string value for the 'Telex' category. |
+| [TTY_TDD_VALUE](#TTY-TDD-VALUE) | The string value for the 'TtyTdd' category. |
+| [WORK_FAX_VALUE](#WORK-FAX-VALUE) | The string value for the 'WorkFax' category. |
+| [WORK_VALUE](#WORK-VALUE) | The string value for the 'Work' category. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [equals(PhoneNumberCategory other)](#equals-com.aspose.email.PhoneNumberCategory-) | Determines whether the specified object is equal to the current object. |
-| [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified Object is equal to the current Object. |
-| [getAssistant()](#getAssistant--) | Assistant phone number |
-| [getCallback()](#getCallback--) | Callback phone number |
-| [getCar()](#getCar--) | Car phone number |
+| [equals(PhoneNumberCategory other)](#equals-com.aspose.email.PhoneNumberCategory-) | Determines whether the specified category is equal to the current one. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified object is equal to the current object. |
+| [getAssistant()](#getAssistant--) | Gets the category of the phone number of the assistant of the contact. |
+| [getCallback()](#getCallback--) | Gets the category of a number to call the contact back on. |
+| [getCar()](#getCar--) | Gets the category of a phone number in the car of the contact. |
 | [getClass()](#getClass--) |  |
-| [getCompany()](#getCompany--) | Company phone number |
-| [getCustom()](#getCustom--) | Custom phone category |
-| [getDescription()](#getDescription--) | Gets description for the 'Custom' category of a phone number |
-| [getFax()](#getFax--) | Fax number |
-| [getHome()](#getHome--) | Home phone number |
-| [getHomeFax()](#getHomeFax--) | Home fax number |
-| [getIsdn()](#getIsdn--) | Isdn phone number |
-| [getMobile()](#getMobile--) | Mobile phone number |
-| [getOffice()](#getOffice--) | Office phone number |
-| [getPager()](#getPager--) | Pager number |
-| [getPrimary()](#getPrimary--) | Primary phone number |
-| [getRadio()](#getRadio--) | Radio phone number |
-| [getTelex()](#getTelex--) | Telex |
-| [getTtyTdd()](#getTtyTdd--) | Tty/Tdd |
-| [getValue()](#getValue--) | Gets category of a phone number |
-| [getWork()](#getWork--) | Work phone number |
-| [getWorkFax()](#getWorkFax--) | Work fax number |
-| [hashCode()](#hashCode--) | GetHashCode returns a hash function for this object. |
+| [getCompany()](#getCompany--) | Gets the category of the main phone number of the company of the contact. |
+| [getCustom()](#getCustom--) | Gets the category of a phone number whose kind none of the predefined categories covers. |
+| [getDescription()](#getDescription--) | Gets the description for the 'Custom' category of a phone number. |
+| [getFax()](#getFax--) | Gets the category of a fax number. |
+| [getHome()](#getHome--) | Gets the category of a home phone number. |
+| [getHomeFax()](#getHomeFax--) | Gets the category of a fax number at the home of the contact. |
+| [getIsdn()](#getIsdn--) | Gets the category of an ISDN phone number. |
+| [getMobile()](#getMobile--) | Gets the category of a mobile phone number. |
+| [getOffice()](#getOffice--) | Gets the category of a phone number in the office of the contact. |
+| [getPager()](#getPager--) | Gets the category of a pager number. |
+| [getPrimary()](#getPrimary--) | Gets the category of the phone number to use before all others. |
+| [getRadio()](#getRadio--) | Gets the category of a radio phone number. |
+| [getTelex()](#getTelex--) | Gets the category of a telex number. |
+| [getTtyTdd()](#getTtyTdd--) | Gets the category of a TTY/TDD number used by people with impaired hearing or speech. |
+| [getValue()](#getValue--) | Gets the category of a phone number. |
+| [getWork()](#getWork--) | Gets the category of a work phone number. |
+| [getWorkFax()](#getWorkFax--) | Gets the category of a fax number at the workplace of the contact. |
+| [hashCode()](#hashCode--) | Returns a hash code for this object. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(PhoneNumberCategory a, PhoneNumberCategory b)](#op-Equality-com.aspose.email.PhoneNumberCategory-com.aspose.email.PhoneNumberCategory-) | Determines whether the specified objects are equal. |
-| [op_Inequality(PhoneNumberCategory a, PhoneNumberCategory b)](#op-Inequality-com.aspose.email.PhoneNumberCategory-com.aspose.email.PhoneNumberCategory-) | Determines whether the specified objects are not equal. |
+| [op_Equality(PhoneNumberCategory a, PhoneNumberCategory b)](#op-Equality-com.aspose.email.PhoneNumberCategory-com.aspose.email.PhoneNumberCategory-) | Determines whether the specified categories are equal. |
+| [op_Inequality(PhoneNumberCategory a, PhoneNumberCategory b)](#op-Inequality-com.aspose.email.PhoneNumberCategory-com.aspose.email.PhoneNumberCategory-) | Determines whether the specified categories are not equal. |
 | [toString()](#toString--) | Returns a string that represents the current object. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -91,7 +114,7 @@ Initializes a new instance of the [PhoneNumberCategory](../../com.aspose.email/p
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| description | java.lang.String | Description for the 'Custom' category of a phone number |
+| description | java.lang.String | Description for the 'Custom' category of a phone number. |
 
 ### ASSISTANT_VALUE {#ASSISTANT-VALUE}
 ```
@@ -99,7 +122,7 @@ public static final String ASSISTANT_VALUE
 ```
 
 
-String value for 'Assistant' category
+The string value for the 'Assistant' category.
 
 ### CALLBACK_VALUE {#CALLBACK-VALUE}
 ```
@@ -107,7 +130,7 @@ public static final String CALLBACK_VALUE
 ```
 
 
-String value for 'Callback' category
+The string value for the 'Callback' category.
 
 ### CAR_VALUE {#CAR-VALUE}
 ```
@@ -115,7 +138,7 @@ public static final String CAR_VALUE
 ```
 
 
-String value for 'Car' category
+The string value for the 'Car' category.
 
 ### COMPANY_VALUE {#COMPANY-VALUE}
 ```
@@ -123,7 +146,7 @@ public static final String COMPANY_VALUE
 ```
 
 
-String value for 'Company' category
+The string value for the 'Company' category.
 
 ### CUSTOM_VALUE {#CUSTOM-VALUE}
 ```
@@ -131,7 +154,7 @@ public static final String CUSTOM_VALUE
 ```
 
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ### FAX_VALUE {#FAX-VALUE}
 ```
@@ -139,7 +162,7 @@ public static final String FAX_VALUE
 ```
 
 
-String value for 'Fax' category
+The string value for the 'Fax' category.
 
 ### HOME_FAX_VALUE {#HOME-FAX-VALUE}
 ```
@@ -147,7 +170,7 @@ public static final String HOME_FAX_VALUE
 ```
 
 
-String value for 'Fax' category
+The string value for the 'HomeFax' category.
 
 ### HOME_VALUE {#HOME-VALUE}
 ```
@@ -155,7 +178,7 @@ public static final String HOME_VALUE
 ```
 
 
-String value for 'Home' category
+The string value for the 'Home' category.
 
 ### ISDN_VALUE {#ISDN-VALUE}
 ```
@@ -163,7 +186,7 @@ public static final String ISDN_VALUE
 ```
 
 
-String value for 'Isdn' category
+The string value for the 'Isdn' category.
 
 ### MOBILE_VALUE {#MOBILE-VALUE}
 ```
@@ -171,7 +194,7 @@ public static final String MOBILE_VALUE
 ```
 
 
-String value for 'Mobile' category
+The string value for the 'Mobile' category.
 
 ### OFFICE_VALUE {#OFFICE-VALUE}
 ```
@@ -179,7 +202,7 @@ public static final String OFFICE_VALUE
 ```
 
 
-String value for 'Office' category
+The string value for the 'Office' category.
 
 ### PAGER_VALUE {#PAGER-VALUE}
 ```
@@ -187,7 +210,7 @@ public static final String PAGER_VALUE
 ```
 
 
-String value for 'Pager' category
+The string value for the 'Pager' category.
 
 ### PRIMARY_VALUE {#PRIMARY-VALUE}
 ```
@@ -195,7 +218,7 @@ public static final String PRIMARY_VALUE
 ```
 
 
-String value for 'Primary' category
+The string value for the 'Primary' category.
 
 ### RADIO_VALUE {#RADIO-VALUE}
 ```
@@ -203,7 +226,7 @@ public static final String RADIO_VALUE
 ```
 
 
-String value for 'Radio' category
+The string value for the 'Radio' category.
 
 ### TELEX_VALUE {#TELEX-VALUE}
 ```
@@ -211,7 +234,7 @@ public static final String TELEX_VALUE
 ```
 
 
-String value for 'Telex' category
+The string value for the 'Telex' category.
 
 ### TTY_TDD_VALUE {#TTY-TDD-VALUE}
 ```
@@ -219,7 +242,7 @@ public static final String TTY_TDD_VALUE
 ```
 
 
-String value for 'TtyTdd' category
+The string value for the 'TtyTdd' category.
 
 ### WORK_FAX_VALUE {#WORK-FAX-VALUE}
 ```
@@ -227,7 +250,7 @@ public static final String WORK_FAX_VALUE
 ```
 
 
-String value for 'Fax' category
+The string value for the 'WorkFax' category.
 
 ### WORK_VALUE {#WORK-VALUE}
 ```
@@ -235,11 +258,28 @@ public static final String WORK_VALUE
 ```
 
 
-String value for 'Work' category
+The string value for the 'Work' category.
 
 ### equals(PhoneNumberCategory other) {#equals-com.aspose.email.PhoneNumberCategory-}
 ```
 public boolean equals(PhoneNumberCategory other)
+```
+
+
+Determines whether the specified category is equal to the current one.
+
+Two 'Custom' categories are equal only when their descriptions are also equal, since the description is part of the string representation of a phone number category.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | The category to compare with the current one. |
+
+**Returns:**
+boolean -  true  if both categories have the same string representation; otherwise,  false .
+### equals(Object obj) {#equals-java.lang.Object-}
+```
+public boolean equals(Object obj)
 ```
 
 
@@ -248,55 +288,40 @@ Determines whether the specified object is equal to the current object.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| other | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | The object to compare with the current object. |
+| obj | java.lang.Object | The object to compare with the current object. |
 
 **Returns:**
-boolean - true if the specified object is equal to the current object; otherwise, false.
-### equals(Object obj) {#equals-java.lang.Object-}
-```
-public boolean equals(Object obj)
-```
-
-
-Determines whether the specified Object is equal to the current Object.
-
-**Parameters:**
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | java.lang.Object | The Object to compare with the current Object. |
-
-**Returns:**
-boolean - Returns a boolean indicating if the passed in object obj is Equal to this.
+boolean -  true  if  obj  is a [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) with the same string representation as this one; otherwise,  false .
 ### getAssistant() {#getAssistant--}
 ```
 public static PhoneNumberCategory getAssistant()
 ```
 
 
-Assistant phone number
+Gets the category of the phone number of the assistant of the contact.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Assistant".
 ### getCallback() {#getCallback--}
 ```
 public static PhoneNumberCategory getCallback()
 ```
 
 
-Callback phone number
+Gets the category of a number to call the contact back on.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Callback".
 ### getCar() {#getCar--}
 ```
 public static PhoneNumberCategory getCar()
 ```
 
 
-Car phone number
+Gets the category of a phone number in the car of the contact.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Car".
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -313,180 +338,182 @@ public static PhoneNumberCategory getCompany()
 ```
 
 
-Company phone number
+Gets the category of the main phone number of the company of the contact.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Company".
 ### getCustom() {#getCustom--}
 ```
 public static PhoneNumberCategory getCustom()
 ```
 
 
-Custom phone category
+Gets the category of a phone number whose kind none of the predefined categories covers.
+
+To give the custom category a name of its own, create an instance with [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) instead.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Custom".
 ### getDescription() {#getDescription--}
 ```
 public final String getDescription()
 ```
 
 
-Gets description for the 'Custom' category of a phone number
+Gets the description for the 'Custom' category of a phone number.
 
 **Returns:**
-java.lang.String
+java.lang.String - The name given to a custom category, or an empty string for one of the predefined categories.
 ### getFax() {#getFax--}
 ```
 public static PhoneNumberCategory getFax()
 ```
 
 
-Fax number
+Gets the category of a fax number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Fax".
 ### getHome() {#getHome--}
 ```
 public static PhoneNumberCategory getHome()
 ```
 
 
-Home phone number
+Gets the category of a home phone number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Home".
 ### getHomeFax() {#getHomeFax--}
 ```
 public static PhoneNumberCategory getHomeFax()
 ```
 
 
-Home fax number
+Gets the category of a fax number at the home of the contact.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "HomeFax".
 ### getIsdn() {#getIsdn--}
 ```
 public static PhoneNumberCategory getIsdn()
 ```
 
 
-Isdn phone number
+Gets the category of an ISDN phone number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Isdn".
 ### getMobile() {#getMobile--}
 ```
 public static PhoneNumberCategory getMobile()
 ```
 
 
-Mobile phone number
+Gets the category of a mobile phone number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Mobile".
 ### getOffice() {#getOffice--}
 ```
 public static PhoneNumberCategory getOffice()
 ```
 
 
-Office phone number
+Gets the category of a phone number in the office of the contact.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Office".
 ### getPager() {#getPager--}
 ```
 public static PhoneNumberCategory getPager()
 ```
 
 
-Pager number
+Gets the category of a pager number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Pager".
 ### getPrimary() {#getPrimary--}
 ```
 public static PhoneNumberCategory getPrimary()
 ```
 
 
-Primary phone number
+Gets the category of the phone number to use before all others.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Primary".
 ### getRadio() {#getRadio--}
 ```
 public static PhoneNumberCategory getRadio()
 ```
 
 
-Radio phone number
+Gets the category of a radio phone number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Radio".
 ### getTelex() {#getTelex--}
 ```
 public static PhoneNumberCategory getTelex()
 ```
 
 
-Telex
+Gets the category of a telex number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Telex".
 ### getTtyTdd() {#getTtyTdd--}
 ```
 public static PhoneNumberCategory getTtyTdd()
 ```
 
 
-Tty/Tdd
+Gets the category of a TTY/TDD number used by people with impaired hearing or speech.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "TtyTdd".
 ### getValue() {#getValue--}
 ```
 public final String getValue()
 ```
 
 
-Gets category of a phone number
+Gets the category of a phone number.
 
 **Returns:**
-java.lang.String
+java.lang.String - One of the predefined values, such as "Home" or "Mobile", or "Custom" for a category created with [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory).
 ### getWork() {#getWork--}
 ```
 public static PhoneNumberCategory getWork()
 ```
 
 
-Work phone number
+Gets the category of a work phone number.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "Work".
 ### getWorkFax() {#getWorkFax--}
 ```
 public static PhoneNumberCategory getWorkFax()
 ```
 
 
-Work fax number
+Gets the category of a fax number at the workplace of the contact.
 
 **Returns:**
-[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory)
+[PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) - A [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) whose \#getValue().getValue() is "WorkFax".
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
 ```
 
 
-GetHashCode returns a hash function for this object.
+Returns a hash code for this object.
 
 **Returns:**
-int - Returns a hash function for this object.
+int - A hash code calculated from the string representation of the category.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -509,32 +536,32 @@ public static boolean op_Equality(PhoneNumberCategory a, PhoneNumberCategory b)
 ```
 
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | First object to compare |
-| b | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | Second object to compare |
+| a | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | The first category to compare. |
+| b | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | The second category to compare. |
 
 **Returns:**
-boolean - Returns true if objects are equal, otherwise false.
+boolean -  true  if both categories have the same string representation, or both are  null ; otherwise,  false .
 ### op_Inequality(PhoneNumberCategory a, PhoneNumberCategory b) {#op-Inequality-com.aspose.email.PhoneNumberCategory-com.aspose.email.PhoneNumberCategory-}
 ```
 public static boolean op_Inequality(PhoneNumberCategory a, PhoneNumberCategory b)
 ```
 
 
-Determines whether the specified objects are not equal.
+Determines whether the specified categories are not equal.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | First object to compare |
-| b | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | Second object to compare |
+| a | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | The first category to compare. |
+| b | [PhoneNumberCategory](../../com.aspose.email/phonenumbercategory) | The second category to compare. |
 
 **Returns:**
-boolean - Returns true if objects are not equal, otherwise false.
+boolean -  true  if the categories have different string representations; otherwise,  false .
 ### toString() {#toString--}
 ```
 public String toString()
@@ -544,7 +571,7 @@ public String toString()
 Returns a string that represents the current object.
 
 **Returns:**
-java.lang.String - Returns a string that represents the current object.
+java.lang.String - The value of the category, followed by the description in parentheses when the category is 'Custom' and a description was given.
 ### wait() {#wait--}
 ```
 public final void wait()

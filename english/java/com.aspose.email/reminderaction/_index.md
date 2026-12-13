@@ -1,9 +1,9 @@
 ---
 title: ReminderAction
 second_title: Aspose.Email for Java API Reference
-description: Defines the action to be invoked when an alarm is triggered.
+description: Defines what happens when a reminder triggers the iCalendar ACTION property.
 type: docs
-weight: 624
+weight: 629
 url: /java/com.aspose.email/reminderaction/
 ---
 
@@ -13,17 +13,30 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class ReminderAction extends System.Enum
 ```
 
-Defines the action to be invoked when an alarm is triggered.
+Defines what happens when a reminder triggers (the iCalendar ACTION property).
+
+These values determine the type of notification that occurs when a reminder triggers. Each action type supports different properties - for example, \#Email.Email actions support [AppointmentReminder.getAttendees()](../../com.aspose.email/appointmentreminder\#getAttendees--) and [AppointmentReminder.getAttachments()](../../com.aspose.email/appointmentreminder\#getAttachments--), while \#Audio.Audio actions support [AppointmentReminder.getAttachments()](../../com.aspose.email/appointmentreminder\#getAttachments--) for the sound file.
+
+Use the [AppointmentReminder.getAction()](../../com.aspose.email/appointmentreminder\#getAction--) property to set how you want reminders to notify you.
+
+```
+
+ AppointmentReminder reminder = new AppointmentReminder();
+ reminder.setAction(ReminderAction.Email);
+ reminder.setDescription("Meeting starting soon");
+ reminder.getAttendees().addItem(new ReminderAttendee("attendee@domain.com"));
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Audio](#Audio) | Audio action. |
-| [Display](#Display) | Display action. |
-| [Email](#Email) | Email action. |
+| [Audio](#Audio) | Plays a sound. |
+| [Display](#Display) | Shows a message dialog. |
+| [Email](#Email) | Sends an email notification. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [None](#None) | None action. |
-| [Procedure](#Procedure) | Procedure action. |
+| [None](#None) | Does nothing. |
+| [Procedure](#Procedure) | Runs a procedure or script. |
 ## Methods
 
 | Method | Description |
@@ -69,7 +82,7 @@ public static final int Audio
 ```
 
 
-Audio action.
+Plays a sound. Use with [AppointmentReminder.getAttachments()](../../com.aspose.email/appointmentreminder\#getAttachments--) to specify the sound file.
 
 ### Display {#Display}
 ```
@@ -77,7 +90,7 @@ public static final int Display
 ```
 
 
-Display action.
+Shows a message dialog. The message text is specified in [AppointmentReminder.getDescription()](../../com.aspose.email/appointmentreminder\#getDescription--).
 
 ### Email {#Email}
 ```
@@ -85,7 +98,7 @@ public static final int Email
 ```
 
 
-Email action.
+Sends an email notification. Use [AppointmentReminder.getAttendees()](../../com.aspose.email/appointmentreminder\#getAttendees--) to specify recipients and [AppointmentReminder.getDescription()](../../com.aspose.email/appointmentreminder\#getDescription--) for the message body.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -99,7 +112,7 @@ public static final int None
 ```
 
 
-None action.
+Does nothing. No notification occurs when the reminder triggers.
 
 ### Procedure {#Procedure}
 ```
@@ -107,7 +120,7 @@ public static final int Procedure
 ```
 
 
-Procedure action.
+Runs a procedure or script. Not commonly supported by all calendar applications.
 
 ### Clone() {#Clone--}
 ```

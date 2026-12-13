@@ -3,7 +3,7 @@ title: ByNumberCollection
 second_title: Aspose.Email for Java API Reference
 description: Represents a set of months weeks days hours minutes or seconds in a recurrence rule.
 type: docs
-weight: 90
+weight: 91
 url: /java/com.aspose.email/bynumbercollection/
 ---
 
@@ -15,17 +15,23 @@ public class ByNumberCollection extends System.Collections.Generic.List<Integer>
 
 Represents a set of months, weeks, days, hours, minutes or seconds in a recurrence rule.
 
---------------------
+Corresponds to various BYXXX parts such as BYMONTH or BYMONTHDAY of a recurrence rule.
 
+Most of the ByXXX properties of [RecurrenceRule](../../com.aspose.email/recurrencerule) are implemented as ByNumberCollection.
 
+Each instance knows the range its time unit allows and rejects a value outside it, so a collection of months accepts 1 to 12 while a collection of minutes accepts 0 to 59. The collection cannot be created directly; take it from the property of [RecurrenceRule](../../com.aspose.email/recurrencerule) you need.
 
-Corresponds to various BYXXX parts such as BYDAY, BYMONTH of a recurrence rule.
+This example repeats an event on the 1st and the 15th of January and July.
 
+```
+
+ CalendarRecurrence recurrence = new CalendarRecurrence();
+ RecurrenceRule rule = recurrence.getRRules().add();
+ rule.setFrequency(Frequency.Yearly);
+ rule.getByMonth().add(new int[] { 1, 7 });
+ rule.getByMonthDay().add(new int[] { 1, 15 });
  
-
-Most of the ByXXX properties of \{@link RecurrenceRule\} are implemented as ByNumberCollection.
-
-
+```
 ## Methods
 
 | Method | Description |
@@ -37,12 +43,12 @@ Most of the ByXXX properties of \{@link RecurrenceRule\} are implemented as ByNu
 | [add(T arg0)](#add-T-) |  |
 | [add(int value)](#add-int-) | Adds a month, week, day, hour, minute or second to the collection. |
 | [add(int arg0, T arg1)](#add-int-T-) |  |
-| [add(int[] values)](#add-int---) | Adds an array of month, week, day, hour, minute or second to the collection. |
+| [add(int[] values)](#add-int---) | Adds several months, weeks, days, hours, minutes or seconds to the collection at once. |
 | [addAll(int arg0, Collection<? extends T> arg1)](#addAll-int-java.util.Collection---extends-T--) |  |
 | [addAll(Collection<? extends T> arg0)](#addAll-java.util.Collection---extends-T--) |  |
 | [addItem(T arg0)](#addItem-T-) |  |
 | [addRange(T[] arg0)](#addRange-T---) |  |
-| [addRange(System.Collections.Generic.IGenericEnumerable<T> arg0)](#addRange-com.aspose.ms.System.Collections.Generic.IGenericEnumerable-T--) |  |
+| [addRange(Iterable<T> arg0)](#addRange-java.lang.Iterable-T--) |  |
 | [asReadOnly()](#asReadOnly--) |  |
 | [binarySearch(T arg0)](#binarySearch-T-) |  |
 | [binarySearch(T arg0, Comparator<T> arg1)](#binarySearch-T-java.util.Comparator-T--) |  |
@@ -68,6 +74,14 @@ Most of the ByXXX properties of \{@link RecurrenceRule\} are implemented as ByNu
 | [findLastIndex(int arg0, System.Predicate<T> arg1)](#findLastIndex-int-com.aspose.ms.System.Predicate-T--) |  |
 | [findLastIndex(int arg0, int arg1, System.Predicate<T> arg2)](#findLastIndex-int-int-com.aspose.ms.System.Predicate-T--) |  |
 | [forEach(System.Action<T> arg0)](#forEach-com.aspose.ms.System.Action-T--) |  |
+| [fromPrimitiveArray(boolean[] arg0)](#fromPrimitiveArray-boolean---) |  |
+| [fromPrimitiveArray(byte[] arg0)](#fromPrimitiveArray-byte---) |  |
+| [fromPrimitiveArray(char[] arg0)](#fromPrimitiveArray-char---) |  |
+| [fromPrimitiveArray(double[] arg0)](#fromPrimitiveArray-double---) |  |
+| [fromPrimitiveArray(float[] arg0)](#fromPrimitiveArray-float---) |  |
+| [fromPrimitiveArray(int[] arg0)](#fromPrimitiveArray-int---) |  |
+| [fromPrimitiveArray(long[] arg0)](#fromPrimitiveArray-long---) |  |
+| [fromPrimitiveArray(short[] arg0)](#fromPrimitiveArray-short---) |  |
 | [get(int arg0)](#get-int-) |  |
 | [getCapacity()](#getCapacity--) |  |
 | [getClass()](#getClass--) |  |
@@ -80,12 +94,13 @@ Most of the ByXXX properties of \{@link RecurrenceRule\} are implemented as ByNu
 | [indexOf(Object arg0)](#indexOf-java.lang.Object-) |  |
 | [indexOfItem(T arg0)](#indexOfItem-T-) |  |
 | [insertItem(int arg0, T arg1)](#insertItem-int-T-) |  |
-| [insertRange(int arg0, System.Collections.Generic.IGenericEnumerable<T> arg1)](#insertRange-int-com.aspose.ms.System.Collections.Generic.IGenericEnumerable-T--) |  |
+| [insertRange(int arg0, Iterable<T> arg1)](#insertRange-int-java.lang.Iterable-T--) |  |
 | [isEmpty()](#isEmpty--) |  |
 | [isFixedSize()](#isFixedSize--) |  |
 | [isReadOnly()](#isReadOnly--) |  |
 | [isSynchronized()](#isSynchronized--) |  |
 | [iterator()](#iterator--) |  |
+| [iteratorJava()](#iteratorJava--) |  |
 | [lastIndexOf(T arg0, int arg1)](#lastIndexOf-T-int-) |  |
 | [lastIndexOf(T arg0, int arg1, int arg2)](#lastIndexOf-T-int-int-) |  |
 | [lastIndexOf(Object arg0)](#lastIndexOf-java.lang.Object-) |  |
@@ -202,18 +217,12 @@ public final int add(int value)
 
 Adds a month, week, day, hour, minute or second to the collection.
 
+The valid range depends on the time unit of the collection. Where the unit allows it, a negative value counts back from the end of the period, so -1 is its last day, month or week.
+
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int | The value to add.
-
---------------------
-
-
-
-Throws an exception if the value is outside of the valid range for the time unit of this collection.
-
- |
+| value | int | The value to add. |
 
 **Returns:**
 int - The zero-based index of the newly added item.
@@ -237,12 +246,14 @@ public final void add(int[] values)
 ```
 
 
-Adds an array of month, week, day, hour, minute or second to the collection.
+Adds several months, weeks, days, hours, minutes or seconds to the collection at once.
+
+The values are added in order, so the ones before an offending value are kept when the call fails.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| values | int[] | The values. |
+| values | int[] | The values to add. |
 
 ### addAll(int arg0, Collection<? extends T> arg1) {#addAll-int-java.util.Collection---extends-T--}
 ```
@@ -301,9 +312,9 @@ public void addRange(T[] arg0)
 | --- | --- | --- |
 | arg0 | T[] |  |
 
-### addRange(System.Collections.Generic.IGenericEnumerable<T> arg0) {#addRange-com.aspose.ms.System.Collections.Generic.IGenericEnumerable-T--}
+### addRange(Iterable<T> arg0) {#addRange-java.lang.Iterable-T--}
 ```
-public void addRange(System.Collections.Generic.IGenericEnumerable<T> arg0)
+public void addRange(Iterable<T> arg0)
 ```
 
 
@@ -312,7 +323,7 @@ public void addRange(System.Collections.Generic.IGenericEnumerable<T> arg0)
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| arg0 | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<T> |  |
+| arg0 | java.lang.Iterable<T> |  |
 
 ### asReadOnly() {#asReadOnly--}
 ```
@@ -682,6 +693,126 @@ public void forEach(System.Action<T> arg0)
 | --- | --- | --- |
 | arg0 | com.aspose.ms.System.Action<T> |  |
 
+### fromPrimitiveArray(boolean[] arg0) {#fromPrimitiveArray-boolean---}
+```
+public static System.Collections.Generic.List<Boolean> fromPrimitiveArray(boolean[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | boolean[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Boolean>
+### fromPrimitiveArray(byte[] arg0) {#fromPrimitiveArray-byte---}
+```
+public static System.Collections.Generic.List<Byte> fromPrimitiveArray(byte[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | byte[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Byte>
+### fromPrimitiveArray(char[] arg0) {#fromPrimitiveArray-char---}
+```
+public static System.Collections.Generic.List<Character> fromPrimitiveArray(char[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | char[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Character>
+### fromPrimitiveArray(double[] arg0) {#fromPrimitiveArray-double---}
+```
+public static System.Collections.Generic.List<Double> fromPrimitiveArray(double[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | double[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Double>
+### fromPrimitiveArray(float[] arg0) {#fromPrimitiveArray-float---}
+```
+public static System.Collections.Generic.List<Float> fromPrimitiveArray(float[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | float[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Float>
+### fromPrimitiveArray(int[] arg0) {#fromPrimitiveArray-int---}
+```
+public static System.Collections.Generic.List<Integer> fromPrimitiveArray(int[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | int[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Integer>
+### fromPrimitiveArray(long[] arg0) {#fromPrimitiveArray-long---}
+```
+public static System.Collections.Generic.List<Long> fromPrimitiveArray(long[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | long[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Long>
+### fromPrimitiveArray(short[] arg0) {#fromPrimitiveArray-short---}
+```
+public static System.Collections.Generic.List<Short> fromPrimitiveArray(short[] arg0)
+```
+
+
+
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arg0 | short[] |  |
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List<java.lang.Short>
 ### get(int arg0) {#get-int-}
 ```
 public T get(int arg0)
@@ -845,9 +976,9 @@ public void insertItem(int arg0, T arg1)
 | arg0 | int |  |
 | arg1 | T |  |
 
-### insertRange(int arg0, System.Collections.Generic.IGenericEnumerable<T> arg1) {#insertRange-int-com.aspose.ms.System.Collections.Generic.IGenericEnumerable-T--}
+### insertRange(int arg0, Iterable<T> arg1) {#insertRange-int-java.lang.Iterable-T--}
 ```
-public void insertRange(int arg0, System.Collections.Generic.IGenericEnumerable<T> arg1)
+public void insertRange(int arg0, Iterable<T> arg1)
 ```
 
 
@@ -857,7 +988,7 @@ public void insertRange(int arg0, System.Collections.Generic.IGenericEnumerable<
 | Parameter | Type | Description |
 | --- | --- | --- |
 | arg0 | int |  |
-| arg1 | com.aspose.ms.System.Collections.Generic.IGenericEnumerable<T> |  |
+| arg1 | java.lang.Iterable<T> |  |
 
 ### isEmpty() {#isEmpty--}
 ```
@@ -909,6 +1040,16 @@ public System.Collections.Generic.List.Enumerator<T> iterator()
 
 **Returns:**
 com.aspose.ms.System.Collections.Generic.List.Enumerator<T>
+### iteratorJava() {#iteratorJava--}
+```
+public System.Collections.Generic.List.EnumeratorJava<T> iteratorJava()
+```
+
+
+
+
+**Returns:**
+com.aspose.ms.System.Collections.Generic.List.EnumeratorJava<T>
 ### lastIndexOf(T arg0, int arg1) {#lastIndexOf-T-int-}
 ```
 public int lastIndexOf(T arg0, int arg1)

@@ -1,9 +1,9 @@
 ---
 title: EventCategory
 second_title: Aspose.Email for Java API Reference
-description: Represents category for an event
+description: Represents a category for a personal event of a contact such as Birthday Anniversary or Custom.
 type: docs
-weight: 183
+weight: 186
 url: /java/com.aspose.email/eventcategory/
 ---
 
@@ -16,36 +16,58 @@ com.aspose.ms.System.IEquatable
 public class EventCategory implements System.IEquatable<EventCategory>
 ```
 
-Represents category for an event
+Represents a category for a personal event of a contact, such as Birthday, Anniversary, or Custom.
+
+This class provides predefined category values (Birthday, Anniversary) and supports custom categories through the constructor. Use the [CustomerEvent.getCategory()](../../com.aspose.email/customerevent\#getCategory--) property to specify the category of an event in a contact.
+
+The events of a contact are kept in [Contact.getEvents()](../../com.aspose.email/contact\#getEvents--), which also exposes the birthday and the wedding anniversary directly.
+
+```
+
+ Contact contact = new Contact();
+
+ // Add the birthday of the contact
+ CustomerEvent birthday = new CustomerEvent();
+ birthday.setCategory(EventCategory.getBirthday());
+ birthday.setDate(new java.util.GregorianCalendar(1980, java.util.Calendar.MAY, 17).getTime());
+ contact.getEvents().add(birthday);
+
+ // Add an event of a custom kind
+ CustomerEvent firstWorkingDay = new CustomerEvent();
+ firstWorkingDay.setCategory(new EventCategory("First working day"));
+ firstWorkingDay.setDate(new java.util.GregorianCalendar(2015, java.util.Calendar.SEPTEMBER, 1).getTime());
+ contact.getEvents().add(firstWorkingDay);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [EventCategory(String description)](#EventCategory-java.lang.String-) | Initializes a new instance of the 'Custom' [EventCategory](../../com.aspose.email/eventcategory). |
+| [EventCategory(String description)](#EventCategory-java.lang.String-) | Initializes a new instance of the [EventCategory](../../com.aspose.email/eventcategory) class with the 'Custom' category and the specified description. |
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [ANNIVERSARY_VALUE](#ANNIVERSARY-VALUE) | String value for 'Anniversary' category |
-| [BIRTHDAY_VALUE](#BIRTHDAY-VALUE) | String value for 'Birthday' category |
-| [CUSTOM_VALUE](#CUSTOM-VALUE) | String value for 'Custom' category |
+| [ANNIVERSARY_VALUE](#ANNIVERSARY-VALUE) | The string value for the 'Anniversary' category. |
+| [BIRTHDAY_VALUE](#BIRTHDAY-VALUE) | The string value for the 'Birthday' category. |
+| [CUSTOM_VALUE](#CUSTOM-VALUE) | The string value for the 'Custom' category. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [equals(EventCategory other)](#equals-com.aspose.email.EventCategory-) | Determines whether the specified object is equal to the current object. |
-| [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified Object is equal to the current Object. |
-| [getAnniversary()](#getAnniversary--) | Anniversary |
-| [getBirthday()](#getBirthday--) | Birthday |
+| [equals(EventCategory other)](#equals-com.aspose.email.EventCategory-) | Determines whether the specified category is equal to the current one. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Determines whether the specified object is equal to the current object. |
+| [getAnniversary()](#getAnniversary--) | Gets the category of the wedding anniversary of the contact. |
+| [getBirthday()](#getBirthday--) | Gets the category of the birthday of the contact. |
 | [getClass()](#getClass--) |  |
-| [getCustom()](#getCustom--) | Custom description |
-| [getDescription()](#getDescription--) | Gets description for the 'Custom' category of an event |
-| [getValue()](#getValue--) | Gets string representation of an event category |
-| [hashCode()](#hashCode--) | GetHashCode returns a hash function for this object. |
+| [getCustom()](#getCustom--) | Gets the 'Custom' category with an empty description. |
+| [getDescription()](#getDescription--) | Gets the description for the 'Custom' category of an event. |
+| [getValue()](#getValue--) | Gets the category of an event. |
+| [hashCode()](#hashCode--) | Returns a hash code for this object. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(EventCategory a, EventCategory b)](#op-Equality-com.aspose.email.EventCategory-com.aspose.email.EventCategory-) | Determines whether the specified objects are equal. |
-| [op_Inequality(EventCategory a, EventCategory b)](#op-Inequality-com.aspose.email.EventCategory-com.aspose.email.EventCategory-) | Determines whether the specified objects are not equal. |
+| [op_Equality(EventCategory a, EventCategory b)](#op-Equality-com.aspose.email.EventCategory-com.aspose.email.EventCategory-) | Determines whether the specified categories are equal. |
+| [op_Inequality(EventCategory a, EventCategory b)](#op-Inequality-com.aspose.email.EventCategory-com.aspose.email.EventCategory-) | Determines whether the specified categories are not equal. |
 | [toString()](#toString--) | Returns a string that represents the current object. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -56,12 +78,14 @@ public EventCategory(String description)
 ```
 
 
-Initializes a new instance of the 'Custom' [EventCategory](../../com.aspose.email/eventcategory).
+Initializes a new instance of the [EventCategory](../../com.aspose.email/eventcategory) class with the 'Custom' category and the specified description.
+
+Use this constructor for a kind of event that neither \#getBirthday().getBirthday() nor \#getAnniversary().getAnniversary() covers, for example "Graduation".
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| description | java.lang.String | Description for the 'Custom' category of an event |
+| description | java.lang.String | The description for the 'Custom' category of an event. |
 
 ### ANNIVERSARY_VALUE {#ANNIVERSARY-VALUE}
 ```
@@ -69,7 +93,7 @@ public static final String ANNIVERSARY_VALUE
 ```
 
 
-String value for 'Anniversary' category
+The string value for the 'Anniversary' category.
 
 ### BIRTHDAY_VALUE {#BIRTHDAY-VALUE}
 ```
@@ -77,7 +101,7 @@ public static final String BIRTHDAY_VALUE
 ```
 
 
-String value for 'Birthday' category
+The string value for the 'Birthday' category.
 
 ### CUSTOM_VALUE {#CUSTOM-VALUE}
 ```
@@ -85,11 +109,28 @@ public static final String CUSTOM_VALUE
 ```
 
 
-String value for 'Custom' category
+The string value for the 'Custom' category.
 
 ### equals(EventCategory other) {#equals-com.aspose.email.EventCategory-}
 ```
 public boolean equals(EventCategory other)
+```
+
+
+Determines whether the specified category is equal to the current one.
+
+Two 'Custom' categories are equal only when their descriptions are also equal, since the description is part of the string representation of an event category.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| other | [EventCategory](../../com.aspose.email/eventcategory) | The category to compare with the current one. |
+
+**Returns:**
+boolean -  true  if both categories have the same string representation; otherwise,  false .
+### equals(Object obj) {#equals-java.lang.Object-}
+```
+public boolean equals(Object obj)
 ```
 
 
@@ -98,45 +139,30 @@ Determines whether the specified object is equal to the current object.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| other | [EventCategory](../../com.aspose.email/eventcategory) | The object to compare with the current object. |
+| obj | java.lang.Object | The object to compare with the current object. |
 
 **Returns:**
-boolean - true if the specified object is equal to the current object; otherwise, false.
-### equals(Object obj) {#equals-java.lang.Object-}
-```
-public boolean equals(Object obj)
-```
-
-
-Determines whether the specified Object is equal to the current Object.
-
-**Parameters:**
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | java.lang.Object | The Object to compare with the current Object. |
-
-**Returns:**
-boolean - Returns a boolean indicating if the passed in object obj is Equal to this.
+boolean -  true  if  obj  is a [EventCategory](../../com.aspose.email/eventcategory) with the same string representation as this one; otherwise,  false .
 ### getAnniversary() {#getAnniversary--}
 ```
 public static EventCategory getAnniversary()
 ```
 
 
-Anniversary
+Gets the category of the wedding anniversary of the contact.
 
 **Returns:**
-[EventCategory](../../com.aspose.email/eventcategory)
+[EventCategory](../../com.aspose.email/eventcategory) - An [EventCategory](../../com.aspose.email/eventcategory) whose \#getValue().getValue() is "Anniversary".
 ### getBirthday() {#getBirthday--}
 ```
 public static EventCategory getBirthday()
 ```
 
 
-Birthday
+Gets the category of the birthday of the contact.
 
 **Returns:**
-[EventCategory](../../com.aspose.email/eventcategory)
+[EventCategory](../../com.aspose.email/eventcategory) - An [EventCategory](../../com.aspose.email/eventcategory) whose \#getValue().getValue() is "Birthday".
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -153,40 +179,42 @@ public static EventCategory getCustom()
 ```
 
 
-Custom description
+Gets the 'Custom' category with an empty description.
+
+To give the custom category a name of its own, create an instance with [EventCategory](../../com.aspose.email/eventcategory) instead.
 
 **Returns:**
-[EventCategory](../../com.aspose.email/eventcategory)
+[EventCategory](../../com.aspose.email/eventcategory) - An [EventCategory](../../com.aspose.email/eventcategory) whose \#getValue().getValue() is "Custom".
 ### getDescription() {#getDescription--}
 ```
 public final String getDescription()
 ```
 
 
-Gets description for the 'Custom' category of an event
+Gets the description for the 'Custom' category of an event.
 
 **Returns:**
-java.lang.String
+java.lang.String - The name given to a custom category, or an empty string for one of the predefined categories.
 ### getValue() {#getValue--}
 ```
 public final String getValue()
 ```
 
 
-Gets string representation of an event category
+Gets the category of an event.
 
 **Returns:**
-java.lang.String
+java.lang.String - "Birthday", "Anniversary", or "Custom" for a category created with [EventCategory](../../com.aspose.email/eventcategory).
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
 ```
 
 
-GetHashCode returns a hash function for this object.
+Returns a hash code for this object.
 
 **Returns:**
-int - Returns a hash function for this object.
+int - A hash code calculated from the string representation of the category.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -209,32 +237,32 @@ public static boolean op_Equality(EventCategory a, EventCategory b)
 ```
 
 
-Determines whether the specified objects are equal.
+Determines whether the specified categories are equal.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [EventCategory](../../com.aspose.email/eventcategory) | First object to compare |
-| b | [EventCategory](../../com.aspose.email/eventcategory) | Second object to compare |
+| a | [EventCategory](../../com.aspose.email/eventcategory) | The first category to compare. |
+| b | [EventCategory](../../com.aspose.email/eventcategory) | The second category to compare. |
 
 **Returns:**
-boolean - Returns true if objects are equal, otherwise false.
+boolean -  true  if both categories have the same string representation, or both are  null ; otherwise,  false .
 ### op_Inequality(EventCategory a, EventCategory b) {#op-Inequality-com.aspose.email.EventCategory-com.aspose.email.EventCategory-}
 ```
 public static boolean op_Inequality(EventCategory a, EventCategory b)
 ```
 
 
-Determines whether the specified objects are not equal.
+Determines whether the specified categories are not equal.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| a | [EventCategory](../../com.aspose.email/eventcategory) | First object to compare |
-| b | [EventCategory](../../com.aspose.email/eventcategory) | Second object to compare |
+| a | [EventCategory](../../com.aspose.email/eventcategory) | The first category to compare. |
+| b | [EventCategory](../../com.aspose.email/eventcategory) | The second category to compare. |
 
 **Returns:**
-boolean - Returns true if objects are not equal, otherwise false.
+boolean -  true  if the categories have different string representations; otherwise,  false .
 ### toString() {#toString--}
 ```
 public String toString()
@@ -244,7 +272,7 @@ public String toString()
 Returns a string that represents the current object.
 
 **Returns:**
-java.lang.String - Returns a string that represents the current object.
+java.lang.String - The value of the category, followed by the description in parentheses when the category is 'Custom' and a description was given.
 ### wait() {#wait--}
 ```
 public final void wait()

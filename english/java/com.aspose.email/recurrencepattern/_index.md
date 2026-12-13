@@ -1,9 +1,9 @@
 ---
 title: RecurrencePattern
 second_title: Aspose.Email for Java API Reference
-description: Represents a recurrence pattern.
+description: Represents a recurrence pattern the rule by which an event repeats.
 type: docs
-weight: 619
+weight: 624
 url: /java/com.aspose.email/recurrencepattern/
 ---
 
@@ -13,26 +13,48 @@ java.lang.Object
 public abstract class RecurrencePattern
 ```
 
-Represents a recurrence pattern.
+Represents a recurrence pattern: the rule by which an event repeats.
+
+This abstract class holds the settings every pattern has \\u2014 how often it repeats and when it stops. Do not instantiate it directly; use the derived class that matches the frequency you need:
+
+ *  [DailyRecurrencePattern](../../com.aspose.email/dailyrecurrencepattern) for an event that repeats every day or every few days.
+ *  [WeeklyRecurrencePattern](../../com.aspose.email/weeklyrecurrencepattern) for an event that repeats on given days of the week.
+ *  [MonthlyRecurrencePattern](../../com.aspose.email/monthlyrecurrencepattern) for an event that repeats on a day of the month.
+ *  [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern) for an event that repeats on a day of a given month.
+
+A pattern ends either on \#getEndDate().getEndDate() or after \#getOccurs().getOccurs() occurrences; set one of the two, not both. Assign the pattern to [Appointment.getRecurrence()](../../com.aspose.email/appointment\#getRecurrence--) to turn a single event into a series, where [Appointment.getStartDate()](../../com.aspose.email/appointment\#getStartDate--) defines the first occurrence.
+
+\#toString().toString() renders the pattern as an iCalendar RRULE, and the explicit conversion from String parses one back.
+
+This example repeats a meeting every second week, ten times in all.
+
+```
+
+ appointment.setRecurrence(new WeeklyRecurrencePattern(10, 2));
+
+ // RRULE:FREQ=WEEKLY;COUNT=10;INTERVAL=2;WKST=MO
+ System.out.println(appointment.getRecurrence().toString());
+ 
+```
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getEndDate()](#getEndDate--) | Gets or sets the end date. |
-| [getInterval()](#getInterval--) | Gets or sets the number of recurrence units. |
-| [getOccurs()](#getOccurs--) | Gets or sets the number of occurrences of the recurrence pattern. |
-| [getWeekStart()](#getWeekStart--) | Gets or sets the week start. |
+| [getEndDate()](#getEndDate--) | Gets the date the recurrence ends on. |
+| [getInterval()](#getInterval--) | Gets the number of recurrence units between two occurrences. |
+| [getOccurs()](#getOccurs--) | Gets the number of occurrences after which the recurrence ends. |
+| [getWeekStart()](#getWeekStart--) | Gets the day a week starts on. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setEndDate(Date value)](#setEndDate-java.util.Date-) | Gets or sets the end date. |
-| [setInterval(int value)](#setInterval-int-) | Gets or sets the number of recurrence units. |
-| [setOccurs(int value)](#setOccurs-int-) | Gets or sets the number of occurrences of the recurrence pattern. |
-| [setWeekStart(int value)](#setWeekStart-int-) | Gets or sets the week start. |
+| [setEndDate(Date value)](#setEndDate-java.util.Date-) | Sets the date the recurrence ends on. |
+| [setInterval(int value)](#setInterval-int-) | Sets the number of recurrence units between two occurrences. |
+| [setOccurs(int value)](#setOccurs-int-) | Sets the number of occurrences after which the recurrence ends. |
+| [setWeekStart(int value)](#setWeekStart-int-) | Sets the day a week starts on. |
 | [toString()](#toString--) | Returns a string that represents the current object. |
-| [to_RecurrencePattern(String value)](#to-RecurrencePattern-java.lang.String-) | Converts string representation of recurrence pattern in ICalendar format to object |
+| [to_RecurrencePattern(String value)](#to-RecurrencePattern-java.lang.String-) | Converts the string representation of a recurrence rule in iCalendar format to a [RecurrencePattern](../../com.aspose.email/recurrencepattern). |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -67,48 +89,48 @@ public final Date getEndDate()
 ```
 
 
-Gets or sets the end date.
+Gets the date the recurrence ends on.
 
-Value: The end date.
+Set either this property or \#getOccurs().getOccurs(), since iCalendar does not allow a rule to carry both.
 
 **Returns:**
-java.util.Date
+java.util.Date - The last date an occurrence may fall on, or  DateTime.MinValue  when the pattern is not limited this way.
 ### getInterval() {#getInterval--}
 ```
 public final int getInterval()
 ```
 
 
-Gets or sets the number of recurrence units.
+Gets the number of recurrence units between two occurrences.
 
-Value: The number of recurrence units.
+The unit depends on the derived class: days for [DailyRecurrencePattern](../../com.aspose.email/dailyrecurrencepattern), weeks for [WeeklyRecurrencePattern](../../com.aspose.email/weeklyrecurrencepattern), and so on.
 
 **Returns:**
-int
+int - The interval in units of the frequency of the pattern, for example 2 for every second week, or -1 when no interval is set, which the calendar reads as every unit.
 ### getOccurs() {#getOccurs--}
 ```
 public final int getOccurs()
 ```
 
 
-Gets or sets the number of occurrences of the recurrence pattern.
+Gets the number of occurrences after which the recurrence ends.
 
-Value: The number of occurrences.
+Set either this property or \#getEndDate().getEndDate(), since iCalendar does not allow a rule to carry both.
 
 **Returns:**
-int
+int - The total number of occurrences, counting the first one, or 0 when the pattern is not limited this way.
 ### getWeekStart() {#getWeekStart--}
 ```
 public final int getWeekStart()
 ```
 
 
-Gets or sets the week start.
+Gets the day a week starts on.
 
-Value: The week start.
+This value is written to the iCalendar WKST property. It changes which occurrences a weekly pattern with an interval greater than one produces, because the weeks to skip are counted from this day.
 
 **Returns:**
-int
+int - A [CalendarDay](../../com.aspose.email/calendarday) value; the default is [CalendarDay.Monday](../../com.aspose.email/calendarday\#Monday).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -141,14 +163,14 @@ public final void setEndDate(Date value)
 ```
 
 
-Gets or sets the end date.
+Sets the date the recurrence ends on.
 
-Value: The end date.
+Set either this property or \#getOccurs().getOccurs(), since iCalendar does not allow a rule to carry both.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.util.Date |  |
+| value | java.util.Date | The last date an occurrence may fall on, or  DateTime.MinValue  when the pattern is not limited this way. |
 
 ### setInterval(int value) {#setInterval-int-}
 ```
@@ -156,14 +178,14 @@ public final void setInterval(int value)
 ```
 
 
-Gets or sets the number of recurrence units.
+Sets the number of recurrence units between two occurrences.
 
-Value: The number of recurrence units.
+The unit depends on the derived class: days for [DailyRecurrencePattern](../../com.aspose.email/dailyrecurrencepattern), weeks for [WeeklyRecurrencePattern](../../com.aspose.email/weeklyrecurrencepattern), and so on.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | The interval in units of the frequency of the pattern, for example 2 for every second week, or -1 when no interval is set, which the calendar reads as every unit. |
 
 ### setOccurs(int value) {#setOccurs-int-}
 ```
@@ -171,14 +193,14 @@ public final void setOccurs(int value)
 ```
 
 
-Gets or sets the number of occurrences of the recurrence pattern.
+Sets the number of occurrences after which the recurrence ends.
 
-Value: The number of occurrences.
+Set either this property or \#getEndDate().getEndDate(), since iCalendar does not allow a rule to carry both.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | The total number of occurrences, counting the first one, or 0 when the pattern is not limited this way. |
 
 ### setWeekStart(int value) {#setWeekStart-int-}
 ```
@@ -186,14 +208,14 @@ public final void setWeekStart(int value)
 ```
 
 
-Gets or sets the week start.
+Sets the day a week starts on.
 
-Value: The week start.
+This value is written to the iCalendar WKST property. It changes which occurrences a weekly pattern with an interval greater than one produces, because the weeks to skip are counted from this day.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | A [CalendarDay](../../com.aspose.email/calendarday) value; the default is [CalendarDay.Monday](../../com.aspose.email/calendarday\#Monday). |
 
 ### toString() {#toString--}
 ```
@@ -204,22 +226,30 @@ public String toString()
 Returns a string that represents the current object.
 
 **Returns:**
-java.lang.String - A string that represents the current object.
+java.lang.String - The pattern as an iCalendar recurrence rule, for example "FREQ=WEEKLY;COUNT=10;WKST=MO".
 ### to_RecurrencePattern(String value) {#to-RecurrencePattern-java.lang.String-}
 ```
 public static RecurrencePattern to_RecurrencePattern(String value)
 ```
 
 
-Converts string representation of recurrence pattern in ICalendar format to object
+Converts the string representation of a recurrence rule in iCalendar format to a [RecurrencePattern](../../com.aspose.email/recurrencepattern).
+
+The type of the result follows the frequency of the rule, so a weekly rule yields a [WeeklyRecurrencePattern](../../com.aspose.email/weeklyrecurrencepattern).
+
+```
+
+ appointment.setRecurrence(RecurrencePattern.to_RecurrencePattern("FREQ=DAILY;COUNT=10"));
+ 
+```
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String | Returns RecurrencePattern object |
+| value | java.lang.String | The iCalendar recurrence rule to parse, for example "FREQ=DAILY;COUNT=10". |
 
 **Returns:**
-[RecurrencePattern](../../com.aspose.email/recurrencepattern)
+[RecurrencePattern](../../com.aspose.email/recurrencepattern) - The pattern the rule describes, or  null  when  value  is  null  or blank.
 ### wait() {#wait--}
 ```
 public final void wait()

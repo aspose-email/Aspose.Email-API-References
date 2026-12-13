@@ -1,7 +1,7 @@
 ---
 title: AppointmentSaveFormat
 second_title: Aspose.Email for Java API Reference
-description: Enumerates AppointmentSaveFormat
+description: Specifies the formats in which an appointment can be saved.
 type: docs
 weight: 47
 url: /java/com.aspose.email/appointmentsaveformat/
@@ -13,14 +13,31 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class AppointmentSaveFormat extends System.Enum
 ```
 
-Enumerates AppointmentSaveFormat
+Specifies the formats in which an appointment can be saved.
+
+These values determine the output format when saving an [Appointment](../../com.aspose.email/appointment) to a file or stream. Use with the [Appointment.save(String, AppointmentSaveOptions)](../../com.aspose.email/appointment\#save-String--AppointmentSaveOptions-) method by specifying the appropriate save options ([AppointmentIcsSaveOptions](../../com.aspose.email/appointmenticssaveoptions) for ICS or [AppointmentMsgSaveOptions](../../com.aspose.email/appointmentmsgsaveoptions) for MSG).
+
+```
+
+ Appointment appointment = new Appointment("Room 112",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+
+ // Save as ICS file
+ appointment.save("appointment.ics", new AppointmentIcsSaveOptions());
+
+ // Save as MSG file
+ appointment.save("appointment.msg", new AppointmentMsgSaveOptions());
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [Ics](#Ics) | ICalendar format |
-| [Msg](#Msg) | MSG format. |
+| [Ics](#Ics) | ICalendar (ICS) format. |
+| [Msg](#Msg) | Outlook message (MSG) format. |
 ## Methods
 
 | Method | Description |
@@ -72,7 +89,7 @@ public static final int Ics
 ```
 
 
-ICalendar format
+ICalendar (ICS) format. A standard calendar format compatible with most calendar applications.
 
 ### Msg {#Msg}
 ```
@@ -80,7 +97,7 @@ public static final int Msg
 ```
 
 
-MSG format.
+Outlook message (MSG) format. A Microsoft Outlook-specific format that preserves additional MAPI properties.
 
 ### Clone() {#Clone--}
 ```

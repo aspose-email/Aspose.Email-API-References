@@ -1,9 +1,9 @@
 ---
 title: DayPosition
 second_title: Aspose.Email for Java API Reference
-description: Day positions typically found in a month.
+description: Specifies which occurrence of a day within an interval a recurrence falls on typically within a month.
 type: docs
-weight: 150
+weight: 151
 url: /java/com.aspose.email/dayposition/
 ---
 
@@ -13,7 +13,20 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class DayPosition extends System.Enum
 ```
 
-Day positions, typically found in a month.
+Specifies which occurrence of a day within an interval a recurrence falls on, typically within a month.
+
+The position picks one occurrence out of the several that a day of the week has in the interval. Paired with a [CalendarDay](../../com.aspose.email/calendarday), it expresses patterns such as "the second Tuesday of the month" or "the last working day of the year".
+
+Use this enumeration with [MonthlyRecurrencePattern.getStartPosition()](../../com.aspose.email/monthlyrecurrencepattern\#getStartPosition--) and [YearlyRecurrencePattern.getStartPosition()](../../com.aspose.email/yearlyrecurrencepattern\#getStartPosition--).
+
+This example repeats an event on the second Tuesday of every month.
+
+```
+
+ appointment.setRecurrence(new MonthlyRecurrencePattern(
+         DayPosition.Second, CalendarDay.Tuesday, 1));
+ 
+```
 ## Fields
 
 | Field | Description |
@@ -22,7 +35,7 @@ Day positions, typically found in a month.
 | [First](#First) | First occurrence found in a given interval. |
 | [Fourth](#Fourth) | Fourth occurrence found in a given interval. |
 | [Last](#Last) | Last occurrence found in a given interval. |
-| [None](#None) | No values are set. |
+| [None](#None) | No position is set. |
 | [Second](#Second) | Second occurrence found in a given interval. |
 | [Third](#Third) | Third occurrence found in a given interval. |
 ## Methods
@@ -94,13 +107,15 @@ public static final int Last
 
 Last occurrence found in a given interval.
 
+The last occurrence is counted from the end of the interval, so it falls in the fourth or the fifth week of a month depending on the length of that month.
+
 ### None {#None}
 ```
 public static final int None
 ```
 
 
-No values are set.
+No position is set.
 
 ### Second {#Second}
 ```

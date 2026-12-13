@@ -1,9 +1,9 @@
 ---
 title: CalendarMonth
 second_title: Aspose.Email for Java API Reference
-description: Represents a calendar month.
+description: Represents the calendar month a yearly recurrence falls in.
 type: docs
-weight: 96
+weight: 97
 url: /java/com.aspose.email/calendarmonth/
 ---
 
@@ -13,7 +13,17 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class CalendarMonth extends System.Enum
 ```
 
-Represents a calendar month.
+Represents the calendar month a yearly recurrence falls in.
+
+Use this enumeration with [YearlyRecurrencePattern.getStartMonth()](../../com.aspose.email/yearlyrecurrencepattern\#getStartMonth--). The numeric values match the months as they are numbered in iCalendar, so January is 1 and December is 12.
+
+This example repeats an event on the first day of every January.
+
+```
+
+ appointment.setRecurrence(new YearlyRecurrencePattern(1, CalendarMonth.January));
+ 
+```
 ## Fields
 
 | Field | Description |
@@ -28,8 +38,8 @@ Represents a calendar month.
 | [June](#June) | June. |
 | [March](#March) | March. |
 | [May](#May) | May. |
-| [None](#None) | No values are set. |
-| [Novemeber](#Novemeber) | Novemeber. |
+| [None](#None) | No month is set. |
+| [Novemeber](#Novemeber) | November. |
 | [October](#October) | October. |
 | [September](#September) | September. |
 ## Methods
@@ -155,7 +165,7 @@ public static final int None
 ```
 
 
-No values are set.
+No month is set.
 
 ### Novemeber {#Novemeber}
 ```
@@ -163,7 +173,7 @@ public static final int Novemeber
 ```
 
 
-Novemeber.
+November.
 
 ### October {#October}
 ```

@@ -1,9 +1,9 @@
 ---
 title: CalendarDay
 second_title: Aspose.Email for Java API Reference
-description: Represents the day of the week.
+description: Represents the day of the week a recurrence falls on.
 type: docs
-weight: 93
+weight: 94
 url: /java/com.aspose.email/calendarday/
 ---
 
@@ -13,7 +13,21 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class CalendarDay extends System.Enum
 ```
 
-Represents the day of the week.
+Represents the day of the week a recurrence falls on.
+
+Besides the seven weekdays, the enumeration has three collective values \\u2014 \#Day.Day, \#WeekDay.WeekDay and \#WeekendDay.WeekendDay \\u2014 which stand for a group of days rather than a single one. They are what makes a pattern such as "the last working day of the month" possible.
+
+Use this enumeration with [WeeklyRecurrencePattern.getStartDays()](../../com.aspose.email/weeklyrecurrencepattern\#getStartDays--), [MonthlyRecurrencePattern.getStartDay()](../../com.aspose.email/monthlyrecurrencepattern\#getStartDay--), [YearlyRecurrencePattern.getStartDay()](../../com.aspose.email/yearlyrecurrencepattern\#getStartDay--) and [RecurrencePattern.getWeekStart()](../../com.aspose.email/recurrencepattern\#getWeekStart--).
+
+This example repeats an event on every working day for four weeks.
+
+```
+
+ WeeklyRecurrencePattern pattern = new WeeklyRecurrencePattern(4);
+ pattern.setStartDays(new int[] { CalendarDay.WeekDay });
+ appointment.setRecurrence(pattern);
+ 
+```
 ## Fields
 
 | Field | Description |
@@ -22,14 +36,14 @@ Represents the day of the week.
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
 | [Friday](#Friday) | Friday. |
 | [Monday](#Monday) | Monday. |
-| [None](#None) | No values are set. |
+| [None](#None) | No day is set. |
 | [Saturday](#Saturday) | Saturday. |
 | [Sunday](#Sunday) | Sunday. |
 | [Thursday](#Thursday) | Thursday. |
 | [Tuesday](#Tuesday) | Tuesday. |
 | [Wednesday](#Wednesday) | Wednesday. |
-| [WeekDay](#WeekDay) | Represents weekdays of the week: MO,TU,WE,TH,FR. |
-| [WeekendDay](#WeekendDay) | Represents weekend days of the week: SU,SA. |
+| [WeekDay](#WeekDay) | Represents the weekdays of the week: MO,TU,WE,TH,FR. |
+| [WeekendDay](#WeekendDay) | Represents the weekend days of the week: SU,SA. |
 ## Methods
 
 | Method | Description |
@@ -77,6 +91,8 @@ public static final int Day
 
 Represents all days of the week: SU,MO,TU,WE,TH,FR,SA.
 
+Combine this value with a [DayPosition](../../com.aspose.email/dayposition) to express a pattern such as "the last day of the month".
+
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
 public static final char[] EnumSeparatorCharArray
@@ -105,7 +121,7 @@ public static final int None
 ```
 
 
-No values are set.
+No day is set.
 
 ### Saturday {#Saturday}
 ```
@@ -153,7 +169,9 @@ public static final int WeekDay
 ```
 
 
-Represents weekdays of the week: MO,TU,WE,TH,FR.
+Represents the weekdays of the week: MO,TU,WE,TH,FR.
+
+Combine this value with a [DayPosition](../../com.aspose.email/dayposition) to express a pattern such as "the first working day of the month".
 
 ### WeekendDay {#WeekendDay}
 ```
@@ -161,7 +179,7 @@ public static final int WeekendDay
 ```
 
 
-Represents weekend days of the week: SU,SA.
+Represents the weekend days of the week: SU,SA.
 
 ### Clone() {#Clone--}
 ```

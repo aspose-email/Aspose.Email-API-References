@@ -1,9 +1,9 @@
 ---
 title: ContactLoadFormat
 second_title: Aspose.Email for Java API Reference
-description: Enumerates contact load formats
+description: Specifies the formats in which a contact can be loaded.
 type: docs
-weight: 122
+weight: 123
 url: /java/com.aspose.email/contactloadformat/
 ---
 
@@ -13,14 +13,26 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class ContactLoadFormat extends System.Enum
 ```
 
-Enumerates contact load formats
+Specifies the formats in which a contact can be loaded.
+
+This enumeration defines the supported formats for loading contact data from files or streams. Note: This class is deprecated. Use [VCardContact](../../com.aspose.email/vcardcontact) for vCard format and [MapiContact](../../com.aspose.email/mapicontact) for MSG format instead.
+
+```
+
+ // Load contact from vCard file
+ Contact contact = Contact.load("contact.vcf", ContactLoadFormat.VCard);
+
+ // Load contact from MSG file
+ Contact contact = Contact.load("contact.msg", ContactLoadFormat.Msg);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
 | [Msg](#Msg) | MSG format. |
-| [VCard](#VCard) | vCard format (default). |
+| [VCard](#VCard) | VCard format (default). |
 | [WebDav](#WebDav) | WebDav format. |
 ## Methods
 
@@ -73,7 +85,7 @@ public static final int Msg
 ```
 
 
-MSG format.
+MSG format. A Microsoft Outlook-specific format that preserves additional MAPI properties.
 
 ### VCard {#VCard}
 ```
@@ -81,7 +93,7 @@ public static final int VCard
 ```
 
 
-vCard format (default).
+VCard format (default). A standard format for contact information compatible with most contact management applications.
 
 ### WebDav {#WebDav}
 ```
@@ -89,7 +101,7 @@ public static final int WebDav
 ```
 
 
-WebDav format.
+WebDav format. A protocol-based format used for accessing contact data from web servers.
 
 ### Clone() {#Clone--}
 ```
