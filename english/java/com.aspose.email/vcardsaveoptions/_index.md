@@ -1,9 +1,9 @@
 ---
 title: VCardSaveOptions
 second_title: Aspose.Email for Java API Reference
-description: Represents vCard save options
+description: Represents options for saving a contact to a vCard VCF file.
 type: docs
-weight: 749
+weight: 760
 url: /java/com.aspose.email/vcardsaveoptions/
 ---
 
@@ -13,31 +13,45 @@ java.lang.Object, [com.aspose.email.ContactSaveOptions](../../com.aspose.email/c
 public final class VCardSaveOptions extends ContactSaveOptions
 ```
 
-Represents vCard save options
+Represents options for saving a contact to a vCard (VCF) file.
+
+The options decide which version of the format is written and whether the non-standard extended properties are included. Pass an instance to [Contact.save(String, ContactSaveOptions)](../../com.aspose.email/contact\#save-String--ContactSaveOptions-) or to one of the  save  methods of [VCardContact](../../com.aspose.email/vcardcontact).
+
+Use \#getDefault().getDefault() for the usual settings: version 2.1 with the extended properties enabled.
+
+```
+
+ // Save as vCard 3.0 without the extended properties
+ VCardSaveOptions saveOptions = new VCardSaveOptions(VCardVersion.V30, false);
+ contact.save("john-doe.vcf", saveOptions);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardSaveOptions()](#VCardSaveOptions--) | Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class |
-| [VCardSaveOptions(int version, boolean useExtensions)](#VCardSaveOptions-int-boolean-) | Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class |
-| [VCardSaveOptions(int version)](#VCardSaveOptions-int-) | Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class |
+| [VCardSaveOptions()](#VCardSaveOptions--) | Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class with the default settings. |
+| [VCardSaveOptions(int version, boolean useExtensions)](#VCardSaveOptions-int-boolean-) | Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class for the specified version. |
+| [VCardSaveOptions(int version)](#VCardSaveOptions-int-) | Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class for the specified version, with the extended properties enabled. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getDefault()](#getDefault--) | Gets default [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) |
-| [getPreferredTextEncoding()](#getPreferredTextEncoding--) | Gets or sets Encoding that will be used to save Contact. |
-| [getSaveFormat()](#getSaveFormat--) | Gets a save format |
-| [getUseExtensions()](#getUseExtensions--) | Gets or sets a value indicating whether the extended types can be used |
-| [getVersion()](#getVersion--) | Gets or sets a vCard version This property is meaningful if ContactSaveFormat is set to VCard. |
+| [getDefault()](#getDefault--) | Gets a new instance of the default save options: vCard version 2.1 with the extended properties enabled. |
+| [getPreferredTextEncoding()](#getPreferredTextEncoding--) | Gets the encoding the contact is written in. |
+| [getProductId()](#getProductId--) | Gets the identifier of the product that created the vCard, written to its  PRODID  property. |
+| [getSaveFormat()](#getSaveFormat--) | Gets the format this options object saves to. |
+| [getUseExtensions()](#getUseExtensions--) | Gets a value indicating whether the extended properties can be used. |
+| [getVersion()](#getVersion--) | Gets the vCard version to write. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setPreferredTextEncoding(Charset value)](#setPreferredTextEncoding-java.nio.charset.Charset-) | Gets or sets Encoding that will be used to save Contact. |
-| [setUseExtensions(boolean value)](#setUseExtensions-boolean-) | Gets or sets a value indicating whether the extended types can be used |
-| [setVersion(int value)](#setVersion-int-) | Gets or sets a vCard version This property is meaningful if ContactSaveFormat is set to VCard. |
+| [setPreferredTextEncoding(Charset value)](#setPreferredTextEncoding-java.nio.charset.Charset-) | Sets the encoding the contact is written in. |
+| [setProductId(String value)](#setProductId-java.lang.String-) | Sets the identifier of the product that created the vCard, written to its  PRODID  property. |
+| [setUseExtensions(boolean value)](#setUseExtensions-boolean-) | Sets a value indicating whether the extended properties can be used. |
+| [setVersion(int value)](#setVersion-int-) | Sets the vCard version to write. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -48,7 +62,9 @@ public VCardSaveOptions()
 ```
 
 
-Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class
+Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class with the default settings.
+
+The extended properties are enabled. The version is the default of the base class, so set [ContactSaveOptions.getVersion()](../../com.aspose.email/contactsaveoptions\#getVersion--) explicitly to write a particular one.
 
 ### VCardSaveOptions(int version, boolean useExtensions) {#VCardSaveOptions-int-boolean-}
 ```
@@ -56,13 +72,13 @@ public VCardSaveOptions(int version, boolean useExtensions)
 ```
 
 
-Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class
+Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class for the specified version.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| version | int | a vCard version |
-| useExtensions | boolean | indicates whether extended types can be used. |
+| version | int | The version of the vCard format to write. |
+| useExtensions | boolean |  true  to write the extended properties as well;  false  to write only the properties the format defines. |
 
 ### VCardSaveOptions(int version) {#VCardSaveOptions-int-}
 ```
@@ -70,12 +86,12 @@ public VCardSaveOptions(int version)
 ```
 
 
-Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class
+Initializes a new instance of the [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) class for the specified version, with the extended properties enabled.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| version | int | a vCard version |
+| version | int | The version of the vCard format to write. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -108,27 +124,41 @@ public static VCardSaveOptions getDefault()
 ```
 
 
-Gets default [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions)
+Gets a new instance of the default save options: vCard version 2.1 with the extended properties enabled.
+
+Every call returns a new instance, so the options returned here can be changed without affecting any other save operation.
 
 **Returns:**
-[VCardSaveOptions](../../com.aspose.email/vcardsaveoptions)
+[VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) - A new [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) instance.
 ### getPreferredTextEncoding() {#getPreferredTextEncoding--}
 ```
 public final Charset getPreferredTextEncoding()
 ```
 
 
-Gets or sets Encoding that will be used to save Contact.
+Gets the encoding the contact is written in.
+
+Set this property when a contact holds characters that the default encoding of the chosen vCard version cannot represent.
 
 **Returns:**
-java.nio.charset.Charset
+java.nio.charset.Charset - The  java.nio.charset.Charset  to use, or  null  to let the save format choose.
+### getProductId() {#getProductId--}
+```
+public final String getProductId()
+```
+
+
+Gets the identifier of the product that created the vCard, written to its  PRODID  property.
+
+**Returns:**
+java.lang.String - The product identifier.
 ### getSaveFormat() {#getSaveFormat--}
 ```
 public final int getSaveFormat()
 ```
 
 
-Gets a save format
+Gets the format this options object saves to.
 
 **Returns:**
 int
@@ -138,17 +168,19 @@ public final boolean getUseExtensions()
 ```
 
 
-Gets or sets a value indicating whether the extended types can be used
+Gets a value indicating whether the extended properties can be used.
+
+The extended properties are the ones whose names start with X-, such as X-MS-CARDPICTURE. They let a vCard carry details the standard has no property for, at the cost of being understood by fewer applications.
 
 **Returns:**
-boolean
+boolean -  true , the default, to write the extended properties as well;  false  to write only the properties the format defines.
 ### getVersion() {#getVersion--}
 ```
 public final int getVersion()
 ```
 
 
-Gets or sets a vCard version This property is meaningful if ContactSaveFormat is set to VCard.
+Gets the vCard version to write. Used only when the contact is saved to vCard.
 
 **Returns:**
 int
@@ -184,12 +216,27 @@ public final void setPreferredTextEncoding(Charset value)
 ```
 
 
-Gets or sets Encoding that will be used to save Contact.
+Sets the encoding the contact is written in.
+
+Set this property when a contact holds characters that the default encoding of the chosen vCard version cannot represent.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.nio.charset.Charset |  |
+| value | java.nio.charset.Charset | The  java.nio.charset.Charset  to use, or  null  to let the save format choose. |
+
+### setProductId(String value) {#setProductId-java.lang.String-}
+```
+public final void setProductId(String value)
+```
+
+
+Sets the identifier of the product that created the vCard, written to its  PRODID  property.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | java.lang.String | The product identifier. |
 
 ### setUseExtensions(boolean value) {#setUseExtensions-boolean-}
 ```
@@ -197,12 +244,14 @@ public final void setUseExtensions(boolean value)
 ```
 
 
-Gets or sets a value indicating whether the extended types can be used
+Sets a value indicating whether the extended properties can be used.
+
+The extended properties are the ones whose names start with X-, such as X-MS-CARDPICTURE. They let a vCard carry details the standard has no property for, at the cost of being understood by fewer applications.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | boolean |  |
+| value | boolean |  true , the default, to write the extended properties as well;  false  to write only the properties the format defines. |
 
 ### setVersion(int value) {#setVersion-int-}
 ```
@@ -210,7 +259,7 @@ public final void setVersion(int value)
 ```
 
 
-Gets or sets a vCard version This property is meaningful if ContactSaveFormat is set to VCard.
+Sets the vCard version to write. Used only when the contact is saved to vCard.
 
 **Parameters:**
 | Parameter | Type | Description |

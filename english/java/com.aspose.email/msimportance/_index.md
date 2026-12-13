@@ -1,9 +1,9 @@
 ---
 title: MSImportance
 second_title: Aspose.Email for Java API Reference
-description: Specifies the importance of an appointment.
+description: Defines the importance of an event as used by Microsoft Outlook and Exchange the X-MICROSOFT-CDO-IMPORTANCE property.
 type: docs
-weight: 380
+weight: 383
 url: /java/com.aspose.email/msimportance/
 ---
 
@@ -13,16 +13,30 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class MSImportance extends System.Enum
 ```
 
-Specifies the importance of an appointment.
+Defines the importance of an event, as used by Microsoft Outlook and Exchange (the X-MICROSOFT-CDO-IMPORTANCE property).
+
+The importance is shown in Outlook as a high-priority or low-priority marker on the item. It does not affect the scheduling of the event in any way.
+
+This value is written only to formats that support the Microsoft calendar extensions, such as ICS files produced for Outlook and Exchange, and MSG files.
+
+```
+
+ Appointment appointment = new Appointment("Room 112",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+ appointment.setMicrosoftImportance(MSImportance.High);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [High](#High) | High |
-| [Low](#Low) | Low |
-| [Normal](#Normal) | Normal |
-| [NotDefined](#NotDefined) | Property is not set |
+| [High](#High) | High importance. |
+| [Low](#Low) | Low importance. |
+| [Normal](#Normal) | Normal importance. |
+| [NotDefined](#NotDefined) | The importance is not set. |
 ## Methods
 
 | Method | Description |
@@ -74,7 +88,7 @@ public static final int High
 ```
 
 
-High
+High importance. Outlook marks the item with a high-priority exclamation mark.
 
 ### Low {#Low}
 ```
@@ -82,7 +96,7 @@ public static final int Low
 ```
 
 
-Low
+Low importance. Outlook marks the item with a low-priority arrow.
 
 ### Normal {#Normal}
 ```
@@ -90,7 +104,7 @@ public static final int Normal
 ```
 
 
-Normal
+Normal importance. This is the usual value for an event and is shown without a priority marker.
 
 ### NotDefined {#NotDefined}
 ```
@@ -98,7 +112,7 @@ public static final int NotDefined
 ```
 
 
-Property is not set
+The importance is not set. The X-MICROSOFT-CDO-IMPORTANCE property is not written.
 
 ### Clone() {#Clone--}
 ```

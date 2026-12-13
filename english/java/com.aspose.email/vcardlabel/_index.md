@@ -1,9 +1,9 @@
 ---
 title: VCardLabel
 second_title: Aspose.Email for Java API Reference
-description: To specify the formatted text corresponding to delivery address of the object the vCard represents.
+description: Represents the label property of a vCard LABEL a delivery address as formatted text ready to be printed on a mailing label.
 type: docs
-weight: 743
+weight: 754
 url: /java/com.aspose.email/vcardlabel/
 ---
 
@@ -13,20 +13,24 @@ java.lang.Object
 public final class VCardLabel
 ```
 
-To specify the formatted text corresponding to delivery address of the object the vCard represents.
+Represents the label property of a vCard (LABEL): a delivery address as formatted text, ready to be printed on a mailing label.
+
+The labels of a contact are held in [VCardContact.getLabels()](../../com.aspose.email/vcardcontact\#getLabels--). A label carries the same address as a [VCardDeliveryAddress](../../com.aspose.email/vcarddeliveryaddress), but as one block of text rather than split into its parts, so line breaks in \#getAddress().getAddress() are meaningful.
+
+Give the label the same \#getAddressType().getAddressType() as the delivery address it belongs to, so that a reader can pair the two.
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAddress()](#getAddress--) | To specify the formatted text corresponding to delivery address of the object the vCard represents. |
-| [getAddressType()](#getAddressType--) | Gets or sets an address type |
+| [getAddress()](#getAddress--) | Gets the delivery address as formatted text. |
+| [getAddressType()](#getAddressType--) | Gets the kind of the address. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setAddress(String value)](#setAddress-java.lang.String-) | To specify the formatted text corresponding to delivery address of the object the vCard represents. |
-| [setAddressType(int value)](#setAddressType-int-) | Gets or sets an address type |
+| [setAddress(String value)](#setAddress-java.lang.String-) | Sets the delivery address as formatted text. |
+| [setAddressType(int value)](#setAddressType-int-) | Sets the kind of the address. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -52,20 +56,20 @@ public final String getAddress()
 ```
 
 
-To specify the formatted text corresponding to delivery address of the object the vCard represents.
+Gets the delivery address as formatted text.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address laid out as it should be printed, with a line break between its lines, or  null  when the label is empty.
 ### getAddressType() {#getAddressType--}
 ```
 public final int getAddressType()
 ```
 
 
-Gets or sets an address type
+Gets the kind of the address.
 
 **Returns:**
-int
+int - A combination of [VCardDeliveryAddressType](../../com.aspose.email/vcarddeliveryaddresstype) values; the default is [VCardDeliveryAddressType.None](../../com.aspose.email/vcarddeliveryaddresstype\#None).
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,12 +112,12 @@ public final void setAddress(String value)
 ```
 
 
-To specify the formatted text corresponding to delivery address of the object the vCard represents.
+Sets the delivery address as formatted text.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address laid out as it should be printed, with a line break between its lines, or  null  when the label is empty. |
 
 ### setAddressType(int value) {#setAddressType-int-}
 ```
@@ -121,12 +125,12 @@ public final void setAddressType(int value)
 ```
 
 
-Gets or sets an address type
+Sets the kind of the address.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | A combination of [VCardDeliveryAddressType](../../com.aspose.email/vcarddeliveryaddresstype) values; the default is [VCardDeliveryAddressType.None](../../com.aspose.email/vcarddeliveryaddresstype\#None). |
 
 ### toString() {#toString--}
 ```

@@ -1,37 +1,50 @@
 ---
 title: VCardEmail
 second_title: Aspose.Email for Java API Reference
-description: Represents vCard email
+description: Represents the email property of a vCard EMAIL.
 type: docs
-weight: 736
+weight: 746
 url: /java/com.aspose.email/vcardemail/
 ---
 
 **Inheritance:**
-java.lang.Object
+java.lang.Object, [com.aspose.email.VCardHeaderInfo](../../com.aspose.email/vcardheaderinfo)
 ```
-public final class VCardEmail
+public final class VCardEmail extends VCardHeaderInfo
 ```
 
-Represents vCard email
+Represents the email property of a vCard (EMAIL).
+
+The email addresses of a contact are held in [VCardContact.getEmails()](../../com.aspose.email/vcardcontact\#getEmails--). Set \#getEmailType().getEmailType() to say what kind of address it is; the value may combine several kinds.
+
+```
+
+ VCardEmail email = new VCardEmail();
+ email.setEmailAddress("john.doe@company.com");
+ email.setEmailType(VCardEmailType.INTERNET | VCardEmailType.PREF);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardEmail()](#VCardEmail--) | Initializes a new instance of the [VCardEmail](../../com.aspose.email/vcardemail) class |
+| [VCardEmail()](#VCardEmail--) | Initializes a new instance of the [VCardEmail](../../com.aspose.email/vcardemail) class with no address and no type. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getEmailAddress()](#getEmailAddress--) | Gets or sets an email address |
-| [getEmailType()](#getEmailType--) | Gets or sets an email address type |
+| [getEmailAddress()](#getEmailAddress--) | Gets the email address. |
+| [getEmailType()](#getEmailType--) | Gets the kind of the email address. |
+| [getParameters()](#getParameters--) | Gets the parameters of the property. |
+| [getValueLocation()](#getValueLocation--) | Gets whether the value of the property is stored in the vCard or referenced from it. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setEmailAddress(String value)](#setEmailAddress-java.lang.String-) | Gets or sets an email address |
-| [setEmailType(int value)](#setEmailType-int-) | Gets or sets an email address type |
+| [setEmailAddress(String value)](#setEmailAddress-java.lang.String-) | Sets the email address. |
+| [setEmailType(int value)](#setEmailType-int-) | Sets the kind of the email address. |
+| [setValueLocation(int value)](#setValueLocation-int-) | Sets whether the value of the property is stored in the vCard or referenced from it. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -42,7 +55,7 @@ public VCardEmail()
 ```
 
 
-Initializes a new instance of the [VCardEmail](../../com.aspose.email/vcardemail) class
+Initializes a new instance of the [VCardEmail](../../com.aspose.email/vcardemail) class with no address and no type.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -75,20 +88,42 @@ public final String getEmailAddress()
 ```
 
 
-Gets or sets an email address
+Gets the email address.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address, for example "john.doe@company.com".
 ### getEmailType() {#getEmailType--}
 ```
 public final int getEmailType()
 ```
 
 
-Gets or sets an email address type
+Gets the kind of the email address.
 
 **Returns:**
-int
+int - A combination of [VCardEmailType](../../com.aspose.email/vcardemailtype) values, for example an internet address that is also the preferred one.
+### getParameters() {#getParameters--}
+```
+public final List<String> getParameters()
+```
+
+
+Gets the parameters of the property.
+
+The collection has no setter, but its contents can be changed. Use it for the parameters that have no member of their own, such as a language or an encoding.
+
+**Returns:**
+java.util.List<java.lang.String> - A list of the parameters as they appear in the vCard file, which is empty for a new property.
+### getValueLocation() {#getValueLocation--}
+```
+public final int getValueLocation()
+```
+
+
+Gets whether the value of the property is stored in the vCard or referenced from it.
+
+**Returns:**
+int - A [VCardValueLocation](../../com.aspose.email/vcardvaluelocation) value; the default is [VCardValueLocation.INLINE](../../com.aspose.email/vcardvaluelocation\#INLINE).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -121,12 +156,12 @@ public final void setEmailAddress(String value)
 ```
 
 
-Gets or sets an email address
+Sets the email address.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address, for example "john.doe@company.com". |
 
 ### setEmailType(int value) {#setEmailType-int-}
 ```
@@ -134,12 +169,25 @@ public final void setEmailType(int value)
 ```
 
 
-Gets or sets an email address type
+Sets the kind of the email address.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | A combination of [VCardEmailType](../../com.aspose.email/vcardemailtype) values, for example an internet address that is also the preferred one. |
+
+### setValueLocation(int value) {#setValueLocation-int-}
+```
+public final void setValueLocation(int value)
+```
+
+
+Sets whether the value of the property is stored in the vCard or referenced from it.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | A [VCardValueLocation](../../com.aspose.email/vcardvaluelocation) value; the default is [VCardValueLocation.INLINE](../../com.aspose.email/vcardvaluelocation\#INLINE). |
 
 ### toString() {#toString--}
 ```

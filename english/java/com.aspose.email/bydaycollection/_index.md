@@ -3,7 +3,7 @@ title: ByDayCollection
 second_title: Aspose.Email for Java API Reference
 description: Represents a collection of  objects.
 type: docs
-weight: 89
+weight: 90
 url: /java/com.aspose.email/bydaycollection/
 ---
 
@@ -15,31 +15,34 @@ public class ByDayCollection extends System.Collections.ObjectModel.Collection<B
 
 Represents a collection of [ByDay](../../com.aspose.email/byday) objects.
 
---------------------
-
-
-
 Corresponds to the BYDAY part of the recurrence rule.
-
- 
 
 The BYDAY rule specifies a list of days of the week for a monthly or yearly recurrence rule.
 
- 
-
 For each day of the week, a specific Nth occurrence or all occurrences can be specified.
 
+Take the collection from [RecurrenceRule.getByDay()](../../com.aspose.email/recurrencerule\#getByDay--) and add items to it with one of the  add  overloads.
 
+This example repeats an event on the last Friday of every month.
+
+```
+
+ CalendarRecurrence recurrence = new CalendarRecurrence();
+ RecurrenceRule rule = recurrence.getRRules().add();
+ rule.setFrequency(Frequency.Monthly);
+ rule.getByDay().add(-1, DayOfWeek.Friday);
+ 
+```
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [add(ByDay byDay)](#add-com.aspose.email.ByDay-) | Adds a [ByDay](../../com.aspose.email/byday) to the collection. |
-| [add(int dayOfWeek)](#add-int-) | Creates and adds a [ByDay](../../com.aspose.email/byday) that represents all occurrences of the day of the week to the collection. |
-| [add(int nthOccurrence, int dayOfWeek)](#add-int-int-) | Creates and adds a [ByDay](../../com.aspose.email/byday) to the collection. |
+| [add(int dayOfWeek)](#add-int-) | Creates a [ByDay](../../com.aspose.email/byday) that represents all occurrences of the specified day of the week and adds it to the collection. |
+| [add(int nthOccurrence, int dayOfWeek)](#add-int-int-) | Creates a [ByDay](../../com.aspose.email/byday) for the specified occurrence of a day of the week and adds it to the collection. |
 | [addItem(T arg0)](#addItem-T-) |  |
 | [clear()](#clear--) |  |
-| [contains(int dayOfWeek)](#contains-int-) | Returns a value indicating whether a specified day of week is present in the collection. |
+| [contains(int dayOfWeek)](#contains-int-) | Returns a value indicating whether the specified day of the week is present in the collection. |
 | [containsItem(T arg0)](#containsItem-T-) |  |
 | [copyToTArray(T[] arg0, int arg1)](#copyToTArray-T---int-) |  |
 | [equals(ByDayCollection other)](#equals-com.aspose.email.ByDayCollection-) | Determines whether the specified [ByDayCollection](../../com.aspose.email/bydaycollection) is equal to this instance. |
@@ -74,6 +77,8 @@ public final int add(ByDay byDay)
 
 Adds a [ByDay](../../com.aspose.email/byday) to the collection.
 
+This overload hides  Collection.add  so that the index of the new item is returned.
+
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -87,7 +92,15 @@ public final int add(int dayOfWeek)
 ```
 
 
-Creates and adds a [ByDay](../../com.aspose.email/byday) that represents all occurrences of the day of the week to the collection.
+Creates a [ByDay](../../com.aspose.email/byday) that represents all occurrences of the specified day of the week and adds it to the collection.
+
+```
+
+ // Every Monday and every Thursday of the period
+ rule.getByDay().add(DayOfWeek.Monday);
+ rule.getByDay().add(DayOfWeek.Thursday);
+ 
+```
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -102,12 +115,12 @@ public final int add(int nthOccurrence, int dayOfWeek)
 ```
 
 
-Creates and adds a [ByDay](../../com.aspose.email/byday) to the collection.
+Creates a [ByDay](../../com.aspose.email/byday) for the specified occurrence of a day of the week and adds it to the collection.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| nthOccurrence | int | The nth occurrence of the day of the week. |
+| nthOccurrence | int | The occurrence of the day of the week, from -53 to 53; 0 means all occurrences. |
 | dayOfWeek | int | A day of the week. |
 
 **Returns:**
@@ -139,15 +152,17 @@ public final boolean contains(int dayOfWeek)
 ```
 
 
-Returns a value indicating whether a specified day of week is present in the collection.
+Returns a value indicating whether the specified day of the week is present in the collection.
+
+Only the day of the week is compared, so the item is found whatever its [ByDay.getNthOccurrence()](../../com.aspose.email/byday\#getNthOccurrence--) is.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| dayOfWeek | int | Day of week[DayOfWeek](../../com.aspose.email/dayofweek). |
+| dayOfWeek | int | The [DayOfWeek](../../com.aspose.email/dayofweek) to look for. |
 
 **Returns:**
-boolean - True if the value parameter exists within this collection, otherwise false.
+boolean -  true  if an item for that day of the week exists within this collection; otherwise,  false .
 ### containsItem(T arg0) {#containsItem-T-}
 ```
 public boolean containsItem(T arg0)

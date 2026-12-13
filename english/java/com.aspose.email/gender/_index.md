@@ -1,9 +1,9 @@
 ---
 title: Gender
 second_title: Aspose.Email for Java API Reference
-description: Enum defines gender of a person
+description: Specifies the gender of a person.
 type: docs
-weight: 274
+weight: 277
 url: /java/com.aspose.email/gender/
 ---
 
@@ -13,15 +13,26 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class Gender extends System.Enum
 ```
 
-Enum defines gender of a person
+Specifies the gender of a person.
+
+Use the [Contact.getGender()](../../com.aspose.email/contact\#getGender--) property to specify or retrieve the gender information for a contact. This property is primarily used for contact personalization and indexing.
+
+```
+
+ Contact contact = new Contact();
+ contact.setGivenName("John");
+ contact.setSurname("Doe");
+ contact.setGender(Gender.Male);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [Female](#Female) | Female gender |
-| [Male](#Male) | Male gender |
-| [Unspecified](#Unspecified) | Gender is not defined |
+| [Female](#Female) | Female gender. |
+| [Male](#Male) | Male gender. |
+| [Unspecified](#Unspecified) | Gender is not defined. |
 ## Methods
 
 | Method | Description |
@@ -73,7 +84,7 @@ public static final int Female
 ```
 
 
-Female gender
+Female gender. Used to indicate the contact identifies as female.
 
 ### Male {#Male}
 ```
@@ -81,7 +92,7 @@ public static final int Male
 ```
 
 
-Male gender
+Male gender. Used to indicate the contact identifies as male.
 
 ### Unspecified {#Unspecified}
 ```
@@ -89,7 +100,7 @@ public static final int Unspecified
 ```
 
 
-Gender is not defined
+Gender is not defined. The contact's gender is unspecified or unknown.
 
 ### Clone() {#Clone--}
 ```

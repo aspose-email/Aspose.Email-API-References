@@ -1,7 +1,7 @@
 ---
 title: AppointmentSaveOptions
 second_title: Aspose.Email for Java API Reference
-description: Represents base appointment save options
+description: The base class for appointment save options use  or .
 type: docs
 weight: 48
 url: /java/com.aspose.email/appointmentsaveoptions/
@@ -13,14 +13,34 @@ java.lang.Object
 public abstract class AppointmentSaveOptions
 ```
 
-Represents base appointment save options
+The base class for appointment save options; use [AppointmentIcsSaveOptions](../../com.aspose.email/appointmenticssaveoptions) or [AppointmentMsgSaveOptions](../../com.aspose.email/appointmentmsgsaveoptions).
+
+This abstract class provides the base functionality for saving appointments to different formats. You should not instantiate this class directly; instead, use one of its derived classes:
+
+ *  [AppointmentIcsSaveOptions](../../com.aspose.email/appointmenticssaveoptions) for saving to iCalendar (ICS) format
+ *  [AppointmentMsgSaveOptions](../../com.aspose.email/appointmentmsgsaveoptions) for saving to Outlook message (MSG) format
+
+```
+
+ Appointment appointment = new Appointment("Meeting",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+
+ // Use AppointmentIcsSaveOptions for ICS format
+ appointment.save("appointment.ics", new AppointmentIcsSaveOptions());
+
+ // Use AppointmentMsgSaveOptions for MSG format
+ appointment.save("appointment.msg", new AppointmentMsgSaveOptions());
+ 
+```
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getSaveFormat()](#getSaveFormat--) | Gets a save format |
+| [getSaveFormat()](#getSaveFormat--) | Gets the format to which the appointment will be saved. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -59,10 +79,10 @@ public final int getSaveFormat()
 ```
 
 
-Gets a save format
+Gets the format to which the appointment will be saved.
 
 **Returns:**
-int
+int - An [AppointmentSaveFormat](../../com.aspose.email/appointmentsaveformat) value indicating the save format.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

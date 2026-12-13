@@ -1,7 +1,7 @@
 ---
 title: AppointmentFlags
 second_title: Aspose.Email for Java API Reference
-description: Enumerates appointment flags.
+description: Flags that describe an appointments special characteristics.
 type: docs
 weight: 37
 url: /java/com.aspose.email/appointmentflags/
@@ -13,12 +13,33 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class AppointmentFlags extends System.Enum
 ```
 
-Enumerates appointment flags.
+Flags that describe an appointment's special characteristics.
+
+This enumeration supports bitwise combinations of flag values to specify multiple appointment characteristics. Use the [Appointment.getFlags()](../../com.aspose.email/appointment\#getFlags--) property to set or check the flags of an appointment.
+
+Currently, only the \#AllDayEvent.AllDayEvent flag is defined, but additional flags may be added in the future.
+
+```
+
+ Appointment appointment = new Appointment("Team Meeting",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 9, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 17, 0, 0).getTime(),
+         organizer, attendees);
+
+ // Mark as an all-day event
+ appointment.setFlags(AppointmentFlags.AllDayEvent);
+
+ // Check if it's an all-day event
+ if ((appointment.getFlags() & AppointmentFlags.AllDayEvent) == AppointmentFlags.AllDayEvent) {
+     System.out.println("This is an all-day event");
+ }
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [AllDayEvent](#AllDayEvent) | Indicates that appointment is an all day event. |
+| [AllDayEvent](#AllDayEvent) | The appointment is an all-day event. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
 | [None](#None) | Indicates that no specific flags are set. |
 ## Methods
@@ -66,7 +87,7 @@ public static final int AllDayEvent
 ```
 
 
-Indicates that appointment is an all day event.
+The appointment is an all-day event. It spans the entire day and is displayed as an all-day item in calendars.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -80,7 +101,7 @@ public static final int None
 ```
 
 
-Indicates that no specific flags are set.
+Indicates that no specific flags are set. The appointment has no special characteristics.
 
 ### Clone() {#Clone--}
 ```

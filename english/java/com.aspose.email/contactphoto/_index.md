@@ -1,9 +1,9 @@
 ---
 title: ContactPhoto
 second_title: Aspose.Email for Java API Reference
-description: Represents contact photo.
+description: Represents a photo image associated with a contact.
 type: docs
-weight: 123
+weight: 124
 url: /java/com.aspose.email/contactphoto/
 ---
 
@@ -13,12 +13,31 @@ java.lang.Object
 public class ContactPhoto
 ```
 
-Represents contact photo.
+Represents a photo image associated with a contact.
+
+This class stores contact photo data as a byte array along with the image format information. Use [Contact.getPhoto()](../../com.aspose.email/contact\#getPhoto--) to assign a photo to a contact.
+
+The supported image formats are defined by [MapiContactPhotoImageFormat](../../com.aspose.email/mapicontactphotoimageformat), including JPEG, PNG, and other common image formats.
+
+```
+
+ Contact contact = new Contact();
+ contact.setGivenName("John");
+ contact.setSurname("Doe");
+
+ // Load photo from file
+ byte[] photoData = java.nio.file.Files.readAllBytes(java.nio.file.Paths.get("photo.jpg"));
+ ContactPhoto photo = new ContactPhoto(photoData, MapiContactPhotoImageFormat.Jpeg);
+
+ // Assign photo to contact
+ contact.setPhoto(photo);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [ContactPhoto(byte[] data, int photoImageFormat)](#ContactPhoto-byte---int-) | Initializes a new instance of the [ContactPhoto](../../com.aspose.email/contactphoto) class |
+| [ContactPhoto(byte[] data, int photoImageFormat)](#ContactPhoto-byte---int-) | Initializes a new instance of the [ContactPhoto](../../com.aspose.email/contactphoto) class with the specified image data and format. |
 ## Methods
 
 | Method | Description |
@@ -26,7 +45,7 @@ Represents contact photo.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getData()](#getData--) | Gets an image data. |
-| [getId()](#getId--) | Gets object identification information |
+| [getId()](#getId--) | Gets the identification information of the object. |
 | [getPhotoImageFormat()](#getPhotoImageFormat--) | Gets a photo type. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -41,13 +60,13 @@ public ContactPhoto(byte[] data, int photoImageFormat)
 ```
 
 
-Initializes a new instance of the [ContactPhoto](../../com.aspose.email/contactphoto) class
+Initializes a new instance of the [ContactPhoto](../../com.aspose.email/contactphoto) class with the specified image data and format.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | byte[] | Image data of photo. |
-| photoImageFormat | int | Image format of photo [MapiContactPhotoImageFormat](../../com.aspose.email/mapicontactphotoimageformat). |
+| data | byte[] | The image data of the photo. |
+| photoImageFormat | int | The image format of the photo; see [MapiContactPhotoImageFormat](../../com.aspose.email/mapicontactphotoimageformat). |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -90,10 +109,10 @@ public final ObjectIdentifier getId()
 ```
 
 
-Gets object identification information
+Gets the identification information of the object.
 
 **Returns:**
-[ObjectIdentifier](../../com.aspose.email/objectidentifier)
+[ObjectIdentifier](../../com.aspose.email/objectidentifier) - An [ObjectIdentifier](../../com.aspose.email/objectidentifier) that identifies this photo.
 ### getPhotoImageFormat() {#getPhotoImageFormat--}
 ```
 public final int getPhotoImageFormat()

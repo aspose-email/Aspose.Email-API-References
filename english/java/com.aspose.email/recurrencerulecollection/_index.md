@@ -3,7 +3,7 @@ title: RecurrenceRuleCollection
 second_title: Aspose.Email for Java API Reference
 description: Represents a collection of  objects.
 type: docs
-weight: 621
+weight: 626
 url: /java/com.aspose.email/recurrencerulecollection/
 ---
 
@@ -15,19 +15,24 @@ public class RecurrenceRuleCollection extends System.Collections.ObjectModel.Col
 
 Represents a collection of [RecurrenceRule](../../com.aspose.email/recurrencerule) objects.
 
---------------------
-
-
-
 Corresponds to a collection of RRULE or EXRULE parts of a recurrence pattern.
 
+[CalendarRecurrence.getRRules()](../../com.aspose.email/calendarrecurrence\#getRRules--) holds the rules that generate the occurrences of a series, and [CalendarRecurrence.getExRules()](../../com.aspose.email/calendarrecurrence\#getExRules--) the rules that take occurrences out of it. The collection is taken from the property of [CalendarRecurrence](../../com.aspose.email/calendarrecurrence) you need.
 
+```
+
+ CalendarRecurrence recurrence = new CalendarRecurrence();
+ RecurrenceRule rule = recurrence.getRRules().add();
+ rule.setFrequency(Frequency.Weekly);
+ rule.setInterval(2);
+ 
+```
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [add()](#add--) | Adds a [RecurrenceRule](../../com.aspose.email/recurrencerule) to the collection. |
-| [add(RecurrenceRule rule)](#add-com.aspose.email.RecurrenceRule-) | Adds a [RecurrenceRule](../../com.aspose.email/recurrencerule) to the collection. |
+| [add()](#add--) | Creates a new [RecurrenceRule](../../com.aspose.email/recurrencerule), adds it to the collection and returns it. |
+| [add(RecurrenceRule rule)](#add-com.aspose.email.RecurrenceRule-) | Adds an existing [RecurrenceRule](../../com.aspose.email/recurrencerule) to the collection. |
 | [addItem(T arg0)](#addItem-T-) |  |
 | [clear()](#clear--) |  |
 | [containsItem(T arg0)](#containsItem-T-) |  |
@@ -62,17 +67,21 @@ public final RecurrenceRule add()
 ```
 
 
-Adds a [RecurrenceRule](../../com.aspose.email/recurrencerule) to the collection.
+Creates a new [RecurrenceRule](../../com.aspose.email/recurrencerule), adds it to the collection and returns it.
+
+This is the shortest way of adding a rule, since the new rule is both put in the collection and handed back for configuring.
 
 **Returns:**
-[RecurrenceRule](../../com.aspose.email/recurrencerule) - The zero-based index of the newly added item.
+[RecurrenceRule](../../com.aspose.email/recurrencerule) - The rule that was added, ready to be configured.
 ### add(RecurrenceRule rule) {#add-com.aspose.email.RecurrenceRule-}
 ```
 public final int add(RecurrenceRule rule)
 ```
 
 
-Adds a [RecurrenceRule](../../com.aspose.email/recurrencerule) to the collection.
+Adds an existing [RecurrenceRule](../../com.aspose.email/recurrencerule) to the collection.
+
+This overload hides  Collection.add  so that the index of the new item is returned.
 
 **Parameters:**
 | Parameter | Type | Description |

@@ -1,9 +1,9 @@
 ---
 title: VCardPhotoType
 second_title: Aspose.Email for Java API Reference
-description: Enumerates vCard photo type
+description: Enumerates the image and video formats a vCard photo or logo may be stored in.
 type: docs
-weight: 748
+weight: 759
 url: /java/com.aspose.email/vcardphototype/
 ---
 
@@ -13,7 +13,9 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardPhotoType extends System.Enum
 ```
 
-Enumerates vCard photo type
+Enumerates the image and video formats a vCard photo or logo may be stored in.
+
+Use this enumeration with [VCardPhoto.getPhotoType()](../../com.aspose.email/vcardphoto\#getPhotoType--). Besides the still-image formats, vCard 2.1 also allows a short video clip in place of a photograph, which is why the list includes formats such as MPEG and AVI.
 ## Constructors
 
 | Constructor | Description |
@@ -23,23 +25,24 @@ Enumerates vCard photo type
 
 | Field | Description |
 | --- | --- |
-| [AVI](#AVI) | Intel avi format |
-| [BMP](#BMP) | MS windows bitmap |
-| [CGM](#CGM) | ISO computer graphics metafile |
-| [DIB](#DIB) | MS windows dib |
+| [AVI](#AVI) | Intel Audio Video Interleave format (AVI). |
+| [BMP](#BMP) | Microsoft Windows bitmap (BMP). |
+| [CGM](#CGM) | ISO Computer Graphics Metafile (CGM). |
+| [DIB](#DIB) | Microsoft Windows device-independent bitmap (DIB). |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [GIF](#GIF) | Graphics interchange format |
-| [JPEG](#JPEG) | Jpeg format |
-| [MET](#MET) | IBM pm metafile |
-| [MPEG](#MPEG) | Mpeg format |
-| [MPEG2](#MPEG2) | MPEG v.2 format |
-| [PDF](#PDF) | Adobe page description format |
-| [PICT](#PICT) | Apple picture format |
-| [PMB](#PMB) | IBM pm bitmap |
-| [PS](#PS) | Adobe postscript format |
-| [QTIME](#QTIME) | Apple quickTime format |
-| [TIFF](#TIFF) | Tagged image file format |
-| [WMF](#WMF) | MS windows metafile |
+| [GIF](#GIF) | Graphics Interchange Format (GIF). |
+| [JPEG](#JPEG) | JPEG image format. |
+| [MET](#MET) | IBM Presentation Manager metafile. |
+| [MPEG](#MPEG) | MPEG video format. |
+| [MPEG2](#MPEG2) | MPEG-2 video format. |
+| [PDF](#PDF) | Adobe Portable Document Format (PDF). |
+| [PICT](#PICT) | Apple picture format (PICT). |
+| [PMB](#PMB) | IBM Presentation Manager bitmap. |
+| [PNG](#PNG) | Portable Network Graphics format (PNG). |
+| [PS](#PS) | Adobe PostScript format. |
+| [QTIME](#QTIME) | Apple QuickTime format. |
+| [TIFF](#TIFF) | Tagged Image File Format (TIFF). |
+| [WMF](#WMF) | Microsoft Windows Metafile (WMF). |
 ## Methods
 
 | Method | Description |
@@ -93,7 +96,7 @@ public static final int AVI
 ```
 
 
-Intel avi format
+Intel Audio Video Interleave format (AVI).
 
 ### BMP {#BMP}
 ```
@@ -101,7 +104,7 @@ public static final int BMP
 ```
 
 
-MS windows bitmap
+Microsoft Windows bitmap (BMP).
 
 ### CGM {#CGM}
 ```
@@ -109,7 +112,7 @@ public static final int CGM
 ```
 
 
-ISO computer graphics metafile
+ISO Computer Graphics Metafile (CGM).
 
 ### DIB {#DIB}
 ```
@@ -117,7 +120,7 @@ public static final int DIB
 ```
 
 
-MS windows dib
+Microsoft Windows device-independent bitmap (DIB).
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -131,7 +134,7 @@ public static final int GIF
 ```
 
 
-Graphics interchange format
+Graphics Interchange Format (GIF).
 
 ### JPEG {#JPEG}
 ```
@@ -139,7 +142,7 @@ public static final int JPEG
 ```
 
 
-Jpeg format
+JPEG image format.
 
 ### MET {#MET}
 ```
@@ -147,7 +150,7 @@ public static final int MET
 ```
 
 
-IBM pm metafile
+IBM Presentation Manager metafile.
 
 ### MPEG {#MPEG}
 ```
@@ -155,7 +158,7 @@ public static final int MPEG
 ```
 
 
-Mpeg format
+MPEG video format.
 
 ### MPEG2 {#MPEG2}
 ```
@@ -163,7 +166,7 @@ public static final int MPEG2
 ```
 
 
-MPEG v.2 format
+MPEG-2 video format.
 
 ### PDF {#PDF}
 ```
@@ -171,7 +174,7 @@ public static final int PDF
 ```
 
 
-Adobe page description format
+Adobe Portable Document Format (PDF).
 
 ### PICT {#PICT}
 ```
@@ -179,7 +182,7 @@ public static final int PICT
 ```
 
 
-Apple picture format
+Apple picture format (PICT).
 
 ### PMB {#PMB}
 ```
@@ -187,7 +190,15 @@ public static final int PMB
 ```
 
 
-IBM pm bitmap
+IBM Presentation Manager bitmap.
+
+### PNG {#PNG}
+```
+public static final int PNG
+```
+
+
+Portable Network Graphics format (PNG).
 
 ### PS {#PS}
 ```
@@ -195,7 +206,7 @@ public static final int PS
 ```
 
 
-Adobe postscript format
+Adobe PostScript format.
 
 ### QTIME {#QTIME}
 ```
@@ -203,7 +214,7 @@ public static final int QTIME
 ```
 
 
-Apple quickTime format
+Apple QuickTime format.
 
 ### TIFF {#TIFF}
 ```
@@ -211,7 +222,7 @@ public static final int TIFF
 ```
 
 
-Tagged image file format
+Tagged Image File Format (TIFF).
 
 ### WMF {#WMF}
 ```
@@ -219,7 +230,7 @@ public static final int WMF
 ```
 
 
-MS windows metafile
+Microsoft Windows Metafile (WMF).
 
 ### Clone() {#Clone--}
 ```

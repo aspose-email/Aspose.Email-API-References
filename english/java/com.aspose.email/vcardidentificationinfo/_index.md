@@ -1,9 +1,9 @@
 ---
 title: VCardIdentificationInfo
 second_title: Aspose.Email for Java API Reference
-description: Represents vCard identification information
+description: Represents the identification properties of a vCard the names of the contact their nickname their photograph and the dates personal to them.
 type: docs
-weight: 742
+weight: 753
 url: /java/com.aspose.email/vcardidentificationinfo/
 ---
 
@@ -13,31 +13,48 @@ java.lang.Object
 public final class VCardIdentificationInfo
 ```
 
-Represents vCard identification information
+Represents the identification properties of a vCard: the names of the contact, their nickname, their photograph and the dates personal to them.
+
+This group is reached through [VCardContact.getIdentificationInfo()](../../com.aspose.email/vcardcontact\#getIdentificationInfo--). It gathers the vCard properties N, FN, NICKNAME, BDAY, ANNIVERSARY, PHOTO and GENDER.
+
+```
+
+ VCardContact contact = VCardContact.load("john-doe.vcf");
+
+ System.out.println(contact.getIdentificationInfo().getDisplayName());
+ System.out.println(contact.getIdentificationInfo().getFullName().getFamilyName());
+ System.out.println(java.text.DateFormat.getDateInstance(java.text.DateFormat.SHORT)
+         .format(contact.getIdentificationInfo().getBirthday()));
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardIdentificationInfo()](#VCardIdentificationInfo--) | Initializes a new instance of the [VCardIdentificationInfo](../../com.aspose.email/vcardidentificationinfo) class |
+| [VCardIdentificationInfo()](#VCardIdentificationInfo--) | Initializes a new instance of the [VCardIdentificationInfo](../../com.aspose.email/vcardidentificationinfo) class with no name and no photo. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getBirthday()](#getBirthday--) | Gets or sets a contact's bithday |
+| [getAnniversary()](#getAnniversary--) | Gets the anniversary of the contact. |
+| [getBirthday()](#getBirthday--) | Gets the birthday of the contact. |
 | [getClass()](#getClass--) |  |
-| [getDisplayName()](#getDisplayName--) | Gets or sets a contact's display(formatted) name |
-| [getFullName()](#getFullName--) | Gets or sets a contact's full name |
-| [getNickname()](#getNickname--) | Gets or sets a contact's nickname |
-| [getPhoto()](#getPhoto--) | Gets or sets a contact's photo |
+| [getDisplayName()](#getDisplayName--) | Gets the display name of the contact. |
+| [getFullName()](#getFullName--) | Gets the structured name of the contact. |
+| [getGender()](#getGender--) | Gets the gender of the contact. |
+| [getNickname()](#getNickname--) | Gets the nickname of the contact. |
+| [getPhoto()](#getPhoto--) | Gets the photograph of the contact. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setBirthday(Date value)](#setBirthday-java.util.Date-) | Gets or sets a contact's bithday |
-| [setDisplayName(String value)](#setDisplayName-java.lang.String-) | Gets or sets a contact's display(formatted) name |
-| [setFullName(VCardFullName value)](#setFullName-com.aspose.email.VCardFullName-) | Gets or sets a contact's full name |
-| [setNickname(String value)](#setNickname-java.lang.String-) | Gets or sets a contact's nickname |
-| [setPhoto(VCardPhoto value)](#setPhoto-com.aspose.email.VCardPhoto-) | Gets or sets a contact's photo |
+| [setAnniversary(Date value)](#setAnniversary-java.util.Date-) | Sets the anniversary of the contact. |
+| [setBirthday(Date value)](#setBirthday-java.util.Date-) | Sets the birthday of the contact. |
+| [setDisplayName(String value)](#setDisplayName-java.lang.String-) | Sets the display name of the contact. |
+| [setFullName(VCardFullName value)](#setFullName-com.aspose.email.VCardFullName-) | Sets the structured name of the contact. |
+| [setGender(int value)](#setGender-int-) | Sets the gender of the contact. |
+| [setNickname(String value)](#setNickname-java.lang.String-) | Sets the nickname of the contact. |
+| [setPhoto(VCardPhoto value)](#setPhoto-com.aspose.email.VCardPhoto-) | Sets the photograph of the contact. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -48,7 +65,7 @@ public VCardIdentificationInfo()
 ```
 
 
-Initializes a new instance of the [VCardIdentificationInfo](../../com.aspose.email/vcardidentificationinfo) class
+Initializes a new instance of the [VCardIdentificationInfo](../../com.aspose.email/vcardidentificationinfo) class with no name and no photo.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -65,16 +82,28 @@ public boolean equals(Object arg0)
 
 **Returns:**
 boolean
+### getAnniversary() {#getAnniversary--}
+```
+public final Date getAnniversary()
+```
+
+
+Gets the anniversary of the contact.
+
+This property is written only to vCard 4.0, which is the first version to define the ANNIVERSARY property.
+
+**Returns:**
+java.util.Date - The date of the wedding anniversary, or of another yearly event personal to the contact.
 ### getBirthday() {#getBirthday--}
 ```
 public final Date getBirthday()
 ```
 
 
-Gets or sets a contact's bithday
+Gets the birthday of the contact.
 
 **Returns:**
-java.util.Date
+java.util.Date - The date of birth; the time part is not used.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -91,40 +120,54 @@ public final String getDisplayName()
 ```
 
 
-Gets or sets a contact's display(formatted) name
+Gets the display name of the contact.
+
+This is the vCard FN property, which the format requires. The name split into its parts is in \#getFullName().getFullName().
 
 **Returns:**
-java.lang.String
+java.lang.String - The name as it should be shown to a user, for example "Dr. John Doe".
 ### getFullName() {#getFullName--}
 ```
 public final VCardFullName getFullName()
 ```
 
 
-Gets or sets a contact's full name
+Gets the structured name of the contact.
+
+This is the vCard N property. The name as one string is in \#getDisplayName().getDisplayName().
 
 **Returns:**
-[VCardFullName](../../com.aspose.email/vcardfullname)
+[VCardFullName](../../com.aspose.email/vcardfullname) - A [VCardFullName](../../com.aspose.email/vcardfullname) with the name split into its parts.
+### getGender() {#getGender--}
+```
+public final int getGender()
+```
+
+
+Gets the gender of the contact.
+
+**Returns:**
+int - A \#getGender().getGender() value; the default is  Gender.Unspecified .
 ### getNickname() {#getNickname--}
 ```
 public final String getNickname()
 ```
 
 
-Gets or sets a contact's nickname
+Gets the nickname of the contact.
 
 **Returns:**
-java.lang.String
+java.lang.String - The informal name of the contact, for example "Johnny".
 ### getPhoto() {#getPhoto--}
 ```
 public final VCardPhoto getPhoto()
 ```
 
 
-Gets or sets a contact's photo
+Gets the photograph of the contact.
 
 **Returns:**
-[VCardPhoto](../../com.aspose.email/vcardphoto)
+[VCardPhoto](../../com.aspose.email/vcardphoto) - A [VCardPhoto](../../com.aspose.email/vcardphoto) with the image, or  null  when the vCard carries none.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -151,18 +194,33 @@ public final native void notifyAll()
 
 
 
+### setAnniversary(Date value) {#setAnniversary-java.util.Date-}
+```
+public final void setAnniversary(Date value)
+```
+
+
+Sets the anniversary of the contact.
+
+This property is written only to vCard 4.0, which is the first version to define the ANNIVERSARY property.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | java.util.Date | The date of the wedding anniversary, or of another yearly event personal to the contact. |
+
 ### setBirthday(Date value) {#setBirthday-java.util.Date-}
 ```
 public final void setBirthday(Date value)
 ```
 
 
-Gets or sets a contact's bithday
+Sets the birthday of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.util.Date |  |
+| value | java.util.Date | The date of birth; the time part is not used. |
 
 ### setDisplayName(String value) {#setDisplayName-java.lang.String-}
 ```
@@ -170,12 +228,14 @@ public final void setDisplayName(String value)
 ```
 
 
-Gets or sets a contact's display(formatted) name
+Sets the display name of the contact.
+
+This is the vCard FN property, which the format requires. The name split into its parts is in \#getFullName().getFullName().
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The name as it should be shown to a user, for example "Dr. John Doe". |
 
 ### setFullName(VCardFullName value) {#setFullName-com.aspose.email.VCardFullName-}
 ```
@@ -183,12 +243,27 @@ public final void setFullName(VCardFullName value)
 ```
 
 
-Gets or sets a contact's full name
+Sets the structured name of the contact.
+
+This is the vCard N property. The name as one string is in \#getDisplayName().getDisplayName().
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [VCardFullName](../../com.aspose.email/vcardfullname) |  |
+| value | [VCardFullName](../../com.aspose.email/vcardfullname) | A [VCardFullName](../../com.aspose.email/vcardfullname) with the name split into its parts. |
+
+### setGender(int value) {#setGender-int-}
+```
+public final void setGender(int value)
+```
+
+
+Sets the gender of the contact.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int | A \#getGender().getGender() value; the default is  Gender.Unspecified . |
 
 ### setNickname(String value) {#setNickname-java.lang.String-}
 ```
@@ -196,12 +271,12 @@ public final void setNickname(String value)
 ```
 
 
-Gets or sets a contact's nickname
+Sets the nickname of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The informal name of the contact, for example "Johnny". |
 
 ### setPhoto(VCardPhoto value) {#setPhoto-com.aspose.email.VCardPhoto-}
 ```
@@ -209,12 +284,12 @@ public final void setPhoto(VCardPhoto value)
 ```
 
 
-Gets or sets a contact's photo
+Sets the photograph of the contact.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [VCardPhoto](../../com.aspose.email/vcardphoto) |  |
+| value | [VCardPhoto](../../com.aspose.email/vcardphoto) | A [VCardPhoto](../../com.aspose.email/vcardphoto) with the image, or  null  when the vCard carries none. |
 
 ### toString() {#toString--}
 ```

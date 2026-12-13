@@ -1,9 +1,9 @@
 ---
 title: VCardVersion
 second_title: Aspose.Email for Java API Reference
-description: Enumerates vCard version
+description: Enumerates the versions of the vCard format.
 type: docs
-weight: 760
+weight: 771
 url: /java/com.aspose.email/vcardversion/
 ---
 
@@ -13,14 +13,25 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardVersion extends System.Enum
 ```
 
-Enumerates vCard version
+Enumerates the versions of the vCard format.
+
+The version decides which properties a vCard file may hold and how they are written. Pass it to [VCardSaveOptions](../../com.aspose.email/vcardsaveoptions) to choose the version a contact is saved in; loading detects the version from the file itself.
+
+Version 2.1 is the most widely supported, while 4.0, defined in RFC 6350, is the most capable.
+
+```
+
+ contact.save("john-doe.vcf", new VCardSaveOptions(VCardVersion.V30));
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [V21](#V21) | vCard version 2.1 (default) |
-| [V30](#V30) | vCard version 3.0 |
+| [V21](#V21) | VCard version 2.1, the default and the most widely supported version. |
+| [V30](#V30) | VCard version 3.0, as defined in RFC 2426. |
+| [V40](#V40) | VCard version 4.0, as defined in RFC 6350. |
 ## Methods
 
 | Method | Description |
@@ -72,7 +83,7 @@ public static final int V21
 ```
 
 
-vCard version 2.1 (default)
+VCard version 2.1, the default and the most widely supported version.
 
 ### V30 {#V30}
 ```
@@ -80,7 +91,15 @@ public static final int V30
 ```
 
 
-vCard version 3.0
+VCard version 3.0, as defined in RFC 2426.
+
+### V40 {#V40}
+```
+public static final int V40
+```
+
+
+VCard version 4.0, as defined in RFC 6350.
 
 ### Clone() {#Clone--}
 ```

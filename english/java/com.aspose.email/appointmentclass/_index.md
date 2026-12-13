@@ -1,7 +1,7 @@
 ---
 title: AppointmentClass
 second_title: Aspose.Email for Java API Reference
-description: Defines the access classification for the appointment.
+description: Defines the access classification of an event the iCalendar CLASS property.
 type: docs
 weight: 35
 url: /java/com.aspose.email/appointmentclass/
@@ -13,16 +13,30 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class AppointmentClass extends System.Enum
 ```
 
-Defines the access classification for the appointment.
+Defines the access classification of an event (the iCalendar CLASS property).
+
+These values specify who can view or access an event in a calendar. Use the [Appointment.getAppointmentClass()](../../com.aspose.email/appointment\#getAppointmentClass--) property to set the classification of your appointments.
+
+The CLASS property is part of the iCalendar standard (RFC 5545) and is used by calendar applications to determine access control for events.
+
+```
+
+ Appointment appointment = new Appointment("Room 112",
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 14, 0, 0).getTime(),
+         new java.util.GregorianCalendar(2026, java.util.Calendar.OCTOBER, 31, 15, 0, 0).getTime(),
+         organizer, attendees);
+ appointment.setAppointmentClass(AppointmentClass.Private);
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Confidential](#Confidential) | Confidential. |
+| [Confidential](#Confidential) | Confidential access. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [NotDefined](#NotDefined) | Value is not defined |
-| [Private](#Private) | Private. |
-| [Public](#Public) | Public. |
+| [NotDefined](#NotDefined) | The classification is not set. |
+| [Private](#Private) | Private access. |
+| [Public](#Public) | Public access. |
 ## Methods
 
 | Method | Description |
@@ -68,7 +82,7 @@ public static final int Confidential
 ```
 
 
-Confidential.
+Confidential access. The event is confidential and access may be heavily restricted.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -82,7 +96,7 @@ public static final int NotDefined
 ```
 
 
-Value is not defined
+The classification is not set. The calendar application may use its default behavior.
 
 ### Private {#Private}
 ```
@@ -90,7 +104,7 @@ public static final int Private
 ```
 
 
-Private.
+Private access. The event is private and may be restricted to specific users.
 
 ### Public {#Public}
 ```
@@ -98,7 +112,7 @@ public static final int Public
 ```
 
 
-Public.
+Public access. The event is publicly visible to all users with calendar access.
 
 ### Clone() {#Clone--}
 ```

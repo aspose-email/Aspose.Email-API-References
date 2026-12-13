@@ -1,9 +1,9 @@
 ---
 title: InstantMessengerList
 second_title: Aspose.Email for Java API Reference
-description: List of instant messenger addresses for a contact.
+description: A collection of  objects for a contact.
 type: docs
-weight: 355
+weight: 358
 url: /java/com.aspose.email/instantmessengerlist/
 ---
 
@@ -16,7 +16,27 @@ com.aspose.ms.System.Collections.Generic.IGenericList
 public class InstantMessengerList implements System.Collections.Generic.IGenericList<InstantMessengerAddress>
 ```
 
-List of instant messenger addresses for a contact.
+A collection of [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) objects for a contact.
+
+This class provides a strongly-typed list of instant messenger addresses with convenience properties for accessing common IM services (Skype, MSN, Yahoo, QQ, ICQ, Google Talk, Jabber, AIM). Each service can have one preferred address marked with [InstantMessengerAddress.getPrefered()](../../com.aspose.email/instantmessengeraddress\#getPrefered--) set to  true .
+
+Use [Contact.getInstantMessengers()](../../com.aspose.email/contact\#getInstantMessengers--) to access the instant messenger addresses collection of a contact.
+
+```
+
+ Contact contact = new Contact();
+
+ // Set Skype using convenience property
+ contact.getInstantMessengers().setSkype("john.doe.skype");
+
+ // Set MSN using convenience property
+ contact.getInstantMessengers().setMSN("john.doe@hotmail.com");
+
+ // Access IMs by category
+ String skype = contact.getInstantMessengers().getSkype();
+ String msn = contact.getInstantMessengers().getMSN();
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -26,7 +46,7 @@ List of instant messenger addresses for a contact.
 
 | Method | Description |
 | --- | --- |
-| [add(InstantMessengerAddress value)](#add-com.aspose.email.InstantMessengerAddress-) | Adds an item to the list. |
+| [add(InstantMessengerAddress value)](#add-com.aspose.email.InstantMessengerAddress-) | Adds an instant messenger address to the end of the list. |
 | [addItem(InstantMessengerAddress value)](#addItem-com.aspose.email.InstantMessengerAddress-) |  |
 | [clear()](#clear--) | Removes all items from the list. |
 | [contains(InstantMessengerAddress value)](#contains-com.aspose.email.InstantMessengerAddress-) | Determines whether the list contains a specific value. |
@@ -34,17 +54,17 @@ List of instant messenger addresses for a contact.
 | [copyTo(InstantMessengerAddress[] array, int index)](#copyTo-com.aspose.email.InstantMessengerAddress---int-) | Copies the elements to an array, starting at a particular array index. |
 | [copyToTArray(InstantMessengerAddress[] array, int index)](#copyToTArray-com.aspose.email.InstantMessengerAddress---int-) |  |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAIM()](#getAIM--) | Default AIM id |
+| [getAIM()](#getAIM--) | Gets the AOL Instant Messenger (AIM) address of the contact. |
 | [getClass()](#getClass--) |  |
-| [getGoogleTalk()](#getGoogleTalk--) | Default Google Talk id |
-| [getICQ()](#getICQ--) | Default ICQ id |
-| [getJabber()](#getJabber--) | Default Jabber id |
-| [getMSN()](#getMSN--) | Default MSN id |
-| [getQQ()](#getQQ--) | Default QQ id |
-| [getSkype()](#getSkype--) | Default skype is |
-| [getYahoo()](#getYahoo--) | Default Yahoo id |
-| [get_Item(InstantMessengerCategory category)](#get-Item-com.aspose.email.InstantMessengerCategory-) | Default instant messenger address for specified category |
-| [get_Item(int index)](#get-Item-int-) | Gets or sets the element at the specified index. |
+| [getGoogleTalk()](#getGoogleTalk--) | Gets the Google Talk address of the contact. |
+| [getICQ()](#getICQ--) | Gets the ICQ address of the contact. |
+| [getJabber()](#getJabber--) | Gets the Jabber (XMPP) address of the contact. |
+| [getMSN()](#getMSN--) | Gets the MSN Messenger address of the contact. |
+| [getQQ()](#getQQ--) | Gets the Tencent QQ address of the contact. |
+| [getSkype()](#getSkype--) | Gets the Skype name of the contact. |
+| [getYahoo()](#getYahoo--) | Gets the Yahoo! Messenger address of the contact. |
+| [get_Item(InstantMessengerCategory category)](#get-Item-com.aspose.email.InstantMessengerCategory-) | Gets the instant messenger address of the contact for the specified category. |
+| [get_Item(int index)](#get-Item-int-) | Gets the element at the specified index. |
 | [hashCode()](#hashCode--) |  |
 | [indexOf(InstantMessengerAddress value)](#indexOf-com.aspose.email.InstantMessengerAddress-) | Determines the index of a specific item in the list. |
 | [indexOfItem(InstantMessengerAddress value)](#indexOfItem-com.aspose.email.InstantMessengerAddress-) |  |
@@ -54,20 +74,20 @@ List of instant messenger addresses for a contact.
 | [iterator()](#iterator--) | Returns an enumerator that iterates through a collection. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [remove(InstantMessengerAddress value)](#remove-com.aspose.email.InstantMessengerAddress-) | Removes the first occurrence of a specific object from the list. |
+| [remove(InstantMessengerAddress value)](#remove-com.aspose.email.InstantMessengerAddress-) | Removes the first occurrence of a specific instant messenger address from the list. |
 | [removeAt(int index)](#removeAt-int-) | Removes the list item at the specified index. |
 | [removeItem(InstantMessengerAddress value)](#removeItem-com.aspose.email.InstantMessengerAddress-) |  |
-| [setAIM(String value)](#setAIM-java.lang.String-) | Default AIM id |
-| [setGoogleTalk(String value)](#setGoogleTalk-java.lang.String-) | Default Google Talk id |
-| [setICQ(String value)](#setICQ-java.lang.String-) | Default ICQ id |
-| [setJabber(String value)](#setJabber-java.lang.String-) | Default Jabber id |
-| [setMSN(String value)](#setMSN-java.lang.String-) | Default MSN id |
-| [setQQ(String value)](#setQQ-java.lang.String-) | Default QQ id |
-| [setSkype(String value)](#setSkype-java.lang.String-) | Default skype is |
-| [setYahoo(String value)](#setYahoo-java.lang.String-) | Default Yahoo id |
-| [set_Item(InstantMessengerCategory category, String value)](#set-Item-com.aspose.email.InstantMessengerCategory-java.lang.String-) | Default instant messenger address for specified category |
-| [set_Item(int index, InstantMessengerAddress value)](#set-Item-int-com.aspose.email.InstantMessengerAddress-) | Gets or sets the element at the specified index. |
-| [size()](#size--) | Gets the number of elements contained in the ICollection. |
+| [setAIM(String value)](#setAIM-java.lang.String-) | Sets the AOL Instant Messenger (AIM) address of the contact. |
+| [setGoogleTalk(String value)](#setGoogleTalk-java.lang.String-) | Sets the Google Talk address of the contact. |
+| [setICQ(String value)](#setICQ-java.lang.String-) | Sets the ICQ address of the contact. |
+| [setJabber(String value)](#setJabber-java.lang.String-) | Sets the Jabber (XMPP) address of the contact. |
+| [setMSN(String value)](#setMSN-java.lang.String-) | Sets the MSN Messenger address of the contact. |
+| [setQQ(String value)](#setQQ-java.lang.String-) | Sets the Tencent QQ address of the contact. |
+| [setSkype(String value)](#setSkype-java.lang.String-) | Sets the Skype name of the contact. |
+| [setYahoo(String value)](#setYahoo-java.lang.String-) | Sets the Yahoo! Messenger address of the contact. |
+| [set_Item(InstantMessengerCategory category, String value)](#set-Item-com.aspose.email.InstantMessengerCategory-java.lang.String-) | Sets the instant messenger address of the contact for the specified category. |
+| [set_Item(int index, InstantMessengerAddress value)](#set-Item-int-com.aspose.email.InstantMessengerAddress-) | Sets the element at the specified index. |
+| [size()](#size--) | Gets the number of elements contained in the  ICollection . |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -84,12 +104,12 @@ public final void add(InstantMessengerAddress value)
 ```
 
 
-Adds an item to the list.
+Adds an instant messenger address to the end of the list.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The object to add to the list. |
+| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The instant messenger address to add to the list. |
 
 ### addItem(InstantMessengerAddress value) {#addItem-com.aspose.email.InstantMessengerAddress-}
 ```
@@ -191,10 +211,12 @@ public final String getAIM()
 ```
 
 
-Default AIM id
+Gets the AOL Instant Messenger (AIM) address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getAIM()](../../com.aspose.email/instantmessengercategory\#getAIM--) category, or  null  when the contact has none.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -211,92 +233,114 @@ public final String getGoogleTalk()
 ```
 
 
-Default Google Talk id
+Gets the Google Talk address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getGoogleTalk()](../../com.aspose.email/instantmessengercategory\#getGoogleTalk--) category, or  null  when the contact has none.
 ### getICQ() {#getICQ--}
 ```
 public final String getICQ()
 ```
 
 
-Default ICQ id
+Gets the ICQ address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getICQ()](../../com.aspose.email/instantmessengercategory\#getICQ--) category, or  null  when the contact has none.
 ### getJabber() {#getJabber--}
 ```
 public final String getJabber()
 ```
 
 
-Default Jabber id
+Gets the Jabber (XMPP) address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getJabber()](../../com.aspose.email/instantmessengercategory\#getJabber--) category, or  null  when the contact has none.
 ### getMSN() {#getMSN--}
 ```
 public final String getMSN()
 ```
 
 
-Default MSN id
+Gets the MSN Messenger address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getMSN()](../../com.aspose.email/instantmessengercategory\#getMSN--) category, or  null  when the contact has none.
 ### getQQ() {#getQQ--}
 ```
 public final String getQQ()
 ```
 
 
-Default QQ id
+Gets the Tencent QQ address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getQQ()](../../com.aspose.email/instantmessengercategory\#getQQ--) category, or  null  when the contact has none.
 ### getSkype() {#getSkype--}
 ```
 public final String getSkype()
 ```
 
 
-Default skype is
+Gets the Skype name of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getSkype()](../../com.aspose.email/instantmessengercategory\#getSkype--) category, or  null  when the contact has none.
 ### getYahoo() {#getYahoo--}
 ```
 public final String getYahoo()
 ```
 
 
-Default Yahoo id
+Gets the Yahoo! Messenger address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in the [InstantMessengerCategory.getYahoo()](../../com.aspose.email/instantmessengercategory\#getYahoo--) category, or  null  when the contact has none.
 ### get_Item(InstantMessengerCategory category) {#get-Item-com.aspose.email.InstantMessengerCategory-}
 ```
 public final String get_Item(InstantMessengerCategory category)
 ```
 
 
-Default instant messenger address for specified category
+Gets the instant messenger address of the contact for the specified category.
+
+Use this indexer for a service that has no convenience property of its own, including a custom one. Setting it adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list.
+
+```
+
+ contact.getInstantMessengers().set_Item(new InstantMessengerCategory("Matrix"), "@john_doe:matrix.org");
+ 
+```
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| category | [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) |  |
+| category | [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) | The messaging service to read or write the address for. |
 
 **Returns:**
-java.lang.String
+java.lang.String - The address of the preferred entry in that category, or  null  when the contact has none.
 ### get_Item(int index) {#get-Item-int-}
 ```
 public final InstantMessengerAddress get_Item(int index)
 ```
 
 
-Gets or sets the element at the specified index.
+Gets the element at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -326,7 +370,7 @@ Determines the index of a specific item in the list.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The Object to locate in the list. |
+| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The  Object  to locate in the list. |
 
 **Returns:**
 int - The index of  value  if found in the list; otherwise, -1.
@@ -357,7 +401,7 @@ Inserts an item to the list at the specified index.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero-based index at which  value  should be inserted. |
-| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The Object to insert into the list. |
+| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The  Object  to insert into the list. |
 
 ### insertItem(int index, InstantMessengerAddress value) {#insertItem-int-com.aspose.email.InstantMessengerAddress-}
 ```
@@ -392,7 +436,7 @@ public final System.Collections.Generic.IGenericEnumerator<InstantMessengerAddre
 Returns an enumerator that iterates through a collection.
 
 **Returns:**
-com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.email.InstantMessengerAddress> - An IEnumerator object that can be used to iterate through the collection.
+com.aspose.ms.System.Collections.Generic.IGenericEnumerator<com.aspose.email.InstantMessengerAddress> - An  IEnumerator  object that can be used to iterate through the collection.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -415,15 +459,15 @@ public final boolean remove(InstantMessengerAddress value)
 ```
 
 
-Removes the first occurrence of a specific object from the list.
+Removes the first occurrence of a specific instant messenger address from the list.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The Object to remove from the list. |
+| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The instant messenger address to remove from the list. |
 
 **Returns:**
-boolean
+boolean -  true  if the instant messenger address was found and removed; otherwise,  false .
 ### removeAt(int index) {#removeAt-int-}
 ```
 public final void removeAt(int index)
@@ -458,12 +502,14 @@ public final void setAIM(String value)
 ```
 
 
-Default AIM id
+Sets the AOL Instant Messenger (AIM) address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getAIM()](../../com.aspose.email/instantmessengercategory\#getAIM--) category, or  null  when the contact has none. |
 
 ### setGoogleTalk(String value) {#setGoogleTalk-java.lang.String-}
 ```
@@ -471,12 +517,14 @@ public final void setGoogleTalk(String value)
 ```
 
 
-Default Google Talk id
+Sets the Google Talk address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getGoogleTalk()](../../com.aspose.email/instantmessengercategory\#getGoogleTalk--) category, or  null  when the contact has none. |
 
 ### setICQ(String value) {#setICQ-java.lang.String-}
 ```
@@ -484,12 +532,14 @@ public final void setICQ(String value)
 ```
 
 
-Default ICQ id
+Sets the ICQ address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getICQ()](../../com.aspose.email/instantmessengercategory\#getICQ--) category, or  null  when the contact has none. |
 
 ### setJabber(String value) {#setJabber-java.lang.String-}
 ```
@@ -497,12 +547,14 @@ public final void setJabber(String value)
 ```
 
 
-Default Jabber id
+Sets the Jabber (XMPP) address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getJabber()](../../com.aspose.email/instantmessengercategory\#getJabber--) category, or  null  when the contact has none. |
 
 ### setMSN(String value) {#setMSN-java.lang.String-}
 ```
@@ -510,12 +562,14 @@ public final void setMSN(String value)
 ```
 
 
-Default MSN id
+Sets the MSN Messenger address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getMSN()](../../com.aspose.email/instantmessengercategory\#getMSN--) category, or  null  when the contact has none. |
 
 ### setQQ(String value) {#setQQ-java.lang.String-}
 ```
@@ -523,12 +577,14 @@ public final void setQQ(String value)
 ```
 
 
-Default QQ id
+Sets the Tencent QQ address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getQQ()](../../com.aspose.email/instantmessengercategory\#getQQ--) category, or  null  when the contact has none. |
 
 ### setSkype(String value) {#setSkype-java.lang.String-}
 ```
@@ -536,12 +592,14 @@ public final void setSkype(String value)
 ```
 
 
-Default skype is
+Sets the Skype name of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getSkype()](../../com.aspose.email/instantmessengercategory\#getSkype--) category, or  null  when the contact has none. |
 
 ### setYahoo(String value) {#setYahoo-java.lang.String-}
 ```
@@ -549,12 +607,14 @@ public final void setYahoo(String value)
 ```
 
 
-Default Yahoo id
+Sets the Yahoo! Messenger address of the contact.
+
+Setting this property adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list, so an entry that is already there is kept.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The address of the preferred entry in the [InstantMessengerCategory.getYahoo()](../../com.aspose.email/instantmessengercategory\#getYahoo--) category, or  null  when the contact has none. |
 
 ### set_Item(InstantMessengerCategory category, String value) {#set-Item-com.aspose.email.InstantMessengerCategory-java.lang.String-}
 ```
@@ -562,13 +622,21 @@ public final void set_Item(InstantMessengerCategory category, String value)
 ```
 
 
-Default instant messenger address for specified category
+Sets the instant messenger address of the contact for the specified category.
+
+Use this indexer for a service that has no convenience property of its own, including a custom one. Setting it adds a new preferred [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) of that category to the list.
+
+```
+
+ contact.getInstantMessengers().set_Item(new InstantMessengerCategory("Matrix"), "@john_doe:matrix.org");
+ 
+```
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| category | [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) |  |
-| value | java.lang.String |  |
+| category | [InstantMessengerCategory](../../com.aspose.email/instantmessengercategory) | The messaging service to read or write the address for. |
+| value | java.lang.String | The address of the preferred entry in that category, or  null  when the contact has none. |
 
 ### set_Item(int index, InstantMessengerAddress value) {#set-Item-int-com.aspose.email.InstantMessengerAddress-}
 ```
@@ -576,13 +644,13 @@ public final void set_Item(int index, InstantMessengerAddress value)
 ```
 
 
-Gets or sets the element at the specified index.
+Sets the element at the specified index.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero-based index of the element to get or set. |
-| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) |  |
+| value | [InstantMessengerAddress](../../com.aspose.email/instantmessengeraddress) | The value to set. |
 
 ### size() {#size--}
 ```
@@ -590,10 +658,10 @@ public final int size()
 ```
 
 
-Gets the number of elements contained in the ICollection.
+Gets the number of elements contained in the  ICollection .
 
 **Returns:**
-int - The number of elements contained in the ICollection.
+int - The number of elements contained in the  ICollection .
 ### toString() {#toString--}
 ```
 public String toString()

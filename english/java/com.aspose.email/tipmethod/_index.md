@@ -3,7 +3,7 @@ title: TIPMethod
 second_title: Aspose.Email for Java API Reference
 description: Defines the iTIP iCalendar Transport-Independent Interoperability Protocol methods associated with an object.
 type: docs
-weight: 699
+weight: 704
 url: /java/com.aspose.email/tipmethod/
 ---
 
@@ -14,20 +14,26 @@ public final class TIPMethod extends System.Enum
 ```
 
 Defines the iTIP (iCalendar Transport-Independent Interoperability Protocol) methods associated with an object.
+
+The method states the purpose of a calendar object when it is exchanged between calendar users, for example whether it invites them to a meeting, answers an invitation, or calls a meeting off. It is written to the METHOD property of the iCalendar object, as defined in section 1.4 of RFC 5546.
+
+The method also decides how a receiving calendar application treats the object: a request, for instance, is added to the calendar of each attendee, while a publication is only offered for subscription.
+
+The method of a task is set through [Task.getMethod()](../../com.aspose.email/task\#getMethod--). For appointments, the same set of methods is exposed by [AppointmentMethodType](../../com.aspose.email/appointmentmethodtype), which is used by [Appointment.getMethodType()](../../com.aspose.email/appointment\#getMethodType--) and [AppointmentIcsSaveOptions.getMethodType()](../../com.aspose.email/appointmenticssaveoptions\#getMethodType--).
 ## Fields
 
 | Field | Description |
 | --- | --- |
-| [Add](#Add) | Add one or more instances to an existing object. |
-| [Cancel](#Cancel) | Cancel one or more instances of an existing object. |
-| [Counter](#Counter) | Counter a REQUEST with an alternative proposal. |
-| [DeclineCounter](#DeclineCounter) | Decline a counter proposal by an Attendee. |
+| [Add](#Add) | Adds one or more instances to an existing object. |
+| [Cancel](#Cancel) | Cancels one or more instances of an existing object. |
+| [Counter](#Counter) | Proposes a change to a request. |
+| [DeclineCounter](#DeclineCounter) | Sent by the organizer to decline a proposed change. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [None](#None) | Method is not defined. |
-| [Publish](#Publish) | Post notification of an object. |
-| [Refresh](#Refresh) | A request sent to an object Organizer asking for the latest version of an object. |
-| [Reply](#Reply) | Reply to an object request. |
-| [Request](#Request) | Assign an object. |
+| [None](#None) | The method is not set. |
+| [Publish](#Publish) | Publishes an object to share it, without assigning it to anyone. |
+| [Refresh](#Refresh) | Sent to the organizer to ask for the latest version of an object. |
+| [Reply](#Reply) | Replies to a request, for example to accept or decline it. |
+| [Request](#Request) | Assigns an object to one or more calendar users, or updates an existing one. |
 ## Methods
 
 | Method | Description |
@@ -73,7 +79,9 @@ public static final int Add
 ```
 
 
-Add one or more instances to an existing object.
+Adds one or more instances to an existing object.
+
+The organizer uses this method to extend a recurring event with further occurrences without resending the whole series.
 
 ### Cancel {#Cancel}
 ```
@@ -81,7 +89,9 @@ public static final int Cancel
 ```
 
 
-Cancel one or more instances of an existing object.
+Cancels one or more instances of an existing object.
+
+The organizer sends the cancellation to the attendees. It may call off the whole event or only selected occurrences of a recurring one.
 
 ### Counter {#Counter}
 ```
@@ -89,7 +99,9 @@ public static final int Counter
 ```
 
 
-Counter a REQUEST with an alternative proposal.
+Proposes a change to a request.
+
+An attendee uses this method to suggest a different time or location. The organizer either accepts the proposal by sending an updated \#Request.Request, or turns it down with \#DeclineCounter.DeclineCounter.
 
 ### DeclineCounter {#DeclineCounter}
 ```
@@ -97,7 +109,9 @@ public static final int DeclineCounter
 ```
 
 
-Decline a counter proposal by an Attendee.
+Sent by the organizer to decline a proposed change.
+
+The event stays as it was last sent in a \#Request.Request; only the counter-proposal is rejected.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -111,7 +125,7 @@ public static final int None
 ```
 
 
-Method is not defined.
+The method is not set. The METHOD property is not written to the iCalendar object.
 
 ### Publish {#Publish}
 ```
@@ -119,7 +133,9 @@ public static final int Publish
 ```
 
 
-Post notification of an object. Used primarily as a method of advertising the existence of an object.
+Publishes an object to share it, without assigning it to anyone.
+
+A published object has no attendees to reply to it, so it is typically used for calendars that are offered for subscription, such as a schedule of public holidays.
 
 ### Refresh {#Refresh}
 ```
@@ -127,7 +143,9 @@ public static final int Refresh
 ```
 
 
-A request sent to an object Organizer asking for the latest version of an object.
+Sent to the organizer to ask for the latest version of an object.
+
+An attendee uses this method when its copy of the event may be out of date. The organizer answers with a \#Request.Request that carries the current version.
 
 ### Reply {#Reply}
 ```
@@ -135,7 +153,9 @@ public static final int Reply
 ```
 
 
-Reply to an object request.
+Replies to a request, for example to accept or decline it.
+
+An attendee sends the reply to the organizer, who uses it to update the participation status of that attendee in the original object.
 
 ### Request {#Request}
 ```
@@ -143,7 +163,9 @@ public static final int Request
 ```
 
 
-Assign an object. This is an explicit assignment to one or more Calendar Users. The REQUEST method is also used to update or change an existing object. Clients that cannot handle REQUEST MAY degrade the method to treat it as a PUBLISH.
+Assigns an object to one or more calendar users, or updates an existing one. Clients that cannot handle a request may treat it as a publication.
+
+This is the method of a meeting invitation. Each attendee is expected to answer it with \#Reply.Reply, or to propose a change with \#Counter.Counter.
 
 ### Clone() {#Clone--}
 ```

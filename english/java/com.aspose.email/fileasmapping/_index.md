@@ -1,9 +1,9 @@
 ---
 title: FileAsMapping
 second_title: Aspose.Email for Java API Reference
-description: Specifies how to generate and recompute the value of the dispidFileAs property when other contact name properties change.
+description: Specifies how to generate and recompute the value of the FileAs property when other contact name properties change.
 type: docs
-weight: 246
+weight: 249
 url: /java/com.aspose.email/fileasmapping/
 ---
 
@@ -13,32 +13,52 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class FileAsMapping extends System.Enum
 ```
 
-Specifies how to generate and recompute the value of the dispidFileAs property when other contact name properties change. Coincides MS-OXPROPS revision 16.2 from 7/31/2014
+Specifies how to generate and recompute the value of the FileAs property when other contact name properties change.
+
+This enumeration defines the mapping rules for generating the [Contact.getFileAs()](../../com.aspose.email/contact\#getFileAs--) property value based on other contact name properties. The [Contact.getFileAs()](../../com.aspose.email/contact\#getFileAs--) property is used by contact management applications to determine how to sort and display contacts.
+
+The values correspond to MS-OXPROPS revision 16.2 from 7/31/2014 and include various combinations of first name, last name, company name, and generational suffixes.
+
+Use [Contact.getFileAsMapping()](../../com.aspose.email/contact\#getFileAsMapping--) to specify the rule for automatically generating the FileAs value.
+
+```
+
+ Contact contact = new Contact();
+ contact.setGivenName("John");
+ contact.setSurname("Doe");
+ contact.setCompanyName("Contoso Ltd");
+
+ // Automatically generate FileAs based on company name, then name
+ contact.setFileAsMapping(FileAsMapping.OrgLastFirstMiddle);
+
+ // FileAs will be: "Contoso Ltd\nDoe, John"
+ 
+```
 ## Fields
 
 | Field | Description |
 | --- | --- |
 | [AccordingToLocale](#AccordingToLocale) | Specifies that, when displaying the contact, the application should choose the appropriate default values (according to the language locale) for dispidFileUnderId and update dispidFileUnder to match the choice. |
-| [BestMatch](#BestMatch) | Specifies that, when displaying the contact, the application should attempt to use the current value of dispidFileUnder and other contact properties to find a "best match" for dispidFileUnderId to one of the previous values in this table. |
-| [DisplayName](#DisplayName) | DisplayName |
+| [BestMatch](#BestMatch) | Specifies that, when displaying the contact, the application should attempt to use the current value of dispidFileUnder and other contact properties to find a "best match" for dispidFileUnderId. |
+| [DisplayName](#DisplayName) | DisplayName. |
 | [Empty](#Empty) | Empty value. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [FirstMiddleLastGen](#FirstMiddleLastGen) | GivenName MiddleName Surname Generation |
-| [FirstName](#FirstName) | GivenName |
-| [LastFirstMiddle](#LastFirstMiddle) | Surname, GivenName MiddleName |
-| [LastFirstMiddle2](#LastFirstMiddle2) | SurnameGivenName MiddleName |
-| [LastFirstMiddle3](#LastFirstMiddle3) | Surname GivenName MiddleName |
-| [LastFirstMiddleGen](#LastFirstMiddleGen) | Surname GivenName MiddleName Generation |
-| [LastFirstMiddleGen2](#LastFirstMiddleGen2) | SurnameGivenName MiddleName Generation |
-| [LastFirstMiddleOrg](#LastFirstMiddleOrg) | Surname, GivenName MiddleName\\r\\nCompanyName |
-| [LastFirstMiddleOrg2](#LastFirstMiddleOrg2) | SurnameGivenName MiddleName\\r\\nCompanyName |
-| [LastFirstMiddleOrg3](#LastFirstMiddleOrg3) | Surname GivenName PidTagMiddleName\\r\\nCompanyName |
-| [LastName](#LastName) | Surname |
-| [None](#None) | Specifies that, FileUnder is a user-provided, and should not be changed when another contact name property changes. |
-| [OrgLastFirstMiddle](#OrgLastFirstMiddle) | CompanyName\\r\\nSurname, GivenName MiddleName |
-| [OrgLastFirstMiddle2](#OrgLastFirstMiddle2) | CompanyName\\r\\nSurnameGivenName MiddleName |
-| [OrgLastFirstMiddle3](#OrgLastFirstMiddle3) | CompanyName\\r\\nSurname GivenName MiddleName |
-| [Organization](#Organization) | CompanyName |
+| [FirstMiddleLastGen](#FirstMiddleLastGen) | GivenName MiddleName Surname Generation. |
+| [FirstName](#FirstName) | GivenName. |
+| [LastFirstMiddle](#LastFirstMiddle) | Surname, GivenName MiddleName. |
+| [LastFirstMiddle2](#LastFirstMiddle2) | SurnameGivenName MiddleName. |
+| [LastFirstMiddle3](#LastFirstMiddle3) | Surname GivenName MiddleName. |
+| [LastFirstMiddleGen](#LastFirstMiddleGen) | Surname GivenName MiddleName Generation. |
+| [LastFirstMiddleGen2](#LastFirstMiddleGen2) | SurnameGivenName MiddleName Generation. |
+| [LastFirstMiddleOrg](#LastFirstMiddleOrg) | Surname, GivenName MiddleName\\r\\nCompanyName. |
+| [LastFirstMiddleOrg2](#LastFirstMiddleOrg2) | SurnameGivenName MiddleName\\r\\nCompanyName. |
+| [LastFirstMiddleOrg3](#LastFirstMiddleOrg3) | Surname GivenName PidTagMiddleName\\r\\nCompanyName. |
+| [LastName](#LastName) | Surname. |
+| [None](#None) | Specifies that FileUnder is user-provided and should not be changed when another contact name property changes. |
+| [OrgLastFirstMiddle](#OrgLastFirstMiddle) | CompanyName\\r\\nSurname, GivenName MiddleName. |
+| [OrgLastFirstMiddle2](#OrgLastFirstMiddle2) | CompanyName\\r\\nSurnameGivenName MiddleName. |
+| [OrgLastFirstMiddle3](#OrgLastFirstMiddle3) | CompanyName\\r\\nSurname GivenName MiddleName. |
+| [Organization](#Organization) | CompanyName. |
 ## Methods
 
 | Method | Description |
@@ -92,7 +112,7 @@ public static final long BestMatch
 ```
 
 
-Specifies that, when displaying the contact, the application should attempt to use the current value of dispidFileUnder and other contact properties to find a "best match" for dispidFileUnderId to one of the previous values in this table.
+Specifies that, when displaying the contact, the application should attempt to use the current value of dispidFileUnder and other contact properties to find a "best match" for dispidFileUnderId.
 
 ### DisplayName {#DisplayName}
 ```
@@ -100,7 +120,7 @@ public static final long DisplayName
 ```
 
 
-DisplayName
+DisplayName. Uses the contact's display name as the file-as value.
 
 ### Empty {#Empty}
 ```
@@ -108,7 +128,7 @@ public static final long Empty
 ```
 
 
-Empty value.
+Empty value. No file-as mapping is applied.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -122,7 +142,7 @@ public static final long FirstMiddleLastGen
 ```
 
 
-GivenName MiddleName Surname Generation
+GivenName MiddleName Surname Generation. Files under first name with middle name and suffix.
 
 ### FirstName {#FirstName}
 ```
@@ -130,7 +150,7 @@ public static final long FirstName
 ```
 
 
-GivenName
+GivenName. Uses the first name as the file-as value.
 
 ### LastFirstMiddle {#LastFirstMiddle}
 ```
@@ -138,7 +158,7 @@ public static final long LastFirstMiddle
 ```
 
 
-Surname, GivenName MiddleName
+Surname, GivenName MiddleName. Files under last name with first and middle name.
 
 ### LastFirstMiddle2 {#LastFirstMiddle2}
 ```
@@ -146,7 +166,7 @@ public static final long LastFirstMiddle2
 ```
 
 
-SurnameGivenName MiddleName
+SurnameGivenName MiddleName. Files under last name without comma, with middle name.
 
 ### LastFirstMiddle3 {#LastFirstMiddle3}
 ```
@@ -154,7 +174,7 @@ public static final long LastFirstMiddle3
 ```
 
 
-Surname GivenName MiddleName
+Surname GivenName MiddleName. Files under last name with space, with middle name.
 
 ### LastFirstMiddleGen {#LastFirstMiddleGen}
 ```
@@ -162,7 +182,7 @@ public static final long LastFirstMiddleGen
 ```
 
 
-Surname GivenName MiddleName Generation
+Surname GivenName MiddleName Generation. Files under last name with full name and suffix.
 
 ### LastFirstMiddleGen2 {#LastFirstMiddleGen2}
 ```
@@ -170,7 +190,7 @@ public static final long LastFirstMiddleGen2
 ```
 
 
-SurnameGivenName MiddleName Generation
+SurnameGivenName MiddleName Generation. Files under last name without comma, with full name and suffix.
 
 ### LastFirstMiddleOrg {#LastFirstMiddleOrg}
 ```
@@ -178,7 +198,7 @@ public static final long LastFirstMiddleOrg
 ```
 
 
-Surname, GivenName MiddleName\\r\\nCompanyName
+Surname, GivenName MiddleName\\r\\nCompanyName. Files under name, then company name.
 
 ### LastFirstMiddleOrg2 {#LastFirstMiddleOrg2}
 ```
@@ -186,7 +206,7 @@ public static final long LastFirstMiddleOrg2
 ```
 
 
-SurnameGivenName MiddleName\\r\\nCompanyName
+SurnameGivenName MiddleName\\r\\nCompanyName. Files under last name without comma, then company.
 
 ### LastFirstMiddleOrg3 {#LastFirstMiddleOrg3}
 ```
@@ -194,7 +214,7 @@ public static final long LastFirstMiddleOrg3
 ```
 
 
-Surname GivenName PidTagMiddleName\\r\\nCompanyName
+Surname GivenName PidTagMiddleName\\r\\nCompanyName. Files under last name with space, then company.
 
 ### LastName {#LastName}
 ```
@@ -202,7 +222,7 @@ public static final long LastName
 ```
 
 
-Surname
+Surname. Uses the last name as the file-as value.
 
 ### None {#None}
 ```
@@ -210,7 +230,7 @@ public static final long None
 ```
 
 
-Specifies that, FileUnder is a user-provided, and should not be changed when another contact name property changes. I.e. value of FileUnder is not constructed from other properties.
+Specifies that FileUnder is user-provided and should not be changed when another contact name property changes. I.e. value of FileUnder is not constructed from other properties.
 
 ### OrgLastFirstMiddle {#OrgLastFirstMiddle}
 ```
@@ -218,7 +238,7 @@ public static final long OrgLastFirstMiddle
 ```
 
 
-CompanyName\\r\\nSurname, GivenName MiddleName
+CompanyName\\r\\nSurname, GivenName MiddleName. Files under company name, then name.
 
 ### OrgLastFirstMiddle2 {#OrgLastFirstMiddle2}
 ```
@@ -226,7 +246,7 @@ public static final long OrgLastFirstMiddle2
 ```
 
 
-CompanyName\\r\\nSurnameGivenName MiddleName
+CompanyName\\r\\nSurnameGivenName MiddleName. Files under company name, then last name without comma.
 
 ### OrgLastFirstMiddle3 {#OrgLastFirstMiddle3}
 ```
@@ -234,7 +254,7 @@ public static final long OrgLastFirstMiddle3
 ```
 
 
-CompanyName\\r\\nSurname GivenName MiddleName
+CompanyName\\r\\nSurname GivenName MiddleName. Files under company name, then last name with space.
 
 ### Organization {#Organization}
 ```
@@ -242,7 +262,7 @@ public static final long Organization
 ```
 
 
-CompanyName
+CompanyName. Uses the organization or company name as the file-as value.
 
 ### Clone() {#Clone--}
 ```

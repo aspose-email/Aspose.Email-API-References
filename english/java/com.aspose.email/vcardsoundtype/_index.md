@@ -1,9 +1,9 @@
 ---
 title: VCardSoundType
 second_title: Aspose.Email for Java API Reference
-description: Enumerates a cVard sound types
+description: Enumerates the audio formats a vCard sound may be stored in.
 type: docs
-weight: 752
+weight: 763
 url: /java/com.aspose.email/vcardsoundtype/
 ---
 
@@ -13,7 +13,9 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardSoundType extends System.Enum
 ```
 
-Enumerates a cVard sound types
+Enumerates the audio formats a vCard sound may be stored in.
+
+Use this enumeration with [VCardSound.getSoundType()](../../com.aspose.email/vcardsound\#getSoundType--). The sound of a vCard usually holds the pronunciation of the name of the contact.
 ## Constructors
 
 | Constructor | Description |
@@ -23,15 +25,15 @@ Enumerates a cVard sound types
 
 | Field | Description |
 | --- | --- |
-| [AIFF](#AIFF) | A AIFF format |
-| [BASIC](#BASIC) | A basic format |
+| [AIFF](#AIFF) | The Audio Interchange File Format (AIFF). |
+| [BASIC](#BASIC) | The basic audio format, which is the one every vCard reader supports. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [MP4](#MP4) | A mp4 audio |
-| [MPEG](#MPEG) | A mpeg audio |
-| [OGG](#OGG) | An ogg audio |
-| [PCM](#PCM) | A MIME basic audio type |
-| [WAVE](#WAVE) | A wave format |
-| [WMA](#WMA) | A windows media audio |
+| [MP4](#MP4) | MPEG-4 audio. |
+| [MPEG](#MPEG) | MPEG audio, such as an MP3 file. |
+| [OGG](#OGG) | Ogg Vorbis audio. |
+| [PCM](#PCM) | Uncompressed pulse-code modulation audio, the MIME basic audio type. |
+| [WAVE](#WAVE) | The Waveform audio format (WAV). |
+| [WMA](#WMA) | Windows Media Audio (WMA). |
 ## Methods
 
 | Method | Description |
@@ -85,7 +87,7 @@ public static final int AIFF
 ```
 
 
-A AIFF format
+The Audio Interchange File Format (AIFF).
 
 ### BASIC {#BASIC}
 ```
@@ -93,7 +95,7 @@ public static final int BASIC
 ```
 
 
-A basic format
+The basic audio format, which is the one every vCard reader supports.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -107,7 +109,7 @@ public static final int MP4
 ```
 
 
-A mp4 audio
+MPEG-4 audio.
 
 ### MPEG {#MPEG}
 ```
@@ -115,7 +117,7 @@ public static final int MPEG
 ```
 
 
-A mpeg audio
+MPEG audio, such as an MP3 file.
 
 ### OGG {#OGG}
 ```
@@ -123,7 +125,7 @@ public static final int OGG
 ```
 
 
-An ogg audio
+Ogg Vorbis audio.
 
 ### PCM {#PCM}
 ```
@@ -131,7 +133,7 @@ public static final int PCM
 ```
 
 
-A MIME basic audio type
+Uncompressed pulse-code modulation audio, the MIME basic audio type.
 
 ### WAVE {#WAVE}
 ```
@@ -139,7 +141,7 @@ public static final int WAVE
 ```
 
 
-A wave format
+The Waveform audio format (WAV).
 
 ### WMA {#WMA}
 ```
@@ -147,7 +149,7 @@ public static final int WMA
 ```
 
 
-A windows media audio
+Windows Media Audio (WMA).
 
 ### Clone() {#Clone--}
 ```

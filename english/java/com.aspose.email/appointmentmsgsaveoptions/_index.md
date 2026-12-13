@@ -1,7 +1,7 @@
 ---
 title: AppointmentMsgSaveOptions
 second_title: Aspose.Email for Java API Reference
-description: Represents iCalendar save options
+description: Represents options for saving an appointment or meeting as an Outlook message MSG file.
 type: docs
 weight: 42
 url: /java/com.aspose.email/appointmentmsgsaveoptions/
@@ -13,19 +13,35 @@ java.lang.Object, [com.aspose.email.AppointmentSaveOptions](../../com.aspose.ema
 public final class AppointmentMsgSaveOptions extends AppointmentSaveOptions
 ```
 
-Represents iCalendar save options
+Represents options for saving an appointment or meeting as an Outlook message (MSG) file.
+
+This class is useful for converting iCalendar events to Outlook-compatible message formats while preserving important event details, such as the organizer, the attendees and their response status, the recurrence pattern and the reminders.
+
+It has no settings of its own beyond the inherited [AppointmentSaveOptions.getSaveFormat()](../../com.aspose.email/appointmentsaveoptions\#getSaveFormat--), which is always [AppointmentSaveFormat.Msg](../../com.aspose.email/appointmentsaveformat\#Msg). To save to iCalendar format instead, and to control how that file is written, use [AppointmentIcsSaveOptions](../../com.aspose.email/appointmenticssaveoptions).
+
+This example demonstrates how to load an event from an ICS file and save it as a .msg file using [AppointmentMsgSaveOptions](../../com.aspose.email/appointmentmsgsaveoptions).
+
+```
+
+ // Load the calendar event from an ICS file
+ Appointment calendarEvent = Appointment.load("event.ics");
+
+ // Save the event as a .msg file using AppointmentMsgSaveOptions
+ calendarEvent.save("event.msg", new AppointmentMsgSaveOptions());
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [AppointmentMsgSaveOptions()](#AppointmentMsgSaveOptions--) | Initializes a new instance of the [MsgSaveOptions](../../com.aspose.email/msgsaveoptions) class |
+| [AppointmentMsgSaveOptions()](#AppointmentMsgSaveOptions--) | Initializes a new instance of the [AppointmentMsgSaveOptions](../../com.aspose.email/appointmentmsgsaveoptions) class with the default settings. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getSaveFormat()](#getSaveFormat--) | Gets a save format |
+| [getSaveFormat()](#getSaveFormat--) | Gets the format to which the appointment will be saved. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -39,7 +55,7 @@ public AppointmentMsgSaveOptions()
 ```
 
 
-Initializes a new instance of the [MsgSaveOptions](../../com.aspose.email/msgsaveoptions) class
+Initializes a new instance of the [AppointmentMsgSaveOptions](../../com.aspose.email/appointmentmsgsaveoptions) class with the default settings.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -72,10 +88,10 @@ public final int getSaveFormat()
 ```
 
 
-Gets a save format
+Gets the format to which the appointment will be saved.
 
 **Returns:**
-int
+int - An [AppointmentSaveFormat](../../com.aspose.email/appointmentsaveformat) value indicating the save format.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

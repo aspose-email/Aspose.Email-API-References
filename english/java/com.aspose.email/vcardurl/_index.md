@@ -1,9 +1,9 @@
 ---
 title: VCardUrl
 second_title: Aspose.Email for Java API Reference
-description: Represents a vCard URL property
+description: Represents the URL property of a vCard an address of a website that belongs to the contact.
 type: docs
-weight: 756
+weight: 767
 url: /java/com.aspose.email/vcardurl/
 ---
 
@@ -13,25 +13,35 @@ java.lang.Object
 public final class VCardUrl
 ```
 
-Represents a vCard URL property
+Represents the URL property of a vCard: an address of a website that belongs to the contact.
+
+The URLs of a contact are held in [VCardExplanatoryInfo.getUrls()](../../com.aspose.email/vcardexplanatoryinfo\#getUrls--). Set \#getUrlType().getUrlType() to say what kind of site the address points at.
+
+```
+
+ VCardUrl url = new VCardUrl();
+ url.setUrl("https://www.company.com");
+ url.setUrlType(VCardUrlType.WORK);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardUrl()](#VCardUrl--) | Initializes a new instance of the [VCardUrl](../../com.aspose.email/vcardurl) class |
+| [VCardUrl()](#VCardUrl--) | Initializes a new instance of the [VCardUrl](../../com.aspose.email/vcardurl) class with no type and no address. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getUrl()](#getUrl--) | Gets or sets a url |
-| [getUrlType()](#getUrlType--) | Gets or sets a url type |
+| [getUrl()](#getUrl--) | Gets the address of the website. |
+| [getUrlType()](#getUrlType--) | Gets the kind of website the address points at. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setUrl(String value)](#setUrl-java.lang.String-) | Gets or sets a url |
-| [setUrlType(int value)](#setUrlType-int-) | Gets or sets a url type |
+| [setUrl(String value)](#setUrl-java.lang.String-) | Sets the address of the website. |
+| [setUrlType(int value)](#setUrlType-int-) | Sets the kind of website the address points at. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -42,7 +52,7 @@ public VCardUrl()
 ```
 
 
-Initializes a new instance of the [VCardUrl](../../com.aspose.email/vcardurl) class
+Initializes a new instance of the [VCardUrl](../../com.aspose.email/vcardurl) class with no type and no address.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -75,20 +85,20 @@ public final String getUrl()
 ```
 
 
-Gets or sets a url
+Gets the address of the website.
 
 **Returns:**
-java.lang.String
+java.lang.String - The URL of the site, for example "https://www.example.com".
 ### getUrlType() {#getUrlType--}
 ```
 public final int getUrlType()
 ```
 
 
-Gets or sets a url type
+Gets the kind of website the address points at.
 
 **Returns:**
-int
+int - A [VCardUrlType](../../com.aspose.email/vcardurltype) value; the default is [VCardUrlType.None](../../com.aspose.email/vcardurltype\#None).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -121,12 +131,12 @@ public final void setUrl(String value)
 ```
 
 
-Gets or sets a url
+Sets the address of the website.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | java.lang.String |  |
+| value | java.lang.String | The URL of the site, for example "https://www.example.com". |
 
 ### setUrlType(int value) {#setUrlType-int-}
 ```
@@ -134,12 +144,12 @@ public final void setUrlType(int value)
 ```
 
 
-Gets or sets a url type
+Sets the kind of website the address points at.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | int |  |
+| value | int | A [VCardUrlType](../../com.aspose.email/vcardurltype) value; the default is [VCardUrlType.None](../../com.aspose.email/vcardurltype\#None). |
 
 ### toString() {#toString--}
 ```

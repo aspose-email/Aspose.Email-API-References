@@ -1,9 +1,9 @@
 ---
 title: VCardDeliveryAddressType
 second_title: Aspose.Email for Java API Reference
-description: Enumerates a vCard delivery address types
+description: Enumerates the kinds of delivery address a vCard may hold.
 type: docs
-weight: 735
+weight: 745
 url: /java/com.aspose.email/vcarddeliveryaddresstype/
 ---
 
@@ -13,7 +13,20 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardDeliveryAddressType extends System.Enum
 ```
 
-Enumerates a vCard delivery address types
+Enumerates the kinds of delivery address a vCard may hold.
+
+This enumeration supports bitwise combinations, because one address is often of several kinds at once: a home address that is also the preferred postal one, for instance.
+
+Use it with [VCardDeliveryAddress.getAddressType()](../../com.aspose.email/vcarddeliveryaddress\#getAddressType--). It corresponds to the TYPE parameter of the vCard ADR property.
+
+```
+
+ // The preferred home postal address
+ int type = VCardDeliveryAddressType.HOME
+         | VCardDeliveryAddressType.POSTAL
+         | VCardDeliveryAddressType.PREF;
+ 
+```
 ## Constructors
 
 | Constructor | Description |
@@ -23,15 +36,15 @@ Enumerates a vCard delivery address types
 
 | Field | Description |
 | --- | --- |
-| [DOM](#DOM) | A domestic address |
+| [DOM](#DOM) | An address within the country of the contact. |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [HOME](#HOME) | A home delivery address |
-| [INTL](#INTL) | An international address |
-| [None](#None) | No values are set. |
-| [PARCEL](#PARCEL) | A parcel delivery address |
-| [POSTAL](#POSTAL) | A postal delivery address |
-| [PREF](#PREF) | A preferred delivery address |
-| [WORK](#WORK) | A work delivery address |
+| [HOME](#HOME) | An address at the home of the contact. |
+| [INTL](#INTL) | An address outside the country of the contact. |
+| [None](#None) | No type is specified. |
+| [PARCEL](#PARCEL) | An address that parcels can be delivered to. |
+| [POSTAL](#POSTAL) | An address that post can be sent to. |
+| [PREF](#PREF) | The address to use before all the others. |
+| [WORK](#WORK) | An address at the workplace of the contact. |
 ## Methods
 
 | Method | Description |
@@ -85,7 +98,7 @@ public static final int DOM
 ```
 
 
-A domestic address
+An address within the country of the contact.
 
 ### EnumSeparatorCharArray {#EnumSeparatorCharArray}
 ```
@@ -99,7 +112,7 @@ public static final int HOME
 ```
 
 
-A home delivery address
+An address at the home of the contact.
 
 ### INTL {#INTL}
 ```
@@ -107,7 +120,7 @@ public static final int INTL
 ```
 
 
-An international address
+An address outside the country of the contact.
 
 ### None {#None}
 ```
@@ -115,7 +128,7 @@ public static final int None
 ```
 
 
-No values are set.
+No type is specified.
 
 ### PARCEL {#PARCEL}
 ```
@@ -123,7 +136,7 @@ public static final int PARCEL
 ```
 
 
-A parcel delivery address
+An address that parcels can be delivered to.
 
 ### POSTAL {#POSTAL}
 ```
@@ -131,7 +144,7 @@ public static final int POSTAL
 ```
 
 
-A postal delivery address
+An address that post can be sent to.
 
 ### PREF {#PREF}
 ```
@@ -139,7 +152,7 @@ public static final int PREF
 ```
 
 
-A preferred delivery address
+The address to use before all the others.
 
 ### WORK {#WORK}
 ```
@@ -147,7 +160,7 @@ public static final int WORK
 ```
 
 
-A work delivery address
+An address at the workplace of the contact.
 
 ### Clone() {#Clone--}
 ```

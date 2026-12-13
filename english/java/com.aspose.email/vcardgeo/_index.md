@@ -1,9 +1,9 @@
 ---
 title: VCardGeo
 second_title: Aspose.Email for Java API Reference
-description: Represents a global positioning of vCard contact
+description: Represents the geographical position property of a vCard GEO the coordinates of the contact.
 type: docs
-weight: 741
+weight: 751
 url: /java/com.aspose.email/vcardgeo/
 ---
 
@@ -13,25 +13,35 @@ java.lang.Object
 public final class VCardGeo
 ```
 
-Represents a global positioning of vCard contact
+Represents the geographical position property of a vCard (GEO): the coordinates of the contact.
+
+The position of a contact is held in [VCardContact.getGeo()](../../com.aspose.email/vcardcontact\#getGeo--). It usually points at the place the address of the contact describes.
+
+```
+
+ VCardGeo geo = new VCardGeo();
+ geo.setLatitude(40.7128f);
+ geo.setLongitude(-74.0060f);
+ 
+```
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [VCardGeo()](#VCardGeo--) | Initializes a new instance of the [VCardGeo](../../com.aspose.email/vcardgeo) class |
+| [VCardGeo()](#VCardGeo--) | Initializes a new instance of the [VCardGeo](../../com.aspose.email/vcardgeo) class with both coordinates set to zero. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getLatitude()](#getLatitude--) | Gets or sets a latitude |
-| [getLongitude()](#getLongitude--) | Gets or sets a longitude |
+| [getLatitude()](#getLatitude--) | Gets the latitude of the position. |
+| [getLongitude()](#getLongitude--) | Gets the longitude of the position. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setLatitude(float value)](#setLatitude-float-) | Gets or sets a latitude |
-| [setLongitude(float value)](#setLongitude-float-) | Gets or sets a longitude |
+| [setLatitude(float value)](#setLatitude-float-) | Sets the latitude of the position. |
+| [setLongitude(float value)](#setLongitude-float-) | Sets the longitude of the position. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -42,7 +52,7 @@ public VCardGeo()
 ```
 
 
-Initializes a new instance of the [VCardGeo](../../com.aspose.email/vcardgeo) class
+Initializes a new instance of the [VCardGeo](../../com.aspose.email/vcardgeo) class with both coordinates set to zero.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -75,20 +85,20 @@ public final float getLatitude()
 ```
 
 
-Gets or sets a latitude
+Gets the latitude of the position.
 
 **Returns:**
-float
+float - The latitude in degrees, from -90 in the south to 90 in the north.
 ### getLongitude() {#getLongitude--}
 ```
 public final float getLongitude()
 ```
 
 
-Gets or sets a longitude
+Gets the longitude of the position.
 
 **Returns:**
-float
+float - The longitude in degrees, from -180 in the west to 180 in the east.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -121,12 +131,12 @@ public final void setLatitude(float value)
 ```
 
 
-Gets or sets a latitude
+Sets the latitude of the position.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | float |  |
+| value | float | The latitude in degrees, from -90 in the south to 90 in the north. |
 
 ### setLongitude(float value) {#setLongitude-float-}
 ```
@@ -134,12 +144,12 @@ public final void setLongitude(float value)
 ```
 
 
-Gets or sets a longitude
+Sets the longitude of the position.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | float |  |
+| value | float | The longitude in degrees, from -180 in the west to 180 in the east. |
 
 ### toString() {#toString--}
 ```

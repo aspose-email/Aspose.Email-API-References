@@ -1,9 +1,9 @@
 ---
 title: TaskCollection
 second_title: Aspose.Email for Java API Reference
-description: Represents a collection of Task objects.
+description: A collection of  objects that can be manipulated as a single unit.
 type: docs
-weight: 701
+weight: 706
 url: /java/com.aspose.email/taskcollection/
 ---
 
@@ -13,7 +13,31 @@ java.lang.Object, com.aspose.ms.System.Collections.ObjectModel.Collection
 public class TaskCollection extends System.Collections.ObjectModel.Collection<Task>
 ```
 
-Represents a collection of Task objects.
+A collection of [Task](../../com.aspose.email/task) objects that can be manipulated as a single unit.
+
+This collection class provides a strongly-typed list of tasks that can be used to manage multiple task objects together. It supports standard collection operations such as adding, removing, and iterating through tasks.
+
+Use this collection when working with multiple tasks or when binding task data to UI controls.
+
+```
+
+ TaskCollection collection = new TaskCollection();
+
+ // Add tasks to the collection
+ Task task1 = new Task();
+ task1.setSubject("Task 1");
+ collection.addItem(task1);
+
+ Task task2 = new Task();
+ task2.setSubject("Task 2");
+ collection.addItem(task2);
+
+ // Iterate through tasks
+ for (Task task : collection) {
+     System.out.println(task.getSubject());
+ }
+ 
+```
 ## Constructors
 
 | Constructor | Description |

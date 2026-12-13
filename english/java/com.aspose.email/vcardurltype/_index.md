@@ -1,9 +1,9 @@
 ---
 title: VCardUrlType
 second_title: Aspose.Email for Java API Reference
-description: Enumerates url type
+description: Enumerates the kinds of website a vCard URL may point at.
 type: docs
-weight: 758
+weight: 769
 url: /java/com.aspose.email/vcardurltype/
 ---
 
@@ -13,7 +13,9 @@ java.lang.Object, com.aspose.ms.System.ValueType, com.aspose.ms.System.Enum
 public final class VCardUrlType extends System.Enum
 ```
 
-Enumerates url type
+Enumerates the kinds of website a vCard URL may point at.
+
+Use this enumeration with [VCardUrl.getUrlType()](../../com.aspose.email/vcardurl\#getUrlType--). It corresponds to the TYPE parameter of the vCard URL property.
 ## Constructors
 
 | Constructor | Description |
@@ -24,9 +26,9 @@ Enumerates url type
 | Field | Description |
 | --- | --- |
 | [EnumSeparatorCharArray](#EnumSeparatorCharArray) |  |
-| [HOME](#HOME) | Home type of url. |
-| [None](#None) | No type is specified, |
-| [WORK](#WORK) | Work type of url. |
+| [HOME](#HOME) | A personal site of the contact. |
+| [None](#None) | No type is specified. |
+| [WORK](#WORK) | A work-related site of the contact. |
 ## Methods
 
 | Method | Description |
@@ -86,7 +88,7 @@ public static final int HOME
 ```
 
 
-Home type of url.
+A personal site of the contact.
 
 ### None {#None}
 ```
@@ -94,7 +96,7 @@ public static final int None
 ```
 
 
-No type is specified,
+No type is specified.
 
 ### WORK {#WORK}
 ```
@@ -102,7 +104,7 @@ public static final int WORK
 ```
 
 
-Work type of url.
+A work-related site of the contact.
 
 ### Clone() {#Clone--}
 ```
