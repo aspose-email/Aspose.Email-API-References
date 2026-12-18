@@ -1,0 +1,21 @@
+---
+title: "Aspose::Email::Mapi::FollowUpOptions::get_CodePage 方法"
+linktitle: "get_CodePage"
+articleTitle: "get_CodePage"
+second_title: "Aspose.Email for C++"
+description: "获取代码页。"
+type: docs
+weight: 80
+url: /zh/cpp/aspose.email.mapi/followupoptions/get_codepage/
+---
+
+## get_CodePage {#get_codepage}
+
+获取代码页。
+
+**Returns:** int32_t Aspose::Email::Mapi::
+
+```cpp
+get_CodePage()
+```
+

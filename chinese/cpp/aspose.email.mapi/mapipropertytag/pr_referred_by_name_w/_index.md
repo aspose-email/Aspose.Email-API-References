@@ -1,0 +1,19 @@
+---
+title: "Aspose::Email::Mapi::MapiPropertyTag::PR_REFERRED_BY_NAME_W 方法"
+linktitle: "PR_REFERRED_BY_NAME_W"
+articleTitle: "PR_REFERRED_BY_NAME_W"
+second_title: "Aspose.Email for C++"
+description: "PR_REFERRED_BY_NAME_W 的 MapiPropertyTag。"
+type: docs
+weight: 18020
+url: /zh/cpp/aspose.email.mapi/mapipropertytag/pr_referred_by_name_w/
+---
+
+## PR_REFERRED_BY_NAME_W {#pr_referred_by_name_w}
+
+**Returns:** int64_t Aspose::Email::Mapi::
+
+```cpp
+PR_REFERRED_BY_NAME_W()
+```
+
