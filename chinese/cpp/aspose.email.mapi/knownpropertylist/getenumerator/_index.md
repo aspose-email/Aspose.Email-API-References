@@ -1,0 +1,21 @@
+---
+title: "Aspose::Email::Mapi::KnownPropertyList::GetEnumerator 方法"
+linktitle: "GetEnumerator"
+articleTitle: "GetEnumerator"
+second_title: "Aspose.Email for C++"
+description: "返回一个遍历集合的枚举器。"
+type: docs
+weight: 120
+url: /zh/cpp/aspose.email.mapi/knownpropertylist/getenumerator/
+---
+
+## GetEnumerator {#getenumerator}
+
+返回一个遍历集合的枚举器。
+
+**Returns:** A System.Collections.Generic.IEnumerator that can be used to iterate through the collection.
+
+```cpp
+GetEnumerator()
+```
+

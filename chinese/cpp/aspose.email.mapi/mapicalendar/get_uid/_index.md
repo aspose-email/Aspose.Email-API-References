@@ -1,0 +1,21 @@
+---
+title: "Aspose::Email::Mapi::MapiCalendar::get_Uid 方法"
+linktitle: "get_Uid"
+articleTitle: "get_Uid"
+second_title: "Aspose.Email for C++"
+description: "获取唯一标识符"
+type: docs
+weight: 230
+url: /zh/cpp/aspose.email.mapi/mapicalendar/get_uid/
+---
+
+## get_Uid {#get_uid}
+
+获取唯一标识符
+
+**Returns:** System::String Aspose::Email::Mapi::
+
+```cpp
+get_Uid()
+```
+

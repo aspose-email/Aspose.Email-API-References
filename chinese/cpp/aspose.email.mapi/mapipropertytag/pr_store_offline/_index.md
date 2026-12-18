@@ -1,0 +1,19 @@
+---
+title: "Aspose::Email::Mapi::MapiPropertyTag::PR_STORE_OFFLINE 方法"
+linktitle: "PR_STORE_OFFLINE"
+articleTitle: "PR_STORE_OFFLINE"
+second_title: "Aspose.Email for C++"
+description: "PR_STORE_OFFLINE 的 MapiPropertyTag."
+type: docs
+weight: 19670
+url: /zh/cpp/aspose.email.mapi/mapipropertytag/pr_store_offline/
+---
+
+## PR_STORE_OFFLINE {#pr_store_offline}
+
+**Returns:** int64_t Aspose::Email::Mapi::
+
+```cpp
+PR_STORE_OFFLINE()
+```
+

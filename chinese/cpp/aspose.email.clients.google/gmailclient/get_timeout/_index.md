@@ -1,0 +1,21 @@
+---
+title: "Aspose::Email::Clients::Google::GmailClient::get_Timeout 方法"
+linktitle: "get_Timeout"
+articleTitle: "get_Timeout"
+second_title: "Aspose.Email for C++"
+description: "获取操作超时前等待的毫秒数。"
+type: docs
+weight: 60
+url: /zh/cpp/aspose.email.clients.google/gmailclient/get_timeout/
+---
+
+## get_Timeout {#get_timeout}
+
+获取操作超时前等待的毫秒数。默认值为 100,000 毫秒（100 秒）。
+
+**Returns:** int32_t Aspose::Email::Clients::Google::
+
+```cpp
+get_Timeout()
+```
+

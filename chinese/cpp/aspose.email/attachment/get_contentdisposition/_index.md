@@ -1,0 +1,21 @@
+---
+title: "Aspose::Email::Attachment::get_ContentDisposition 方法"
+linktitle: "get_ContentDisposition"
+articleTitle: "get_ContentDisposition"
+second_title: "Aspose.Email for C++"
+description: "获取 Content-Disposition 头部"
+type: docs
+weight: 50
+url: /zh/cpp/aspose.email/attachment/get_contentdisposition/
+---
+
+## get_ContentDisposition {#get_contentdisposition}
+
+获取 Content-Disposition 头部
+
+**Returns:** System::SharedPtr < Aspose::Email::Mime::ContentDisposition > Aspose::Email::
+
+```cpp
+get_ContentDisposition()
+```
+
