@@ -1,0 +1,25 @@
+---
+title: "Aspose::Email::Tools::Search::BoolComparisonField::NotEquals 方法"
+linktitle: "NotEquals"
+articleTitle: "NotEquals"
+second_title: "Aspose.Email for C++"
+description: "指示字段必须不等于指定值。"
+type: docs
+weight: 20
+url: /zh/cpp/aspose.email.tools.search/boolcomparisonfield/notequals/
+---
+
+## NotEquals {#notequals}
+
+指示字段必须不等于指定值。
+
+**Returns:** MailQuery that represents search query (one searching criterion).
+
+```cpp
+NotEquals(bool value)
+```
+
+| 参数 | 描述 |
+| --- | --- |
+| 值 | 该值。 |
+
