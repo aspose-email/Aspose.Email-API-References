@@ -1,0 +1,417 @@
+---
+title: "YearlyRecurrencePattern"
+second_title: "Aspose.Email for Java API Reference"
+description: "Представляет шаблон повторения типа «ежегодно»."
+type: docs
+weight: 767
+url: /ru/java/com.aspose.email/yearlyrecurrencepattern/
+---
+
+**Inheritance:**
+java.lang.Object, [com.aspose.email.RecurrencePattern](../../com.aspose.email/recurrencepattern)
+```
+public class YearlyRecurrencePattern extends RecurrencePattern
+```
+
+Представляет шаблон повторения типа «ежегодно».
+## Конструкторы
+
+| Конструктор | Описание |
+| --- | --- |
+| [YearlyRecurrencePattern()](#YearlyRecurrencePattern--) | Создаёт новый экземпляр класса [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern). |
+| [YearlyRecurrencePattern(int startOffset, int startMonth)](#YearlyRecurrencePattern-int-int-) | Создаёт новый экземпляр класса [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern). |
+| [YearlyRecurrencePattern(int startDay, int startMonth, int startPosition)](#YearlyRecurrencePattern-int-int-int-) | Создаёт новый экземпляр класса [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern). |
+## Методы
+
+| Метод | Описание |
+| --- | --- |
+| [equals(Object arg0)](#equals-java.lang.Object-) |  |
+| [getClass()](#getClass--) |  |
+| [getEndDate()](#getEndDate--) | Получает или задает конечную дату. |
+| [getInterval()](#getInterval--) | Получает или задает количество единиц повторения. |
+| [getOccurs()](#getOccurs--) | Получает или задает количество повторений шаблона повторения. |
+| [getStartDay()](#getStartDay--) | Получает или задаёт день начала. |
+| [getStartMonth()](#getStartMonth--) | Получает или задаёт начальный месяц. |
+| [getStartOffset()](#getStartOffset--) | Получает или задаёт смещение начала. |
+| [getStartPosition()](#getStartPosition--) | Получает или задаёт позицию начала. |
+| [getWeekStart()](#getWeekStart--) | Получает или задает начало недели. |
+| [hashCode()](#hashCode--) |  |
+| [notify()](#notify--) |  |
+| [notifyAll()](#notifyAll--) |  |
+| [setEndDate(Date value)](#setEndDate-java.util.Date-) | Получает или задает конечную дату. |
+| [setInterval(int value)](#setInterval-int-) | Получает или задает количество единиц повторения. |
+| [setOccurs(int value)](#setOccurs-int-) | Получает или задает количество повторений шаблона повторения. |
+| [setStartDay(int value)](#setStartDay-int-) | Получает или задаёт день начала. |
+| [setStartMonth(int value)](#setStartMonth-int-) | Получает или задаёт начальный месяц. |
+| [setStartOffset(int value)](#setStartOffset-int-) | Получает или задаёт смещение начала. |
+| [setStartPosition(int value)](#setStartPosition-int-) | Получает или задаёт позицию начала. |
+| [setWeekStart(int value)](#setWeekStart-int-) | Получает или задает начало недели. |
+| [toString()](#toString--) | Возвращает строку, представляющую текущий объект. |
+| [to_RecurrencePattern(String value)](#to-RecurrencePattern-java.lang.String-) | Преобразует строковое представление шаблона повторения в формате ICalendar в объект |
+| [wait()](#wait--) |  |
+| [wait(long arg0)](#wait-long-) |  |
+| [wait(long arg0, int arg1)](#wait-long-int-) |  |
+### YearlyRecurrencePattern() {#YearlyRecurrencePattern--}
+```
+public YearlyRecurrencePattern()
+```
+
+
+Создаёт новый экземпляр класса [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern).
+
+### YearlyRecurrencePattern(int startOffset, int startMonth) {#YearlyRecurrencePattern-int-int-}
+```
+public YearlyRecurrencePattern(int startOffset, int startMonth)
+```
+
+
+Создаёт новый экземпляр класса [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern).
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| startOffset | int | Смещение начала. |
+| startMonth | int | Начальный месяц. |
+
+### YearlyRecurrencePattern(int startDay, int startMonth, int startPosition) {#YearlyRecurrencePattern-int-int-int-}
+```
+public YearlyRecurrencePattern(int startDay, int startMonth, int startPosition)
+```
+
+
+Создаёт новый экземпляр класса [YearlyRecurrencePattern](../../com.aspose.email/yearlyrecurrencepattern).
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| startDay | int | День начала. |
+| startMonth | int | Начальный месяц. |
+| startPosition | int | Позиция начала. |
+
+### equals(Object arg0) {#equals-java.lang.Object-}
+```
+public boolean equals(Object arg0)
+```
+
+
+
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg0 | java.lang.Object |  |
+
+**Returns:**
+boolean
+### getClass() {#getClass--}
+```
+public final native Class<?> getClass()
+```
+
+
+
+
+**Returns:**
+java.lang.Class<?>
+### getEndDate() {#getEndDate--}
+```
+public final Date getEndDate()
+```
+
+
+Получает или задает конечную дату.
+
+Значение: конечная дата.
+
+**Returns:**
+java.util.Date
+### getInterval() {#getInterval--}
+```
+public final int getInterval()
+```
+
+
+Получает или задает количество единиц повторения.
+
+Значение: количество единиц повторения.
+
+**Returns:**
+int
+### getOccurs() {#getOccurs--}
+```
+public final int getOccurs()
+```
+
+
+Получает или задает количество повторений шаблона повторения.
+
+Значение: количество повторений.
+
+**Returns:**
+int
+### getStartDay() {#getStartDay--}
+```
+public final int getStartDay()
+```
+
+
+Получает или задаёт день начала.
+
+Значение: День начала.
+
+**Returns:**
+int
+### getStartMonth() {#getStartMonth--}
+```
+public final int getStartMonth()
+```
+
+
+Получает или задаёт начальный месяц.
+
+Значение: Начальный месяц.
+
+**Returns:**
+int
+### getStartOffset() {#getStartOffset--}
+```
+public final int getStartOffset()
+```
+
+
+Получает или задаёт смещение начала.
+
+Значение: Смещение начала.
+
+**Returns:**
+int
+### getStartPosition() {#getStartPosition--}
+```
+public final int getStartPosition()
+```
+
+
+Получает или задаёт позицию начала.
+
+Значение: Позиция начала.
+
+**Returns:**
+int
+### getWeekStart() {#getWeekStart--}
+```
+public final int getWeekStart()
+```
+
+
+Получает или задает начало недели.
+
+Значение: начало недели.
+
+**Returns:**
+int
+### hashCode() {#hashCode--}
+```
+public native int hashCode()
+```
+
+
+
+
+**Returns:**
+int
+### notify() {#notify--}
+```
+public final native void notify()
+```
+
+
+
+
+### notifyAll() {#notifyAll--}
+```
+public final native void notifyAll()
+```
+
+
+
+
+### setEndDate(Date value) {#setEndDate-java.util.Date-}
+```
+public final void setEndDate(Date value)
+```
+
+
+Получает или задает конечную дату.
+
+Значение: конечная дата.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | java.util.Date |  |
+
+### setInterval(int value) {#setInterval-int-}
+```
+public final void setInterval(int value)
+```
+
+
+Получает или задает количество единиц повторения.
+
+Значение: количество единиц повторения.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### setOccurs(int value) {#setOccurs-int-}
+```
+public final void setOccurs(int value)
+```
+
+
+Получает или задает количество повторений шаблона повторения.
+
+Значение: количество повторений.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### setStartDay(int value) {#setStartDay-int-}
+```
+public final void setStartDay(int value)
+```
+
+
+Получает или задаёт день начала.
+
+Значение: День начала.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### setStartMonth(int value) {#setStartMonth-int-}
+```
+public final void setStartMonth(int value)
+```
+
+
+Получает или задаёт начальный месяц.
+
+Значение: Начальный месяц.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### setStartOffset(int value) {#setStartOffset-int-}
+```
+public final void setStartOffset(int value)
+```
+
+
+Получает или задаёт смещение начала.
+
+Значение: Смещение начала.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### setStartPosition(int value) {#setStartPosition-int-}
+```
+public final void setStartPosition(int value)
+```
+
+
+Получает или задаёт позицию начала.
+
+Значение: Позиция начала.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### setWeekStart(int value) {#setWeekStart-int-}
+```
+public final void setWeekStart(int value)
+```
+
+
+Получает или задает начало недели.
+
+Значение: начало недели.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | int |  |
+
+### toString() {#toString--}
+```
+public String toString()
+```
+
+
+Возвращает строку, представляющую текущий объект.
+
+**Returns:**
+java.lang.String - Строка, представляющая текущий объект.
+### to_RecurrencePattern(String value) {#to-RecurrencePattern-java.lang.String-}
+```
+public static RecurrencePattern to_RecurrencePattern(String value)
+```
+
+
+Преобразует строковое представление шаблона повторения в формате ICalendar в объект
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | java.lang.String | Возвращает объект RecurrencePattern |
+
+**Returns:**
+[RecurrencePattern](../../com.aspose.email/recurrencepattern)
+### wait() {#wait--}
+```
+public final void wait()
+```
+
+
+
+
+### wait(long arg0) {#wait-long-}
+```
+public final native void wait(long arg0)
+```
+
+
+
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long arg0, int arg1) {#wait-long-int-}
+```
+public final void wait(long arg0, int arg1)
+```
+
+
+
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+

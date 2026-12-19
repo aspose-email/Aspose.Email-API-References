@@ -1,0 +1,222 @@
+---
+title: "ExceptionManager"
+second_title: "Aspose.Email for Java API Reference"
+description: "Обеспечивает возможность игнорировать исключения."
+type: docs
+weight: 186
+url: /ru/java/com.aspose.email/exceptionmanager/
+---
+
+**Inheritance:**
+java.lang.Object
+```
+public class ExceptionManager
+```
+
+Обеспечивает возможность игнорировать исключения.
+## Конструкторы
+
+| Конструктор | Описание |
+| --- | --- |
+| [ExceptionManager()](#ExceptionManager--) |  |
+## Методы
+
+| Метод | Описание |
+| --- | --- |
+| [equals(Object arg0)](#equals-java.lang.Object-) |  |
+| [getClass()](#getClass--) |  |
+| [getIgnoreAll()](#getIgnoreAll--) | Игнорировать все исключения. |
+| [getIgnoreExceptionsHandler()](#getIgnoreExceptionsHandler--) | Предоставляет возможность обрабатывать исключения. |
+| [getIgnoreExceptionsLogHandler()](#getIgnoreExceptionsLogHandler--) | Предоставляет возможность обрабатывать журнал игнорируемых исключений. |
+| [getIgnoreList()](#getIgnoreList--) | Список исключений, которые следует игнорировать. |
+| [hashCode()](#hashCode--) |  |
+| [notify()](#notify--) |  |
+| [notifyAll()](#notifyAll--) |  |
+| [setIgnoreAll(boolean value)](#setIgnoreAll-boolean-) | Игнорировать все исключения. |
+| [setIgnoreExceptionsHandler(IgnoreExceptionsCallback value)](#setIgnoreExceptionsHandler-com.aspose.email.IgnoreExceptionsCallback-) | Предоставляет возможность обрабатывать исключения. |
+| [setIgnoreExceptionsLogHandler(IgnoreExceptionsLogCallback value)](#setIgnoreExceptionsLogHandler-com.aspose.email.IgnoreExceptionsLogCallback-) | Предоставляет возможность обрабатывать журнал игнорируемых исключений. |
+| [toString()](#toString--) |  |
+| [wait()](#wait--) |  |
+| [wait(long arg0)](#wait-long-) |  |
+| [wait(long arg0, int arg1)](#wait-long-int-) |  |
+### ExceptionManager() {#ExceptionManager--}
+```
+public ExceptionManager()
+```
+
+
+### equals(Object arg0) {#equals-java.lang.Object-}
+```
+public boolean equals(Object arg0)
+```
+
+
+
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg0 | java.lang.Object |  |
+
+**Returns:**
+boolean
+### getClass() {#getClass--}
+```
+public final native Class<?> getClass()
+```
+
+
+
+
+**Returns:**
+java.lang.Class<?>
+### getIgnoreAll() {#getIgnoreAll--}
+```
+public static boolean getIgnoreAll()
+```
+
+
+Игнорировать все исключения.
+
+**Returns:**
+boolean
+### getIgnoreExceptionsHandler() {#getIgnoreExceptionsHandler--}
+```
+public static IgnoreExceptionsCallback getIgnoreExceptionsHandler()
+```
+
+
+Предоставляет возможность обрабатывать исключения.
+
+**Returns:**
+[IgnoreExceptionsCallback](../../com.aspose.email/ignoreexceptionscallback)
+### getIgnoreExceptionsLogHandler() {#getIgnoreExceptionsLogHandler--}
+```
+public static IgnoreExceptionsLogCallback getIgnoreExceptionsLogHandler()
+```
+
+
+Предоставляет возможность обрабатывать журнал игнорируемых исключений.
+
+**Returns:**
+[IgnoreExceptionsLogCallback](../../com.aspose.email/ignoreexceptionslogcallback)
+### getIgnoreList() {#getIgnoreList--}
+```
+public static List<String> getIgnoreList()
+```
+
+
+Список исключений, которые следует игнорировать.
+
+**Returns:**
+java.util.List<java.lang.String>
+### hashCode() {#hashCode--}
+```
+public native int hashCode()
+```
+
+
+
+
+**Returns:**
+int
+### notify() {#notify--}
+```
+public final native void notify()
+```
+
+
+
+
+### notifyAll() {#notifyAll--}
+```
+public final native void notifyAll()
+```
+
+
+
+
+### setIgnoreAll(boolean value) {#setIgnoreAll-boolean-}
+```
+public static void setIgnoreAll(boolean value)
+```
+
+
+Игнорировать все исключения.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | boolean |  |
+
+### setIgnoreExceptionsHandler(IgnoreExceptionsCallback value) {#setIgnoreExceptionsHandler-com.aspose.email.IgnoreExceptionsCallback-}
+```
+public static void setIgnoreExceptionsHandler(IgnoreExceptionsCallback value)
+```
+
+
+Предоставляет возможность обрабатывать исключения.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | [IgnoreExceptionsCallback](../../com.aspose.email/ignoreexceptionscallback) |  |
+
+### setIgnoreExceptionsLogHandler(IgnoreExceptionsLogCallback value) {#setIgnoreExceptionsLogHandler-com.aspose.email.IgnoreExceptionsLogCallback-}
+```
+public static void setIgnoreExceptionsLogHandler(IgnoreExceptionsLogCallback value)
+```
+
+
+Предоставляет возможность обрабатывать журнал игнорируемых исключений.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | [IgnoreExceptionsLogCallback](../../com.aspose.email/ignoreexceptionslogcallback) |  |
+
+### toString() {#toString--}
+```
+public String toString()
+```
+
+
+
+
+**Returns:**
+java.lang.String
+### wait() {#wait--}
+```
+public final void wait()
+```
+
+
+
+
+### wait(long arg0) {#wait-long-}
+```
+public final native void wait(long arg0)
+```
+
+
+
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg0 | long |  |
+
+### wait(long arg0, int arg1) {#wait-long-int-}
+```
+public final void wait(long arg0, int arg1)
+```
+
+
+
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg0 | long |  |
+| arg1 | int |  |
+
