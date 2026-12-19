@@ -1,52 +1,56 @@
 ---
-title: Aspose.Email.Calendar
-second_title: Aspose.Email for .NET API 参考
-description: 的 Aspose.Email.Calendar命名空间包含使用日历的类
+title: "Aspose.Email.Calendar"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "创建、读取和保存 iCalendar（ICS）和 Outlook（MSG）格式的约会、任务和提醒，并将它们转换为电子邮件会议请求。"
 type: docs
 weight: 50
 url: /zh/net/aspose.email.calendar/
 ---
-的 **Aspose.Email.Calendar**命名空间包含使用日历的类。
+创建、读取和保存 iCalendar（ICS）和 Outlook MSG 格式的约会、任务和提醒，并将它们转换为电子邮件会议请求。
 
-## 课程
+## 类
 
-| 班级 | 描述 |
+| 类 | 描述 |
 | --- | --- |
-| [Appointment](./appointment) | 表示电子邮件的日历。 |
-| [AppointmentCollection](./appointmentcollection) | 表示约会对象的集合。 |
-| [AppointmentFormattingOptions](./appointmentformattingoptions) | 表示约会格式选项。 |
-| [AppointmentIcsSaveOptions](./appointmenticssaveoptions) | 代表 iCalendar 保存选项 |
-| [AppointmentLoadOptions](./appointmentloadoptions) | 代表约会加载选项 |
-| [AppointmentMsgSaveOptions](./appointmentmsgsaveoptions) | 代表 iCalendar 保存选项 |
-| [AppointmentReminder](./appointmentreminder) | 提供一组定义警报的组件属性。 |
-| [AppointmentReminderCollection](./appointmentremindercollection) | 包含 AppointmentReminder 的集合[`AppointmentReminder`](../aspose.email.calendar/appointmentreminder)对象. |
-| [AppointmentSaveOptions](./appointmentsaveoptions) | 代表基本预约保存选项 |
-| [CalendarReader](./calendarreader) | 允许从文件或流中将包含多个事件的日历读取到约会对象。 |
-| [CalendarWriter](./calendarwriter) | 允许将一组事件写入一个 ics 文件或流中。 |
-| [ReminderAttachment](./reminderattachment) | 提供将文档对象与警报相关联的能力。 |
-| [ReminderAttachmentCollection](./reminderattachmentcollection) | 包含 ReminderAttachment 的集合[`ReminderAttachment`](../aspose.email.calendar/reminderattachment)对象. |
-| [ReminderAttendee](./reminderattendee) | 在警报中定义“参加者”。 |
-| [ReminderAttendeeCollection](./reminderattendeecollection) | 包含 ReminderAttendee 的集合[`ReminderAttendee`](../aspose.email.calendar/reminderattendee)对象. |
-| [ReminderDuration](./reminderduration) | 用于标识包含持续时间的属性。 |
-| [ReminderTrigger](./remindertrigger) | 指定何时触发警报。 |
-| [Task](./task) | 代表交换任务信息。 |
-| [TaskCollection](./taskcollection) | 表示任务对象的集合。 |
+| [Appointment](./appointment/) | 表示日历事件，例如会议或约会，可从 iCalendar（ICS）或 Outlook MSG 读取并保存，或通过电子邮件发送为会议请求。 |
+| [AppointmentCollection](./appointmentcollection/) | 一个由 [`Appointment`](../aspose.email.calendar/appointment/) 对象组成的集合，可作为单个单元进行操作。 |
+| [AppointmentFormattingOptions](./appointmentformattingoptions/) | 由 [`GetAppointmentText`](../aspose.email.calendar/appointment/getappointmenttext/) 使用的模板，用于将约会详情呈现为纯文本或 HTML。 |
+| [AppointmentIcsSaveOptions](./appointmenticssaveoptions/) | 表示将约会或会议保存为 ICS（iCalendar）文件的选项。 |
+| [AppointmentLoadOptions](./appointmentloadoptions/) | 表示从 ICS（iCalendar）文件加载约会的选项。 |
+| [AppointmentMsgSaveOptions](./appointmentmsgsaveoptions/) | 表示将约会或会议保存为 Outlook 消息（MSG）文件的选项。 |
+| [AppointmentReminder](./appointmentreminder/) | 表示事件的提醒（iCalendar VALARM 组件）。 |
+| [AppointmentReminderCollection](./appointmentremindercollection/) | 一个由 [`AppointmentReminder`](../aspose.email.calendar/appointmentreminder/) 对象组成的集合，表示约会的提醒。 |
+| [AppointmentSaveOptions](./appointmentsaveoptions/) | 约会保存选项的基类；使用 [`AppointmentIcsSaveOptions`](../aspose.email.calendar/appointmenticssaveoptions/) 或 [`AppointmentMsgSaveOptions`](../aspose.email.calendar/appointmentmsgsaveoptions/)。 |
+| [CalendarReader](./calendarreader/) | 逐个读取 iCalendar（ICS）文件或流中的事件。 |
+| [CalendarWriter](./calendarwriter/) | 将事件逐个写入 iCalendar（ICS）文件或流。 |
+| [ReminderAttachment](./reminderattachment/) | 表示附加到提醒的文件，例如音频提醒的声音，可作为内联数据或 URI 提供。 |
+| [ReminderAttachmentCollection](./reminderattachmentcollection/) | 表示附加到提醒的 [`ReminderAttachment`](../aspose.email.calendar/reminderattachment/) 对象列表。 |
+| [ReminderAttendee](./reminderattendee/) | 表示电子邮件提醒的收件人。 |
+| [ReminderAttendeeCollection](./reminderattendeecollection/) | 表示由提醒通知的 [`ReminderAttendee`](../aspose.email.calendar/reminderattendee/) 对象列表。 |
+| [ReminderDuration](./reminderduration/) | 表示提醒触发器使用的时间长度或重复间隔。 |
+| [ReminderTrigger](./remindertrigger/) | 定义提醒何时触发：在绝对日期和时间，或相对于事件开始或结束的时间。 |
+| [Task](./task/) | 表示任务（iCalendar VTODO 组件），可从 iCalendar 读取并保存到 iCalendar 或 Outlook MSG。 |
+| [TaskCollection](./taskcollection/) | 一个可作为单元操作的 [`Task`](../aspose.email.calendar/task/) 对象集合。 |
+| [TaskIcsSaveOptions](./taskicssaveoptions/) | 将任务保存为 iCalendar（ICS）格式的选项。 |
+| [TaskMsgSaveOptions](./taskmsgsaveoptions/) | 将任务保存为 Outlook 消息（MSG）的选项。 |
+| [TaskSaveOptions](./tasksaveoptions/) | 任务保存选项的基类；使用 [`TaskIcsSaveOptions`](../aspose.email.calendar/taskicssaveoptions/) 或 [`TaskMsgSaveOptions`](../aspose.email.calendar/taskmsgsaveoptions/)。 |
 ## 枚举
 
 | 枚举 | 描述 |
 | --- | --- |
-| [AppointmentAction](./appointmentaction) | 枚举约会方法 |
-| [AppointmentClass](./appointmentclass) | 定义约会的访问分类。 |
-| [AppointmentFlags](./appointmentflags) | 枚举约会标志。 |
-| [AppointmentMethodType](./appointmentmethodtype) | 定义与日历对象关联的 iCalendar 对象方法类型。 |
-| [AppointmentSaveFormat](./appointmentsaveformat) | 枚举 AppointmentSaveFormat |
-| [AppointmentStatus](./appointmentstatus) | 定义约会的总体状态或确认。 |
-| [AppointmentTransparency](./appointmenttransparency) | 指定此约会是否打算在可用性搜索中可见。 |
-| [MSBusyStatus](./msbusystatus) | 指定约会的忙碌状态。 |
-| [MSImportance](./msimportance) | 指定约会的重要性。 |
-| [MSIntendedStatus](./msintendedstatus) | 指定约会的 INTENDED 状态。 |
-| [ReminderAction](./reminderaction) | 定义触发警报时要调用的操作。 |
-| [ReminderRelated](./reminderrelated) | 指定警报触发相对于事件开始或结束的关系。 |
-| [TIPMethod](./tipmethod) | 定义与对象关联的 iTIP（iCalendar 独立于传输的互操作性协议）方法。 |
+| [AppointmentAction](./appointmentaction/) | 指定日历消息是创建、更新还是取消事件。 |
+| [AppointmentClass](./appointmentclass/) | 定义事件的访问分类（iCalendar CLASS 属性）。 |
+| [AppointmentFlags](./appointmentflags/) | 描述约会特殊特征的标志。 |
+| [AppointmentMethodType](./appointmentmethodtype/) | 定义日历对象的 iCalendar METHOD，依据 iTIP（RFC 5546）规定。 |
+| [AppointmentSaveFormat](./appointmentsaveformat/) | 指定约会可以保存的格式。 |
+| [AppointmentStatus](./appointmentstatus/) | 定义事件的整体确认状态（iCalendar STATUS 属性）。 |
+| [AppointmentTransparency](./appointmenttransparency/) | 定义事件在空闲/忙碌搜索中是否阻塞时间（iCalendar TRANSP 属性）。 |
+| [MSBusyStatus](./msbusystatus/) | 定义事件时间在日历中的显示方式，供 Microsoft Outlook 和 Exchange 使用（X-MICROSOFT-CDO-BUSYSTATUS 属性）。 |
+| [MSImportance](./msimportance/) | 定义事件的重要性，供 Microsoft Outlook 和 Exchange 使用（X-MICROSOFT-CDO-IMPORTANCE 属性）。 |
+| [MSIntendedStatus](./msintendedstatus/) | 定义组织者希望与会者显示会议时间的方式，供 Microsoft Outlook 和 Exchange 使用（X-MICROSOFT-CDO-INTENDEDSTATUS 属性）。 |
+| [ReminderAction](./reminderaction/) | 定义提醒触发时的行为（iCalendar ACTION 属性）。 |
+| [ReminderRelated](./reminderrelated/) | 定义相对提醒触发是从事件开始还是结束计量。 |
+| [TaskStatus](./taskstatus/) | 定义任务工作进度的程度。 |
+| [TIPMethod](./tipmethod/) | 定义与对象关联的 iTIP（iCalendar Transport-Independent Interoperability Protocol）方法。 |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

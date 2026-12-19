@@ -1,136 +1,145 @@
 ---
-title: Aspose.Email.Mapi
-second_title: Aspose.Email for .NET API 参考
-description: 的 Aspose.Email.Mapi命名空间包含代表 Outlook 消息 联系人约会和使用 Microsoft Outlook PSTOST 文件格式的类的类
+title: "Aspose.Email.Mapi"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "处理 Outlook 项目、邮件、联系人、约会、任务和笔记及其 MAPI 属性。"
 type: docs
 weight: 310
 url: /zh/net/aspose.email.mapi/
 ---
-的 **Aspose.Email.Mapi**命名空间包含代表 Outlook 消息、 联系人、约会和使用 Microsoft Outlook PST\OST 文件格式的类的类。
+处理 Outlook 项目——消息、联系人、约会、任务和笔记——以及它们的 MAPI 属性。
 
-## 课程
+## 类
 
-| 班级 | 描述 |
+| 类 | 描述 |
 | --- | --- |
-| [ContactSaveOptions](./contactsaveoptions) | 表示基本联系人保存选项 |
-| [FileAccessViolationException](./fileaccessviolationexception) | 当文件被另一个调用者打开并锁定时，将引发此异常。 |
-| [FollowUpManager](./followupmanager) | 提供设置和处理后续 Outlook 标志和类别的能力。 支持在 中添加和删除标志的功能[`MapiMessage`](../aspose.email.mapi/mapimessage)，并将其也标记为已完成。 |
-| [FollowUpOptions](./followupoptions) | 表示在消息中使用后续标志和提醒的选项。 |
-| [InlineAttachmentExtractor](./inlineattachmentextractor) | 提供从 MSO 包中提取文件的能力。 可用于处理“oledata.mso”和通常附加到使用 Outlook 创建的邮件的类似文件。 |
-| [KnownPropertyList](./knownpropertylist) | 只读主属性列表为实施者提供有关所有属性的单一信息源31/2014 |
-| [KnownPropertySets](./knownpropertysets) | [MS-OXCDATA]：常用属性集 |
-| [MailConversionOptions](./mailconversionoptions) | 从 MapiMessage 转换为 MailMessage 时指定其他选项。 |
-| [MapiAttachment](./mapiattachment) | 表示电子邮件中的附件。 |
-| [MapiAttachmentCollection](./mapiattachmentcollection) | 表示 MapiAttachment 对象的集合。 |
-| [MapiAttachmentPropertyStream](./mapiattachmentpropertystream) | 表示附件对象的属性流。 |
-| [MapiCalendar](./mapicalendar) | 表示 mapi 日历对象 |
-| [MapiCalendarAttendees](./mapicalendarattendees) | 代表 mapi 日历参加者 |
-| [MapiCalendarDailyRecurrencePattern](./mapicalendardailyrecurrencepattern) | 表示mapi日历的每日重复模式 |
-| [MapiCalendarEventRecurrence](./mapicalendareventrecurrence) | 表示日历对象的循环属性 |
-| [MapiCalendarExceptionInfo](./mapicalendarexceptioninfo) | 一个异常指定对重复系列实例的更改。 |
-| [MapiCalendarIcsSaveOptions](./mapicalendaricssaveoptions) |  |
-| [MapiCalendarMonthlyNthRecurrencePattern](./mapicalendarmonthlynthrecurrencepattern) | 表示 mapi 日历的每月第 n 次重复模式 |
-| [MapiCalendarMonthlyRecurrencePattern](./mapicalendarmonthlyrecurrencepattern) | 表示mapi日历的每月重复模式 |
-| [MapiCalendarMsgSaveOptions](./mapicalendarmsgsaveoptions) |  |
-| [MapiCalendarRecurrencePattern](./mapicalendarrecurrencepattern) | 表示 mapi 重复模式 |
-| [MapiCalendarRecurrencePatternFactory](./mapicalendarrecurrencepatternfactory) | 代表 MapiCalendarRecurrencePattern 的工厂 |
-| [MapiCalendarSaveOptions](./mapicalendarsaveoptions) |  |
-| [MapiCalendarTimeZone](./mapicalendartimezone) | 代表mapi日历时区信息 |
-| [MapiCalendarTimeZoneInfo](./mapicalendartimezoneinfo) | 代表mapi日历时区规则 |
-| [MapiCalendarTimeZoneInfoCollection](./mapicalendartimezoneinfocollection) | 表示 MapiCalendarTimeZoneInfo 的集合 |
-| [MapiCalendarTimeZoneRule](./mapicalendartimezonerule) | 表示指示何时开始使用标准/夏令时的时区规则。 |
-| [MapiCalendarWeeklyRecurrencePattern](./mapicalendarweeklyrecurrencepattern) | 表示 mapi 日历的每周重复模式 |
-| [MapiCalendarYearlyAndMonthlyRecurrencePattern](./mapicalendaryearlyandmonthlyrecurrencepattern) | 表示mapi日历的年月循环模式 |
-| [MapiContact](./mapicontact) | 代表outlook联系信息 |
-| [MapiContactCollection](./mapicontactcollection) | 代表集合[`MapiContact`](../aspose.email.mapi/mapicontact) |
-| [MapiContactElectronicAddress](./mapicontactelectronicaddress) | 指 定义联系人的电子邮件地址或传真地址的属性组。 |
-| [MapiContactElectronicAddressPropertySet](./mapicontactelectronicaddresspropertyset) | 为最多三个不同的 电子邮件地址（Email1、Email2 和 Email3）指定属性 和三个不同的传真地址（主要传真、商务传真和家庭传真） |
-| [MapiContactEventPropertySet](./mapicontacteventpropertyset) | 指定与联系人关联的事件 |
-| [MapiContactNamePropertySet](./mapicontactnamepropertyset) | 属性用于指定联系人所代表的人的姓名 |
-| [MapiContactOtherPropertySet](./mapicontactotherpropertyset) | 属性用于指定接触的附加属性。 |
-| [MapiContactPersonalInfoPropertySet](./mapicontactpersonalinfopropertyset) | 指定其他附加联系信息 |
-| [MapiContactPhoto](./mapicontactphoto) | 包含联系人照片的数据和类型。 |
-| [MapiContactPhysicalAddress](./mapicontactphysicaladdress) | 指 定义联系人物理地址的属性组。 |
-| [MapiContactPhysicalAddressPropertySet](./mapicontactphysicaladdresspropertyset) | 指定三个物理地址： 家庭地址、工作地址和其他地址。 其中一个地址可以标记为邮寄地址 |
-| [MapiContactProfessionalPropertySet](./mapicontactprofessionalpropertyset) | 属性用于存储联系人代表的人的专业 详细信息 |
-| [MapiContactSaveOptions](./mapicontactsaveoptions) | 指定联系人保存选项。 |
-| [MapiContactTelephonePropertySet](./mapicontacttelephonepropertyset) | 为联系人指定可选电话号码 |
-| [MapiConversionOptions](./mapiconversionoptions) | 此类允许用户在从 MailMessage 转换为 MapiMessage 时指定其他选项。 |
-| [MapiDistributionList](./mapidistributionlist) | 表示个人分发列表对象。 |
-| [MapiDistributionListMember](./mapidistributionlistmember) | 代表个人分发列表的成员。 |
-| [MapiDistributionListMemberCollection](./mapidistributionlistmembercollection) | 代表一个集合[`MapiDistributionListMember`](../aspose.email.mapi/mapidistributionlistmember)对象. |
-| [MapiElectronicAddress](./mapielectronicaddress) | 指 定义电子邮件地址或传真地址的属性组。 |
-| [MapiJournal](./mapijournal) | 表示 Outlook 日记对象。 |
-| [MapiMessage](./mapimessage) | 表示可以解析的 Outlook Message 格式文档。 |
-| [MapiMessageItemBase](./mapimessageitembase) | 表示所有 MapiMessageItem 类的基类，并保留 mapi 属性、附件、收件人的公共集合。 |
-| [MapiMessageParseException](./mapimessageparseexception) | 解析 MapiMessage 发生错误时抛出此异常。 |
-| [MapiMessagePropertyStream](./mapimessagepropertystream) | 表示属性流。 |
-| [MapiMessageReader](./mapimessagereader) | 表示可以阅读 Microsoft Outlook 邮件格式文档的阅读器。 |
-| [MapiNamedProperty](./mapinamedproperty) | 表示命名属性的数据类型。 |
-| [MapiNamedPropertyMappingStorage](./mapinamedpropertymappingstorage) | 表示命名属性映射 |
-| [MapiNote](./mapinote) | 表示 Outlook Note 对象（“便签”） |
-| [MapiObjectProperty](./mapiobjectproperty) | 表示 Outlook 邮件文档中包含的自定义对象。 |
-| [MapiProperty](./mapiproperty) | 表示 mapi 属性。 |
-| [MapiPropertyCollection](./mapipropertycollection) | 表示 MapiProperty 项的集合。 |
-| [MapiPropertyContainer](./mapipropertycontainer) | 表示 的基类[`MapiAttachment`](../aspose.email.mapi/mapiattachment)[`MapiRecipient`](../aspose.email.mapi/mapirecipient)[`MapiMessage`](../aspose.email.mapi/mapimessage). |
-| [MapiPropertyStream](./mapipropertystream) | 表示属性流。 |
-| [MapiPropertyTag](./mapipropertytag) | 表示 MAPI 属性标记定义。 |
-| [MapiRecipient](./mapirecipient) | 表示 Microsoft Outlook 邮件中的收件人信息。 |
-| [MapiRecipientCollection](./mapirecipientcollection) | 表示 MapiRecipient 对象的集合。 |
-| [MapiRecipientPropertyStream](./mapirecipientpropertystream) | 表示接收对象的属性流。 |
-| [MapiTask](./mapitask) | 表示 Outlook 任务对象。 |
-| [MapiTaskUsers](./mapitaskusers) | 表示有关任务用户的信息。 |
-| [OleDocumentFormat](./oledocumentformat) | 表示 OLE 文档的格式。 |
-| [PidLidPropertyDescriptor](./pidlidpropertydescriptor) | 类包含属性描述信息。 |
-| [PidNamePropertyDescriptor](./pidnamepropertydescriptor) | 类包含属性描述信息。 |
-| [PidTagPropertyDescriptor](./pidtagpropertydescriptor) | 类包含属性描述信息。 |
-| [PropertyDescriptor](./propertydescriptor) | 类包含属性描述信息。 |
-| [WebDavContactSaveOptions](./webdavcontactsaveoptions) | 指定联系人保存选项。 |
+| [ContactSaveOptions](./contactsaveoptions/) | 用于控制联系人保存方式的选项的基类。派生类选择格式：[`VCardSaveOptions`](../aspose.email.personalinfo.vcard/vcardsaveoptions/) 用于 vCard，[`WebDavContactSaveOptions`](../aspose.email.mapi/webdavcontactsaveoptions/) 用于 WebDAV，[`MapiContactSaveOptions`](../aspose.email.mapi/mapicontactsaveoptions/) 用于 MSG。 |
+| [FileAccessViolationException](./fileaccessviolationexception/) | 当文件因被其他进程打开并锁定而无法打开时抛出的异常。 |
+| [FollowUpManager](./followupmanager/) | 管理 Outlook 消息的跟进标记、提醒、类别和投票按钮。 |
+| [FollowUpOptions](./followupoptions/) | 消息的跟进设置：标记、日期、提醒、类别和投票按钮。 |
+| [InlineAttachmentExtractor](./inlineattachmentextractor/) | 提取打包在 MSO 包中的文件，例如 Outlook 在包含嵌入图像或对象的邮件中添加的 `oledata.mso` 附件。 |
+| [KnownPropertyList](./knownpropertylist/) | 只读的主属性列表为实现者提供了一个关于所有由构成 Exchange Server 协议文档的规范（MS-OXPROPS）描述的属性的单一信息来源。对应 MS-OXPROPS 2014 年 7 月 31 日的第 16.2 版修订。 |
+| [KnownPropertySets](./knownpropertysets/) | 常用属性集的 GUID，如在 [MS-OXCDATA] 中列出。属性集 GUID 与名称或数值 ID 共同标识一个已命名属性。 |
+| [MailConversionOptions](./mailconversionoptions/) | 控制如何将 [`MapiMessage`](../aspose.email.mapi/mapimessage/) 转换为 [`MailMessage`](../aspose.email/mailmessage/) 的选项。 |
+| [MapiAttachment](./mapiattachment/) | 表示 Outlook 项目的附件。 |
+| [MapiAttachmentCollection](./mapiattachmentcollection/) | Outlook 项目的附件。 |
+| [MapiAttachmentPropertyStream](./mapiattachmentpropertystream/) | 附件的属性流。 |
+| [MapiCalendar](./mapicalendar/) | 表示 Outlook 日历项：约会或会议。 |
+| [MapiCalendarAttendees](./mapicalendarattendees/) | 会议的与会者及其响应设置。 |
+| [MapiCalendarCollection](./mapicalendarcollection/) | 一组 [`MapiCalendar`](../aspose.email.mapi/mapicalendar/) 项目。 |
+| [MapiCalendarDailyRecurrencePattern](./mapicalendardailyrecurrencepattern/) | 每 N 天重复一次，或在每周的选定天重复的循环。 |
+| [MapiCalendarEventRecurrence](./mapicalendareventrecurrence/) | 日历事件的循环：模式、时区和系列范围。 |
+| [MapiCalendarExceptionInfo](./mapicalendarexceptioninfo/) | 循环系列的例外：其时间、主题或其他细节与系列不同的出现。 |
+| [MapiCalendarIcsSaveOptions](./mapicalendaricssaveoptions/) | 将 [`MapiCalendar`](../aspose.email.mapi/mapicalendar/) 保存为 iCalendar（.ics）格式的选项。 |
+| [MapiCalendarMonthlyNthRecurrencePattern](./mapicalendarmonthlynthrecurrencepattern/) | 每 N 个月的第 N 个工作日的循环，例如“每月的第二个星期一”。 |
+| [MapiCalendarMonthlyRecurrencePattern](./mapicalendarmonthlyrecurrencepattern/) | 每 N 个月的特定日期的循环，例如“每月的第 15 天”。 |
+| [MapiCalendarMsgSaveOptions](./mapicalendarmsgsaveoptions/) | 将 [`MapiCalendar`](../aspose.email.mapi/mapicalendar/) 保存为 Outlook MSG 格式的选项。 |
+| [MapiCalendarRecurrencePattern](./mapicalendarrecurrencepattern/) | 循环模式的基类：系列重复的频率、起始时间以及结束时间。 |
+| [MapiCalendarRecurrencePatternFactory](./mapicalendarrecurrencepatternfactory/) | 从 iCalendar 循环规则创建循环模式。 |
+| [MapiCalendarSaveOptions](./mapicalendarsaveoptions/) | 保存 [`MapiCalendar`](../aspose.email.mapi/mapicalendar/) 选项的基类。派生类选择格式。 |
+| [MapiCalendarTimeZone](./mapicalendartimezone/) | 日历项的时区，包括其标准时间和夏令时规则。 |
+| [MapiCalendarTimeZoneInfo](./mapicalendartimezoneinfo/) | 时区规则：其偏移量以及夏令时的开始和结束时间。 |
+| [MapiCalendarTimeZoneInfoCollection](./mapicalendartimezoneinfocollection/) | 时区规则的集合。 |
+| [MapiCalendarTimeZoneRule](./mapicalendartimezonerule/) | 标准时间或夏令时开始的时刻。 |
+| [MapiCalendarWeeklyRecurrencePattern](./mapicalendarweeklyrecurrencepattern/) | 每 N 周的选定天的循环，例如“每两周的星期一和星期五”。 |
+| [MapiCalendarYearlyAndMonthlyRecurrencePattern](./mapicalendaryearlyandmonthlyrecurrencepattern/) | 每 N 个月的循环：在当月的特定日期或当月的第 N 个工作日。周期为 12 的倍数时即为年度循环。 |
+| [MapiContact](./mapicontact/) | 表示一个 MAPI 联系人项。 |
+| [MapiContactAddress](./mapicontactaddress/) | 联系人地址的基类：电子邮件和传真地址（[`MapiContactElectronicAddress`](../aspose.email.mapi/mapicontactelectronicaddress/)）以及邮政地址（[`MapiContactPhysicalAddress`](../aspose.email.mapi/mapicontactphysicaladdress/)）。 |
+| [MapiContactCollection](./mapicontactcollection/) | 一个包含 [`MapiContact`](../aspose.email.mapi/mapicontact/) 项目的集合。 |
+| [MapiContactElectronicAddress](./mapicontactelectronicaddress/) | 联系人的电子邮件地址或传真号码。 |
+| [MapiContactElectronicAddressPropertySet](./mapicontactelectronicaddresspropertyset/) | 联系人的电子邮件地址（Email1、Email2、Email3）和传真号码（主要、商务、住宅）。 |
+| [MapiContactEventPropertySet](./mapicontacteventpropertyset/) | 与联系人关联的日期。 |
+| [MapiContactNamePropertySet](./mapicontactnamepropertyset/) | 联系人的姓名：名、姓、头衔等。 |
+| [MapiContactOtherPropertySet](./mapicontactotherpropertyset/) | 联系人的其他字段：提醒、隐私、日志以及四个用户自定义字段。 |
+| [MapiContactPersonalInfoPropertySet](./mapicontactpersonalinfopropertyset/) | 联系人的个人详细信息，例如网页、配偶、子女、爱好和备注。 |
+| [MapiContactPhoto](./mapicontactphoto/) | 联系人的照片：图像数据及其格式。 |
+| [MapiContactPhysicalAddress](./mapicontactphysicaladdress/) | 联系人的邮政地址：街道、城市、州或省、邮政编码和国家。 |
+| [MapiContactPhysicalAddressPropertySet](./mapicontactphysicaladdresspropertyset/) | 联系人的邮政地址：住宅、工作和其他。其中一个可以标记为邮件地址。 |
+| [MapiContactProfessionalPropertySet](./mapicontactprofessionalpropertyset/) | 联系人的职业详细信息：公司、职位、部门、办公室、经理和助理。 |
+| [MapiContactPropertySet](./mapicontactpropertyset/) | 联系人属性组的基类，例如姓名、地址和电话号码。 |
+| [MapiContactSaveOptions](./mapicontactsaveoptions/) | 将联系人保存为 Outlook MSG 格式的选项。 |
+| [MapiContactTelephonePropertySet](./mapicontacttelephonepropertyset/) | 联系人的电话号码。 |
+| [MapiConversionOptions](./mapiconversionoptions/) | 控制如何将 [`MailMessage`](../aspose.email/mailmessage/) 转换为 [`MapiMessage`](../aspose.email.mapi/mapimessage/) 的选项。 |
+| [MapiDistributionList](./mapidistributionlist/) | 表示一个 MAPI 通讯组项。 |
+| [MapiDistributionListMember](./mapidistributionlistmember/) | 个人通讯组的成员。 |
+| [MapiDistributionListMemberCollection](./mapidistributionlistmembercollection/) | 通讯组的成员。 |
+| [MapiDistributionListSaveOptions](./mapidistributionlistsaveoptions/) | 保存通讯组的选项。 |
+| [MapiElectronicAddress](./mapielectronicaddress/) | 电子邮件地址或传真号码，例如会议组织者。 |
+| [MapiJournal](./mapijournal/) | 表示一个 MAPI 日志项。 |
+| [MapiMessage](./mapimessage/) | 表示一个 Outlook 消息：MSG 文件的内容。 |
+| [MapiMessageItemBase](./mapimessageitembase/) | Outlook 项目的基类：消息、约会、任务、联系人等。保存它们的属性、附件和收件人。 |
+| [MapiMessageParseException](./mapimessageparseexception/) | 当消息无法解析时抛出的异常。 |
+| [MapiMessagePropertyStream](./mapimessagepropertystream/) | 消息的属性流。 |
+| [MapiMessageReader](./mapimessagereader/) | 从文件或流中读取 Outlook 消息（MSG 文件）。 |
+| [MapiNamedProperty](./mapinamedproperty/) | 命名属性：一种通过属性集 GUID 和名称或数值 ID 而非固定标签来标识的 MAPI 属性。 |
+| [MapiNamedPropertyMappingStorage](./mapinamedpropertymappingstorage/) | 消息的命名属性与其存储标签之间的映射。 |
+| [MapiNote](./mapinote/) | 表示一个 MAPI 便签（\"sticky note\"）项。 |
+| [MapiObjectProperty](./mapiobjectproperty/) | 嵌入在附件中的对象，例如附加的 Outlook 消息或 OLE 文档。 |
+| [MapiProperty](./mapiproperty/) | MAPI 属性：通过标签标识的值，包含属性 ID 和数据类型。 |
+| [MapiPropertyCollection](./mapipropertycollection/) | 消息、附件或收件人的 MAPI 属性，按标签键入。 |
+| [MapiPropertyContainer](./mapipropertycontainer/) | 由 MAPI 属性组成的对象（消息、附件和收件人）的基类。 |
+| [MapiPropertyStream](./mapipropertystream/) | 消息、附件和收件人属性流的基类：保存其固定大小属性的存储。 |
+| [MapiPropertyTag](./mapipropertytag/) | 表示 MAPI 属性标签的定义。 |
+| [MapiRecipient](./mapirecipient/) | Outlook 消息或其他项目（如会议）的收件人。 |
+| [MapiRecipientCollection](./mapirecipientcollection/) | Outlook 项目的收件人。 |
+| [MapiRecipientPropertyStream](./mapirecipientpropertystream/) | 收件人的属性流。 |
+| [MapiTask](./mapitask/) | 表示一个 MAPI 任务项。 |
+| [MapiTaskCollection](./mapitaskcollection/) | [`MapiTask`](../aspose.email.mapi/mapitask/) 项的集合。 |
+| [MapiTaskUsers](./mapitaskusers/) | 任务中涉及的人员：所有者、指派者、委托者以及其他用户。 |
+| [OleDocumentFormat](./oledocumentformat/) | 嵌入在附件中的 OLE 文档的格式，由其类 GUID 标识。 |
+| [PidLidPropertyDescriptor](./pidlidpropertydescriptor/) | 描述在属性集内由数值 ID（LID）标识的命名属性。 |
+| [PidNamePropertyDescriptor](./pidnamepropertydescriptor/) | 描述在属性集内由字符串名称标识的命名属性。 |
+| [PidTagPropertyDescriptor](./pidtagpropertydescriptor/) | 描述带标签的属性：具有固定 16 位 ID 和 16 位数据类型的属性。 |
+| [PropertyDescriptor](./propertydescriptor/) | 属性描述符的基类：MAPI 属性的标识和数据类型。 |
+| [ReferenceAttachmentOptions](./referenceattachmentoptions/) | 引用附件的选项：指向云存储（如 OneDrive）中文件的链接，而不是文件本身。 |
+| [UserReaction](./userreaction/) | 用户对消息的反应：谁做出的反应、方式以及时间。 |
+| [WebDavContactSaveOptions](./webdavcontactsaveoptions/) | 将联系人保存为 Exchange Server 的 WebDAV XML 格式的选项。 |
 ## 接口
 
-| 界面 | 描述 |
+| 接口 | 描述 |
 | --- | --- |
-| [IMapiMessageItem](./imapimessageitem) | Outlook 中所有邮件项 的基本接口 |
-| [INamedPropertyTagProvider](./inamedpropertytagprovider) | 命名mapi属性标签提供者接口。 |
+| [IMapiMessageItem](./imapimessageitem/) | Outlook 项目的通用接口：邮件、约会、任务、联系人、笔记、日志条目和通讯组列表。 |
+| [INamedPropertyTagProvider](./inamedpropertytagprovider/) | 提供已命名属性的属性标签，以便将已命名属性存储在属性集合中。 |
 ## 枚举
 
 | 枚举 | 描述 |
 | --- | --- |
-| [BodyContentType](./bodycontenttype) | 消息体的内容类型。 |
-| [ContactSaveFormat](./contactsaveformat) | 枚举联系人保存格式 |
-| [MapiCalendarBusyStatus](./mapicalendarbusystatus) | 枚举 mapi 日历可能的繁忙状态 |
-| [MapiCalendarClientIntent](./mapicalendarclientintent) | 枚举用户可以对会议对象执行的操作 |
-| [MapiCalendarDayOfWeek](./mapicalendardayofweek) | 枚举 mapi 日历重复模式的星期几 |
-| [MapiCalendarOverrideFlags](./mapicalendaroverrideflags) | 指定 MapiCalendarOverrideFlags 结构中的哪些数据具有与循环序列不同的值。 |
-| [MapiCalendarRecurrenceCalendarType](./mapicalendarrecurrencecalendartype) | 枚举mapi的日历类型recurrence |
-| [MapiCalendarRecurrenceEndType](./mapicalendarrecurrenceendtype) | 枚举重复的结束类型。 |
-| [MapiCalendarRecurrenceFrequency](./mapicalendarrecurrencefrequency) | 枚举 mapi 日历重复频率 |
-| [MapiCalendarRecurrencePatternType](./mapicalendarrecurrencepatterntype) | 枚举 mapi 日历重复模式 types |
-| [MapiCalendarState](./mapicalendarstate) | 枚举约会状态 |
-| [MapiCalendarTimeZoneFlags](./mapicalendartimezoneflags) | 枚举指定有关 TimeZoneRule 信息的各个位标志 |
-| [MapiContactGender](./mapicontactgender) | 联系人的性别 |
-| [MapiContactPhotoImageFormat](./mapicontactphotoimageformat) | 枚举 MapiContact 照片图像格式。 |
-| [MapiDistributionListContactAddressType](./mapidistributionlistcontactaddresstype) | 代表 个人通讯组成员的地址类型。 |
-| [MapiDistributionListEntryIdType](./mapidistributionlistentryidtype) | 指定 EntryID 的类型。 |
-| [MapiJournalDocumentStatus](./mapijournaldocumentstatus) | 表示文档的状态。 |
-| [MapiJournalFlags](./mapijournalflags) | 包含有关日记对象的元数据。 必须为零或以下值。 |
-| [MapiMessageFlags](./mapimessageflags) | MapiMessageFlags. |
-| [MapiObjectType](./mapiobjecttype) | 表示mapi对象类型。 |
-| [MapiPropertyType](./mapipropertytype) | 表示 MapiProperty 数据的数据类型。 |
-| [MapiRecipientTrackStatus](./mapirecipienttrackstatus) | 代表与会者返回的响应状态。 |
-| [MapiRecipientType](./mapirecipienttype) | 表示 PR_RECIPIENT_TYPE 属性，其中包含消息收件人的收件人类型。 |
-| [MapiTaskAcceptanceState](./mapitaskacceptancestate) | 表示任务的接受状态。 |
-| [MapiTaskFlags](./mapitaskflags) | 包含任务对象的指示标志。 |
-| [MapiTaskHistory](./mapitaskhistory) | 指示上次对任务对象进行的更改类型。 |
-| [MapiTaskMode](./mapitaskmode) | 表示任务对象的分配 状态。 |
-| [MapiTaskOwnership](./mapitaskownership) | 表示当前用户 相对于Task对象的角色。 |
-| [MapiTaskPriority](./mapitaskpriority) | 代表任务的优先级。 |
-| [MapiTaskState](./mapitaskstate) | 表示Task对象的赋值状态。 |
-| [MapiTaskStatus](./mapitaskstatus) | 表示用户在任务上的进度状态。 |
-| [NoteColor](./notecolor) | 指定注释对象的建议背景颜色 |
-| [NoteSaveFormat](./notesaveformat) | 枚举 NoteSaveFormat |
-| [OutlookMessageFormat](./outlookmessageformat) | 代表 Outlook 消息格式。 |
-| [PropertyDataType](./propertydatatype) | [MS-OXCDATA]：数据结构 |
-| [TaskSaveFormat](./tasksaveformat) | 枚举 TaskSaveFormat |
+| [BodyContentType](./bodycontenttype/) | 指定邮件正文的格式。 |
+| [ContactSaveFormat](./contactsaveformat/) | 定义联系人可以保存的格式。 |
+| [MapiCalendarBusyStatus](./mapicalendarbusystatus/) | 定义事件时间在日历中的显示方式。 |
+| [MapiCalendarClientIntent](./mapicalendarclientintent/) | 定义用户对会议所采取的操作。可以组合这些值。 |
+| [MapiCalendarDayOfWeek](./mapicalendardayofweek/) | 定义循环的星期几。可以组合这些值。 |
+| [MapiCalendarOverrideFlags](./mapicalendaroverrideflags/) | 定义异常的哪些细节与循环系列不同。可以组合这些值。 |
+| [MapiCalendarRecurrenceCalendarType](./mapicalendarrecurrencecalendartype/) | 定义循环计算所使用的日历系统。 |
+| [MapiCalendarRecurrenceEndType](./mapicalendarrecurrenceendtype/) | 定义循环系列的结束方式。 |
+| [MapiCalendarRecurrenceFrequency](./mapicalendarrecurrencefrequency/) | 定义循环系列的重复频率。 |
+| [MapiCalendarRecurrencePatternType](./mapicalendarrecurrencepatterntype/) | 定义循环模式的类型。 |
+| [MapiCalendarState](./mapicalendarstate/) | 定义日历项的状态。可以组合这些值。 |
+| [MapiCalendarTimeZoneFlags](./mapicalendartimezoneflags/) | 定义时区规则的标志。可以组合这些值。 |
+| [MapiContactGender](./mapicontactgender/) | 定义联系人的性别。 |
+| [MapiContactPhotoImageFormat](./mapicontactphotoimageformat/) | 定义联系人照片的图像格式。 |
+| [MapiDistributionListContactAddressType](./mapidistributionlistcontactaddresstype/) | 定义通讯组列表成员引用的联系人的哪个地址。 |
+| [MapiDistributionListEntryIdType](./mapidistributionlistentryidtype/) | 定义通讯组列表成员的 EntryID 所指代的内容。 |
+| [MapiItemType](./mapiitemtype/) | 定义 Outlook 项目的类型，该类型决定其被转换为的类 [`ToMapiMessageItem`](../aspose.email.mapi/mapimessage/tomapimessageitem/)。 |
+| [MapiJournalDocumentStatus](./mapijournaldocumentstatus/) | 定义文档在日志活动期间发生的情况。可以组合这些值。 |
+| [MapiJournalFlags](./mapijournalflags/) | 定义日志条目的标志。 |
+| [MapiMessageFlags](./mapimessageflags/) | 定义消息的标志，例如已读、未发送或有附件。可以组合这些值。 |
+| [MapiObjectType](./mapiobjecttype/) | 定义 MAPI 对象的类型。 |
+| [MapiPropertyType](./mapipropertytype/) | 定义 MAPI 属性的数据类型：属性标签的低位 16 位。 |
+| [MapiRecipientTrackStatus](./mapirecipienttrackstatus/) | 定义与会者对会议请求的响应。 |
+| [MapiRecipientType](./mapirecipienttype/) | 定义消息收件人的类型（`PR_RECIPIENT_TYPE` 属性）。 |
+| [MapiTaskAcceptanceState](./mapitaskacceptancestate/) | 定义受让人是否已接受任务。 |
+| [MapiTaskFlags](./mapitaskflags/) | 定义任务的标志。可以组合这些值。 |
+| [MapiTaskHistory](./mapitaskhistory/) | 定义对任务所做的最后更改。 |
+| [MapiTaskMode](./mapitaskmode/) | 定义任务的分配状态。 |
+| [MapiTaskOwnership](./mapitaskownership/) | 定义当前用户在任务中的角色。 |
+| [MapiTaskPriority](./mapitaskpriority/) | 定义任务的优先级。 |
+| [MapiTaskState](./mapitaskstate/) | 定义任务的分配状态。 |
+| [MapiTaskStatus](./mapitaskstatus/) | 定义任务的进度状态。 |
+| [NoteColor](./notecolor/) | 定义便笺的背景颜色。 |
+| [NoteSaveFormat](./notesaveformat/) | 定义便笺可以保存的格式。 |
+| [OutlookMessageFormat](./outlookmessageformat/) | 定义 Outlook 邮件的字符串格式。 |
+| [PropertyDataType](./propertydatatype/) | 定义属性值的数据类型，依据 [MS-OXCDATA] 中的规定。 |
+| [ReactionType](./reactiontype/) | 定义用户可以在消息上留下的回应。 |
+| [TaskSaveFormat](./tasksaveformat/) | 定义任务的格式。 |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+
