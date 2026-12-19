@@ -1,0 +1,21 @@
+---
+title: "метод Aspose::Email::EmlSaveOptions::get_CheckBodyContentEncoding"
+linktitle: "get_CheckBodyContentEncoding"
+articleTitle: "get_CheckBodyContentEncoding"
+second_title: "Aspose.Email for C++"
+description: "Определяет, необходимо ли проверять кодировку содержимого тела сообщения при сохранении."
+type: docs
+weight: 20
+url: /ru/cpp/aspose.email/emlsaveoptions/get_checkbodycontentencoding/
+---
+
+## get_CheckBodyContentEncoding {#get_checkbodycontentencoding}
+
+Определяет, нужно ли проверять кодировку содержимого тела сообщения при сохранении. По умолчанию значение равно false.
+
+**Returns:** bool Aspose::Email::
+
+```cpp
+get_CheckBodyContentEncoding()
+```
+
