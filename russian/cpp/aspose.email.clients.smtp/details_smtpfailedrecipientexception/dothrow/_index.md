@@ -1,0 +1,23 @@
+---
+title: "Aspose::Email::Clients::Smtp::Details_SmtpFailedRecipientException::DoThrow метод"
+linktitle: "DoThrow"
+articleTitle: "DoThrow"
+second_title: "Aspose.Email for C++"
+description: "DoThrow класса Details_SmtpFailedRecipientException."
+type: docs
+weight: 10
+url: /ru/cpp/aspose.email.clients.smtp/details_smtpfailedrecipientexception/dothrow/
+---
+
+## DoThrow {#dothrow}
+
+**Returns:** void Aspose::Email::Clients::Smtp::
+
+```cpp
+DoThrow(const System::ExceptionPtr & self)
+```
+
+| Параметр | Описание |
+| --- | --- |
+| self |  |
+
