@@ -1,164 +1,164 @@
 ---
-title: ListItems
-second_title: Aspose.Email for .NET API 参考
-description: 检索指定文件夹中的项目 uris 列表
+title: "IEWSClient.ListItems"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "IEWSClient 方法。检索指定文件夹中项目 URI 的列表"
 type: docs
 weight: 1120
 url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/listitems/
 ---
-## ListItems(string, string) {#listitems_3}
-
-检索指定文件夹中的项目 uris 列表
-
-```csharp
-public string[] ListItems(string mailbox, string folder)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| mailbox | String | 用于初始化文件夹 id 类的邮箱。 |
-| folder | String | 用于搜索项目的文件夹 |
-
-### 返回值
-
-返回项目uris列表
-
-### 也可以看看
-
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
-
----
-
 ## ListItems(string, string, MailQuery) {#listitems_4}
 
-检索指定文件夹中的项目 uris 列表
+检索指定文件夹中项目 URI 的列表。
 
 ```csharp
 public string[] ListItems(string mailbox, string folder, MailQuery query)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mailbox | String | 用于初始化文件夹 id 类的邮箱。 |
-| folder | String | 用于搜索项目的文件夹 |
-| query | MailQuery | 选择项目的附加条件 |
+| mailbox | 字符串 | 用于初始化文件夹 ID 类的邮箱。 |
+| folder | 字符串 | 用于搜索项目的文件夹 |
+| 查询 | MailQuery | 选择项目的附加条件 |
 
 ### 返回值
 
-返回项目uris列表
+返回项目 URI 的列表
 
-### 也可以看看
+### 另请参见
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string, string, MailQuery, bool) {#listitems_5}
 
-检索指定文件夹中的项目 uris 列表
+检索指定文件夹中项目 URI 的列表。
 
 ```csharp
 public string[] ListItems(string mailbox, string folder, MailQuery query, bool recursive)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| mailbox | String | 用于初始化文件夹 id 类的邮箱。 |
-| folder | String | 用于搜索项目的文件夹 |
-| query | MailQuery | 选择项目的附加条件 |
-| recursive | Boolean | 指定请求是否应该是 reqursive。 |
+| mailbox | 字符串 | 用于初始化文件夹 ID 类的邮箱。 |
+| folder | 字符串 | 用于搜索项目的文件夹 |
+| 查询 | MailQuery | 选择项目的附加条件 |
+| 递归 | 布尔 | 指定请求是否应递归。 |
 
 ### 返回值
 
-返回项目uris列表
+返回项目 URI 的列表
 
-### 也可以看看
+### 另请参见
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string) {#listitems}
 
-检索指定文件夹中的项目 uris 列表
+检索指定文件夹中项目 URI 的列表。
 
 ```csharp
 public string[] ListItems(string folder)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索项目的文件夹 |
+| folder | 字符串 | 用于搜索项目的文件夹 |
 
 ### 返回值
 
-返回项目uris列表
+返回项目 URI 的列表
 
-### 也可以看看
+### 另请参见
 
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string, MailQuery) {#listitems_1}
 
-检索指定文件夹中的项目 uris 列表
+检索指定文件夹中项目 URI 的列表。
 
 ```csharp
 public string[] ListItems(string folder, MailQuery query)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索项目的文件夹 |
-| query | MailQuery | 选择项目的附加条件 |
+| folder | 字符串 | 用于搜索项目的文件夹 |
+| 查询 | MailQuery | 选择项目的附加条件 |
 
 ### 返回值
 
-返回项目uris列表
+返回项目 URI 的列表
 
-### 也可以看看
+### 另请参见
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string, MailQuery, bool) {#listitems_2}
 
-检索指定文件夹中的项目 uris 列表
+检索指定文件夹中项目 URI 的列表。
 
 ```csharp
 public string[] ListItems(string folder, MailQuery query, bool recursive)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索项目的文件夹 |
-| query | MailQuery | 选择项目的附加条件 |
-| recursive | Boolean | 指定请求是否应该是 reqursive。 |
+| folder | 字符串 | 用于搜索项目的文件夹 |
+| 查询 | MailQuery | 选择项目的附加条件 |
+| 递归 | 布尔 | 指定请求是否应递归。 |
 
 ### 返回值
 
-返回项目uris列表
+返回项目 URI 的列表
 
-### 也可以看看
+### 另请参见
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## ListItems(string, string) {#listitems_3}
+
+检索指定文件夹中项目 URI 的列表。
+
+```csharp
+public string[] ListItems(string mailbox, string folder)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| mailbox | 字符串 | 用于初始化文件夹 ID 类的邮箱。 |
+| folder | 字符串 | 用于搜索项目的文件夹 |
+
+### 返回值
+
+返回项目 URI 的列表
+
+### 另请参见
+
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
+
+

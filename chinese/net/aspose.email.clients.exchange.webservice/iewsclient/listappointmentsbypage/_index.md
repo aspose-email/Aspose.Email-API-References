@@ -1,7 +1,7 @@
 ---
-title: ListAppointmentsByPage
-second_title: Aspose.Email for .NET API 参考
-description: 检索日历文件夹的约会页面
+title: "IEWSClient.ListAppointmentsByPage"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "IEWSClient 方法。检索日历文件夹中约会的页面"
 type: docs
 weight: 1080
 url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/listappointmentsbypage/
@@ -14,20 +14,20 @@ url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/listappointment
 public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| itemsPerPage | Int32 | 页面中的项目数 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -39,21 +39,21 @@ public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage)
 public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPerPage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
 
 ### 返回值
 
 返回约会集合
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -65,22 +65,22 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPer
 public AppointmentPageInfo ListAppointmentsByPage(MailQuery query, int itemsPerPage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -93,23 +93,23 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery qu
     int itemsPerPage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -121,21 +121,21 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery qu
 public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage, int itemOffset)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| itemOffset | Int32 | 视图中下一项的偏移量 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| itemOffset | Int32 | 视图中下一个项目的偏移量 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -148,22 +148,22 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPer
     int itemOffset)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| itemOffset | Int32 | 视图中下一项的偏移量 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| itemOffset | Int32 | 视图中下一个项目的偏移量 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -175,23 +175,23 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPer
 public AppointmentPageInfo ListAppointmentsByPage(MailQuery query, int itemsPerPage, int itemOffset)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| itemOffset | Int32 | 视图中下一项的偏移量 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| itemOffset | Int32 | 视图中下一个项目的偏移量 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -204,23 +204,23 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery qu
     int itemsPerPage, int itemOffset)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| itemOffset | Int32 | 视图中下一项的偏移量 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| itemOffset | Int32 | 视图中下一个项目的偏移量 |
 
 ### 返回值
 
-有约会的返回页面
+返回包含约会的页面
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

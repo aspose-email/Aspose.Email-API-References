@@ -1,126 +1,126 @@
 ---
-title: AsposeArgumentException
-second_title: Aspose.Email for .NET API 参考
-description: 初始化AsposeArgumentExceptionaspose.email/asposeargumentexception类.
+title: "AsposeArgumentException.AsposeArgumentException"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "AsposeArgumentException 构造函数。初始化 AsposeArgumentException 类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.email/asposeargumentexception/asposeargumentexception/
 ---
 ## AsposeArgumentException() {#constructor}
 
-初始化[`AsposeArgumentException`](../../asposeargumentexception)类.
+初始化一个新的 [`AsposeArgumentException`](../) 类实例。
 
 ```csharp
 public AsposeArgumentException()
 ```
 
-### 也可以看看
+### 另请参见
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* 命名空间 [Aspose.Email](../../asposeargumentexception)
-* 部件 [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string) {#constructor_2}
 
-初始化[`AsposeArgumentException`](../../asposeargumentexception)具有指定错误消息的类。
+使用指定的错误消息初始化一个新的 [`AsposeArgumentException`](../) 类实例。
 
 ```csharp
 public AsposeArgumentException(string message)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | String | 描述错误的消息。 |
+| message | 字符串 | 描述错误的消息。 |
 
-### 也可以看看
+### 另请参见
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* 命名空间 [Aspose.Email](../../asposeargumentexception)
-* 部件 [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string, string) {#constructor_5}
 
-初始化[`AsposeArgumentException`](../../asposeargumentexception)具有指定错误消息的类。
+使用由单个参数的格式字符串构建的错误消息初始化一个新的 [`AsposeArgumentException`](../) 类实例。
 
 ```csharp
 public AsposeArgumentException(string format, string parameter)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| format | String | 消息格式 |
-| parameter | String |  |
+| 格式 | 字符串 | 带有一个占位符 `{0}` 的复合格式字符串。 |
+| 参数 | 字符串 | 插入到 *format* 中的值。 |
 
-### 也可以看看
+### 另请参见
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* 命名空间 [Aspose.Email](../../asposeargumentexception)
-* 部件 [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string, params object[]) {#constructor_4}
 
-初始化[`AsposeArgumentException`](../../asposeargumentexception)具有指定错误消息的类。
+使用由复合格式字符串构建的错误消息初始化一个新的 [`AsposeArgumentException`](../) 类实例。
 
 ```csharp
 public AsposeArgumentException(string format, params object[] parameters)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| format | String | 消息格式 |
-| parameters | Object[] | 格式参数 |
+| 格式 | 字符串 | 复合格式字符串，如 `String.Format` 所示。 |
+| 参数 | Object[] | 要插入到 *format* 的对象。 |
 
-### 也可以看看
+### 另请参见
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* 命名空间 [Aspose.Email](../../asposeargumentexception)
-* 部件 [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string, Exception) {#constructor_3}
 
-初始化[`AsposeArgumentException`](../../asposeargumentexception)类 带有指定的错误消息和对导致此异常的内部异常的引用。
+使用指定的错误消息和导致该异常的内部异常引用，初始化一个新的 [`AsposeArgumentException`](../) 类实例。
 
 ```csharp
 public AsposeArgumentException(string message, Exception innerException)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | String | 解释异常原因的错误消息。 |
-| innerException | Exception | 作为当前异常原因的异常，如果没有指定内部异常，则为空引用（在 Visual Basic 中为 Nothing）。 |
+| message | 字符串 | 描述错误的消息。 |
+| innerException | Exception | 导致此异常的异常，或 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* 命名空间 [Aspose.Email](../../asposeargumentexception)
-* 部件 [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(Exception) {#constructor_1}
 
-初始化[`AsposeArgumentException`](../../asposeargumentexception)类 引用了导致此异常的内部异常。
+使用导致该异常的内部异常引用，初始化一个新的 [`AsposeArgumentException`](../) 类实例。
 
 ```csharp
 public AsposeArgumentException(Exception innerException)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| innerException | Exception | 作为当前异常原因的异常，如果没有指定内部异常，则为空引用（在 Visual Basic 中为 Nothing）。 |
+| innerException | Exception | 导致此异常的异常，或 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* 命名空间 [Aspose.Email](../../asposeargumentexception)
-* 部件 [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

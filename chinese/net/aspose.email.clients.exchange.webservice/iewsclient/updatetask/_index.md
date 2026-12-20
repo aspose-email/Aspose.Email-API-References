@@ -1,7 +1,7 @@
 ---
-title: UpdateTask
-second_title: Aspose.Email for .NET API 参考
-description: 更新指定的任务
+title: "IEWSClient.UpdateTask"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "IEWSClient 方法。更新指定的任务"
 type: docs
 weight: 1520
 url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/updatetask/
@@ -14,20 +14,20 @@ url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/updatetask/
 public string UpdateTask(MapiTask task)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| task | MapiTask | 一个[`MapiTask`](../../../aspose.email.mapi/mapitask)包含任务信息。 |
+| task | MapiTask | 一个 [`MapiTask`](../../../aspose.email.mapi/mapitask/) 包含任务信息。 |
 
 ### 返回值
 
-任务 uri。
+任务 URI。
 
-### 也可以看看
+### 另请参见
 
-* class [MapiTask](../../../aspose.email.mapi/mapitask)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MapiTask](../../../aspose.email.mapi/mapitask/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -39,21 +39,21 @@ public string UpdateTask(MapiTask task)
 public string UpdateTask(string uri, MapiTask task)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uri | String | 任务标识符 |
-| task | MapiTask | 一个[`ExchangeTask`](../../exchangetask)包含任务信息。 |
+| uri | 字符串 | 任务标识符 |
+| task | MapiTask | 一个 [`ExchangeTask`](../../exchangetask/) 包含任务信息。 |
 
 ### 返回值
 
-任务 uri。
+任务 URI。
 
-### 也可以看看
+### 另请参见
 
-* class [MapiTask](../../../aspose.email.mapi/mapitask)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MapiTask](../../../aspose.email.mapi/mapitask/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -66,23 +66,23 @@ public string UpdateTask(string uri, MapiTask task,
     IEnumerable<PropertyDescriptor> additionalProperties)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uri | String | 任务标识符 |
-| task | MapiTask | 一个[`ExchangeTask`](../../exchangetask)包含任务信息。 |
+| uri | 字符串 | 任务标识符 |
+| task | MapiTask | 一个 [`ExchangeTask`](../../exchangetask/) 包含任务信息。 |
 | additionalProperties | IEnumerable`1 | 可在 MAPI 对象中使用的附加 MAPI 属性。 |
 
 ### 返回值
 
-任务 uri。
+任务 URI。
 
-### 也可以看看
+### 另请参见
 
-* class [MapiTask](../../../aspose.email.mapi/mapitask)
-* class [PropertyDescriptor](../../../aspose.email.mapi/propertydescriptor)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [MapiTask](../../../aspose.email.mapi/mapitask/)
+* class [PropertyDescriptor](../../../aspose.email.mapi/propertydescriptor/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -94,23 +94,23 @@ public string UpdateTask(string uri, MapiTask task,
 public void UpdateTask(ExchangeTask task)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| task | ExchangeTask | 一个[`ExchangeTask`](../../exchangetask)包含任务信息。 |
+| task | ExchangeTask | 一个 [`ExchangeTask`](../../exchangetask/) 包含任务信息。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | 的 UniqueUri 属性*task*是`无效的`或者`空的`. |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *task*是`无效的`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *task* 的 UniqueUri 属性为 `null` 或 `empty`。 |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *task* 为 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeTask](../../exchangetask)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeTask](../../exchangetask/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -122,24 +122,24 @@ public void UpdateTask(ExchangeTask task)
 public void UpdateTask(ExchangeTask task, UpdateTaskOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| task | ExchangeTask | 一个[`ExchangeTask`](../../exchangetask)包含任务信息。 |
+| task | ExchangeTask | 一个 [`ExchangeTask`](../../exchangetask/) 包含任务信息。 |
 | options | UpdateTaskOptions | 一个更新选项。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | 的 UniqueUri 属性*task*是`无效的`或者`空的`. |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *task*是`无效的`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *task* 的 UniqueUri 属性为 `null` 或 `empty`。 |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *task* 为 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeTask](../../exchangetask)
-* enum [UpdateTaskOptions](../../updatetaskoptions)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeTask](../../exchangetask/)
+* enum [UpdateTaskOptions](../../updatetaskoptions/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

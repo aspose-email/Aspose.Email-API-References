@@ -1,59 +1,59 @@
 ---
-title: Instantiate
-second_title: Aspose.Email for .NET API 参考
-description: 使用 DataTable 作为数据源来实例化模板
+title: "TemplateEngine.Instantiate"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "TemplateEngine 方法。使用 DataTable 作为数据源实例化模板"
 type: docs
-weight: 20
+weight: 30
 url: /zh/net/aspose.email.tools.merging/templateengine/instantiate/
 ---
 ## Instantiate(DataTable, IColumnMappingCollection) {#instantiate_3}
 
-使用 DataTable 作为数据源来实例化模板。
+使用 DataTable 作为数据源实例化模板。
 
 ```csharp
 public MailMessageCollection Instantiate(DataTable table, IColumnMappingCollection mappings)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| table | DataTable | DataTable，其中包含用于实例化模板的源数据。 |
-| mappings | IColumnMappingCollection | IColumnMappingCollection，表示DataTable中源列与模板中目标字段的映射关系 |
+| 表 | DataTable | DataTable，包含用于实例化模板的源数据。 |
+| 映射 | IColumnMappingCollection | IColumnMappingCollection，表示 DataTable 中源列与模板中目标字段之间的映射 |
 
 ### 返回值
 
-由模板和数据源生成的 MailMessageCollection。
+由模板和数据源生成的 MailMessageCollection
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* 命名空间 [Aspose.Email.Tools.Merging](../../templateengine)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Instantiate(DataTable) {#instantiate_2}
 
-使用 DataTable 作为数据源来实例化模板。
+使用 DataTable 作为数据源实例化模板。
 
 ```csharp
 public MailMessageCollection Instantiate(DataTable table)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| table | DataTable | DataTable，其中包含用于实例化模板的源数据。 |
+| 表 | DataTable | DataTable，包含用于实例化模板的源数据。 |
 
 ### 返回值
 
-由模板和数据源生成的 MailMessageCollection。
+由模板和数据源生成的 MailMessageCollection
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* 命名空间 [Aspose.Email.Tools.Merging](../../templateengine)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -65,21 +65,21 @@ public MailMessageCollection Instantiate(DataTable table)
 public MailMessageCollection Instantiate(DataRowCollection rows, IColumnMappingCollection mappings)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rows | DataRowCollection | DataRowCollection，其中包含用于实例化模板的源数据。 |
-| mappings | IColumnMappingCollection | IColumnMappingCollection，表示数据源中的源列与模板中的目标字段的映射关系 |
+| 行 | DataRowCollection | DataRowCollection，包含用于实例化模板的源数据 |
+| 映射 | IColumnMappingCollection | IColumnMappingCollection，表示数据源中源列与模板中目标字段之间的映射 |
 
 ### 返回值
 
-由模板和数据源生成的 MailMessageCollection。
+由模板和数据源生成的 MailMessageCollection
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* 命名空间 [Aspose.Email.Tools.Merging](../../templateengine)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -91,44 +91,44 @@ public MailMessageCollection Instantiate(DataRowCollection rows, IColumnMappingC
 public MailMessageCollection Instantiate(DataRowCollection rows)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| rows | DataRowCollection | DataRowCollection，其中包含用于实例化模板的源数据。 |
+| 行 | DataRowCollection | DataRowCollection，包含用于实例化模板的源数据 |
 
 ### 返回值
 
-由模板和数据源生成的 MailMessageCollection。
+由模板和数据源生成的 MailMessageCollection
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* 命名空间 [Aspose.Email.Tools.Merging](../../templateengine)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Instantiate(IDataReader) {#instantiate_4}
 
-使用 IDataReader 作为数据源来实例化模板。
+使用 IDataReader 作为数据源实例化模板。
 
 ```csharp
 public MailMessageCollection Instantiate(IDataReader reader)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| reader | IDataReader | IDataReader，它将提供源数据以实例化模板。 |
+| 读取器 | IDataReader | IDataReader，将提供用于实例化模板的源数据 |
 
 ### 返回值
 
-由模板和数据源生成的 MailMessageCollection。
+由模板和数据源生成的 MailMessageCollection
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* 命名空间 [Aspose.Email.Tools.Merging](../../templateengine)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

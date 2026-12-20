@@ -1,180 +1,180 @@
 ---
-title: Save
-second_title: Aspose.Email for .NET API 参考
-description: 保存这个MapiContactaspose.email.mapi/mapicontact到带有默认选项的 vCard 文件 支持的 vCard 版本是 2.1
+title: "MapiContact.Save"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "MapiContact 方法。将联系人保存为 vCard 2.1 文件"
 type: docs
-weight: 140
+weight: 160
 url: /zh/net/aspose.email.mapi/mapicontact/save/
 ---
 ## Save(string) {#save_3}
 
-保存这个[`MapiContact`](../../mapicontact)到带有默认选项的 vCard 文件。 支持的 vCard 版本是 2.1
+将联系人保存到 vCard 2.1 文件中。
 
 ```csharp
 public void Save(string filePath)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filePath | String | vCard 文件名 |
+| filePath | 字符串 | 要写入的文件路径。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentException | *filePath*是`无效的`或者`空的` |
+| ArgumentException | *filePath* 为 `null` 或为空。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiContact](../../mapicontact)
-* 命名空间 [Aspose.Email.Mapi](../../mapicontact)
-* 部件 [Aspose.Email](../../../)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, ContactSaveFormat) {#save_4}
 
-保存这个[`MapiContact`](../../mapicontact)以使用默认选项的格式保存到指定文件。 支持的保存格式为 vCard。
+使用默认选项将联系人保存到指定格式的文件中。
 
 ```csharp
 public void Save(string filePath, ContactSaveFormat saveFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filePath | String | vCard 文件名 |
-| saveFormat | ContactSaveFormat | 一种保存格式 |
+| filePath | 字符串 | 要写入的文件路径。 |
+| saveFormat | ContactSaveFormat | 格式：vCard（默认）、WebDAV 或 MSG。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentException | *filePath*是`无效的`或者`空的` |
-| NotSupportedException | 不支持指定的格式 |
+| ArgumentException | *filePath* 为 `null` 或为空。 |
+| NotSupportedException | *saveFormat* 不受支持。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [ContactSaveFormat](../../contactsaveformat)
-* class [MapiContact](../../mapicontact)
-* 命名空间 [Aspose.Email.Mapi](../../mapicontact)
-* 部件 [Aspose.Email](../../../)
+* enum [ContactSaveFormat](../../contactsaveformat/)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, ContactSaveOptions) {#save_5}
 
-保存这个[`MapiContact`](../../mapicontact)使用指定的保存选项进入文件。 支持的保存选项是[`VCardSaveOptions`](../../../aspose.email.personalinfo.vcard/vcardsaveoptions)
+使用指定的选项将联系人保存到文件中。
 
 ```csharp
 public void Save(string filePath, ContactSaveOptions saveOptions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filePath | String | vCard 文件名 |
-| saveOptions | ContactSaveOptions | 保存选项 |
+| filePath | 字符串 | 要写入的文件路径。 |
+| saveOptions | ContactSaveOptions | 这些选项；其类决定格式：[`VCardSaveOptions`](../../../aspose.email.personalinfo.vcard/vcardsaveoptions/)、[`WebDavContactSaveOptions`](../../webdavcontactsaveoptions/) 或 [`MapiContactSaveOptions`](../../mapicontactsaveoptions/)。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentException | *filePath*是`无效的`或者`空的` |
-| ArgumentNullException | *saveOptions*是`无效的` |
-| NotSupportedException | 不支持某些保存选项 |
+| ArgumentException | *filePath* 为 `null` 或为空。 |
+| ArgumentNullException | *saveOptions* 为 `null`。 |
+| NotSupportedException | *saveOptions* 中的 vCard 版本不受支持。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ContactSaveOptions](../../contactsaveoptions)
-* class [MapiContact](../../mapicontact)
-* 命名空间 [Aspose.Email.Mapi](../../mapicontact)
-* 部件 [Aspose.Email](../../../)
+* class [ContactSaveOptions](../../contactsaveoptions/)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream) {#save}
 
-保存这个[`MapiContact`](../../mapicontact)进入具有 vCard 格式的给定流。 支持的 vCard 版本是 2.1
+将联系人保存到 vCard 2.1 格式的流中。
 
 ```csharp
 public void Save(Stream stream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 要保存到的流 |
+| stream | Stream | 要写入的流。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | *stream*是`无效的` |
-| NotSupportedException | *stream*不支持写 |
+| ArgumentNullException | *stream* 为 `null`。 |
+| NotSupportedException | *stream* 不支持写入。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiContact](../../mapicontact)
-* 命名空间 [Aspose.Email.Mapi](../../mapicontact)
-* 部件 [Aspose.Email](../../../)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, ContactSaveFormat) {#save_1}
 
-保存这个[`MapiContact`](../../mapicontact)使用默认选项的格式保存到给定的流。 支持的保存格式是vCard
+使用默认选项将联系人保存到指定格式的流中。
 
 ```csharp
 public void Save(Stream stream, ContactSaveFormat saveFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 要保存到的流 |
-| saveFormat | ContactSaveFormat | 一种保存格式 |
+| stream | Stream | 要写入的流。 |
+| saveFormat | ContactSaveFormat | 格式：vCard（默认）、WebDAV 或 MSG。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | *stream*是`无效的` |
-| NotSupportedException | *stream*不支持写 |
-| NotSupportedException | 不支持指定的格式 |
+| ArgumentNullException | *stream* 为 `null`。 |
+| NotSupportedException | *stream* 不支持写入。 |
+| NotSupportedException | *saveFormat* 不受支持。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [ContactSaveFormat](../../contactsaveformat)
-* class [MapiContact](../../mapicontact)
-* 命名空间 [Aspose.Email.Mapi](../../mapicontact)
-* 部件 [Aspose.Email](../../../)
+* enum [ContactSaveFormat](../../contactsaveformat/)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, ContactSaveOptions) {#save_2}
 
-保存这个[`MapiContact`](../../mapicontact)使用指定的保存选项到给定的流。 支持的保存选项是[`VCardSaveOptions`](../../../aspose.email.personalinfo.vcard/vcardsaveoptions)
+使用指定的选项将联系人保存到流中。
 
 ```csharp
 public void Save(Stream stream, ContactSaveOptions saveOptions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 要保存到的流 |
-| saveOptions | ContactSaveOptions | 保存选项 |
+| stream | Stream | 要写入的流。 |
+| saveOptions | ContactSaveOptions | 这些选项；其类决定格式：[`VCardSaveOptions`](../../../aspose.email.personalinfo.vcard/vcardsaveoptions/)、[`WebDavContactSaveOptions`](../../webdavcontactsaveoptions/) 或 [`MapiContactSaveOptions`](../../mapicontactsaveoptions/)。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | *stream*或者*saveOptions*是`无效的` |
-| NotSupportedException | *stream*不支持写 |
-| ArgumentException | 不正确*saveOptions* |
-| NotSupportedException | 不支持某些保存选项 |
+| ArgumentNullException | *stream* 或 *saveOptions* 为 `null`。 |
+| NotSupportedException | *stream* 不支持写入。 |
+| ArgumentException | *saveOptions* 的格式与其类不匹配。 |
+| NotSupportedException | *saveOptions* 中的 vCard 版本不受支持。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ContactSaveOptions](../../contactsaveoptions)
-* class [MapiContact](../../mapicontact)
-* 命名空间 [Aspose.Email.Mapi](../../mapicontact)
-* 部件 [Aspose.Email](../../../)
+* class [ContactSaveOptions](../../contactsaveoptions/)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

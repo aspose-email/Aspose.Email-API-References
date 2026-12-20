@@ -1,167 +1,174 @@
 ---
-title: SmtpException
-second_title: Aspose.Email for .NET API 参考
-description: 初始化SmtpExceptionaspose.email/smtpexception class
+title: "SmtpException.SmtpException"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "SmtpException 构造函数。使用服务器返回的状态码初始化 SmtpException 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email/smtpexception/smtpexception/
 ---
 ## SmtpException(SmtpStatusCode) {#constructor_1}
 
-初始化[`SmtpException`](../../smtpexception) class
+使用服务器返回的状态码初始化 [`SmtpException`](../) 类的新实例。
 
 ```csharp
 public SmtpException(SmtpStatusCode statusCode)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| statusCode | SmtpStatusCode | smtp状态码 |
+| statusCode | SmtpStatusCode | SMTP 状态码。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode)
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(SmtpStatusCode, string) {#constructor_2}
 
-初始化[`SmtpException`](../../smtpexception) class
+使用服务器返回的状态码和错误消息初始化 [`SmtpException`](../) 类的新实例。
 
 ```csharp
 public SmtpException(SmtpStatusCode statusCode, string message)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| statusCode | SmtpStatusCode | smtp状态码 |
-| message | String | 错误信息 |
+| statusCode | SmtpStatusCode | SMTP 状态码。 |
+| message | 字符串 | 描述错误的消息。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode)
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException() {#constructor}
 
-初始化[`SmtpException`](../../smtpexception) class
+初始化 [`SmtpException`](../) 类的新实例。
 
 ```csharp
 public SmtpException()
 ```
 
-### 也可以看看
+### 另请参见
 
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string) {#constructor_3}
 
-初始化[`SmtpException`](../../smtpexception) class
+使用指定的错误消息初始化 [`SmtpException`](../) 类的新实例。
 
 ```csharp
 public SmtpException(string message)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | String | 错误信息 |
+| message | 字符串 | 描述错误的消息。 |
 
-### 也可以看看
+### 另请参见
 
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, SendMessagesResult) {#constructor_4}
 
-初始化[`SmtpException`](../../smtpexception) class
+使用错误消息和发送多条消息的结果初始化 [`SmtpException`](../) 类的新实例。
 
 ```csharp
 public SmtpException(string message, SendMessagesResult result)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | String | 错误信息 |
-| result | SendMessagesResult | 运行结果 |
+| message | 字符串 | 描述错误的消息。 |
+| result | SendMessagesResult | 已发送和失败的消息。 |
 
-### 也可以看看
+### 另请参见
 
-* class [SendMessagesResult](../../../aspose.email.clients.smtp/sendmessagesresult)
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* class [SendMessagesResult](../../../aspose.email.clients.smtp/sendmessagesresult/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, Exception) {#constructor_6}
 
-初始化[`SmtpException`](../../smtpexception) class
+使用指定的错误消息和导致该异常的引用初始化 [`SmtpException`](../) 类的新实例。
 
 ```csharp
 public SmtpException(string message, Exception innerException)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | String | 错误信息 |
-| innerException | Exception | 作为当前异常原因的异常，如果没有指定内部异常，则为空引用（在 Visual Basic 中为 Nothing）。 |
+| message | 字符串 | 描述错误的消息。 |
+| innerException | Exception | 导致此异常的异常，或 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, Exception, MailMessage) {#constructor_7}
 
-初始化[`SmtpException`](../../smtpexception) class
+为无法发送的邮件初始化一个新的 [`SmtpException`](../) 类实例。
 
 ```csharp
 public SmtpException(string message, Exception innerException, MailMessage mailMessage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | String | 错误信息 |
-| innerException | Exception | 作为当前异常原因的异常，如果没有指定内部异常，则为空引用（在 Visual Basic 中为 Nothing）。 |
-| mailMessage | MailMessage |  |
+| message | 字符串 | 描述错误的消息。 |
+| innerException | Exception | 导致此异常的异常，或 `null`。 |
+| mailMessage | MailMessage | 无法发送的邮件。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../mailmessage)
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../mailmessage/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, MailMessage) {#constructor_5}
 
+为无法发送的邮件初始化一个新的 [`SmtpException`](../) 类实例。
+
 ```csharp
 public SmtpException(string message, MailMessage mailMessage)
 ```
 
-### 也可以看看
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| message | 字符串 | 描述错误的消息。 |
+| mailMessage | MailMessage | 无法发送的邮件。 |
 
-* class [MailMessage](../../mailmessage)
-* class [SmtpException](../../smtpexception)
-* 命名空间 [Aspose.Email](../../smtpexception)
-* 部件 [Aspose.Email](../../../)
+### 另请参见
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+* class [MailMessage](../../mailmessage/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
+
+
