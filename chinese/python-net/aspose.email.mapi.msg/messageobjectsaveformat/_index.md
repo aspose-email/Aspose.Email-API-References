@@ -1,0 +1,23 @@
+---
+title: "MessageObjectSaveFormat"
+second_title: "Aspose.Email 用于 Python，通过 .NET API 参考"
+description: 
+type: docs
+weight: 150
+url: /zh/python-net/aspose.email.mapi.msg/messageobjectsaveformat/
+---
+
+## MessageObjectSaveFormat enumeration
+
+表示可保存到 [MessageObject](/email/python-net/aspose.email.mapi.msg/messageobject/) 的可用格式。
+
+## Members
+| 成员名称 | 描述 |
+| :- | :- |
+| MSG | MSG 格式。 |
+
+### 另请参阅
+
+* namespace [aspose.email.mapi.msg](/email/python-net/aspose.email.mapi.msg/)
+* assembly [Aspose.Email](/email/python-net/)
+
