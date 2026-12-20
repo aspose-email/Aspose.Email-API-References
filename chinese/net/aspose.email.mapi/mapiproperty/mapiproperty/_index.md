@@ -1,158 +1,158 @@
 ---
-title: MapiProperty
-second_title: Aspose.Email for .NET API 参考
-description: 初始化 MapiProperty 类的新实例
+title: "MapiProperty.MapiProperty"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "MapiProperty 构造函数。使用二进制值初始化 MapiProperty 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email.mapi/mapiproperty/mapiproperty/
 ---
 ## MapiProperty(long, byte[]) {#constructor_3}
 
-初始化 MapiProperty 类的新实例。
+使用二进制值初始化 [`MapiProperty`](../) 类的新实例。
 
 ```csharp
 public MapiProperty(long tag, byte[] data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tag | Int64 | 属性的标签键。 |
-| data | Byte[] | 属性的二进制数据。 |
+| tag | Int64 | 属性的标签。 |
+| 数据 | Byte[] | 该值，以字节形式。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(long) {#constructor_2}
 
-初始化 MapiProperty 类的新实例。
+在没有值的情况下初始化 [`MapiProperty`](../) 类的新实例。
 
 ```csharp
 public MapiProperty(long tag)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tag | Int64 | 属性的标签键。 |
+| tag | Int64 | 属性的标签。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(PidTagPropertyDescriptor, object) {#constructor_1}
 
-初始化 MapiProperty 类的新实例。
+从属性描述符初始化 [`MapiProperty`](../) 类的新实例。
 
 ```csharp
 public MapiProperty(PidTagPropertyDescriptor pd, object data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pd | PidTagPropertyDescriptor | 属性描述符 |
-| data | Object | 属性的数据。 |
+| pd | PidTagPropertyDescriptor | 属性的描述符。 |
+| 数据 | Object | 该值。 |
 
-### 也可以看看
+### 另请参见
 
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(PidLidPropertyDescriptor, object) {#constructor}
 
-初始化 MapiProperty 类的新实例。
+从属性描述符初始化 [`MapiProperty`](../) 类的新实例。
 
 ```csharp
 public MapiProperty(PidLidPropertyDescriptor pd, object data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| pd | PidLidPropertyDescriptor | 属性描述符 |
-| data | Object | 属性的数据。 |
+| pd | PidLidPropertyDescriptor | 属性的描述符。 |
+| 数据 | Object | 该值。 |
 
-### 也可以看看
+### 另请参见
 
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor/)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(long, IList&lt;object&gt;) {#constructor_5}
 
-初始化[`MapiProperty`](../../mapiproperty) class. 此重载用于创建多值属性，PT_MV_*.
+使用多个值初始化 [`MapiProperty`](../) 类的新实例，用于多值 (PT_MV_*) 属性。
 
 ```csharp
 public MapiProperty(long tag, IList<object> values)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tag | Int64 | 属性标记。 |
-| values | IList`1 | 价值。 |
+| tag | Int64 | 属性的标签。 |
+| 值 | IList`1 | 这些值。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(long, long, byte[]) {#constructor_4}
 
-初始化[`MapiProperty`](../../mapiproperty)类.
+使用二进制值和有符号标志初始化 [`MapiProperty`](../) 类的新实例。
 
 ```csharp
 public MapiProperty(long tag, long signedParam, byte[] data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tag | Int64 | 属性标记。 |
-| signedParam | Int64 | 签署的。 |
-| data | Byte[] | 属性数据。 |
+| tag | Int64 | 属性的标签。 |
+| signedParam | Int64 | 该值的有符号标志。 |
+| 数据 | Byte[] | 该值，以字节形式。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(string, long, long, byte[]) {#constructor_6}
 
-初始化 MapiProperty 类的新实例。
+使用名称、二进制值和有符号标志初始化 [`MapiProperty`](../) 类的新实例。
 
 ```csharp
 public MapiProperty(string name, long tag, long signedParam, byte[] data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| name | String | 名字。 |
-| tag | Int64 | 属性的标签键。 |
-| signedParam | Int64 | 指示数据是否已签名。 |
-| data | Byte[] | 属性的二进制数据。 |
+| 名称 | 字符串 | 属性的名称。 |
+| tag | Int64 | 属性的标签。 |
+| signedParam | Int64 | 该值的有符号标志。 |
+| 数据 | Byte[] | 该值，以字节形式。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiProperty](../../mapiproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapiproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

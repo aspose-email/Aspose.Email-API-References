@@ -1,14 +1,14 @@
 ---
-title: MapiPropertyCollection
-second_title: Aspose.Email for .NET API 参考
-description: 表示 MapiProperty 项的集合
+title: "类 MapiPropertyCollection"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Mapi.MapiPropertyCollection 类。按标签键入的消息附件或收件人的 MAPI 属性"
 type: docs
-weight: 18570
+weight: 17530
 url: /zh/net/aspose.email.mapi/mapipropertycollection/
 ---
 ## MapiPropertyCollection class
 
-表示 MapiProperty 项的集合。
+消息、附件或收件人的 MAPI 属性，按标签键入。
 
 ```csharp
 public class MapiPropertyCollection : IDictionary<long, MapiProperty>, INamedPropertyTagProvider
@@ -16,43 +16,47 @@ public class MapiPropertyCollection : IDictionary<long, MapiProperty>, INamedPro
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [MapiPropertyCollection](mapipropertycollection)() | 创建类 MapiProperty. 的新实例 |
+| [MapiPropertyCollection](mapipropertycollection/)() | 初始化 `MapiPropertyCollection` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Count](../../aspose.email.mapi/mapipropertycollection/count) { get; } | 获取集合中包含的元素数。 |
-| [IsReadOnly](../../aspose.email.mapi/mapipropertycollection/isreadonly) { get; } | 获取一个表示集合是否为只读的值。 |
-| [Item](../../aspose.email.mapi/mapipropertycollection/item) { get; set; } | 获取或设置与指定键关联的值。 (2 indexers) |
-| [Keys](../../aspose.email.mapi/mapipropertycollection/keys) { get; } | 获取包含集合中的键的 System.Collections.Generic.ICollection&lt;long&gt;。 |
-| [Values](../../aspose.email.mapi/mapipropertycollection/values) { get; } | 获取包含集合中的值的 System.Collections.Generic.ICollection&lt;MapiProperty&gt;。 |
+| [Count](../../aspose.email.mapi/mapipropertycollection/count/) { get; } | 获取集合中属性的数量。 |
+| [IsReadOnly](../../aspose.email.mapi/mapipropertycollection/isreadonly/) { get; } | 获取指示集合是否只读的值。 |
+| [Item](../../aspose.email.mapi/mapipropertycollection/item/) { get; set; } | 获取或设置与指定键关联的值。（2 个索引器） |
+| [Keys](../../aspose.email.mapi/mapipropertycollection/keys/) { get; } | 获取集合中属性的标签。 |
+| [Values](../../aspose.email.mapi/mapipropertycollection/values/) { get; } | 获取集合中的属性。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Add](../../aspose.email.mapi/mapipropertycollection/add#add_2)(KeyValuePair&lt;long, MapiProperty&gt;) |  |
-| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add#add)(MapiProperty) | 添加具有指定标记的 MapiProperty 项。 |
-| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add#add_1)(long, MapiProperty) | 添加具有指定标记的 MapiProperty 项。 |
-| [Clear](../../aspose.email.mapi/mapipropertycollection/clear)() | 从集合中删除所有元素。 |
-| [Contains](../../aspose.email.mapi/mapipropertycollection/contains)(KeyValuePair&lt;long, MapiProperty&gt;) |  |
-| [ContainsKey](../../aspose.email.mapi/mapipropertycollection/containskey)(long) | 确定集合是否包含具有指定标记的属性。 |
-| [CopyTo](../../aspose.email.mapi/mapipropertycollection/copyto)(KeyValuePair&lt;long, MapiProperty&gt;[], int) |  |
-| [GetEnumerator](../../aspose.email.mapi/mapipropertycollection/getenumerator)() |  |
-| virtual [GetProperty](../../aspose.email.mapi/mapipropertycollection/getproperty)(PropertyDescriptor) | 通过属性描述符获取 MAPI 属性。 |
-| [Remove](../../aspose.email.mapi/mapipropertycollection/remove#remove_2)(KeyValuePair&lt;long, MapiProperty&gt;) |  |
-| [Remove](../../aspose.email.mapi/mapipropertycollection/remove#remove_1)(long) | 从集合中删除具有指定标记的属性。 |
-| [Remove](../../aspose.email.mapi/mapipropertycollection/remove#remove)(PropertyDescriptor) | 从集合中删除具有指定属性描述符的属性。 |
-| [TryGetValue](../../aspose.email.mapi/mapipropertycollection/trygetvalue)(long, out MapiProperty) | 获取与指定标签关联的属性。 |
+| [Add](../../aspose.email.mapi/mapipropertycollection/add/#add_2)(KeyValuePair&lt;long, MapiProperty&gt;) | 在标签下添加属性。 |
+| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add/#add)(MapiProperty) | 在其自身的标签下添加属性。 |
+| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add/#add_1)(long, MapiProperty) | 在指定的标签下添加属性。 |
+| [Clear](../../aspose.email.mapi/mapipropertycollection/clear/)() | 从集合中移除所有属性。 |
+| [Contains](../../aspose.email.mapi/mapipropertycollection/contains/)(KeyValuePair&lt;long, MapiProperty&gt;) | 确定集合是否包含该标签和属性对。 |
+| [ContainsKey](../../aspose.email.mapi/mapipropertycollection/containskey/)(long) | 确定集合是否包含具有该标签的属性。 |
+| [CopyTo](../../aspose.email.mapi/mapipropertycollection/copyto/)(KeyValuePair&lt;long, MapiProperty&gt;[], int) | 将标签和属性对复制到数组中。 |
+| [GetEnumerator](../../aspose.email.mapi/mapipropertycollection/getenumerator/)() | 返回遍历标签和属性对的枚举器。 |
+| virtual [GetProperty](../../aspose.email.mapi/mapipropertycollection/getproperty/)(PropertyDescriptor) | 通过其描述符获取属性。 |
+| [Remove](../../aspose.email.mapi/mapipropertycollection/remove/#remove_2)(KeyValuePair&lt;long, MapiProperty&gt;) | 移除标签和属性对。 |
+| [Remove](../../aspose.email.mapi/mapipropertycollection/remove/#remove_1)(long) | 移除具有指定标签的属性。 |
+| [Remove](../../aspose.email.mapi/mapipropertycollection/remove/#remove)(PropertyDescriptor) | 移除具有指定描述符的属性。 |
+| [TryGetValue](../../aspose.email.mapi/mapipropertycollection/trygetvalue/)(long, out MapiProperty) | 获取具有指定标签的属性（如果存在）。 |
 
-### 也可以看看
+## 备注
 
-* class [MapiProperty](../mapiproperty)
-* interface [INamedPropertyTagProvider](../inamedpropertytagprovider)
-* 命名空间 [Aspose.Email.Mapi](../../aspose.email.mapi)
-* 部件 [Aspose.Email](../../)
+由[`Properties`](../mapipropertycontainer/properties/)返回。对于类型化访问，通常更方便使用[`MapiPropertyContainer`](../mapipropertycontainer/)的方法，例如[`GetPropertyString`](../mapipropertycontainer/getpropertystring/)。
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### 另请参见
+
+* class [MapiProperty](../mapiproperty/)
+* interface [INamedPropertyTagProvider](../inamedpropertytagprovider/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

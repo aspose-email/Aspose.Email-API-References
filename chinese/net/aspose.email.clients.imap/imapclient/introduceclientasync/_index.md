@@ -1,14 +1,14 @@
 ---
-title: IntroduceClientAsync
-second_title: Aspose.Email for .NET API 参考
-description: 将客户端信息引入服务器
+title: "ImapClient.IntroduceClientAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。向服务器介绍客户端信息"
 type: docs
-weight: 800
+weight: 810
 url: /zh/net/aspose.email.clients.imap/imapclient/introduceclientasync/
 ---
 ## IntroduceClientAsync() {#introduceclientasync}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync()
@@ -16,202 +16,202 @@ public Task<ImapIdentificationInfo> IntroduceClientAsync()
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(IConnection) {#introduceclientasync_1}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(IConnection connection)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(ImapIdentificationInfo) {#introduceclientasync_5}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(
     ImapIdentificationInfo clientIdentificationInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| clientIdentificationInfo | ImapIdentificationInfo | 客户身份信息 |
+| clientIdentificationInfo | ImapIdentificationInfo | 客户端标识信息 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(IConnection, ImapIdentificationInfo) {#introduceclientasync_2}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(IConnection connection, 
     ImapIdentificationInfo clientIdentificationInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| clientIdentificationInfo | ImapIdentificationInfo | 客户身份信息 |
+| 连接 | IConnection | 与服务器的连接 |
+| clientIdentificationInfo | ImapIdentificationInfo | 客户端标识信息 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(CancellationToken) {#introduceclientasync_7}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(IConnection, CancellationToken) {#introduceclientasync_4}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(IConnection connection, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(ImapIdentificationInfo, CancellationToken) {#introduceclientasync_6}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(
     ImapIdentificationInfo clientIdentificationInfo, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| clientIdentificationInfo | ImapIdentificationInfo | 客户身份信息 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| clientIdentificationInfo | ImapIdentificationInfo | 客户端标识信息 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## IntroduceClientAsync(IConnection, ImapIdentificationInfo, CancellationToken) {#introduceclientasync_3}
 
-将客户端信息引入服务器。
+向服务器介绍客户端信息。
 
 ```csharp
 public Task<ImapIdentificationInfo> IntroduceClientAsync(IConnection connection, 
     ImapIdentificationInfo clientIdentificationInfo, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| clientIdentificationInfo | ImapIdentificationInfo | 客户身份信息 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| clientIdentificationInfo | ImapIdentificationInfo | 客户端标识信息 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapIdentificationInfo](../../imapidentificationinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapIdentificationInfo](../../imapidentificationinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

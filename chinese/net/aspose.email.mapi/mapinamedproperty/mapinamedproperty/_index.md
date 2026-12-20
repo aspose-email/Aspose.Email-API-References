@@ -1,121 +1,121 @@
 ---
-title: MapiNamedProperty
-second_title: Aspose.Email for .NET API 参考
-description: 初始化MapiNamedPropertyaspose.email.mapi/mapinamedproperty类.
+title: "MapiNamedProperty.MapiNamedProperty"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "MapiNamedProperty 构造函数。初始化一个 MapiNamedProperty 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email.mapi/mapinamedproperty/mapinamedproperty/
 ---
 ## MapiNamedProperty() {#constructor}
 
-初始化[`MapiNamedProperty`](../../mapinamedproperty)类.
+初始化一个 [`MapiNamedProperty`](../) 类的新实例。
 
 ```csharp
 public MapiNamedProperty()
 ```
 
-### 也可以看看
+### 另请参见
 
-* class [MapiNamedProperty](../../mapinamedproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapinamedproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(long, string, Guid, byte[]) {#constructor_4}
 
-初始化[`MapiNamedProperty`](../../mapinamedproperty)类.
+初始化一个针对通过字符串名称标识的属性的 [`MapiNamedProperty`](../) 类的新实例。
 
 ```csharp
 public MapiNamedProperty(long propertyTag, string nameIdentifier, Guid propertyGuid, 
     byte[] propertyValue)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| propertyTag | Int64 | 属性标记表示一个 32 位值，其中包含属性类型和属性 ID。 低 16 位表示属性类型。高 16 位表示属性 ID。 |
-| nameIdentifier | String | 用于引用命名属性的名称标识符。 |
-| propertyGuid | Guid | 属性唯一标识符。 |
-| propertyValue | Byte[] | 一个属性值。 |
+| propertyTag | Int64 | 属性存储的标签：属性 ID 位于高位 16 位，数据类型位于低位 16 位。 |
+| nameIdentifier | 字符串 | 属性的名称。 |
+| propertyGuid | Guid | 属性集的 GUID。 |
+| propertyValue | Byte[] | 该值，以字节形式。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiNamedProperty](../../mapinamedproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapinamedproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(long, long, Guid, byte[]) {#constructor_3}
 
-初始化[`MapiNamedProperty`](../../mapinamedproperty)类.
+初始化一个针对通过数值 ID 标识的属性的 [`MapiNamedProperty`](../) 类的新实例。
 
 ```csharp
 public MapiNamedProperty(long propertyTag, long nameIdentifier, Guid propertyGuid, 
     byte[] propertyValue)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| propertyTag | Int64 | 属性标记表示一个 32 位值，其中包含属性类型和属性 ID。 低 16 位表示属性类型。高 16 位表示属性 ID。 |
-| nameIdentifier | Int64 | 用于引用命名属性的名称标识符。 |
-| propertyGuid | Guid | 属性唯一标识符。 |
-| propertyValue | Byte[] | 一个属性值。 |
+| propertyTag | Int64 | 属性存储的标签：属性 ID 位于高位 16 位，数据类型位于低位 16 位。 |
+| nameIdentifier | Int64 | 属性的数值 ID (LID)。 |
+| propertyGuid | Guid | 属性集的 GUID。 |
+| propertyValue | Byte[] | 该值，以字节形式。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiNamedProperty](../../mapinamedproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapinamedproperty)
-* 部件 [Aspose.Email](../../../)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(INamedPropertyTagProvider, PidLidPropertyDescriptor, object) {#constructor_1}
 
-初始化[`MapiNamedProperty`](../../mapinamedproperty)类.
+从具有数值 ID 的属性描述符初始化一个 [`MapiNamedProperty`](../) 类的新实例。
 
 ```csharp
 public MapiNamedProperty(INamedPropertyTagProvider tagProvider, PidLidPropertyDescriptor pd, 
     object data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tagProvider | INamedPropertyTagProvider | 可以为命名属性提供标签的属性存储 |
-| pd | PidLidPropertyDescriptor | 属性描述符 |
-| data | Object | 一个属性值。 |
+| tagProvider | INamedPropertyTagProvider | 分配标签的属性集合，例如消息的属性。 |
+| pd | PidLidPropertyDescriptor | 属性的描述符。 |
+| 数据 | Object | 该值。 |
 
-### 也可以看看
+### 另请参见
 
-* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider)
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* class [MapiNamedProperty](../../mapinamedproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapinamedproperty)
-* 部件 [Aspose.Email](../../../)
+* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider/)
+* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor/)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(INamedPropertyTagProvider, PidNamePropertyDescriptor, object) {#constructor_2}
 
-初始化[`MapiNamedProperty`](../../mapinamedproperty)类.
+从具有字符串名称的属性描述符初始化一个新的 [`MapiNamedProperty`](../) 类实例。
 
 ```csharp
 public MapiNamedProperty(INamedPropertyTagProvider tagProvider, PidNamePropertyDescriptor pd, 
     object data)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tagProvider | INamedPropertyTagProvider | 可以为命名属性提供标签的属性存储 |
-| pd | PidNamePropertyDescriptor | 属性描述符 |
-| data | Object | 一个属性值。 |
+| tagProvider | INamedPropertyTagProvider | 分配标签的属性集合，例如消息的属性。 |
+| pd | PidNamePropertyDescriptor | 属性的描述符。 |
+| 数据 | Object | 该值。 |
 
-### 也可以看看
+### 另请参见
 
-* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider)
-* class [PidNamePropertyDescriptor](../../pidnamepropertydescriptor)
-* class [MapiNamedProperty](../../mapinamedproperty)
-* 命名空间 [Aspose.Email.Mapi](../../mapinamedproperty)
-* 部件 [Aspose.Email](../../../)
+* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider/)
+* class [PidNamePropertyDescriptor](../../pidnamepropertydescriptor/)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

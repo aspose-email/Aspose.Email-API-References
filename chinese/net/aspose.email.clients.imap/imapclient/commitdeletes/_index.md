@@ -1,214 +1,214 @@
 ---
-title: CommitDeletes
-second_title: Aspose.Email for .NET API 参考
-description: 提交删除
+title: "ImapClient.CommitDeletes"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。提交删除操作。此方法仅在服务器支持 UIDPLUS 扩展时可用。请阅读更多 https//tools.ietf.org/html/rfc4315"
 type: docs
-weight: 460
+weight: 470
 url: /zh/net/aspose.email.clients.imap/imapclient/commitdeletes/
 ---
-## CommitDeletes() {#commitdeletes}
-
-提交删除
-
-```csharp
-public void CommitDeletes()
-```
-
-### 也可以看看
-
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## CommitDeletes(int) {#commitdeletes_6}
-
-提交删除
-
-```csharp
-public void CommitDeletes(int sleep)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| sleep | Int32 | 等待时间以毫秒为单位完成操作 |
-
-### 也可以看看
-
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## CommitDeletes(IEnumerable&lt;string&gt;) {#commitdeletes_7}
-
-提交删除 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
-
-```csharp
-public void CommitDeletes(IEnumerable<string> uidSet)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的唯一标识符集 |
-
-### 也可以看看
-
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
-
----
-
 ## CommitDeletes(string) {#commitdeletes_8}
 
-提交删除 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void CommitDeletes(string uniqueId)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的uid |
+| uniqueId | 字符串 | 消息的 uid |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CommitDeletes(string, string) {#commitdeletes_9}
 
-提交删除 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void CommitDeletes(string startUid, string endUid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CommitDeletes(IConnection, IEnumerable&lt;string&gt;) {#commitdeletes_3}
 
-提交删除 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void CommitDeletes(IConnection connection, IEnumerable<string> uidSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的唯一标识符集 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 消息的唯一标识符集合 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CommitDeletes(IConnection, string) {#commitdeletes_4}
 
-提交删除
+提交删除操作
 
 ```csharp
 public void CommitDeletes(IConnection connection, string uniqueId)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的uid |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的 uid |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CommitDeletes(IConnection, string, string) {#commitdeletes_5}
 
-提交删除 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void CommitDeletes(IConnection connection, string startUid, string endUid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CommitDeletes(IConnection) {#commitdeletes_1}
 
-提交删除
+提交删除操作
 
 ```csharp
 public void CommitDeletes(IConnection connection)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CommitDeletes(IConnection, int) {#commitdeletes_2}
 
-提交删除
+提交删除操作
 
 ```csharp
 public void CommitDeletes(IConnection connection, int sleep)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sleep | Int32 | 等待时间以毫秒为单位完成操作 |
+| 连接 | IConnection | 与服务器的连接 |
+| 睡眠 | Int32 | 完成操作的等待时间（毫秒） |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## CommitDeletes() {#commitdeletes}
+
+提交删除操作
+
+```csharp
+public void CommitDeletes()
+```
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## CommitDeletes(int) {#commitdeletes_6}
+
+提交删除操作
+
+```csharp
+public void CommitDeletes(int sleep)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| 睡眠 | Int32 | 完成操作的等待时间（毫秒） |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## CommitDeletes(IEnumerable&lt;string&gt;) {#commitdeletes_7}
+
+提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+
+```csharp
+public void CommitDeletes(IEnumerable<string> uidSet)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| uidSet | IEnumerable`1 | 消息的唯一标识符集合 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+

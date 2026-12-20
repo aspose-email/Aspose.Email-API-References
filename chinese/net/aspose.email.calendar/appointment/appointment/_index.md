@@ -1,100 +1,100 @@
 ---
-title: Appointment
-second_title: Aspose.Email for .NET API 参考
-description: 初始化一个新的实例Appointmentaspose.email.calendar/appointment类.
+title: "Appointment.Appointment"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Appointment 构造函数。使用事件的地点、时间、组织者和与会者初始化 Appointment 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email.calendar/appointment/appointment/
 ---
 ## Appointment(string, DateTime, DateTime, MailAddress, MailAddressCollection) {#constructor}
 
-初始化一个新的实例[`Appointment`](../../appointment)类.
+使用地点、时间、组织者和与会者初始化 [`Appointment`](../) 类的新实例。
 
 ```csharp
 public Appointment(string location, DateTime startDate, DateTime endDate, MailAddress organizer, 
     MailAddressCollection attendees)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| location | String | 日历事件的位置。 |
-| startDate | DateTime | 日历事件的开始时间。 |
-| endDate | DateTime | 日历事件的结束时间。 |
-| organizer | MailAddress | 日历活动的组织者。 |
-| attendees | MailAddressCollection | 日历活动的参加者。 |
+| location | 字符串 | 事件的地点。 |
+| startDate | DateTime | 事件的开始日期和时间。 |
+| endDate | DateTime | 事件的结束日期和时间。 |
+| organizer | MailAddress | 事件的组织者。 |
+| 与会者 | MailAddressCollection | 事件的与会者。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection) {#constructor_1}
 
-初始化一个新的实例[`Appointment`](../../appointment)类.
+使用事件的位置、摘要、描述、时间、组织者和与会者初始化一个新的 [`Appointment`](../) 类实例。
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
     DateTime endDate, MailAddress organizer, MailAddressCollection attendees)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| location | String | 日历事件的位置。 |
-| summary | String | 日历事件的摘要。 |
-| description | String | 日历事件的描述。 |
-| startDate | DateTime | 日历事件的开始时间。 |
-| endDate | DateTime | 日历事件的结束时间。 |
-| organizer | MailAddress | 日历活动的组织者。 |
-| attendees | MailAddressCollection | 日历活动的参加者。 |
+| location | 字符串 | 事件的地点。 |
+| 摘要 | 字符串 | 事件的摘要（主题）。 |
+| 描述 | 字符串 | 事件的纯文本描述。 |
+| startDate | DateTime | 事件的开始日期和时间。 |
+| endDate | DateTime | 事件的结束日期和时间。 |
+| organizer | MailAddress | 事件的组织者。 |
+| 与会者 | MailAddressCollection | 事件的与会者。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection, string) {#constructor_3}
 
-初始化一个新的实例[`Appointment`](../../appointment)类.
+使用显式唯一标识符初始化一个新的 [`Appointment`](../) 类实例。
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
     DateTime endDate, MailAddress organizer, MailAddressCollection attendees, string uid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| location | String | 日历事件的位置。 |
-| summary | String | 日历事件的摘要。 |
-| description | String | 日历事件的描述。 |
-| startDate | DateTime | 日历事件的开始时间。 |
-| endDate | DateTime | 日历事件的结束时间。 |
-| organizer | MailAddress | 日历活动的组织者。 |
-| attendees | MailAddressCollection | 日历活动的参加者。 |
-| uid | String | 日历事件的唯一标识符。 |
+| location | 字符串 | 事件的地点。 |
+| 摘要 | 字符串 | 事件的摘要（主题）。 |
+| 描述 | 字符串 | 事件的纯文本描述。 |
+| startDate | DateTime | 事件的开始日期和时间。 |
+| endDate | DateTime | 事件的结束日期和时间。 |
+| organizer | MailAddress | 事件的组织者。 |
+| 与会者 | MailAddressCollection | 事件的与会者。 |
+| uid | 字符串 | 事件的唯一标识符（iCalendar UID 属性）。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection, RecurrencePattern) {#constructor_2}
 
-初始化一个新的实例[`Appointment`](../../appointment)类.
+为循环事件初始化一个新的 [`Appointment`](../) 类实例。
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
@@ -102,31 +102,31 @@ public Appointment(string location, string summary, string description, DateTime
     RecurrencePattern recurrencePattern)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| location | String | 日历事件的位置。 |
-| summary | String | 日历事件的摘要。 |
-| description | String | 日历事件的描述。 |
-| startDate | DateTime | 日历事件的开始时间。 |
-| endDate | DateTime | 日历事件的结束时间。 |
-| organizer | MailAddress | 日历活动的组织者。 |
-| attendees | MailAddressCollection | 日历活动的参加者。 |
-| recurrencePattern | RecurrencePattern | 重复模式。 |
+| location | 字符串 | 事件的地点。 |
+| 摘要 | 字符串 | 事件的摘要（主题）。 |
+| 描述 | 字符串 | 事件的纯文本描述。 |
+| startDate | DateTime | 事件的开始日期和时间。 |
+| endDate | DateTime | 事件的结束日期和时间。 |
+| organizer | MailAddress | 事件的组织者。 |
+| 与会者 | MailAddressCollection | 事件的与会者。 |
+| recurrencePattern | RecurrencePattern | 事件的循环模式，单次出现时为 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection, string, RecurrencePattern) {#constructor_4}
 
-初始化一个新的实例[`Appointment`](../../appointment)类.
+为循环事件使用显式唯一标识符初始化一个新的 [`Appointment`](../) 类实例。
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
@@ -134,25 +134,25 @@ public Appointment(string location, string summary, string description, DateTime
     RecurrencePattern recurrencePattern)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| location | String | 日历事件的位置。 |
-| summary | String | 日历事件的摘要。 |
-| description | String | 日历事件的描述。 |
-| startDate | DateTime | 日历事件的开始时间。 |
-| endDate | DateTime | 日历事件的结束时间。 |
-| organizer | MailAddress | 日历活动的组织者。 |
-| attendees | MailAddressCollection | 日历活动的参加者。 |
-| uid | String | 日历事件的唯一标识符。 |
-| recurrencePattern | RecurrencePattern | 重复模式。 |
+| location | 字符串 | 事件的地点。 |
+| 摘要 | 字符串 | 事件的摘要（主题）。 |
+| 描述 | 字符串 | 事件的纯文本描述。 |
+| startDate | DateTime | 事件的开始日期和时间。 |
+| endDate | DateTime | 事件的结束日期和时间。 |
+| organizer | MailAddress | 事件的组织者。 |
+| 与会者 | MailAddressCollection | 事件的与会者。 |
+| uid | 字符串 | 事件的唯一标识符（iCalendar UID 属性）。 |
+| recurrencePattern | RecurrencePattern | 事件的循环模式，单次出现时为 `null`。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

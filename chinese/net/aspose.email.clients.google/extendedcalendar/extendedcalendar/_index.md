@@ -1,7 +1,7 @@
 ---
-title: ExtendedCalendar
-second_title: Aspose.Email for .NET API 参考
-description: 初始化 ExtendedCalendar 类的新实例
+title: "ExtendedCalendar.ExtendedCalendar"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ExtendedCalendar 构造函数。初始化 ExtendedCalendar 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email.clients.google/extendedcalendar/extendedcalendar/
@@ -14,11 +14,11 @@ url: /zh/net/aspose.email.clients.google/extendedcalendar/extendedcalendar/
 public ExtendedCalendar()
 ```
 
-### 也可以看看
+### 另请参见
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -30,15 +30,15 @@ public ExtendedCalendar()
 public ExtendedCalendar(string summary)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| summary | String | 日历的标题。 |
+| 摘要 | 字符串 | 日历的标题。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -50,16 +50,16 @@ public ExtendedCalendar(string summary)
 public ExtendedCalendar(string id, string summary)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | String | 资源的标识符。 |
-| summary | String | 日历的标题。 |
+| id | 字符串 | 资源的标识符。 |
+| 摘要 | 字符串 | 日历的标题。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -71,18 +71,18 @@ public ExtendedCalendar(string id, string summary)
 public ExtendedCalendar(string summary, string description, string location, string timeZone)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| summary | String | 日历的标题。 |
-| description | String | 日历的说明。 |
-| location | String | 日历的地理位置为自由格式文本。 |
-| timeZone | String | 日历的时区。 |
+| 摘要 | 字符串 | 日历的标题。 |
+| 描述 | 字符串 | 日历的描述。 |
+| location | 字符串 | 日历的地理位置（自由文本）。 |
+| timeZone | 字符串 | 日历的时区。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -95,19 +95,19 @@ public ExtendedCalendar(string id, string summary, string description, string lo
     string timeZone)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | String | 资源的标识符。 |
-| summary | String | 日历的标题。 |
-| description | String | 日历的说明。 |
-| location | String | 日历的地理位置为自由格式文本。 |
-| timeZone | String | 日历的时区。 |
+| id | 字符串 | 资源的标识符。 |
+| 摘要 | 字符串 | 日历的标题。 |
+| 描述 | 字符串 | 日历的描述。 |
+| location | 字符串 | 日历的地理位置（自由文本）。 |
+| timeZone | 字符串 | 日历的时区。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -122,30 +122,30 @@ public ExtendedCalendar(string id, string summary, string description, string lo
     KeyValuePair<ReminderMethods, int>[] defaultReminders, bool primary)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | String | 资源的标识符。 |
-| summary | String | 日历的标题。 |
-| description | String | 日历的说明。 |
-| location | String | 日历的地理位置为自由格式文本。 |
-| timeZone | String | 日历的时区。 |
-| summaryOverride | String | 经过身份验证的用户为此日历设置的摘要。 |
-| colorId | String | 日历的颜色。这是一个 ID，指的是颜色定义的“日历”部分中的条目（请参阅“颜色”端点）。 |
-| backgroundColor | String | 日历的主颜色，格式为“#0088aa”。此属性取代了基于索引的 colorId 属性。 |
-| foregroundColor | String | 日历的前景色，格式为“#ffffff”。此属性取代了基于索引的 colorId 属性。 |
-| hidden | Boolean | 日历是否已从列表中隐藏。默认值为假。 |
-| selected | Boolean | 日历内容是否显示在日历 UI 中。默认值为假。 |
-| accessRole | AccessRole | 经过身份验证的用户在日历上的有效访问角色。只读。可能的值为： |
-| defaultReminders | KeyValuePair`2[] | 经过身份验证的用户对此日历的默认提醒。 |
-| primary | Boolean | 日历是否是经过身份验证的用户的主日历。只读。默认值为假。 |
+| id | 字符串 | 资源的标识符。 |
+| 摘要 | 字符串 | 日历的标题。 |
+| 描述 | 字符串 | 日历的描述。 |
+| location | 字符串 | 日历的地理位置（自由文本）。 |
+| timeZone | 字符串 | 日历的时区。 |
+| summaryOverride | 字符串 | 已验证用户为此日历设置的摘要。 |
+| colorId | 字符串 | 日历的颜色。这是指向颜色定义中 \"calendar\" 部分条目的 ID（参见 \"colors\" 端点）。 |
+| backgroundColor | 字符串 | 日历的主颜色，格式为 '#0088aa'。此属性取代基于索引的 colorId 属性。 |
+| foregroundColor | 字符串 | 日历的前景颜色，格式为 '#ffffff'。此属性取代基于索引的 colorId 属性。 |
+| hidden | 布尔 | 日历是否已从列表中隐藏。默认值为 False。 |
+| selected | 布尔 | 日历内容是否显示在日历 UI 中。默认值为 False。 |
+| accessRole | AccessRole | 已认证用户在日历上拥有的有效访问角色。只读。可能的值包括： |
+| defaultReminders | KeyValuePair`2[] | 已验证用户对该日历的默认提醒。 |
+| primary | 布尔 | 日历是否为已验证用户的主日历。只读。默认值为 False。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [AccessRole](../../accessrole)
-* enum [ReminderMethods](../../remindermethods)
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* enum [AccessRole](../../accessrole/)
+* enum [ReminderMethods](../../remindermethods/)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -160,30 +160,30 @@ public ExtendedCalendar(string id, string eTag, string summary, string descripti
     AccessRole accessRole, KeyValuePair<ReminderMethods, int>[] defaultReminders, bool primary)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | String | 资源的标识符。 |
-| eTag | String | 实体标签 |
-| summary | String | 日历的标题。 |
-| description | String | 日历的说明。 |
-| location | String | 日历的地理位置为自由格式文本。 |
-| timeZone | String | 日历的时区。 |
-| summaryOverride | String | 经过身份验证的用户为此日历设置的摘要。 |
-| colorId | String | 日历的颜色。这是一个 ID，指的是颜色定义的“日历”部分中的条目（请参阅“颜色”端点）。 |
-| backgroundColor | String | 日历的主颜色，格式为“#0088aa”。此属性取代了基于索引的 colorId 属性。 |
-| foregroundColor | String | 日历的前景色，格式为“#ffffff”。此属性取代了基于索引的 colorId 属性。 |
-| hidden | Boolean | 日历是否已从列表中隐藏。默认值为假。 |
-| selected | Boolean | 日历内容是否显示在日历 UI 中。默认值为假。 |
-| accessRole | AccessRole | 经过身份验证的用户在日历上的有效访问角色。只读。可能的值为： |
-| defaultReminders | KeyValuePair`2[] | 经过身份验证的用户对此日历的默认提醒。 |
-| primary | Boolean | 日历是否是经过身份验证的用户的主日历。只读。默认值为假。 |
+| id | 字符串 | 资源的标识符。 |
+| eTag | 字符串 | 实体标签 |
+| 摘要 | 字符串 | 日历的标题。 |
+| 描述 | 字符串 | 日历的描述。 |
+| location | 字符串 | 日历的地理位置（自由文本）。 |
+| timeZone | 字符串 | 日历的时区。 |
+| summaryOverride | 字符串 | 已验证用户为此日历设置的摘要。 |
+| colorId | 字符串 | 日历的颜色。这是指向颜色定义中 \"calendar\" 部分条目的 ID（参见 \"colors\" 端点）。 |
+| backgroundColor | 字符串 | 日历的主颜色，格式为 '#0088aa'。此属性取代基于索引的 colorId 属性。 |
+| foregroundColor | 字符串 | 日历的前景颜色，格式为 '#ffffff'。此属性取代基于索引的 colorId 属性。 |
+| hidden | 布尔 | 日历是否已从列表中隐藏。默认值为 False。 |
+| selected | 布尔 | 日历内容是否显示在日历 UI 中。默认值为 False。 |
+| accessRole | AccessRole | 已认证用户在日历上拥有的有效访问角色。只读。可能的值包括： |
+| defaultReminders | KeyValuePair`2[] | 已验证用户对该日历的默认提醒。 |
+| primary | 布尔 | 日历是否为已验证用户的主日历。只读。默认值为 False。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [AccessRole](../../accessrole)
-* enum [ReminderMethods](../../remindermethods)
-* class [ExtendedCalendar](../../extendedcalendar)
-* 命名空间 [Aspose.Email.Clients.Google](../../extendedcalendar)
-* 部件 [Aspose.Email](../../../)
+* enum [AccessRole](../../accessrole/)
+* enum [ReminderMethods](../../remindermethods/)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

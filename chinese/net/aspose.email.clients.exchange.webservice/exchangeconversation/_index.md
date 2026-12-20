@@ -1,55 +1,55 @@
 ---
-title: ExchangeConversation
-second_title: Aspose.Email for .NET API 参考
-description: 表示单个对话
+title: "类 ExchangeConversation"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Clients.Exchange.WebService.ExchangeConversation 类。表示单个会话"
 type: docs
-weight: 3740
+weight: 2340
 url: /zh/net/aspose.email.clients.exchange.webservice/exchangeconversation/
 ---
 ## ExchangeConversation class
 
-表示单个对话。
+表示单个会话。
 
 ```csharp
 public sealed class ExchangeConversation
 ```
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Categories](../../aspose.email.clients.exchange.webservice/exchangeconversation/categories) { get; } | 获取当前文件夹中对话项目的类别列表。 |
-| [ConversationId](../../aspose.email.clients.exchange.webservice/exchangeconversation/conversationid) { get; } | 获取对话标识符。 |
-| [ConversationTopic](../../aspose.email.clients.exchange.webservice/exchangeconversation/conversationtopic) { get; } | 获取对话主题。 |
-| [FlagStatus](../../aspose.email.clients.exchange.webservice/exchangeconversation/flagstatus) { get; } | 获取当前文件夹中对话项目的聚合标志状态。 |
-| [GlobalCategories](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalcategories) { get; } | 获取 mamailboxilbox 中所有对话项目的类别列表。 |
-| [GlobalFlagStatus](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalflagstatus) { get; } | 获取邮箱中所有对话项目的聚合标志状态。 |
-| [GlobalHasAttachments](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalhasattachments) { get; } | 获取一个值，该值指示邮箱中的至少一个对话项目是否有附件。 |
-| [GlobalImportance](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalimportance) { get; } | 获取邮箱中所有对话项目的聚合重要性。 |
-| [GlobalItemClasses](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalitemclasses) { get; } | 获取表示邮箱中对话项目的所有项目类别的项目类别列表。 |
-| [GlobalItemIds](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalitemids) { get; } | 获取邮箱中所有对话项目的项目标识符集合。 |
-| [GlobalLastDeliveryTime](../../aspose.email.clients.exchange.webservice/exchangeconversation/globallastdeliverytime) { get; } | 获取在此对话中最后收到的邮件在邮箱中所有文件夹中的传递时间。 |
-| [GlobalMessageCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalmessagecount) { get; } | 获取邮箱中的对话项目总数。 |
-| [GlobalSize](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalsize) { get; } | 获取根据邮箱中所有对话项目的大小计算的对话大小。 |
-| [GlobalUniqueRecipients](../../aspose.email.clients.exchange.webservice/exchangeconversation/globaluniquerecipients) { get; } | 获取邮箱中所有文件夹中在此对话中收到邮件的所有人的列表。 |
-| [GlobalUniqueSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/globaluniquesenders) { get; } | 获取邮箱中所有会话项目的发件人列表。 |
-| [GlobalUniqueUnreadSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/globaluniqueunreadsenders) { get; } | 获取所有已发送邮件的人的列表，这些人在邮箱中的所有文件夹中的此对话中当前未读。 |
-| [GlobalUnreadCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalunreadcount) { get; } | 获取邮箱中所有未读对话项目的计数。 |
-| [HasAttachments](../../aspose.email.clients.exchange.webservice/exchangeconversation/hasattachments) { get; } | 获取一个值，该值指示当前文件夹中的至少一个对话项是否有附件。 |
-| [Importance](../../aspose.email.clients.exchange.webservice/exchangeconversation/importance) { get; } | 获取当前文件夹中所有对话项的聚合重要性。 |
-| [ItemClasses](../../aspose.email.clients.exchange.webservice/exchangeconversation/itemclasses) { get; } | 获取表示当前文件夹中会话项目的所有项目类别的项目类别列表 |
-| [ItemIds](../../aspose.email.clients.exchange.webservice/exchangeconversation/itemids) { get; } | 获取当前文件夹中所有对话项目的项目标识符集合。 |
-| [LastDeliveryTime](../../aspose.email.clients.exchange.webservice/exchangeconversation/lastdeliverytime) { get; } | 获取当前文件夹中此对话中最后收到的消息的传递时间。 |
-| [MessageCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/messagecount) { get; } | 获取当前文件夹中的对话项目总数。 |
-| [Size](../../aspose.email.clients.exchange.webservice/exchangeconversation/size) { get; } | 获取根据当前文件夹中所有对话项的大小计算的对话大小。 |
-| [UniqueRecipients](../../aspose.email.clients.exchange.webservice/exchangeconversation/uniquerecipients) { get; } | 获取当前文件夹中消息的所有在此对话中收到消息的人的列表。 |
-| [UniqueSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/uniquesenders) { get; } | 获取当前文件夹中所有对话项的发件人列表。 |
-| [UniqueUnreadSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/uniqueunreadsenders) { get; } | 获取当前文件夹中此对话中所有已发送消息的人的列表。 |
-| [UnreadCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/unreadcount) { get; } | 获取当前文件夹中所有未读对话项目的计数。 |
+| [Categories](../../aspose.email.clients.exchange.webservice/exchangeconversation/categories/) { get; } | 获取当前文件夹中会话项的类别列表。 |
+| [ConversationId](../../aspose.email.clients.exchange.webservice/exchangeconversation/conversationid/) { get; } | 获取会话标识符。 |
+| [ConversationTopic](../../aspose.email.clients.exchange.webservice/exchangeconversation/conversationtopic/) { get; } | 获取会话主题。 |
+| [FlagStatus](../../aspose.email.clients.exchange.webservice/exchangeconversation/flagstatus/) { get; } | 获取当前文件夹中会话项的聚合标志状态。 |
+| [GlobalCategories](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalcategories/) { get; } | 获取 mamailboxilbox 中所有会话项的类别列表。 |
+| [GlobalFlagStatus](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalflagstatus/) { get; } | 获取邮箱中所有会话项的聚合标志状态。 |
+| [GlobalHasAttachments](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalhasattachments/) { get; } | 获取一个值，指示邮箱中是否至少有一个会话项带有附件。 |
+| [GlobalImportance](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalimportance/) { get; } | 获取邮箱中所有会话项的聚合重要性。 |
+| [GlobalItemClasses](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalitemclasses/) { get; } | 获取表示邮箱中会话项所有项目类的项目类列表。 |
+| [GlobalItemIds](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalitemids/) { get; } | 获取邮箱中所有会话项的项目标识符集合。 |
+| [GlobalLastDeliveryTime](../../aspose.email.clients.exchange.webservice/exchangeconversation/globallastdeliverytime/) { get; } | 获取在邮箱所有文件夹中此会话最后收到的消息的投递时间。 |
+| [GlobalMessageCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalmessagecount/) { get; } | 获取邮箱中会话项的总数。 |
+| [GlobalSize](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalsize/) { get; } | 获取会话的大小，该大小是根据邮箱中所有会话项的大小计算得出的。 |
+| [GlobalUniqueRecipients](../../aspose.email.clients.exchange.webservice/exchangeconversation/globaluniquerecipients/) { get; } | 获取在邮箱所有文件夹中此会话已收到消息的所有人员列表。 |
+| [GlobalUniqueSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/globaluniquesenders/) { get; } | 获取邮箱中会话项的所有发件人列表。 |
+| [GlobalUniqueUnreadSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/globaluniqueunreadsenders/) { get; } | 获取在邮箱所有文件夹中此会话中当前未读消息的所有发送者列表。 |
+| [GlobalUnreadCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/globalunreadcount/) { get; } | 获取邮箱中所有未读会话项的计数。 |
+| [HasAttachments](../../aspose.email.clients.exchange.webservice/exchangeconversation/hasattachments/) { get; } | 获取一个值，指示当前文件夹中是否至少有一个会话项带有附件。 |
+| [Importance](../../aspose.email.clients.exchange.webservice/exchangeconversation/importance/) { get; } | 获取当前文件夹中所有会话项的聚合重要性。 |
+| [ItemClasses](../../aspose.email.clients.exchange.webservice/exchangeconversation/itemclasses/) { get; } | 获取表示当前文件夹中会话项所有项目类的项目类列表。 |
+| [ItemIds](../../aspose.email.clients.exchange.webservice/exchangeconversation/itemids/) { get; } | 获取当前文件夹中所有会话项的项目标识符集合。 |
+| [LastDeliveryTime](../../aspose.email.clients.exchange.webservice/exchangeconversation/lastdeliverytime/) { get; } | 获取当前文件夹中此会话最后收到的消息的投递时间。 |
+| [MessageCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/messagecount/) { get; } | 获取当前文件夹中会话项的总数。 |
+| [Size](../../aspose.email.clients.exchange.webservice/exchangeconversation/size/) { get; } | 获取会话的大小，该大小是根据当前文件夹中所有会话项的大小计算得出的。 |
+| [UniqueRecipients](../../aspose.email.clients.exchange.webservice/exchangeconversation/uniquerecipients/) { get; } | 获取当前文件夹中此会话已收到消息的所有人员列表。 |
+| [UniqueSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/uniquesenders/) { get; } | 获取当前文件夹中会话项的所有发件人列表。 |
+| [UniqueUnreadSenders](../../aspose.email.clients.exchange.webservice/exchangeconversation/uniqueunreadsenders/) { get; } | 获取当前文件夹中此会话中当前未读消息的所有发送者列表。 |
+| [UnreadCount](../../aspose.email.clients.exchange.webservice/exchangeconversation/unreadcount/) { get; } | 获取当前文件夹中所有未读会话项的计数。 |
 
-### 也可以看看
+### 另请参见
 
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../aspose.email.clients.exchange.webservice)
-* 部件 [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../aspose.email.clients.exchange.webservice/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

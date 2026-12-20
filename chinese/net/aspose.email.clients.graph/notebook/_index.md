@@ -1,14 +1,14 @@
 ---
-title: Notebook
-second_title: Aspose.Email for .NET API 参考
-description: https//docs.microsoft.com/en-us/graph/api/resources/notebookviewgraph-rest-1.0 OneNote 笔记本
+title: "类 Notebook"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Clients.Graph.Notebook 类。https//docs.microsoft.com/enus/graph/api/resources/notebookviewgraphrest1.0 一个 OneNote 笔记本"
 type: docs
-weight: 16010
+weight: 14750
 url: /zh/net/aspose.email.clients.graph/notebook/
 ---
 ## Notebook class
 
-https://docs.microsoft.com/en-us/graph/api/resources/notebook?view=graph-rest-1.0 OneNote 笔记本。
+https://docs.microsoft.com/en-us/graph/api/resources/notebook?view=graph-rest-1.0 一个 OneNote 笔记本。
 
 ```csharp
 public class Notebook
@@ -16,35 +16,35 @@ public class Notebook
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Notebook](notebook)() | 默认构造函数。 |
+| [Notebook](notebook/)() | 默认构造函数。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [CreatedBy](../../aspose.email.clients.graph/notebook/createdby) { get; } | 创建项目的用户、设备和应用程序的身份。 只读。 |
-| [CreatedDateTime](../../aspose.email.clients.graph/notebook/createddatetime) { get; } | 笔记本创建的日期和时间。 时间戳表示使用 ISO 8601 格式的日期和时间信息，并且始终采用 UTC 时间。 例如，2014 年 1 月 1 日午夜 UTC 将如下所示：'2014-01 -01T00:00:00Z'。 只读。 |
-| [DisplayName](../../aspose.email.clients.graph/notebook/displayname) { get; set; } | 笔记本的名称。 |
-| [Id](../../aspose.email.clients.graph/notebook/id) { get; } | 笔记本的唯一标识符。 只读。 |
-| [IsCreatedDateTimeSpecified](../../aspose.email.clients.graph/notebook/iscreateddatetimespecified) { get; set; } | 指示是否指定了 CreatedDateTime 属性。 |
-| [IsDefault](../../aspose.email.clients.graph/notebook/isdefault) { get; } | 指示这是否是用户的默认笔记本。 只读。 |
-| [IsDefaultSpecified](../../aspose.email.clients.graph/notebook/isdefaultspecified) { get; set; } | 指示是否指定了 IsDefault 属性。 |
-| [IsLastModifiedDateTimeSpecified](../../aspose.email.clients.graph/notebook/islastmodifieddatetimespecified) { get; set; } | 指示是否指定了 LastModifiedDateTime 属性。 |
-| [IsShared](../../aspose.email.clients.graph/notebook/isshared) { get; } | 表示笔记本是否共享。 如果为true，则笔记本的内容可以被所有者以外的人看到。 只读。 |
-| [IsSharedSpecified](../../aspose.email.clients.graph/notebook/issharedspecified) { get; set; } | 指示是否指定了 IsShared 属性。 |
-| [LastModifiedBy](../../aspose.email.clients.graph/notebook/lastmodifiedby) { get; } | 创建项目的用户、设备和应用程序的身份。 只读。 |
-| [LastModifiedDateTime](../../aspose.email.clients.graph/notebook/lastmodifieddatetime) { get; } | 上次修改笔记本的日期和时间。 时间戳表示使用 ISO 8601 格式的日期和时间信息，并且始终采用 UTC 时间。 例如，2014 年 1 月 1 日午夜 UTC 将如下所示：'2014-01-01T00:00:00Z'。 只读。 |
-| [Links](../../aspose.email.clients.graph/notebook/links) { get; set; } | 打开笔记本的链接。 oneNoteClientURL 链接在 OneNote 本机客户端（如果已安装）中打开笔记本。 oneNoteWebURL 链接在 OneNote 网页版中打开笔记本。 |
-| [SectionGroupsUrl](../../aspose.email.clients.graph/notebook/sectiongroupsurl) { get; } | sectionGroups 导航属性的 URL，它返回笔记本中的所有部分组。 只读。 |
-| [SectionsUrl](../../aspose.email.clients.graph/notebook/sectionsurl) { get; } | 部分导航属性的 URL，它返回笔记本中的所有部分。 只读。 |
-| [Self](../../aspose.email.clients.graph/notebook/self) { get; } | 您可以在其中获取有关笔记本的详细信息的端点。 只读。 |
-| [UserRole](../../aspose.email.clients.graph/notebook/userrole) { get; } | 可能的值有：Owner、Contributor、Reader、None。 Owner 代表对 notebook 的所有者级访问权限。 Contributor 代表对 notebook 的读/写访问权限。 Reader 代表对 notebook 的只读访问权限。 Read-only . |
+| [CreatedBy](../../aspose.email.clients.graph/notebook/createdby/) { get; } | 创建该项的用户、设备和应用程序的标识。只读。 |
+| [CreatedDateTime](../../aspose.email.clients.graph/notebook/createddatetime/) { get; } | 笔记本创建的日期和时间。时间戳使用 ISO 8601 格式表示日期和时间信息，始终为 UTC 时间。例如，2014 年 1 月 1 日午夜 UTC 表示为：'2014-01-01T00:00:00Z'。只读。 |
+| [DisplayName](../../aspose.email.clients.graph/notebook/displayname/) { get; set; } | 笔记本的名称。 |
+| [Id](../../aspose.email.clients.graph/notebook/id/) { get; } | 笔记本的唯一标识符。只读。 |
+| [IsCreatedDateTimeSpecified](../../aspose.email.clients.graph/notebook/iscreateddatetimespecified/) { get; set; } | 指示是否已指定 CreatedDateTime 属性。 |
+| [IsDefault](../../aspose.email.clients.graph/notebook/isdefault/) { get; } | 指示此笔记本是否为用户的默认笔记本。只读。 |
+| [IsDefaultSpecified](../../aspose.email.clients.graph/notebook/isdefaultspecified/) { get; set; } | 指示是否已指定 IsDefault 属性。 |
+| [IsLastModifiedDateTimeSpecified](../../aspose.email.clients.graph/notebook/islastmodifieddatetimespecified/) { get; set; } | 指示是否已指定 LastModifiedDateTime 属性。 |
+| [IsShared](../../aspose.email.clients.graph/notebook/isshared/) { get; } | 指示笔记本是否已共享。如果为 true，则笔记本内容可被所有者之外的其他人查看。只读。 |
+| [IsSharedSpecified](../../aspose.email.clients.graph/notebook/issharedspecified/) { get; set; } | 指示是否已指定 IsShared 属性。 |
+| [LastModifiedBy](../../aspose.email.clients.graph/notebook/lastmodifiedby/) { get; } | 创建该项的用户、设备和应用程序的标识。只读。 |
+| [LastModifiedDateTime](../../aspose.email.clients.graph/notebook/lastmodifieddatetime/) { get; } | 笔记本上次修改的日期和时间。时间戳使用 ISO 8601 格式表示日期和时间信息，始终为 UTC 时间。例如，2014 年 1 月 1 日午夜 UTC 表示为：'2014-01-01T00:00:00Z'。只读。 |
+| [Links](../../aspose.email.clients.graph/notebook/links/) { get; set; } | 用于打开笔记本的链接。oneNoteClientURL 链接在已安装 OneNote 本机客户端时打开笔记本。oneNoteWebURL 链接在网页上的 OneNote 中打开笔记本。 |
+| [SectionGroupsUrl](../../aspose.email.clients.graph/notebook/sectiongroupsurl/) { get; } | 用于 sectionGroups 导航属性的 URL，返回笔记本中的所有章节组。只读。 |
+| [SectionsUrl](../../aspose.email.clients.graph/notebook/sectionsurl/) { get; } | 用于 sections 导航属性的 URL，返回笔记本中的所有章节。只读。 |
+| [Self](../../aspose.email.clients.graph/notebook/self/) { get; } | 可获取笔记本详细信息的端点。只读。 |
+| [UserRole](../../aspose.email.clients.graph/notebook/userrole/) { get; } | 可能的值有：Owner、Contributor、Reader、None。Owner 表示对笔记本的所有者级别访问。Contributor 表示对笔记本的读/写访问。Reader 表示对笔记本的只读访问。只读。 |
 
-### 也可以看看
+### 另请参见
 
-* 命名空间 [Aspose.Email.Clients.Graph](../../aspose.email.clients.graph)
-* 部件 [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Graph](../../aspose.email.clients.graph/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

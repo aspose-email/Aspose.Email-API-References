@@ -1,7 +1,7 @@
 ---
-title: FreebusyQuery
-second_title: Aspose.Email for .NET API 参考
-description: 初始化 FreebusyQuery 类的新实例
+title: "FreebusyQuery.FreebusyQuery"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "FreebusyQuery 构造函数。初始化 FreebusyQuery 类的新实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email.clients.google/freebusyquery/freebusyquery/
@@ -14,11 +14,11 @@ url: /zh/net/aspose.email.clients.google/freebusyquery/freebusyquery/
 public FreebusyQuery()
 ```
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -30,17 +30,17 @@ public FreebusyQuery()
 public FreebusyQuery(DateTime timeMin, DateTime timeMax, IEnumerable<string> items)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timeMin | DateTime | 查询间隔的结束。 |
-| timeMax | DateTime | 查询间隔的结束。 |
-| items | IEnumerable`1 | 要查询的日历和/或组的列表。 包含日历或组的标识符。 |
+| timeMin | DateTime | 查询区间的结束时间。 |
+| timeMax | DateTime | 查询区间的结束时间。 |
+| 项目 | IEnumerable`1 | 要查询的日历和/或组的列表。包含日历或组的标识符。 |
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -52,18 +52,18 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, IEnumerable<string> ite
 public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, IEnumerable<string> items)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timeMin | DateTime | 查询间隔的结束。 |
-| timeMax | DateTime | 查询间隔的结束。 |
-| timeZone | String | 响应中使用的时区。可选的。默认值为 UTC。 |
-| items | IEnumerable`1 | 要查询的日历和/或组的列表。 包含日历或组的标识符。 |
+| timeMin | DateTime | 查询区间的结束时间。 |
+| timeMax | DateTime | 查询区间的结束时间。 |
+| timeZone | 字符串 | 响应中使用的时区。可选。默认是 UTC。 |
+| 项目 | IEnumerable`1 | 要查询的日历和/或组的列表。包含日历或组的标识符。 |
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -76,20 +76,20 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, int? g
     int? calendarExpansionMax, IEnumerable<string> items)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timeMin | DateTime | 查询间隔的结束。 |
-| timeMax | DateTime | 查询间隔的结束。 |
-| timeZone | String | 响应中使用的时区。可选的。默认值为 UTC。 |
-| groupExpansionMax | Nullable`1 | 为单个组提供的最大日历标识符数。可选的。 成员数超过此值的组将返回错误。 |
-| calendarExpansionMax | Nullable`1 | 为其提供 FreeBusy 信息的日历的最大数量。可选的. |
-| items | IEnumerable`1 | 要查询的日历和/或组的列表。 包含日历或组的标识符。 |
+| timeMin | DateTime | 查询区间的结束时间。 |
+| timeMax | DateTime | 查询区间的结束时间。 |
+| timeZone | 字符串 | 响应中使用的时区。可选。默认是 UTC。 |
+| groupExpansionMax | Nullable`1 | 单个组可提供的日历标识符的最大数量。可选。如果组的成员数量超过此值，将返回错误。 |
+| calendarExpansionMax | Nullable`1 | 要提供 FreeBusy 信息的日历的最大数量。可选。 |
+| 项目 | IEnumerable`1 | 要查询的日历和/或组的列表。包含日历或组的标识符。 |
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -101,17 +101,17 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, int? g
 public FreebusyQuery(DateTime timeMin, DateTime timeMax, params string[] items)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timeMin | DateTime | 查询间隔的结束。 |
-| timeMax | DateTime | 查询间隔的结束。 |
-| items | String[] | 要查询的日历和/或组的列表。 包含日历或组的标识符。 |
+| timeMin | DateTime | 查询区间的结束时间。 |
+| timeMax | DateTime | 查询区间的结束时间。 |
+| 项目 | String[] | 要查询的日历和/或组的列表。包含日历或组的标识符。 |
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -123,18 +123,18 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, params string[] items)
 public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, params string[] items)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timeMin | DateTime | 查询间隔的结束。 |
-| timeMax | DateTime | 查询间隔的结束。 |
-| timeZone | String | 响应中使用的时区。可选的。默认值为 UTC。 |
-| items | String[] | 要查询的日历和/或组的列表。 包含日历或组的标识符。 |
+| timeMin | DateTime | 查询区间的结束时间。 |
+| timeMax | DateTime | 查询区间的结束时间。 |
+| timeZone | 字符串 | 响应中使用的时区。可选。默认是 UTC。 |
+| 项目 | String[] | 要查询的日历和/或组的列表。包含日历或组的标识符。 |
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -147,19 +147,19 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, int? g
     int? calendarExpansionMax, params string[] items)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| timeMin | DateTime | 查询间隔的结束。 |
-| timeMax | DateTime | 查询间隔的结束。 |
-| timeZone | String | 响应中使用的时区。可选的。默认值为 UTC。 |
-| groupExpansionMax | Nullable`1 | 为单个组提供的最大日历标识符数。可选的。 成员数超过此值的组将返回错误。 |
-| calendarExpansionMax | Nullable`1 | 为其提供 FreeBusy 信息的日历的最大数量。可选的. |
-| items | String[] | 要查询的日历和/或组的列表。 包含日历或组的标识符。 |
+| timeMin | DateTime | 查询区间的结束时间。 |
+| timeMax | DateTime | 查询区间的结束时间。 |
+| timeZone | 字符串 | 响应中使用的时区。可选。默认是 UTC。 |
+| groupExpansionMax | Nullable`1 | 单个组可提供的日历标识符的最大数量。可选。如果组的成员数量超过此值，将返回错误。 |
+| calendarExpansionMax | Nullable`1 | 要提供 FreeBusy 信息的日历的最大数量。可选。 |
+| 项目 | String[] | 要查询的日历和/或组的列表。包含日历或组的标识符。 |
 
-### 也可以看看
+### 另请参见
 
-* class [FreebusyQuery](../../freebusyquery)
-* 命名空间 [Aspose.Email.Clients.Google](../../freebusyquery)
-* 部件 [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

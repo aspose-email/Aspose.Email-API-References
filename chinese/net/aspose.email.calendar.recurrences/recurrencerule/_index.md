@@ -1,14 +1,12 @@
 ---
-title: RecurrenceRule
-second_title: Aspose.Email for .NET API 参考
-description: 表示重复模式中的一个重复或例外规则
+title: "类 RecurrenceRule"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Calendar.Recurrences.RecurrenceRule 类。"
 type: docs
-weight: 770
+weight: 750
 url: /zh/net/aspose.email.calendar.recurrences/recurrencerule/
 ---
 ## RecurrenceRule class
-
-表示重复模式中的一个重复或例外规则。
 
 ```csharp
 public class RecurrenceRule
@@ -16,54 +14,34 @@ public class RecurrenceRule
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [RecurrenceRule](recurrencerule)() | 初始化[`RecurrenceRule`](../recurrencerule)类. |
+| [RecurrenceRule](recurrencerule/)() | 初始化一个每天重复的 `RecurrenceRule` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [ByDay](../../aspose.email.calendar.recurrences/recurrencerule/byday) { get; } | 获取日期。 |
-| [ByHour](../../aspose.email.calendar.recurrences/recurrencerule/byhour) { get; } | 按小时获取。 |
-| [ByMinute](../../aspose.email.calendar.recurrences/recurrencerule/byminute) { get; } | 按分钟获取。 |
-| [ByMonth](../../aspose.email.calendar.recurrences/recurrencerule/bymonth) { get; } | 获取按月。 |
-| [ByMonthDay](../../aspose.email.calendar.recurrences/recurrencerule/bymonthday) { get; } | 获取按月的日期。 |
-| [BySecond](../../aspose.email.calendar.recurrences/recurrencerule/bysecond) { get; } | 按秒获取。 |
-| [BySetPos](../../aspose.email.calendar.recurrences/recurrencerule/bysetpos) { get; } | 获取按集 pos. |
-| [ByWeekNo](../../aspose.email.calendar.recurrences/recurrencerule/byweekno) { get; } | 获取按周编号。 |
-| [ByYearDay](../../aspose.email.calendar.recurrences/recurrencerule/byyearday) { get; } | 获取按年的日期。 |
-| [Count](../../aspose.email.calendar.recurrences/recurrencerule/count) { get; set; } | 获取或设置计数。 |
-| [EndType](../../aspose.email.calendar.recurrences/recurrencerule/endtype) { get; set; } | 获取或设置结束类型。 |
-| [Frequency](../../aspose.email.calendar.recurrences/recurrencerule/frequency) { get; set; } | 获取或设置循环规则的类型。 |
-| [FriendlyText](../../aspose.email.calendar.recurrences/recurrencerule/friendlytext) { get; } | 获取用户友好的规则文本。 |
-| [Interval](../../aspose.email.calendar.recurrences/recurrencerule/interval) { get; set; } | 获取或设置间隔。 |
-| [Until](../../aspose.email.calendar.recurrences/recurrencerule/until) { get; set; } | 获取或设置直到. |
-| [WeekStart](../../aspose.email.calendar.recurrences/recurrencerule/weekstart) { get; set; } | 获取或设置一周的开始日期。 |
+| [ByDay](../../aspose.email.calendar.recurrences/recurrencerule/byday/) { get; } | 获取事件发生的星期几（iCalendar BYDAY 规则部分）。 |
+| [ByHour](../../aspose.email.calendar.recurrences/recurrencerule/byhour/) { get; } | 获取事件发生的小时（iCalendar BYHOUR 规则部分）。 |
+| [ByMinute](../../aspose.email.calendar.recurrences/recurrencerule/byminute/) { get; } | 获取事件发生的分钟（iCalendar BYMINUTE 规则部分）。 |
+| [ByMonth](../../aspose.email.calendar.recurrences/recurrencerule/bymonth/) { get; } | 获取事件发生的月份（iCalendar BYMONTH 规则部分）。 |
+| [ByMonthDay](../../aspose.email.calendar.recurrences/recurrencerule/bymonthday/) { get; } | 获取事件发生的月份中的日期（iCalendar BYMONTHDAY 规则部分）。 |
+| [BySecond](../../aspose.email.calendar.recurrences/recurrencerule/bysecond/) { get; } | 获取事件发生的秒数（iCalendar BYSECOND 规则部分）。 |
+| [BySetPos](../../aspose.email.calendar.recurrences/recurrencerule/bysetpos/) { get; } | 获取其他规则部分产生的出现集合中的位置（iCalendar BYSETPOS 规则部分）。 |
+| [ByWeekNo](../../aspose.email.calendar.recurrences/recurrencerule/byweekno/) { get; } | 获取事件发生的年度周数（iCalendar BYWEEKNO 规则部分）。 |
+| [ByYearDay](../../aspose.email.calendar.recurrences/recurrencerule/byyearday/) { get; } | 获取事件发生的年度天数（iCalendar BYYEARDAY 规则部分）。 |
+| [Count](../../aspose.email.calendar.recurrences/recurrencerule/count/) { get; set; } | 获取或设置重复结束前的出现次数。 |
+| [EndType](../../aspose.email.calendar.recurrences/recurrencerule/endtype/) { get; set; } | 获取或设置重复规则的结束方式。 |
+| [Frequency](../../aspose.email.calendar.recurrences/recurrencerule/frequency/) { get; set; } | 获取或设置重复规则的频率：其间隔计数的时间单位。 |
+| [FriendlyText](../../aspose.email.calendar.recurrences/recurrencerule/friendlytext/) { get; } | 获取规则的 iCalendar 重复规则文本。 |
+| [Interval](../../aspose.email.calendar.recurrences/recurrencerule/interval/) { get; set; } | 获取或设置两次出现之间的频率单位数。 |
+| [Until](../../aspose.email.calendar.recurrences/recurrencerule/until/) { get; set; } | 获取或设置重复结束的日期。 |
+| [WeekStart](../../aspose.email.calendar.recurrences/recurrencerule/weekstart/) { get; set; } | 获取或设置一周的起始日。 |
 
-### 评论
+### 另请参见
 
-对应 iCalendar 中的 RRULE 或 EXRULE 部分。
+* namespace [Aspose.Email.Calendar.Recurrences](../../aspose.email.calendar.recurrences/)
+* assembly [Aspose.Email](../../)
 
-要构建重复规则，您通常需要：
 
-1. 指定规则的类型[`Frequency`](./frequency).
-
-2. 指定重复模式如何结束使用[`EndType`](./endtype)[`Count`](./count)或者[`Until`](./until).
-
-3. 在一个或多个 ByXXX 集合中指定值。
-
-请注意，如果发现 ByXXX 规则部分值超出了 available 范围（即，二月份的 BYMONTHDAY=30），它们将被简单地忽略。
-
-不包含在规则中的信息，用于确定各种重复实例 开始时间和日期源自[`StartDate`](../calendarrecurrence/startdate).例如， "FREQ=YEARLY;BYMONTH=1" 不指定月份或时间中的特定日期。此信息 将与为 DTSTART 指定的信息相同。
-
-ByXXX 规则部分以某种方式修改重复。 ByXXX 规则部分在一段时间内与 相同或大于频率一般会减少或限制 重复生成的出现次数。例如，“FREQ=DAILY;BYMONTH=1”将重复实例数 从一月份的所有天数（如果不存在 BYMONTH 标签）减少到所有天数。 ByXXX 规则部分在 时间以内的频率一般会增加或扩大重复出现的次数。 例如，“FREQ=YEARLY;BYMONTH=1,2”将年度重复集 中的天数从 1（如果 BYMONTH 标记不存在）增加到 2。
-
-如果指定了多个 ByXXX 规则部分，则在评估指定的频率和间隔 规则部分后，ByXXX 规则部分将按以下 顺序应用于当前评估的事件集：[`ByMonth`](./bymonth) ,[`ByWeekNo`](./byweekno) ,[`ByYearDay`](./byyearday) ,[`ByMonthDay`](./bymonthday)[`ByDay`](./byday) ,[`ByHour`](./byhour) ,[`ByMinute`](./byminute) ,[`BySecond`](./bysecond)和 [`BySetPos`](./bysetpos) ;然后[`Count`](./count)和[`Until`](./until)被评估。
-
-### 也可以看看
-
-* 命名空间 [Aspose.Email.Calendar.Recurrences](../../aspose.email.calendar.recurrences)
-* 部件 [Aspose.Email](../../)
-
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->

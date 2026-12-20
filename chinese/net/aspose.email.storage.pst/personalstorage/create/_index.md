@@ -1,237 +1,157 @@
 ---
-title: Create
-second_title: Aspose.Email for .NET API 参考
-description: 使用指定的文件名创建新的 PST 文件
+title: "PersonalStorage.Create"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "PersonalStorage 方法。创建一个新的 PST 文件"
 type: docs
 weight: 20
 url: /zh/net/aspose.email.storage.pst/personalstorage/create/
 ---
-## Create(string, FileFormatVersion, CancellationToken) {#create_5}
+## Create(string, FileFormatVersion) {#create_2}
 
-使用指定的文件名创建新的 PST 文件。
-
-```csharp
-public static PersonalStorage Create(string fileName, FileFormatVersion version, 
-    CancellationToken token)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| fileName | String | 文件的全名。 |
-| version | FileFormatVersion | PST 文件版本。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
-
-### 返回值
-
-代表新 PST 的 PersonalStorage 对象。
-
-### 例外
-
-| 例外 | （健康）状况 |
-| --- | --- |
-| NotImplementedException | 如果创建了 ANSI 文件版本，则抛出 |
-| ArgumentNullException | 如果文件名为空或为空，则抛出 |
-
-### 评论
-
-请注意，现在仅支持创建 Unicode 文件版本。
-
-### 也可以看看
-
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## Create(Stream, FileFormatVersion, CancellationToken) {#create_3}
-
-在流中创建 PST。
-
-```csharp
-public static PersonalStorage Create(Stream stream, FileFormatVersion version, 
-    CancellationToken token)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| stream | Stream | 创建 PST 的流。 |
-| version | FileFormatVersion | PST 文件版本。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
-
-### 返回值
-
-代表新 PST 的 PersonalStorage 对象。
-
-### 例外
-
-| 例外 | （健康）状况 |
-| --- | --- |
-| NotImplementedException | 如果创建了 ANSI 文件版本，则抛出 |
-| ArgumentNullException | 如果文件名为空或为空，则抛出 |
-
-### 评论
-
-请注意，现在仅支持创建 Unicode 文件版本。
-
-### 也可以看看
-
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## Create(Stream, FileFormatVersion, bool, CancellationToken) {#create_2}
-
-在流中创建 PST。
-
-```csharp
-public static PersonalStorage Create(Stream stream, FileFormatVersion version, 
-    bool leaveStreamOpen, CancellationToken token)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| stream | Stream | 创建 PST 的流。 |
-| version | FileFormatVersion | PST 文件版本。 |
-| leaveStreamOpen | Boolean | 释放 PersonalStorage 时保持流打开。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
-
-### 返回值
-
-代表新 PST 的 PersonalStorage 对象。
-
-### 例外
-
-| 例外 | （健康）状况 |
-| --- | --- |
-| NotImplementedException | 如果创建了 ANSI 文件版本，则抛出 |
-| ArgumentNullException | 如果文件名为空或为空，则抛出 |
-
-### 评论
-
-请注意，现在仅支持创建 Unicode 文件版本。
-
-### 也可以看看
-
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## Create(string, FileFormatVersion) {#create_4}
-
-使用指定的文件名创建新的 PST 文件。
+创建新的 PST 文件。
 
 ```csharp
 public static PersonalStorage Create(string fileName, FileFormatVersion version)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | 文件的全名。 |
-| version | FileFormatVersion | PST 文件版本。 |
+| fileName | 字符串 | 要创建的文件路径。文件必须不存在。 |
+| 版本 | FileFormatVersion | PST 的版本。仅支持 `FileFormatVersion.Unicode`。 |
 
 ### 返回值
 
-代表新 PST 的 PersonalStorage 对象。
+新的 PST，已打开以供写入。
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| NotImplementedException | 如果创建了 ANSI 文件版本，则抛出 |
-| ArgumentNullException | 如果文件名为空或为空，则抛出 |
+| NotImplementedException | *version* 为 `FileFormatVersion.ANSI`。 |
+| ArgumentNullException | *fileName* 为 `null` 或为空。 |
+| IOException | 名为 *fileName* 的文件已存在。 |
 
-### 评论
+## 备注
 
-请注意，现在仅支持创建 Unicode 文件版本。
+只能创建 Unicode PST 文件。
 
-### 也可以看看
+## 示例
 
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
+此示例创建一个 PST，添加标准收件箱文件夹并将一条消息放入其中。
+
+[C#]
+
+```csharp
+// 创建一个新的 PST；文件必须尚不存在。
+using (var pst = PersonalStorage.Create("archive.pst", FileFormatVersion.Unicode))
+{
+    // 创建标准收件箱文件夹
+    var inbox = pst.CreatePredefinedFolder("Inbox", StandardIpmFolder.Inbox);
+
+    // 添加一条从 .msg 文件加载的消息
+    var message = MapiMessage.Load("message.msg");
+    string entryId = inbox.AddMessage(message);
+
+    Console.WriteLine($"Added message {entryId}");
+}
+```
+
+[Visual Basic]
+
+```csharp
+' Create a new PST; the file must not exist yet
+Using pst As PersonalStorage = PersonalStorage.Create("archive.pst", FileFormatVersion.Unicode)
+    ' Create the standard Inbox folder
+    Dim inbox As FolderInfo = pst.CreatePredefinedFolder("Inbox", StandardIpmFolder.Inbox)
+
+    ' Add a message loaded from an .msg file
+    Dim message As MapiMessage = MapiMessage.Load("message.msg")
+    Dim entryId As String = inbox.AddMessage(message)
+
+    Console.WriteLine($"Added message {entryId}")
+End Using
+```
+
+### 另请参见
+
+* enum [FileFormatVersion](../../fileformatversion/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Create(Stream, FileFormatVersion) {#create}
 
-在流中创建 PST。
+在流中创建新的 PST。
 
 ```csharp
 public static PersonalStorage Create(Stream stream, FileFormatVersion version)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 创建 PST 的流。 |
-| version | FileFormatVersion | PST 文件版本。 |
+| stream | Stream | 用于写入 PST 的流。 |
+| 版本 | FileFormatVersion | PST 的版本。仅支持 `FileFormatVersion.Unicode`。 |
 
 ### 返回值
 
-代表新 PST 的 PersonalStorage 对象。
+新的 PST，已打开以供写入。
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| NotImplementedException | 如果创建了 ANSI 文件版本，则抛出 |
-| ArgumentNullException | 如果流为空则抛出 |
+| NotImplementedException | *version* 为 `FileFormatVersion.ANSI`。 |
+| ArgumentNullException | *stream* 为 `null`。 |
 
-### 评论
+## 备注
 
-请注意，现在仅支持创建 Unicode 文件版本。
+只能创建 Unicode PST 文件。存储释放时流会被关闭。使用带有 leaveStreamOpen 参数的重载以保持其打开。
 
-### 也可以看看
+### 另请参见
 
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
+* enum [FileFormatVersion](../../fileformatversion/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Create(Stream, FileFormatVersion, bool) {#create_1}
 
-在流中创建 PST。
+在流中创建新的 PST。
 
 ```csharp
 public static PersonalStorage Create(Stream stream, FileFormatVersion version, bool leaveStreamOpen)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 创建 PST 的流。 |
-| version | FileFormatVersion | PST 文件版本。 |
-| leaveStreamOpen | Boolean | 释放 PersonalStorage 时保持流打开。 |
+| stream | Stream | 用于写入 PST 的流。 |
+| 版本 | FileFormatVersion | PST 的版本。仅支持 `FileFormatVersion.Unicode`。 |
+| leaveStreamOpen | 布尔 | `true` 表示在存储释放时保持 *stream* 打开。 |
 
 ### 返回值
 
-代表新 PST 的 PersonalStorage 对象。
+新的 PST，已打开以供写入。
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| NotImplementedException | 如果创建了 ANSI 文件版本，则抛出 |
-| ArgumentNullException | 如果流为空则抛出 |
+| NotImplementedException | *version* 为 `FileFormatVersion.ANSI`。 |
+| ArgumentNullException | *stream* 为 `null`。 |
 
-### 评论
+## 备注
 
-请注意，现在仅支持创建 Unicode 文件版本。
+只能创建 Unicode PST 文件。
 
-### 也可以看看
+### 另请参见
 
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
+* enum [FileFormatVersion](../../fileformatversion/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

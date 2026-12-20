@@ -1,14 +1,14 @@
 ---
-title: PidTagPropertyDescriptor
-second_title: Aspose.Email for .NET API 参考
-description: 类包含属性描述信息
+title: "类 PidTagPropertyDescriptor"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Mapi.PidTagPropertyDescriptor 类。描述带标签的属性，即具有固定 16 位 ID 和 16 位数据类型的属性。"
 type: docs
-weight: 18990
+weight: 17960
 url: /zh/net/aspose.email.mapi/pidtagpropertydescriptor/
 ---
 ## PidTagPropertyDescriptor class
 
-类包含属性描述信息。
+描述带标签的属性：具有固定 16 位 ID 和 16 位数据类型的属性。
 
 ```csharp
 public class PidTagPropertyDescriptor : PropertyDescriptor
@@ -16,41 +16,45 @@ public class PidTagPropertyDescriptor : PropertyDescriptor
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [PidTagPropertyDescriptor](pidtagpropertydescriptor#constructor_1)(long) | 初始化[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性 |
-| [PidTagPropertyDescriptor](pidtagpropertydescriptor#constructor)(int, PropertyDataType) | 初始化[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性 |
-| [PidTagPropertyDescriptor](pidtagpropertydescriptor#constructor_2)(string, int, PropertyDataType) | 初始化[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性 |
-| [PidTagPropertyDescriptor](pidtagpropertydescriptor#constructor_4)(string, string, long) | 初始化[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性 |
-| [PidTagPropertyDescriptor](pidtagpropertydescriptor#constructor_3)(string, string, int, PropertyDataType) | 初始化[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性 |
+| [PidTagPropertyDescriptor](pidtagpropertydescriptor/#constructor_1)(long) | 初始化 `PidTagPropertyDescriptor` 类的新实例。 |
+| [PidTagPropertyDescriptor](pidtagpropertydescriptor/#constructor)(int, PropertyDataType) | 初始化 `PidTagPropertyDescriptor` 类的新实例。 |
+| [PidTagPropertyDescriptor](pidtagpropertydescriptor/#constructor_2)(string, int, PropertyDataType) | 初始化 `PidTagPropertyDescriptor` 类的新实例。 |
+| [PidTagPropertyDescriptor](pidtagpropertydescriptor/#constructor_4)(string, string, long) | 初始化 `PidTagPropertyDescriptor` 类的新实例。 |
+| [PidTagPropertyDescriptor](pidtagpropertydescriptor/#constructor_3)(string, string, int, PropertyDataType) | 初始化 `PidTagPropertyDescriptor` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname) { get; } | 用于在文档中引用属性的名称。 规范名称的前缀向实现者标识属性的基本特征。 规范命名结构使用三个类别，由规范属性名称的以下前缀表示： * PidLid 前缀：由无符号 32 位数量和属性集标识的属性。 * PidName 前缀：由字符串名称和属性集标识的属性。 * PidTag 前缀：由无符号 16 位数量标识的属性。 |
-| [DataType](../../aspose.email.mapi/propertydescriptor/datatype) { get; } | 属性值类型，如 [MS-OXCDATA] 中所述，指定属性允许的值类型。 |
-| [Id](../../aspose.email.mapi/pidtagpropertydescriptor/id) { get; } | 获取标识标记属性的无符号 16 位量。 属性 ID 不一定是唯一的。 除了 0x6800 到 0x7BFF 范围内的属性 ID， 属性 ID 和数据类型的组合是唯一的。 0x6800 到 0x7BFF 范围内的属性 ID 由消息类定义。 |
-| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype) { get; } | 指示数据类型是否包含多个值 |
-| [Name](../../aspose.email.mapi/propertydescriptor/name) { get; } | 获取标识属性的字符串。 |
-| [Tag](../../aspose.email.mapi/pidtagpropertydescriptor/tag) { get; } | 属性标签是一个 32 位数字，在位 16 到 31 中包含唯一属性标识符，在位 0 到 15 中包含属性类型。 |
+| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname/) { get; } | 获取属性的规范名称，如 [MS-OXPROPS] 所示。前缀指示属性的标识方式：`PidLid` 通过属性集内的数值 ID，`PidName` 通过属性集内的字符串名称，`PidTag` 通过固定的 16 位 ID。 |
+| [DataType](../../aspose.email.mapi/propertydescriptor/datatype/) { get; } | 获取属性值的数据类型。 |
+| [Id](../../aspose.email.mapi/pidtagpropertydescriptor/id/) { get; } | 获取属性的 16 位 ID。 |
+| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype/) { get; } | 获取指示属性是否为多值的值。 |
+| [Name](../../aspose.email.mapi/propertydescriptor/name/) { get; } | 获取属性的别名，例如 `PR_SUBJECT`，或已命名属性的名称。 |
+| [Tag](../../aspose.email.mapi/pidtagpropertydescriptor/tag/) { get; } | 获取属性的标签：高位 16 位的 ID 和低位 16 位的数据类型。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| override [Equals](../../aspose.email.mapi/pidtagpropertydescriptor/equals#equals_1)(object) | 判断指定的 System.Object 是否等于当前的 System.Object. |
-| override [Equals](../../aspose.email.mapi/pidtagpropertydescriptor/equals#equals)(PropertyDescriptor) | 表示当前对象是否等于另一个同类型的对象。 |
-| override [GetHashCode](../../aspose.email.mapi/pidtagpropertydescriptor/gethashcode)() | 用作类型的哈希函数。 |
-| override [ToString](../../aspose.email.mapi/pidtagpropertydescriptor/tostring)() | 返回一个表示属性描述的字符串。 |
-| [operator ==](../../aspose.email.mapi/pidtagpropertydescriptor/op_equality) | 判断指定的对象是否相等。 |
-| [explicit operator](../../aspose.email.mapi/pidtagpropertydescriptor/op_explicit) | 将标记值转换为标记属性 |
-| [operator !=](../../aspose.email.mapi/pidtagpropertydescriptor/op_inequality) | 判断指定的对象是否不相等。 |
+| override [Equals](../../aspose.email.mapi/pidtagpropertydescriptor/equals/#equals_1)(object) | 确定指定的对象是否等于此描述符。 |
+| override [Equals](../../aspose.email.mapi/pidtagpropertydescriptor/equals/#equals)(PropertyDescriptor) | 确定指定的描述符是否描述相同的属性。 |
+| override [GetHashCode](../../aspose.email.mapi/pidtagpropertydescriptor/gethashcode/)() | 返回描述符的哈希码。 |
+| override [ToString](../../aspose.email.mapi/pidtagpropertydescriptor/tostring/)() | 返回描述属性的字符串，采用 [`Parse`](../propertydescriptor/parse/) 可接受的形式。 |
+| [operator ==](../../aspose.email.mapi/pidtagpropertydescriptor/op_equality/) | 确定指定的对象是否相互相等。 |
+| [explicit operator](../../aspose.email.mapi/pidtagpropertydescriptor/op_explicit/) | 将标签值转换为带标签的属性 |
+| [operator !=](../../aspose.email.mapi/pidtagpropertydescriptor/op_inequality/) | 确定指定的对象是否相互不相等。 |
 
-### 也可以看看
+## 备注
 
-* class [PropertyDescriptor](../propertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../aspose.email.mapi)
-* 部件 [Aspose.Email](../../)
+带标签的属性的 ID 范围为 `0x0001` 到 `0x7FFF`；`0x8000` 以上的 ID 分配给已命名属性，这些属性由 [`PidLidPropertyDescriptor`](../pidlidpropertydescriptor/) 和 [`PidNamePropertyDescriptor`](../pidnamepropertydescriptor/) 描述。已知属性的描述符定义在 [`KnownPropertyList`](../knownpropertylist/) 中。
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### 另请参见
+
+* class [PropertyDescriptor](../propertydescriptor/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

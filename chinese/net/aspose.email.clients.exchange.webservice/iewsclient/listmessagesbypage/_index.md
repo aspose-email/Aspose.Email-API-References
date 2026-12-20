@@ -1,7 +1,7 @@
 ---
-title: ListMessagesByPage
-second_title: Aspose.Email for .NET API 参考
-description: 列出指定文件夹中的邮件
+title: "IEWSClient.ListMessagesByPage"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "IEWSClient 方法。列出指定文件夹中的邮件"
 type: docs
 weight: 1150
 url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/listmessagesbypage/
@@ -14,21 +14,21 @@ url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/listmessagesbyp
 public ExchangeMessagePageInfo ListMessagesByPage(string folder, int itemsPerPage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -40,23 +40,23 @@ public ExchangeMessagePageInfo ListMessagesByPage(string folder, int itemsPerPag
 public ExchangeMessagePageInfo ListMessagesByPage(string folder, MailQuery query, int itemsPerPage)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示搜索条件。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示搜索条件。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -68,22 +68,22 @@ public ExchangeMessagePageInfo ListMessagesByPage(string folder, MailQuery query
 public ExchangeMessagePageInfo ListMessagesByPage(string folder, int itemsPerPage, int offset)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| offset | Int32 | 视图中下一页的偏移量 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| 偏移量 | Int32 | 视图中下一页的偏移量 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,24 +96,24 @@ public ExchangeMessagePageInfo ListMessagesByPage(string folder, MailQuery query
     int offset)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示搜索条件。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| offset | Int32 | 视图中下一页的偏移量 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示搜索条件。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| 偏移量 | Int32 | 视图中下一页的偏移量 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -126,24 +126,24 @@ public ExchangeMessagePageInfo ListMessagesByPage(string folder, int itemsPerPag
     ExchangeListMessagesOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| itemsPerPage | Int32 | 页面中的项目数 |
-| pageOffset | Int32 | 视图中下一项的偏移量 |
-| options | ExchangeListMessagesOptions | 指定列表的设置 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| itemsPerPage | Int32 | 页面中的项目数量。 |
+| pageOffset | Int32 | 视图中下一个项目的偏移量 |
+| options | ExchangeListMessagesOptions | 指定列出的设置 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* enum [ExchangeListMessagesOptions](../../../aspose.email.clients.exchange/exchangelistmessagesoptions)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* enum [ExchangeListMessagesOptions](../../../aspose.email.clients.exchange/exchangelistmessagesoptions/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -155,22 +155,22 @@ public ExchangeMessagePageInfo ListMessagesByPage(string folder, int itemsPerPag
 public ExchangeMessagePageInfo ListMessagesByPage(string folder, PageInfo pageInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| pageInfo | PageInfo | 一页信息 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| pageInfo | PageInfo | 页面信息 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -183,23 +183,23 @@ public ExchangeMessagePageInfo ListMessagesByPage(string folder, PageInfo pageIn
     ExchangeListMessagesOptions options)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folder | String | 用于搜索邮件的文件夹。 |
-| pageInfo | PageInfo | 一页信息 |
-| options | ExchangeListMessagesOptions | 指定列表的设置 |
+| folder | 字符串 | 用于搜索消息的文件夹。 |
+| pageInfo | PageInfo | 页面信息 |
+| options | ExchangeListMessagesOptions | 指定列出的设置 |
 
 ### 返回值
 
-[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection)包含来自指定文件夹的邮件。
+[`ExchangeMessageInfoCollection`](../../../aspose.email.clients.exchange/exchangemessageinfocollection/) that contains messages from the specified folder.
 
-### 也可以看看
+### 另请参见
 
-* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* enum [ExchangeListMessagesOptions](../../../aspose.email.clients.exchange/exchangelistmessagesoptions)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [ExchangeMessagePageInfo](../../../aspose.email.clients.exchange/exchangemessagepageinfo/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* enum [ExchangeListMessagesOptions](../../../aspose.email.clients.exchange/exchangelistmessagesoptions/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

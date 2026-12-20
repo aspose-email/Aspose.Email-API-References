@@ -1,39 +1,39 @@
 ---
-title: GetContents
-second_title: Aspose.Email for .NET API 参考
-description: 获取消息集合
+title: "FolderInfo.GetContents"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "FolderInfo 方法。获取文件夹中邮件的信息，可选择读取损坏的邮件列表。"
 type: docs
 weight: 280
 url: /zh/net/aspose.email.storage.pst/folderinfo/getcontents/
 ---
-## GetContents(bool) {#getcontents_3}
+## GetContents(bool) {#getcontents_4}
 
-获取消息集合。
+获取文件夹中邮件的信息，可选地读取损坏的邮件列表。
 
 ```csharp
 public MessageInfoCollection GetContents(bool tryToReadCorruptedContents)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tryToReadCorruptedContents | Boolean | 如果此参数的值为 true， 该方法将尝试读取内容，即使文件已损坏。 如果 GetContents() 方法引发有关文件损坏的异常，则可以使用此值。 如果此参数的值为false， 该方法的工作方式与不带参数的GetContents() 方法相同。 |
+| tryToReadCorruptedContents | 布尔 | `true` 表示即使部分内容损坏也尝试读取邮件列表；当 `GetContents()` 因文件损坏而失败时使用它。`false` 的结果与 `GetContents()` 相同。 |
 
 ### 返回值
 
-MessageInfo 的集合。
+有关邮件的信息。使用 `PersonalStorage.ExtractMessage` 加载完整邮件。
 
-### 也可以看看
+### 另请参见
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [FolderInfo](../../folderinfo)
-* 命名空间 [Aspose.Email.Storage.Pst](../../folderinfo)
-* 部件 [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetContents() {#getcontents}
 
-获取消息集合。
+获取文件夹中所有邮件的信息。
 
 ```csharp
 public MessageInfoCollection GetContents()
@@ -41,102 +41,145 @@ public MessageInfoCollection GetContents()
 
 ### 返回值
 
-MessageInfo 的集合。
+有关邮件的信息。使用 `PersonalStorage.ExtractMessage` 加载完整邮件。
 
-### 也可以看看
+## 备注
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [FolderInfo](../../folderinfo)
-* 命名空间 [Aspose.Email.Storage.Pst](../../folderinfo)
-* 部件 [Aspose.Email](../../../)
+整个列表会被读取到内存中。对于大型文件夹，`EnumerateMessages` 会一次读取一封邮件。
+
+### 另请参见
+
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetContents(MessageKind) {#getcontents_1}
 
-获取消息集合。
+获取指定类型邮件的信息。
 
 ```csharp
 public MessageInfoCollection GetContents(MessageKind kind)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| kind | MessageKind | 消息种类. |
+| 类型 | MessageKind | 普通邮件、文件夹关联信息（FAI）项，或两者皆有。 |
 
 ### 返回值
 
-MessageInfo. 的集合
+有关邮件的信息。使用 `PersonalStorage.ExtractMessage` 加载完整邮件。
 
-### 也可以看看
+### 另请参见
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* enum [MessageKind](../../messagekind)
-* class [FolderInfo](../../folderinfo)
-* 命名空间 [Aspose.Email.Storage.Pst](../../folderinfo)
-* 部件 [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* enum [MessageKind](../../messagekind/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetContents(MailQuery) {#getcontents_2}
 
-获取消息集合。
+获取匹配查询的邮件的信息。
 
 ```csharp
 public MessageInfoCollection GetContents(MailQuery query)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示搜索查询。 |
+| query | MailQuery | 使用 [`PersonalStorageQueryBuilder`](../../personalstoragequerybuilder/) 构建的搜索查询。 |
 
 ### 返回值
 
-MessageInfo 的集合。
+有关邮件的信息。使用 `PersonalStorage.ExtractMessage` 加载完整邮件。
 
-### 也可以看看
+### 另请参见
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [FolderInfo](../../folderinfo)
-* 命名空间 [Aspose.Email.Storage.Pst](../../folderinfo)
-* 部件 [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetContents(int, int) {#getcontents_4}
+## GetContents(MailQuery, int, int) {#getcontents_3}
 
-获取消息的集合。
+获取匹配查询的邮件的一段范围的信息。
+
+```csharp
+public MessageInfoCollection GetContents(MailQuery query, int startIndex, int count)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| query | MailQuery | 使用 [`PersonalStorageQueryBuilder`](../../personalstoragequerybuilder/) 构建的搜索查询。 |
+| startIndex | Int32 | 要返回的第一条消息的零基索引。 |
+| 计数 | Int32 | 要返回的最大消息数。 |
+
+### 返回值
+
+有关邮件的信息。使用 `PersonalStorage.ExtractMessage` 加载完整邮件。
+
+### 异常
+
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentOutOfRangeException | *startIndex* 小于 0。 |
+| ArgumentOutOfRangeException | *startIndex* 大于或等于文件夹中的邮件数量，这包括空文件夹中的任何起始索引。 |
+
+## 备注
+
+如果 *count* 为负或大于剩余邮件的数量，则返回所有剩余邮件。
+
+### 另请参见
+
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## GetContents(int, int) {#getcontents_5}
+
+获取文件夹中一段范围内邮件的信息。
 
 ```csharp
 public MessageInfoCollection GetContents(int startIndex, int count)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startIndex | Int32 | 开始消息索引。 |
-| count | Int32 | 将检索的消息数。 |
+| startIndex | Int32 | 要返回的第一条消息的零基索引。 |
+| 计数 | Int32 | 要返回的最大消息数。 |
 
 ### 返回值
 
-MessageInfo 的集合。
+有关邮件的信息。使用 `PersonalStorage.ExtractMessage` 加载完整邮件。
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 如果 startIndex 小于 0，则抛出。 |
-| ArgumentOutOfRangeException | 如果 startIndex 大于或等于该文件夹包含的总消息数，则抛出。 |
+| ArgumentOutOfRangeException | *startIndex* 小于 0。 |
+| ArgumentOutOfRangeException | *startIndex* 大于或等于文件夹中的邮件数量，这包括空文件夹中的任何起始索引。 |
 
-### 评论
+## 备注
 
-如果“count”参数小于 0 或大于剩余消息计数，则将返回剩余消息计数。
+如果 *count* 为负或大于剩余邮件的数量，则返回所有剩余邮件。
 
-### 也可以看看
+### 另请参见
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [FolderInfo](../../folderinfo)
-* 命名空间 [Aspose.Email.Storage.Pst](../../folderinfo)
-* 部件 [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,7 +1,7 @@
 ---
-title: ListAppointments
-second_title: Aspose.Email for .NET API 参考
-description: 检索默认日历文件夹的约会列表
+title: "IEWSClient.ListAppointments"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "IEWSClient 方法。检索默认日历文件夹的约会列表"
 type: docs
 weight: 1070
 url: /zh/net/aspose.email.clients.exchange.webservice/iewsclient/listappointments/
@@ -18,12 +18,12 @@ public Appointment[] ListAppointments()
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -35,20 +35,20 @@ public Appointment[] ListAppointments()
 public Appointment[] ListAppointments(string folderUri)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -60,21 +60,21 @@ public Appointment[] ListAppointments(string folderUri)
 public Appointment[] ListAppointments(string folderUri, bool recursive)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| recursive | Boolean | 指示是否递归列表。 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| 递归 | 布尔 | 指示是否进行递归列出。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -86,20 +86,20 @@ public Appointment[] ListAppointments(string folderUri, bool recursive)
 public Appointment[] ListAppointments(bool recursive)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| recursive | Boolean | 指示是否递归列表。 |
+| 递归 | 布尔 | 指示是否进行递归列出。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -111,21 +111,21 @@ public Appointment[] ListAppointments(bool recursive)
 public Appointment[] ListAppointments(MailQuery query)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -137,22 +137,22 @@ public Appointment[] ListAppointments(MailQuery query)
 public Appointment[] ListAppointments(string folderUri, MailQuery query)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -164,22 +164,22 @@ public Appointment[] ListAppointments(string folderUri, MailQuery query)
 public Appointment[] ListAppointments(MailQuery query, bool recursive)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
-| recursive | Boolean | 指示是否递归列表。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
+| 递归 | 布尔 | 指示是否进行递归列出。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -191,22 +191,22 @@ public Appointment[] ListAppointments(MailQuery query, bool recursive)
 public Appointment[] ListAppointments(string folderUri, MailQuery query, bool recursive)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderUri | String | 用于搜索约会的文件夹。 |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery)表示约会搜索条件。 |
-| recursive | Boolean | 指示是否递归列表。 |
+| folderUri | 字符串 | 用于搜索约会的文件夹。 |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) 表示约会搜索条件。 |
+| 递归 | 布尔 | 指示是否进行递归列出。 |
 
 ### 返回值
 
 返回约会数组
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* 命名空间 [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

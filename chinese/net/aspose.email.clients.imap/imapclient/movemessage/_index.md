@@ -1,33 +1,33 @@
 ---
-title: MoveMessage
-second_title: Aspose.Email for .NET API 参考
-description: 移动消息
+title: "ImapClient.MoveMessage"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。移动消息。"
 type: docs
-weight: 930
+weight: 940
 url: /zh/net/aspose.email.clients.imap/imapclient/movemessage/
 ---
 ## MoveMessage(IConnection, int, string, bool) {#movemessage_1}
 
-移动消息
+移动 messaeg
 
 ```csharp
 public string MoveMessage(IConnection connection, int sequenceNumber, string folderName, 
     bool commitDeletions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要移动消息的文件夹名称 |
-| commitDeletions | Boolean | 指定是否应提交删除。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
+| commitDeletions | 布尔 | 指定是否应提交删除操作。 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -40,19 +40,19 @@ public string MoveMessage(IConnection connection, string uniqueId, string folder
     bool commitDeletions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要移动消息的文件夹名称 |
-| commitDeletions | Boolean | 指定是否应提交删除。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
+| commitDeletions | 布尔 | 指定是否应提交删除操作。 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -64,17 +64,17 @@ public string MoveMessage(IConnection connection, string uniqueId, string folder
 public string MoveMessage(int sequenceNumber, string folderName, bool commitDeletions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要移动消息的文件夹名称 |
-| commitDeletions | Boolean | 指定是否应提交删除。 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
+| commitDeletions | 布尔 | 指定是否应提交删除操作。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -86,40 +86,40 @@ public string MoveMessage(int sequenceNumber, string folderName, bool commitDele
 public string MoveMessage(string uniqueId, string folderName, bool commitDeletions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要移动消息的文件夹名称 |
-| commitDeletions | Boolean | 指定是否应提交删除。 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
+| commitDeletions | 布尔 | 指定是否应提交删除操作。 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessage(IConnection, int, string) {#movemessage}
 
-移动消息
+移动 messaeg
 
 ```csharp
 public string MoveMessage(IConnection connection, int sequenceNumber, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要移动消息的文件夹名称 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -131,18 +131,18 @@ public string MoveMessage(IConnection connection, int sequenceNumber, string fol
 public string MoveMessage(IConnection connection, string uniqueId, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要移动消息的文件夹名称 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -154,16 +154,16 @@ public string MoveMessage(IConnection connection, string uniqueId, string folder
 public string MoveMessage(int sequenceNumber, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要移动消息的文件夹名称 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -175,15 +175,15 @@ public string MoveMessage(int sequenceNumber, string folderName)
 public string MoveMessage(string uniqueId, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要移动消息的文件夹名称 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要移动消息的文件夹名称 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

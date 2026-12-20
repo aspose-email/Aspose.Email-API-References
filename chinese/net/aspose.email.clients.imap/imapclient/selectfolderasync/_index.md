@@ -1,9 +1,9 @@
 ---
-title: SelectFolderAsync
-second_title: Aspose.Email for .NET API 参考
-description: 选择指定的文件夹
+title: "ImapClient.SelectFolderAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。选择指定的文件夹"
 type: docs
-weight: 1120
+weight: 1130
 url: /zh/net/aspose.email.clients.imap/imapclient/selectfolderasync/
 ---
 ## SelectFolderAsync(IConnection, string) {#selectfolderasync}
@@ -14,21 +14,21 @@ url: /zh/net/aspose.email.clients.imap/imapclient/selectfolderasync/
 public Task SelectFolderAsync(IConnection connection, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| folderName | String | 要选择的文件夹 |
+| 连接 | IConnection | 与服务器的连接 |
+| folderName | 字符串 | 要选择的文件夹 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -40,22 +40,22 @@ public Task SelectFolderAsync(IConnection connection, string folderName)
 public Task SelectFolderAsync(IConnection connection, string folderName, bool? readOnly)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| folderName | String | 要选择的文件夹 |
-| readOnly | Nullable`1 | 指定文件夹是否被选为只读 |
+| 连接 | IConnection | 与服务器的连接 |
+| folderName | 字符串 | 要选择的文件夹 |
+| readOnly | Nullable`1 | 指定文件夹是否以只读方式选择 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -67,19 +67,19 @@ public Task SelectFolderAsync(IConnection connection, string folderName, bool? r
 public Task SelectFolderAsync(string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderName | String | 要选择的文件夹 |
+| folderName | 字符串 | 要选择的文件夹 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -91,20 +91,20 @@ public Task SelectFolderAsync(string folderName)
 public Task SelectFolderAsync(string folderName, bool? readOnly)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderName | String | 要选择的文件夹 |
-| readOnly | Nullable`1 | 指定文件夹是否被选为只读 |
+| folderName | 字符串 | 要选择的文件夹 |
+| readOnly | Nullable`1 | 指定文件夹是否以只读方式选择 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -116,22 +116,22 @@ public Task SelectFolderAsync(string folderName, bool? readOnly)
 public Task SelectFolderAsync(IConnection connection, string folderName, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| folderName | String | 要选择的文件夹 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| folderName | 字符串 | 要选择的文件夹 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -144,23 +144,23 @@ public Task SelectFolderAsync(IConnection connection, string folderName, bool? r
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| folderName | String | 要选择的文件夹 |
-| readOnly | Nullable`1 | 指定文件夹是否被选为只读 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| folderName | 字符串 | 要选择的文件夹 |
+| readOnly | Nullable`1 | 指定文件夹是否以只读方式选择 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -172,20 +172,20 @@ public Task SelectFolderAsync(IConnection connection, string folderName, bool? r
 public Task SelectFolderAsync(string folderName, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderName | String | 要选择的文件夹 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| folderName | 字符串 | 要选择的文件夹 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -197,20 +197,20 @@ public Task SelectFolderAsync(string folderName, CancellationToken token)
 public Task SelectFolderAsync(string folderName, bool? readOnly, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| folderName | String | 要选择的文件夹 |
-| readOnly | Nullable`1 | 指定文件夹是否被选为只读 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| folderName | 字符串 | 要选择的文件夹 |
+| readOnly | Nullable`1 | 指定文件夹是否以只读方式选择 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

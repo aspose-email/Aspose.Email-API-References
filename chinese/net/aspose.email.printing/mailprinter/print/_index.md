@@ -1,135 +1,135 @@
 ---
-title: Print
-second_title: Aspose.Email for .NET API 参考
-description: 使用所需格式打印指定的 MSG 对象
+title: "MailPrinter.Print"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "MailPrinter 方法。使用指定的格式打印指定的 MSG 对象"
 type: docs
 weight: 130
 url: /zh/net/aspose.email.printing/mailprinter/print/
 ---
 ## Print(MapiMessage, string, PrintFormat) {#print_3}
 
-使用所需格式打印指定的 MSG 对象。
+使用所需的格式打印指定的 MSG 对象。
 
 ```csharp
 public void Print(MapiMessage message, string outputFile, PrintFormat printingFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | MapiMessage | 要打印的味精文件。 |
-| outputFile | String | 输出文件。 |
+| message | MapiMessage | 要打印的 MSG 文件。 |
+| outputFile | 字符串 | 输出文件。 |
 | printingFormat | PrintFormat | 打印格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 如果*printingFormat*不支持。 |
-| ArgumentNullException | 如果参数之一为空。 |
-| InvalidOperationException | 如果无法处理对象。 |
+| ArgumentOutOfRangeException | 如果 *printingFormat* 不受支持。 |
+| ArgumentNullException | 如果其中一个参数为 null。 |
+| InvalidOperationException | 如果对象无法处理。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* 命名空间 [Aspose.Email.Printing](../../mailprinter)
-* 部件 [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Print(MapiMessage, Stream, PrintFormat) {#print_2}
 
-使用所需格式打印指定的 MSG 对象。
+使用所需的格式打印指定的 MSG 对象。
 
 ```csharp
 public void Print(MapiMessage message, Stream outputStream, PrintFormat printingFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | MapiMessage | 要打印的味精文件。 |
+| message | MapiMessage | 要打印的 MSG 文件。 |
 | outputStream | Stream | 输出流。 |
 | printingFormat | PrintFormat | 打印格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 如果*printingFormat*不支持。 |
-| ArgumentNullException | 如果参数之一为空。 |
-| InvalidOperationException | 如果无法处理对象。 |
+| ArgumentOutOfRangeException | 如果 *printingFormat* 不受支持。 |
+| ArgumentNullException | 如果其中一个参数为 null。 |
+| InvalidOperationException | 如果对象无法处理。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* 命名空间 [Aspose.Email.Printing](../../mailprinter)
-* 部件 [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Print(MailMessage, string, PrintFormat) {#print_1}
 
-使用所需格式打印指定的消息对象。
+使用所需的格式打印指定的消息对象。
 
 ```csharp
 public void Print(MailMessage message, string outputFile, PrintFormat printingFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | MailMessage | 要打印的味精文件。 |
-| outputFile | String | 输出文件。 |
+| message | MailMessage | 要打印的 MSG 文件。 |
+| outputFile | 字符串 | 输出文件。 |
 | printingFormat | PrintFormat | 打印格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 如果*printingFormat*不支持。 |
-| ArgumentNullException | 如果参数之一为空。 |
-| InvalidOperationException | 如果无法处理对象。 |
+| ArgumentOutOfRangeException | 如果 *printingFormat* 不受支持。 |
+| ArgumentNullException | 如果其中一个参数为 null。 |
+| InvalidOperationException | 如果对象无法处理。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* 命名空间 [Aspose.Email.Printing](../../mailprinter)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Print(MailMessage, Stream, PrintFormat) {#print}
 
-使用所需格式打印指定的消息对象。
+使用所需的格式打印指定的消息对象。
 
 ```csharp
 public void Print(MailMessage message, Stream outputStream, PrintFormat printingFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| message | MailMessage | 要打印的味精文件。 |
+| message | MailMessage | 要打印的 MSG 文件。 |
 | outputStream | Stream | 输出流。 |
 | printingFormat | PrintFormat | 打印格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | 如果*printingFormat*不支持。 |
-| ArgumentNullException | 如果参数之一为空。 |
-| InvalidOperationException | 如果无法处理对象。 |
+| ArgumentOutOfRangeException | 如果 *printingFormat* 不受支持。 |
+| ArgumentNullException | 如果其中一个参数为 null。 |
+| InvalidOperationException | 如果对象无法处理。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* 命名空间 [Aspose.Email.Printing](../../mailprinter)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

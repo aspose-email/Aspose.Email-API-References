@@ -1,9 +1,9 @@
 ---
-title: ListFoldersAsync
-second_title: Aspose.Email for .NET API 参考
-description: 获取邮箱中的文件夹列表
+title: "ImapClient.ListFoldersAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。获取邮箱中文件夹的列表"
 type: docs
-weight: 840
+weight: 850
 url: /zh/net/aspose.email.clients.imap/imapclient/listfoldersasync/
 ---
 ## ListFoldersAsync(IConnection) {#listfoldersasync_1}
@@ -14,21 +14,21 @@ url: /zh/net/aspose.email.clients.imap/imapclient/listfoldersasync/
 public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -40,22 +40,22 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection)
 public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, string parentFolder)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| parentFolder | String | 文件夹名称 |
+| 连接 | IConnection | 与服务器的连接 |
+| parentFolder | 字符串 | 文件夹的名称 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -67,22 +67,22 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, bool loadFullInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| 连接 | IConnection | 与服务器的连接 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,14 +96,14 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync()
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -115,20 +115,20 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync()
 public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parentFolder | String | 文件夹名称 |
+| parentFolder | 字符串 | 文件夹的名称 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -140,20 +140,20 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder)
 public Task<ImapFolderInfoCollection> ListFoldersAsync(bool loadFullInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -165,21 +165,21 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(bool loadFullInfo)
 public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool loadFullInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -192,23 +192,23 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
     bool loadFullInfo)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| 连接 | IConnection | 与服务器的连接 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -221,25 +221,25 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
     ListFoldersOptions options, ListFoldersReturnOptions returnOptions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 | options | ListFoldersOptions | 操作选项 |
-| returnOptions | ListFoldersReturnOptions | 操作返回选项 |
+| returnOptions | ListFoldersReturnOptions | 返回操作选项 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -252,27 +252,27 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
     bool loadFullInfo, ListFoldersOptions options, ListFoldersReturnOptions returnOptions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| 连接 | IConnection | 与服务器的连接 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 | options | ListFoldersOptions | 操作选项 |
-| returnOptions | ListFoldersReturnOptions | 操作返回选项 |
+| returnOptions | ListFoldersReturnOptions | 返回操作选项 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -285,22 +285,22 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection,
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -313,23 +313,23 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| parentFolder | String | 文件夹名称 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -342,23 +342,23 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, b
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -370,20 +370,20 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, b
 public Task<ImapFolderInfoCollection> ListFoldersAsync(CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -395,21 +395,21 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(CancellationToken token)
 public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parentFolder | String | 文件夹名称 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -421,21 +421,21 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, Canc
 public Task<ImapFolderInfoCollection> ListFoldersAsync(bool loadFullInfo, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -448,22 +448,22 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -476,24 +476,24 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
     bool loadFullInfo, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -506,26 +506,26 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
     ListFoldersOptions options, ListFoldersReturnOptions returnOptions, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 | options | ListFoldersOptions | 操作选项 |
-| returnOptions | ListFoldersReturnOptions | 操作返回选项 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| returnOptions | ListFoldersReturnOptions | 返回操作选项 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -539,27 +539,27 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| parentFolder | String | 文件夹名称 |
-| loadFullInfo | Boolean | 如果为 true，则表示应从服务器完全检索文件夹信息，否则仅检索文件夹名称。 |
+| 连接 | IConnection | 与服务器的连接 |
+| parentFolder | 字符串 | 文件夹的名称 |
+| loadFullInfo | 布尔 | 如果为 true，表示应完整地从服务器检索文件夹信息；否则仅检索文件夹名称。 |
 | options | ListFoldersOptions | 操作选项 |
-| returnOptions | ListFoldersReturnOptions | 操作返回选项 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| returnOptions | ListFoldersReturnOptions | 返回操作选项 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+
