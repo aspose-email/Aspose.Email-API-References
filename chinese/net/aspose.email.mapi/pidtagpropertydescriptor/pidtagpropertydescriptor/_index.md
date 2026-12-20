@@ -1,118 +1,118 @@
 ---
-title: PidTagPropertyDescriptor
-second_title: Aspose.Email for .NET API 参考
-description: 初始化PidTagPropertyDescriptoraspose.email.mapi/pidtagpropertydescriptor class 由 16 位属性 ID 和 16 位属性类型定义的属性 标记属性的属性 ID 在 0x001  0x7FFF 范围内 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性
+title: "PidTagPropertyDescriptor.PidTagPropertyDescriptor"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "PidTagPropertyDescriptor 构造函数。初始化一个新的 PidTagPropertyDescriptor 类实例"
 type: docs
 weight: 10
 url: /zh/net/aspose.email.mapi/pidtagpropertydescriptor/pidtagpropertydescriptor/
 ---
 ## PidTagPropertyDescriptor(int, PropertyDataType) {#constructor}
 
-初始化[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性
+初始化一个新的 [`PidTagPropertyDescriptor`](../) 类实例。
 
 ```csharp
 public PidTagPropertyDescriptor(int id, PropertyDataType type)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| id | Int32 | 标识标记属性的无符号 16 位量。 |
-| type | PropertyDataType | 指定属性允许的值类型。 |
+| id | Int32 | 属性的 16 位 ID。 |
+| type | PropertyDataType | 属性的数据类型。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [PropertyDataType](../../propertydatatype)
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../pidtagpropertydescriptor)
-* 部件 [Aspose.Email](../../../)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PidTagPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidtagpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## PidTagPropertyDescriptor(string, int, PropertyDataType) {#constructor_2}
 
-初始化[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性
+初始化一个新的 [`PidTagPropertyDescriptor`](../) 类实例。
 
 ```csharp
 public PidTagPropertyDescriptor(string canonicalName, int id, PropertyDataType type)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| canonicalName | String | 用于在文档中引用属性的名称。 |
-| id | Int32 | 标识标记属性的无符号 16 位量。 |
-| type | PropertyDataType | 指定属性允许的值类型。 |
+| canonicalName | 字符串 | 属性的规范名称，例如 `PidTagSubject`。 |
+| id | Int32 | 属性的 16 位 ID。 |
+| type | PropertyDataType | 属性的数据类型。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [PropertyDataType](../../propertydatatype)
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../pidtagpropertydescriptor)
-* 部件 [Aspose.Email](../../../)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PidTagPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidtagpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## PidTagPropertyDescriptor(string, string, int, PropertyDataType) {#constructor_3}
 
-初始化[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性
+初始化一个新的 [`PidTagPropertyDescriptor`](../) 类实例。
 
 ```csharp
 public PidTagPropertyDescriptor(string canonicalName, string name, int id, PropertyDataType type)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| canonicalName | String | 用于在文档中引用属性的名称。 |
-| name | String | 用于引用文档中的属性的 MAPI 名称。 |
-| id | Int32 | 标识标记属性的无符号 16 位量。 |
-| type | PropertyDataType | 指定属性允许的值类型。 |
+| canonicalName | 字符串 | 属性的规范名称，例如 `PidTagSubject`。 |
+| 名称 | 字符串 | 属性的备用（MAPI）名称，例如 `PR_SUBJECT`。 |
+| id | Int32 | 属性的 16 位 ID。 |
+| type | PropertyDataType | 属性的数据类型。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [PropertyDataType](../../propertydatatype)
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../pidtagpropertydescriptor)
-* 部件 [Aspose.Email](../../../)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PidTagPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidtagpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## PidTagPropertyDescriptor(long) {#constructor_1}
 
-初始化[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性
+初始化一个新的 [`PidTagPropertyDescriptor`](../) 类实例。
 
 ```csharp
 public PidTagPropertyDescriptor(long tag)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| tag | Int64 | 标签是一个 32 位数字，在位 16 到 31 中包含唯一属性标识符，在位 0 到 15 中包含属性类型 |
+| tag | Int64 | 属性的标签：高位 16 位中的 ID 和低位 16 位中的数据类型。 |
 
-### 也可以看看
+### 另请参见
 
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../pidtagpropertydescriptor)
-* 部件 [Aspose.Email](../../../)
+* class [PidTagPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidtagpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## PidTagPropertyDescriptor(string, string, long) {#constructor_4}
 
-初始化[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) class 由 16 位属性 ID 和 16 位属性类型定义的属性。 标记属性的属性 ID 在 0x001 × 0x7FFF 范围内。 0x8000 - 0x8FFF 范围内的属性 ID 保留用于分配给命名属性
+初始化一个新的 [`PidTagPropertyDescriptor`](../) 类实例。
 
 ```csharp
 public PidTagPropertyDescriptor(string canonicalName, string name, long tag)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| canonicalName | String | 用于在文档中引用属性的名称。 |
-| name | String | 用于引用文档中的属性的 MAPI 名称。 |
-| tag | Int64 | 标签是一个 32 位数字，在位 16 到 31 中包含唯一属性标识符，在位 0 到 15 中包含属性类型 |
+| canonicalName | 字符串 | 属性的规范名称，例如 `PidTagSubject`。 |
+| 名称 | 字符串 | 属性的备用（MAPI）名称，例如 `PR_SUBJECT`。 |
+| tag | Int64 | 属性的标签：高位 16 位中的 ID 和低位 16 位中的数据类型。 |
 
-### 也可以看看
+### 另请参见
 
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../pidtagpropertydescriptor)
-* 部件 [Aspose.Email](../../../)
+* class [PidTagPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidtagpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

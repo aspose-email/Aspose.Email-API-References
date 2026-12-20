@@ -1,168 +1,113 @@
 ---
-title: FromFile
-second_title: Aspose.Email for .NET API 参考
-description: 从文件中加载 PST
+title: "PersonalStorage.FromFile"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "PersonalStorage 方法。打开 PST 或 OST 文件以进行读取和写入。"
 type: docs
 weight: 30
 url: /zh/net/aspose.email.storage.pst/personalstorage/fromfile/
 ---
 ## FromFile(string) {#fromfile}
 
-从文件中加载 PST。
+以读写方式打开 PST 或 OST 文件。
 
 ```csharp
 public static PersonalStorage FromFile(string fileName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | .pst 文件的名称。 |
+| fileName | 字符串 | 文件的路径。 |
 
 ### 返回值
 
-代表当前 PST 的 PersonalStorage 对象。
+已打开的存储。
 
-### 评论
+### 异常
 
-默认情况下，pst 将支持写入。
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentNullException | *fileName* 为 `null` 或为空。 |
 
-### 也可以看看
+## 备注
 
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
+以写入方式打开需要对文件具有写权限。要读取只读或正在使用的文件，请使用带有 writable 参数的重载并传入 `false`。
+
+### 另请参见
+
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## FromFile(string, bool) {#fromfile_3}
+## FromFile(string, bool) {#fromfile_2}
 
-从文件中加载 PST。
+打开 PST 或 OST 文件。
 
 ```csharp
 public static PersonalStorage FromFile(string fileName, bool writable)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | .pst 文件的名称。 |
-| writable | Boolean | 如果设置为`真的`那么 pst 文件将支持写入， 否则将以只读模式打开。 |
+| fileName | 字符串 | 文件的路径。 |
+| 可写 | 布尔 | `true` 表示以读写方式打开文件；`false` 表示仅以读取方式打开。 |
 
 ### 返回值
 
-代表当前 PST 的 PersonalStorage 对象。
+已打开的存储。
 
-### 也可以看看
+### 异常
 
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentNullException | *fileName* 为 `null` 或为空。 |
+
+## 备注
+
+以写入方式打开需要对文件具有写权限。要读取只读或正在使用的文件，请将 *writable* 设置为 `false` 并打开。
+
+### 另请参见
+
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FromFile(string, PersonalStorageLoadOptions) {#fromfile_1}
 
-从文件中加载 PST。
+使用指定的选项打开 PST 或 OST 文件。
 
 ```csharp
 public static PersonalStorage FromFile(string fileName, PersonalStorageLoadOptions loadOptions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fileName | String | .pst 文件的名称。 |
-| loadOptions | PersonalStorageLoadOptions | 负载选项。 |
+| fileName | 字符串 | 文件的路径。 |
+| loadOptions | PersonalStorageLoadOptions | 打开文件的选项。 |
 
 ### 返回值
 
-代表当前 PST 的 PersonalStorage 对象。
+已打开的存储。
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | fileName - 文件名不能为空或为空 |
-| ArgumentException | PersonalStorageLoadOptions.LeaveStreamOpen 不能为真。 |
+| ArgumentNullException | *fileName* 为 `null` 或为空。 |
+| ArgumentException | `LeaveStreamOpen` 在 *loadOptions* 中为 `true`；打开文件时必须为 `false`。 |
 
-### 也可以看看
+## 备注
 
-* class [PersonalStorageLoadOptions](../../personalstorageloadoptions)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
+只有当 `PersonalStorageLoadOptions.Writable` 为 `true` 时，文件才以写入方式打开，而这不是默认设置。
 
----
+### 另请参见
 
-## FromFile(string, CancellationToken) {#fromfile_5}
+* class [PersonalStorageLoadOptions](../../personalstorageloadoptions/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
-从文件中加载 PST。
 
-```csharp
-public static PersonalStorage FromFile(string fileName, CancellationToken token)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| fileName | String | .pst 文件的名称。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
-
-### 返回值
-
-代表当前 PST 的 PersonalStorage 对象。
-
-### 评论
-
-默认情况下，pst 将支持写入。
-
-### 也可以看看
-
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## FromFile(string, bool, CancellationToken) {#fromfile_4}
-
-```csharp
-public static PersonalStorage FromFile(string fileName, bool writable, CancellationToken token)
-```
-
-### 也可以看看
-
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
-
----
-
-## FromFile(string, PersonalStorageLoadOptions, CancellationToken) {#fromfile_2}
-
-从文件中加载 PST。
-
-```csharp
-public static PersonalStorage FromFile(string fileName, PersonalStorageLoadOptions loadOptions, 
-    CancellationToken token)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| fileName | String | .pst 文件的名称。 |
-| loadOptions | PersonalStorageLoadOptions | 负载选项。 |
-| token | CancellationToken | 传播应取消操作的通知。 |
-
-### 返回值
-
-代表当前 PST 的 PersonalStorage 对象。
-
-### 评论
-
-默认情况下，pst 将支持写入。
-
-### 也可以看看
-
-* class [PersonalStorageLoadOptions](../../personalstorageloadoptions)
-* class [PersonalStorage](../../personalstorage)
-* 命名空间 [Aspose.Email.Storage.Pst](../../personalstorage)
-* 部件 [Aspose.Email](../../../)
-
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->

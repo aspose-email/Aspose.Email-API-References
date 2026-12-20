@@ -1,9 +1,9 @@
 ---
-title: DeleteMessages
-second_title: Aspose.Email for .NET API 参考
-description: 将具有指定序列号的消息标记为已删除
+title: "ImapClient.DeleteMessages"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。将具有指定序列号的消息标记为已删除"
 type: docs
-weight: 580
+weight: 590
 url: /zh/net/aspose.email.clients.imap/imapclient/deletemessages/
 ---
 ## DeleteMessages(IConnection, IEnumerable&lt;int&gt;) {#deletemessages_6}
@@ -14,17 +14,23 @@ url: /zh/net/aspose.email.clients.imap/imapclient/deletemessages/
 public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *sequenceSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -36,17 +42,23 @@ public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet)
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -58,15 +70,21 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet)
 public void DeleteMessages(IEnumerable<int> sequenceSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
 
-### 也可以看看
+### 异常
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *sequenceSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -78,15 +96,21 @@ public void DeleteMessages(IEnumerable<int> sequenceSet)
 public void DeleteMessages(IEnumerable<string> uidSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
 
-### 也可以看看
+### 异常
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -99,18 +123,24 @@ public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet,
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *sequenceSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -123,18 +153,24 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet,
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -146,16 +182,22 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet,
 public void DeleteMessages(IEnumerable<int> sequenceSet, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 异常
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *sequenceSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -167,107 +209,137 @@ public void DeleteMessages(IEnumerable<int> sequenceSet, long modificationSequen
 public void DeleteMessages(IEnumerable<string> uidSet, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 异常
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;string&gt;, bool) {#deletemessages_25}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<string> uidSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;string&gt;, bool) {#deletemessages_9}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;string&gt;, long, bool) {#deletemessages_27}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<string> uidSet, long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;string&gt;, long, bool) {#deletemessages_11}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet, 
     long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *uidSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -279,18 +351,18 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet,
 public void DeleteMessages(IConnection connection, int startSequence, int endSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -302,18 +374,18 @@ public void DeleteMessages(IConnection connection, int startSequence, int endSeq
 public void DeleteMessages(IConnection connection, string startUid, string endUid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -325,16 +397,16 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 public void DeleteMessages(int startSequence, int endSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -346,16 +418,16 @@ public void DeleteMessages(int startSequence, int endSequence)
 public void DeleteMessages(string startUid, string endUid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -368,19 +440,19 @@ public void DeleteMessages(IConnection connection, int startSequence, int endSeq
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -393,19 +465,19 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -417,17 +489,17 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 public void DeleteMessages(int startSequence, int endSequence, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -439,113 +511,113 @@ public void DeleteMessages(int startSequence, int endSequence, long modification
 public void DeleteMessages(string startUid, string endUid, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(string, string, bool) {#deletemessages_29}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(string startUid, string endUid, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, string, string, bool) {#deletemessages_13}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, string startUid, string endUid, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(string, string, long, bool) {#deletemessages_31}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(string startUid, string endUid, long modificationSequence, 
     bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, string, string, long, bool) {#deletemessages_15}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, string startUid, string endUid, 
     long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -557,18 +629,24 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -580,16 +658,22 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
 
-### 也可以看看
+### 异常
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -602,19 +686,25 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -626,113 +716,143 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 异常
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;ImapMessageInfo&gt;, bool) {#deletemessages_19}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, bool) {#deletemessages_3}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
     bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;ImapMessageInfo&gt;, long, bool) {#deletemessages_21}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence, 
     bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, long, bool) {#deletemessages_5}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
     long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | 如果 *messageInfoSet* 为 null 或为空。 |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+

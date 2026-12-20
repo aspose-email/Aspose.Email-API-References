@@ -1,198 +1,198 @@
 ---
-title: AddMessageFlags
-second_title: Aspose.Email for .NET API 参考
-description: 将标志添加到消息
+title: "ImapClient.AddMessageFlags"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。向邮件添加标志"
 type: docs
-weight: 340
+weight: 350
 url: /zh/net/aspose.email.clients.imap/imapclient/addmessageflags/
 ---
 ## AddMessageFlags(IConnection, int, ImapMessageFlags) {#addmessageflags}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(IConnection connection, int sequenceNumber, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(IConnection, string, ImapMessageFlags) {#addmessageflags_10}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(IConnection connection, string uniqueId, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(int, ImapMessageFlags) {#addmessageflags_14}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(int sequenceNumber, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(string, ImapMessageFlags) {#addmessageflags_24}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(string uniqueId, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(IConnection, int, ImapMessageFlags, long) {#addmessageflags_1}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(IConnection connection, int sequenceNumber, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(IConnection, string, ImapMessageFlags, long) {#addmessageflags_11}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(IConnection connection, string uniqueId, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(int, ImapMessageFlags, long) {#addmessageflags_15}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(int sequenceNumber, ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AddMessageFlags(string, ImapMessageFlags, long) {#addmessageflags_25}
 
-将标志添加到消息
+向消息添加标志
 
 ```csharp
 public void AddMessageFlags(string uniqueId, ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -204,18 +204,18 @@ public void AddMessageFlags(string uniqueId, ImapMessageFlags flags, long modifi
 public void AddMessageFlags(string startUid, string endUid, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -227,18 +227,18 @@ public void AddMessageFlags(string startUid, string endUid, ImapMessageFlags fla
 public void AddMessageFlags(int startSequence, int endSequence, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -251,20 +251,20 @@ public void AddMessageFlags(IConnection connection, string startUid, string endU
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -277,20 +277,20 @@ public void AddMessageFlags(IConnection connection, int startSequence, int endSe
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -303,19 +303,19 @@ public void AddMessageFlags(string startUid, string endUid, ImapMessageFlags fla
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -328,19 +328,19 @@ public void AddMessageFlags(int startSequence, int endSequence, ImapMessageFlags
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -353,21 +353,21 @@ public void AddMessageFlags(IConnection connection, string startUid, string endU
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -380,21 +380,21 @@ public void AddMessageFlags(IConnection connection, int startSequence, int endSe
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -406,17 +406,17 @@ public void AddMessageFlags(IConnection connection, int startSequence, int endSe
 public void AddMessageFlags(IEnumerable<string> uidSet, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -428,17 +428,17 @@ public void AddMessageFlags(IEnumerable<string> uidSet, ImapMessageFlags flags)
 public void AddMessageFlags(IEnumerable<int> sequenceSet, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -451,19 +451,19 @@ public void AddMessageFlags(IConnection connection, IEnumerable<string> uidSet,
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -476,19 +476,19 @@ public void AddMessageFlags(IConnection connection, IEnumerable<int> sequenceSet
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -501,18 +501,18 @@ public void AddMessageFlags(IEnumerable<string> uidSet, ImapMessageFlags flags,
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -525,18 +525,18 @@ public void AddMessageFlags(IEnumerable<int> sequenceSet, ImapMessageFlags flags
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -549,20 +549,20 @@ public void AddMessageFlags(IConnection connection, IEnumerable<string> uidSet,
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -575,20 +575,20 @@ public void AddMessageFlags(IConnection connection, IEnumerable<int> sequenceSet
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -600,18 +600,18 @@ public void AddMessageFlags(IConnection connection, IEnumerable<int> sequenceSet
 public void AddMessageFlags(IEnumerable<ImapMessageInfo> messageInfoSet, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -624,20 +624,20 @@ public void AddMessageFlags(IConnection connection, IEnumerable<ImapMessageInfo>
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -650,19 +650,19 @@ public void AddMessageFlags(IEnumerable<ImapMessageInfo> messageInfoSet, ImapMes
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -675,20 +675,20 @@ public void AddMessageFlags(IConnection connection, IEnumerable<ImapMessageInfo>
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

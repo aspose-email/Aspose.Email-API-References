@@ -1,14 +1,14 @@
 ---
-title: MapiCalendarDailyRecurrencePattern
-second_title: Aspose.Email for .NET API 参考
-description: 表示mapi日历的每日重复模式
+title: "类 MapiCalendarDailyRecurrencePattern"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Mapi.MapiCalendarDailyRecurrencePattern 类。一个每 N 天或在选定星期几重复的循环。"
 type: docs
-weight: 17950
+weight: 16870
 url: /zh/net/aspose.email.mapi/mapicalendardailyrecurrencepattern/
 ---
 ## MapiCalendarDailyRecurrencePattern class
 
-表示mapi日历的每日重复模式
+每 N 天重复一次，或在每周的选定天重复的循环。
 
 ```csharp
 public sealed class MapiCalendarDailyRecurrencePattern : MapiCalendarRecurrencePattern
@@ -16,33 +16,37 @@ public sealed class MapiCalendarDailyRecurrencePattern : MapiCalendarRecurrenceP
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [MapiCalendarDailyRecurrencePattern](mapicalendardailyrecurrencepattern)() | 初始化[`MapiCalendarDailyRecurrencePattern`](../mapicalendardailyrecurrencepattern) class |
+| [MapiCalendarDailyRecurrencePattern](mapicalendardailyrecurrencepattern/)() | 初始化 `MapiCalendarDailyRecurrencePattern` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [CalendarType](../../aspose.email.mapi/mapicalendarrecurrencepattern/calendartype) { get; set; } | 获取或设置使用的日历类型 |
-| [DayOfWeek](../../aspose.email.mapi/mapicalendardailyrecurrencepattern/dayofweek) { get; set; } | 获取或设置事件发生的星期几 |
-| [DeletedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/deletedinstancedates) { get; } | 一个日期数组，每个日期都是 已删除实例或此重复的修改实例的原始实例日期。 |
-| [EndDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/enddate) { get; set; } | 获取或设置定义项目重复模式的结束日期。 |
-| [EndType](../../aspose.email.mapi/mapicalendarrecurrencepattern/endtype) { get; set; } | 获取或设置重复的结束类型。 |
-| [Exceptions](../../aspose.email.mapi/mapicalendarrecurrencepattern/exceptions) { get; } | 一个异常指定对重复系列实例的更改。 |
-| virtual [Frequency](../../aspose.email.mapi/mapicalendarrecurrencepattern/frequency) { get; } | 获取或设置循环序列的频率。 |
-| [ModifiedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/modifiedinstancedates) { get; } | 日期数组，每个日期都是修改实例的日期。 |
-| [OccurrenceCount](../../aspose.email.mapi/mapicalendarrecurrencepattern/occurrencecount) { get; set; } | 获取或设置重复出现的次数。 |
-| [PatternType](../../aspose.email.mapi/mapicalendarrecurrencepattern/patterntype) { get; set; } | 获取或设置重复模式的类型 |
-| override [Period](../../aspose.email.mapi/mapicalendardailyrecurrencepattern/period) { get; set; } | 获取或设置会议模式重复的间隔（以天为单位） |
-| [SlidingFlag](../../aspose.email.mapi/mapicalendarrecurrencepattern/slidingflag) { get; set; } | 定义模式是否滑动。 |
-| [StartDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/startdate) { get; set; } | 获取或设置项目重复模式的开始日期。 |
-| [WeekStartDay](../../aspose.email.mapi/mapicalendarrecurrencepattern/weekstartday) { get; set; } | 获取或设置日历周的第一天。 |
+| [CalendarType](../../aspose.email.mapi/mapicalendarrecurrencepattern/calendartype/) { get; set; } | 获取或设置重复的日历系统。 |
+| [DayOfWeek](../../aspose.email.mapi/mapicalendardailyrecurrencepattern/dayofweek/) { get; set; } | 获取或设置事件发生的星期几，用于在选定工作日的循环。 |
+| [DeletedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/deletedinstancedates/) { get; } | 获取已删除或已更改的出现的原始日期。 |
+| [EndDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/enddate/) { get; set; } | 获取或设置最后一次出现的日期，当 [`EndType`](../mapicalendarrecurrencepattern/endtype/) 为 `EndAfterDate` 时使用。 |
+| [EndType](../../aspose.email.mapi/mapicalendarrecurrencepattern/endtype/) { get; set; } | 获取或设置系列的结束方式。 |
+| [Exceptions](../../aspose.email.mapi/mapicalendarrecurrencepattern/exceptions/) { get; } | 获取系列的例外情况：详细信息已更改的出现。 |
+| virtual [Frequency](../../aspose.email.mapi/mapicalendarrecurrencepattern/frequency/) { get; } | 获取系列重复的频率。 |
+| [ModifiedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/modifiedinstancedates/) { get; } | 获取已更改的出现的日期。 |
+| [OccurrenceCount](../../aspose.email.mapi/mapicalendarrecurrencepattern/occurrencecount/) { get; set; } | 获取或设置出现的次数，当 [`EndType`](../mapicalendarrecurrencepattern/endtype/) 为 `EndAfterNOccurrences` 时使用。 |
+| [PatternType](../../aspose.email.mapi/mapicalendarrecurrencepattern/patterntype/) { get; set; } | 获取或设置重复模式的类型。 |
+| override [Period](../../aspose.email.mapi/mapicalendardailyrecurrencepattern/period/) { get; set; } | 获取或设置循环的间隔（天）。 |
+| [SlidingFlag](../../aspose.email.mapi/mapicalendarrecurrencepattern/slidingflag/) { get; set; } | 获取或设置一个值，指示是否根据前一次的完成情况而非固定计划来计算下一个出现。用于循环任务。 |
+| [StartDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/startdate/) { get; set; } | 获取或设置第一次出现的日期。 |
+| [WeekStartDay](../../aspose.email.mapi/mapicalendarrecurrencepattern/weekstartday/) { get; set; } | 获取或设置一周的第一天。 |
 
-### 也可以看看
+## 备注
 
-* class [MapiCalendarRecurrencePattern](../mapicalendarrecurrencepattern)
-* 命名空间 [Aspose.Email.Mapi](../../aspose.email.mapi)
-* 部件 [Aspose.Email](../../)
+[`Period`](./period/) is the interval in days. To repeat on working days only, set [`DayOfWeek`](./dayofweek/) to the days of the week instead.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### 另请参见
+
+* class [MapiCalendarRecurrencePattern](../mapicalendarrecurrencepattern/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

@@ -1,7 +1,7 @@
 ---
-title: FetchMessagesAsync
-second_title: Aspose.Email for .NET API 参考
-description: 异步获取消息
+title: "Pop3Client.FetchMessagesAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Pop3Client 方法。异步获取消息。"
 type: docs
 weight: 140
 url: /zh/net/aspose.email.clients.pop3/pop3client/fetchmessagesasync/
@@ -14,20 +14,20 @@ url: /zh/net/aspose.email.clients.pop3/pop3client/fetchmessagesasync/
 public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumbers)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumbers | IEnumerable`1 | 消息的序号 |
+| sequenceNumbers | IEnumerable`1 | 邮件的序列号 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -39,20 +39,20 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumb
 public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<string> uids)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uids | IEnumerable`1 | 消息的序号 |
+| uids | IEnumerable`1 | 邮件的序列号 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -65,22 +65,22 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
     IEnumerable<int> sequenceNumbers)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumbers | IEnumerable`1 | 消息的序号 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumbers | IEnumerable`1 | 邮件的序列号 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -92,22 +92,22 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
 public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection, IEnumerable<string> uids)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uids | IEnumerable`1 | 消息的序号 |
+| 连接 | IConnection | 与服务器的连接 |
+| uids | IEnumerable`1 | 邮件的序列号 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -120,21 +120,21 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumb
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumbers | IEnumerable`1 | 消息的序号 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceNumbers | IEnumerable`1 | 邮件的序列号 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -147,21 +147,21 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<string> uids,
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uids | IEnumerable`1 | 消息的序号 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uids | IEnumerable`1 | 邮件的序列号 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -174,23 +174,23 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
     IEnumerable<int> sequenceNumbers, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumbers | IEnumerable`1 | 消息的序号 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumbers | IEnumerable`1 | 邮件的序列号 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -203,22 +203,22 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
     IEnumerable<string> uids, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uids | IEnumerable`1 | 消息的序号 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uids | IEnumerable`1 | 邮件的序列号 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

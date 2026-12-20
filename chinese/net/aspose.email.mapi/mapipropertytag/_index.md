@@ -1,14 +1,14 @@
 ---
-title: MapiPropertyTag
-second_title: Aspose.Email for .NET API 参考
-description: 表示 MAPI 属性标记定义
+title: "类 MapiPropertyTag"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Mapi.MapiPropertyTag 类。表示 MAPI 属性标签的定义"
 type: docs
-weight: 18600
+weight: 17560
 url: /zh/net/aspose.email.mapi/mapipropertytag/
 ---
 ## MapiPropertyTag class
 
-表示 MAPI 属性标记定义。
+表示 MAPI 属性标签的定义。
 
 ```csharp
 public static class MapiPropertyTag
@@ -16,2054 +16,2058 @@ public static class MapiPropertyTag
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| static [GetPropertyName](../../aspose.email.mapi/mapipropertytag/getpropertyname)(long) | 获取属性的名称。 |
+| static [GetPropertyName](../../aspose.email.mapi/mapipropertytag/getpropertyname/)(long) | 获取属性的名称。 |
 
 ## 字段
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| static readonly [PidTagUrlName](../../aspose.email.mapi/mapipropertytag/pidtagurlname) |  |
-| static readonly [PR_7BIT_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name) | PR_7BIT_DISPLAY_NAME 属性包含消息传递用户名的 7 位 ASCII 版本。 |
-| static readonly [PR_7BIT_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_a) | PR_7BIT_DISPLAY_NAME. 的 ASCII 对等体 |
-| static readonly [PR_7BIT_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_w) | PR_7BIT_DISPLAY_NAME. 的 Unicode 对等体 |
-| static readonly [PR_ABSTRACT](../../aspose.email.mapi/mapipropertytag/pr_abstract) |  |
-| static readonly [PR_ABSTRACT_A](../../aspose.email.mapi/mapipropertytag/pr_abstract_a) |  |
-| static readonly [PR_ABSTRACT_W](../../aspose.email.mapi/mapipropertytag/pr_abstract_w) |  |
-| static readonly [PR_AB_DEFAULT_DIR](../../aspose.email.mapi/mapipropertytag/pr_ab_default_dir) | PR_AB_DEFAULT_DIR 属性包含首先向用户显示的地址簿容器的条目标识符。 |
-| static readonly [PR_AB_DEFAULT_PAB](../../aspose.email.mapi/mapipropertytag/pr_ab_default_pab) | PR_AB_DEFAULT_PAB 属性包含将用作个人通讯簿的通讯簿容器的条目标识符。 |
-| static readonly [PR_AB_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_ab_providers) | PR_AB_PROVIDERS 属性包含当前配置文件中地址簿提供程序的标识符列表。 |
-| static readonly [PR_AB_PROVIDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ab_provider_id) | PR_AB_DEFAULT_PAB 属性包含将用作个人通讯簿的通讯簿容器的条目标识符。 |
-| static readonly [PR_AB_SEARCH_PATH](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path) | PR_AB_PROVIDERS 属性包含当前配置文件中地址簿提供程序的标识符列表。 |
-| static readonly [PR_AB_SEARCH_PATH_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path_update) |  |
-| static readonly [PR_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_access) |  |
-| static readonly [PR_ACCESS_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_access_level) |  |
-| static readonly [PR_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_account) |  |
-| static readonly [PR_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_account_a) |  |
-| static readonly [PR_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_account_w) |  |
-| static readonly [PR_ACKNOWLEDGEMENT_MODE](../../aspose.email.mapi/mapipropertytag/pr_acknowledgement_mode) |  |
-| static readonly [PR_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_acl_data) |  |
-| static readonly [PR_ACL_TABLE](../../aspose.email.mapi/mapipropertytag/pr_acl_table) |  |
-| static readonly [PR_ACTIVE_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_active_user_entryid) |  |
-| static readonly [PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_addrbook_for_local_site_entryid) |  |
-| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name) |  |
-| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_a) |  |
-| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_w) |  |
-| static readonly [PR_ADDRESS_BOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_address_book_entryid) |  |
-| static readonly [PR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_addrtype) |  |
-| static readonly [PR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_addrtype_a) |  |
-| static readonly [PR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_addrtype_w) |  |
-| static readonly [PR_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient) |  |
-| static readonly [PR_ALTERNATE_RECIPIENT_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient_allowed) |  |
-| static readonly [PR_ANR](../../aspose.email.mapi/mapipropertytag/pr_anr) |  |
-| static readonly [PR_ANR_A](../../aspose.email.mapi/mapipropertytag/pr_anr_a) |  |
-| static readonly [PR_ANR_W](../../aspose.email.mapi/mapipropertytag/pr_anr_w) |  |
-| static readonly [PR_ARRIVAL_TIME](../../aspose.email.mapi/mapipropertytag/pr_arrival_time) |  |
-| static readonly [PR_ASSISTANT](../../aspose.email.mapi/mapipropertytag/pr_assistant) |  |
-| static readonly [PR_ASSISTANT_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_a) |  |
-| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number) |  |
-| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_a) |  |
-| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_w) |  |
-| static readonly [PR_ASSISTANT_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_w) |  |
-| static readonly [PR_ASSOC_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_content_count) |  |
-| static readonly [PR_ASSOC_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size) |  |
-| static readonly [PR_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size_extended) |  |
-| static readonly [PR_ASSOC_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_msg_w_attach_count) |  |
-| static readonly [PR_ATTACHMENT_CONTACTPHOTO](../../aspose.email.mapi/mapipropertytag/pr_attachment_contactphoto) |  |
-| static readonly [PR_ATTACHMENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attachment_flags) |  |
-| static readonly [PR_ATTACHMENT_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_attachment_hidden) |  |
-| static readonly [PR_ATTACHMENT_X400_PARAMETERS](../../aspose.email.mapi/mapipropertytag/pr_attachment_x400_parameters) |  |
-| static readonly [PR_ATTACH_ADDITIONAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_attach_additional_info) |  |
-| static readonly [PR_ATTACH_CONTENT_ID](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id) | 包含 MIME 邮件附件的内容标识标头。 此属性用于 MHTML 支持。 |
-| static readonly [PR_ATTACH_CONTENT_ID_A](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_a) | 包含 MIME 邮件附件的内容标识标头。 此属性用于 MHTML 支持。 非 UNICODE 编译。 |
-| static readonly [PR_ATTACH_CONTENT_ID_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_w) | 包含 MIME 邮件附件的内容标识标头。 此属性用于 MHTML 支持。 UNICODE 编译。 |
-| static readonly [PR_ATTACH_DATA_BIN](../../aspose.email.mapi/mapipropertytag/pr_attach_data_bin) |  |
-| static readonly [PR_ATTACH_DATA_OBJ](../../aspose.email.mapi/mapipropertytag/pr_attach_data_obj) |  |
-| static readonly [PR_ATTACH_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_attach_encoding) |  |
-| static readonly [PR_ATTACH_EXTENSION](../../aspose.email.mapi/mapipropertytag/pr_attach_extension) |  |
-| static readonly [PR_ATTACH_EXTENSION_A](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_a) |  |
-| static readonly [PR_ATTACH_EXTENSION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_w) |  |
-| static readonly [PR_ATTACH_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_filename) |  |
-| static readonly [PR_ATTACH_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_a) |  |
-| static readonly [PR_ATTACH_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_w) |  |
-| static readonly [PR_ATTACH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attach_flags) | 包含附件标志的位掩码。 |
-| static readonly [PR_ATTACH_LONG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename) |  |
-| static readonly [PR_ATTACH_LONG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_a) |  |
-| static readonly [PR_ATTACH_LONG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_w) |  |
-| static readonly [PR_ATTACH_LONG_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname) |  |
-| static readonly [PR_ATTACH_LONG_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_a) |  |
-| static readonly [PR_ATTACH_LONG_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_w) |  |
-| static readonly [PR_ATTACH_METHOD](../../aspose.email.mapi/mapipropertytag/pr_attach_method) |  |
-| static readonly [PR_ATTACH_MIME_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag) |  |
-| static readonly [PR_ATTACH_MIME_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_a) |  |
-| static readonly [PR_ATTACH_MIME_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_w) |  |
-| static readonly [PR_ATTACH_NUM](../../aspose.email.mapi/mapipropertytag/pr_attach_num) |  |
-| static readonly [PR_ATTACH_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_assoc_msg_count) |  |
-| static readonly [PR_ATTACH_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_normal_msg_count) |  |
-| static readonly [PR_ATTACH_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname) |  |
-| static readonly [PR_ATTACH_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_a) |  |
-| static readonly [PR_ATTACH_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_w) |  |
-| static readonly [PR_ATTACH_RENDERING](../../aspose.email.mapi/mapipropertytag/pr_attach_rendering) |  |
-| static readonly [PR_ATTACH_SIZE](../../aspose.email.mapi/mapipropertytag/pr_attach_size) |  |
-| static readonly [PR_ATTACH_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_tag) |  |
-| static readonly [PR_ATTACH_TRANSPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name) |  |
-| static readonly [PR_ATTACH_TRANSPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_a) |  |
-| static readonly [PR_ATTACH_TRANSPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_w) |  |
-| static readonly [PR_AUTHORIZING_USERS](../../aspose.email.mapi/mapipropertytag/pr_authorizing_users) |  |
-| static readonly [PR_AUTO_ADD_NEW_SUBS](../../aspose.email.mapi/mapipropertytag/pr_auto_add_new_subs) |  |
-| static readonly [PR_AUTO_FORWARDED](../../aspose.email.mapi/mapipropertytag/pr_auto_forwarded) |  |
-| static readonly [PR_AUTO_FORWARD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment) |  |
-| static readonly [PR_AUTO_FORWARD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_a) |  |
-| static readonly [PR_AUTO_FORWARD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_w) |  |
-| static readonly [PR_AUTO_RESPONSE_SUPPRESS](../../aspose.email.mapi/mapipropertytag/pr_auto_response_suppress) |  |
-| static readonly [PR_BEEPER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number) |  |
-| static readonly [PR_BEEPER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_a) |  |
-| static readonly [PR_BEEPER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_w) |  |
-| static readonly [PR_BILATERAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_bilateral_info) |  |
-| static readonly [PR_BIRTHDAY](../../aspose.email.mapi/mapipropertytag/pr_birthday) |  |
-| static readonly [PR_BODY](../../aspose.email.mapi/mapipropertytag/pr_body) |  |
-| static readonly [PR_BODY_A](../../aspose.email.mapi/mapipropertytag/pr_body_a) |  |
-| static readonly [PR_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_body_crc) |  |
-| static readonly [PR_BODY_HTML](../../aspose.email.mapi/mapipropertytag/pr_body_html) | 包含超文本标记语言 (HTML) 编码的文本正文。 |
-| static readonly [PR_BODY_HTML_A](../../aspose.email.mapi/mapipropertytag/pr_body_html_a) | 包含 HTML 编码的文本正文。非 UNICODE 编译。 |
-| static readonly [PR_BODY_HTML_W](../../aspose.email.mapi/mapipropertytag/pr_body_html_w) | 包含 HTML 编码的文本正文。 UNICODE 编译. |
-| static readonly [PR_BODY_W](../../aspose.email.mapi/mapipropertytag/pr_body_w) |  |
-| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number) |  |
-| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_a) |  |
-| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_business_address_city) |  |
-| static readonly [PR_BUSINESS_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_business_address_country) |  |
-| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_business_address_street) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_w) |  |
-| static readonly [PR_BUSINESS_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number) |  |
-| static readonly [PR_BUSINESS_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_a) |  |
-| static readonly [PR_BUSINESS_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_w) |  |
-| static readonly [PR_BUSINESS_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_business_home_page) |  |
-| static readonly [PR_BUSINESS_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_a) |  |
-| static readonly [PR_BUSINESS_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_w) |  |
-| static readonly [PR_BUSINESS_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number) |  |
-| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_a) |  |
-| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_w) |  |
-| static readonly [PR_CACHED_COLUMN_COUNT](../../aspose.email.mapi/mapipropertytag/pr_cached_column_count) |  |
-| static readonly [PR_CALLBACK_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number) |  |
-| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_a) |  |
-| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_w) |  |
-| static readonly [PR_CAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number) |  |
-| static readonly [PR_CAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_a) |  |
-| static readonly [PR_CAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_w) |  |
-| static readonly [PR_CATEG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_categ_count) |  |
-| static readonly [PR_CELLULAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number) |  |
-| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_a) |  |
-| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_w) |  |
-| static readonly [PR_CHANGE_ADVISOR](../../aspose.email.mapi/mapipropertytag/pr_change_advisor) |  |
-| static readonly [PR_CHANGE_KEY](../../aspose.email.mapi/mapipropertytag/pr_change_key) |  |
-| static readonly [PR_CHANGE_NOTIFICATION_GUID](../../aspose.email.mapi/mapipropertytag/pr_change_notification_guid) |  |
-| static readonly [PR_CHILDRENS_NAMES](../../aspose.email.mapi/mapipropertytag/pr_childrens_names) |  |
-| static readonly [PR_CLIENT_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_client_actions) |  |
-| static readonly [PR_CLIENT_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_client_submit_time) |  |
-| static readonly [PR_CODE_PAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_code_page_id) |  |
-| static readonly [PR_COLLECTOR](../../aspose.email.mapi/mapipropertytag/pr_collector) |  |
-| static readonly [PR_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_comment) |  |
-| static readonly [PR_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_comment_a) |  |
-| static readonly [PR_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_comment_w) |  |
-| static readonly [PR_COMMON_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_common_views_entryid) |  |
-| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number) |  |
-| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_a) |  |
-| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_w) |  |
-| static readonly [PR_COMPANY_NAME](../../aspose.email.mapi/mapipropertytag/pr_company_name) |  |
-| static readonly [PR_COMPANY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_company_name_a) |  |
-| static readonly [PR_COMPANY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_company_name_w) |  |
-| static readonly [PR_COMPUTER_NETWORK_NAME](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name) |  |
-| static readonly [PR_COMPUTER_NETWORK_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_a) |  |
-| static readonly [PR_COMPUTER_NETWORK_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_w) |  |
-| static readonly [PR_CONFLICT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_conflict_entryid) |  |
-| static readonly [PR_CONTACT_ADDRTYPES](../../aspose.email.mapi/mapipropertytag/pr_contact_addrtypes) |  |
-| static readonly [PR_CONTACT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_contact_count) |  |
-| static readonly [PR_CONTACT_DEFAULT_ADDRESS_INDEX](../../aspose.email.mapi/mapipropertytag/pr_contact_default_address_index) |  |
-| static readonly [PR_CONTACT_EMAIL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_contact_email_addresses) |  |
-| static readonly [PR_CONTACT_ENTRYIDS](../../aspose.email.mapi/mapipropertytag/pr_contact_entryids) |  |
-| static readonly [PR_CONTACT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_contact_version) |  |
-| static readonly [PR_CONTAINER_CLASS](../../aspose.email.mapi/mapipropertytag/pr_container_class) |  |
-| static readonly [PR_CONTAINER_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_container_class_a) |  |
-| static readonly [PR_CONTAINER_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_container_class_w) |  |
-| static readonly [PR_CONTAINER_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_container_contents) |  |
-| static readonly [PR_CONTAINER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_container_flags) |  |
-| static readonly [PR_CONTAINER_HIERARCHY](../../aspose.email.mapi/mapipropertytag/pr_container_hierarchy) |  |
-| static readonly [PR_CONTAINER_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_container_modify_version) |  |
-| static readonly [PR_CONTENTS_SORT_ORDER](../../aspose.email.mapi/mapipropertytag/pr_contents_sort_order) |  |
-| static readonly [PR_CONTENTS_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_contents_synchronizer) |  |
-| static readonly [PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID](../../aspose.email.mapi/mapipropertytag/pr_content_confidentiality_algorithm_id) |  |
-| static readonly [PR_CONTENT_CORRELATOR](../../aspose.email.mapi/mapipropertytag/pr_content_correlator) |  |
-| static readonly [PR_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_content_count) |  |
-| static readonly [PR_CONTENT_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_content_identifier) |  |
-| static readonly [PR_CONTENT_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_a) |  |
-| static readonly [PR_CONTENT_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_w) |  |
-| static readonly [PR_CONTENT_INTEGRITY_CHECK](../../aspose.email.mapi/mapipropertytag/pr_content_integrity_check) |  |
-| static readonly [PR_CONTENT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_content_length) |  |
-| static readonly [PR_CONTENT_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_content_return_requested) |  |
-| static readonly [PR_CONTENT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_content_search_key) |  |
-| static readonly [PR_CONTENT_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_content_unread) |  |
-| static readonly [PR_CONTROL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_control_flags) |  |
-| static readonly [PR_CONTROL_ID](../../aspose.email.mapi/mapipropertytag/pr_control_id) |  |
-| static readonly [PR_CONTROL_STRUCTURE](../../aspose.email.mapi/mapipropertytag/pr_control_structure) |  |
-| static readonly [PR_CONTROL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_control_type) |  |
-| static readonly [PR_CONVERSATION_INDEX](../../aspose.email.mapi/mapipropertytag/pr_conversation_index) |  |
-| static readonly [PR_CONVERSATION_INDEX_TRACKING](../../aspose.email.mapi/mapipropertytag/pr_conversation_index_tracking) |  |
-| static readonly [PR_CONVERSATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_conversation_key) |  |
-| static readonly [PR_CONVERSATION_TOPIC](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic) |  |
-| static readonly [PR_CONVERSATION_TOPIC_A](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_a) |  |
-| static readonly [PR_CONVERSATION_TOPIC_W](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_w) |  |
-| static readonly [PR_CONVERSION_EITS](../../aspose.email.mapi/mapipropertytag/pr_conversion_eits) |  |
-| static readonly [PR_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_prohibited) |  |
-| static readonly [PR_CONVERSION_WITH_LOSS_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_with_loss_prohibited) |  |
-| static readonly [PR_CONVERTED_EITS](../../aspose.email.mapi/mapipropertytag/pr_converted_eits) |  |
-| static readonly [PR_CORRELATE](../../aspose.email.mapi/mapipropertytag/pr_correlate) |  |
-| static readonly [PR_CORRELATE_MTSID](../../aspose.email.mapi/mapipropertytag/pr_correlate_mtsid) |  |
-| static readonly [PR_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_country) |  |
-| static readonly [PR_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_country_a) |  |
-| static readonly [PR_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_country_w) |  |
-| static readonly [PR_CREATE_TEMPLATES](../../aspose.email.mapi/mapipropertytag/pr_create_templates) |  |
-| static readonly [PR_CREATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_creation_time) |  |
-| static readonly [PR_CREATION_VERSION](../../aspose.email.mapi/mapipropertytag/pr_creation_version) |  |
-| static readonly [PR_CREATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_creator_entryid) |  |
-| static readonly [PR_CREATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_creator_name) |  |
-| static readonly [PR_CREATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_creator_name_a) |  |
-| static readonly [PR_CREATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_creator_name_w) |  |
-| static readonly [PR_CURRENT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_current_version) |  |
-| static readonly [PR_CUSTOMER_ID](../../aspose.email.mapi/mapipropertytag/pr_customer_id) |  |
-| static readonly [PR_CUSTOMER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_customer_id_a) |  |
-| static readonly [PR_CUSTOMER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_customer_id_w) |  |
-| static readonly [PR_DAM_BACK_PATCHED](../../aspose.email.mapi/mapipropertytag/pr_dam_back_patched) |  |
-| static readonly [PR_DAM_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_dam_original_entryid) |  |
-| static readonly [PR_DEFAULT_PROFILE](../../aspose.email.mapi/mapipropertytag/pr_default_profile) |  |
-| static readonly [PR_DEFAULT_STORE](../../aspose.email.mapi/mapipropertytag/pr_default_store) |  |
-| static readonly [PR_DEFAULT_VIEW_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_default_view_entryid) |  |
-| static readonly [PR_DEFERRED_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_delivery_time) |  |
-| static readonly [PR_DEFERRED_SEND_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_number) |  |
-| static readonly [PR_DEFERRED_SEND_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_time) |  |
-| static readonly [PR_DEFERRED_SEND_UNITS](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_units) |  |
-| static readonly [PR_DEF_CREATE_DL](../../aspose.email.mapi/mapipropertytag/pr_def_create_dl) |  |
-| static readonly [PR_DEF_CREATE_MAILUSER](../../aspose.email.mapi/mapipropertytag/pr_def_create_mailuser) |  |
-| static readonly [PR_DELEGATED_BY_RULE](../../aspose.email.mapi/mapipropertytag/pr_delegated_by_rule) |  |
-| static readonly [PR_DELEGATION](../../aspose.email.mapi/mapipropertytag/pr_delegation) |  |
-| static readonly [PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_message_size_extended) |  |
-| static readonly [PR_DELETED_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_msg_count) |  |
-| static readonly [PR_DELETED_FOLDER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_folder_count) |  |
-| static readonly [PR_DELETED_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_message_size_extended) |  |
-| static readonly [PR_DELETED_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_msg_count) |  |
-| static readonly [PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_normal_message_size_extended) |  |
-| static readonly [PR_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_deleted_on) |  |
-| static readonly [PR_DELETE_AFTER_SUBMIT](../../aspose.email.mapi/mapipropertytag/pr_delete_after_submit) |  |
-| static readonly [PR_DELIVERY_POINT](../../aspose.email.mapi/mapipropertytag/pr_delivery_point) |  |
-| static readonly [PR_DELIVER_TIME](../../aspose.email.mapi/mapipropertytag/pr_deliver_time) |  |
-| static readonly [PR_DELTAX](../../aspose.email.mapi/mapipropertytag/pr_deltax) |  |
-| static readonly [PR_DELTAY](../../aspose.email.mapi/mapipropertytag/pr_deltay) |  |
-| static readonly [PR_DEPARTMENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_department_name) |  |
-| static readonly [PR_DEPARTMENT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_department_name_a) |  |
-| static readonly [PR_DEPARTMENT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_department_name_w) |  |
-| static readonly [PR_DEPTH](../../aspose.email.mapi/mapipropertytag/pr_depth) |  |
-| static readonly [PR_DESIGN_IN_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_design_in_progress) |  |
-| static readonly [PR_DETAILS_TABLE](../../aspose.email.mapi/mapipropertytag/pr_details_table) |  |
-| static readonly [PR_DISABLE_FULL_FIDELITY](../../aspose.email.mapi/mapipropertytag/pr_disable_full_fidelity) |  |
-| static readonly [PR_DISABLE_WINSOCK](../../aspose.email.mapi/mapipropertytag/pr_disable_winsock) |  |
-| static readonly [PR_DISCARD_REASON](../../aspose.email.mapi/mapipropertytag/pr_discard_reason) |  |
-| static readonly [PR_DISCLOSE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclose_recipients) |  |
-| static readonly [PR_DISCLOSURE_OF_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclosure_of_recipients) |  |
-| static readonly [PR_DISCRETE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_discrete_values) |  |
-| static readonly [PR_DISC_VAL](../../aspose.email.mapi/mapipropertytag/pr_disc_val) |  |
-| static readonly [PR_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_display_bcc) |  |
-| static readonly [PR_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_a) |  |
-| static readonly [PR_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_w) |  |
-| static readonly [PR_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_display_cc) |  |
-| static readonly [PR_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_display_cc_a) |  |
-| static readonly [PR_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_display_cc_w) |  |
-| static readonly [PR_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_display_name) |  |
-| static readonly [PR_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_a) |  |
-| static readonly [PR_DISPLAY_NAME_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix) |  |
-| static readonly [PR_DISPLAY_NAME_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_a) |  |
-| static readonly [PR_DISPLAY_NAME_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_w) |  |
-| static readonly [PR_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_w) |  |
-| static readonly [PR_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_display_to) |  |
-| static readonly [PR_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_display_to_a) |  |
-| static readonly [PR_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_display_to_w) |  |
-| static readonly [PR_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_display_type) |  |
-| static readonly [PR_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_history) |  |
-| static readonly [PR_DL_EXPANSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_prohibited) |  |
-| static readonly [PR_DL_REPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_dl_report_flags) |  |
-| static readonly [PR_EFORMS_FOR_LOCALE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_for_locale_entryid) |  |
-| static readonly [PR_EFORMS_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_eforms_locale_id) |  |
-| static readonly [PR_EFORMS_REGISTRY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_registry_entryid) |  |
-| static readonly [PR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_email_address) |  |
-| static readonly [PR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_email_address_a) |  |
-| static readonly [PR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_email_address_w) |  |
-| static readonly [PR_EMS_AB_ACCESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_access_category) |  |
-| static readonly [PR_EMS_AB_ACTIVATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_schedule) |  |
-| static readonly [PR_EMS_AB_ACTIVATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_style) |  |
-| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table) |  |
-| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table_msdos) |  |
-| static readonly [PR_EMS_AB_ADDRESS_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_syntax) |  |
-| static readonly [PR_EMS_AB_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type) |  |
-| static readonly [PR_EMS_AB_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_a) |  |
-| static readonly [PR_EMS_AB_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_w) |  |
-| static readonly [PR_EMS_AB_ADMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd) |  |
-| static readonly [PR_EMS_AB_ADMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_a) |  |
-| static readonly [PR_EMS_AB_ADMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_w) |  |
-| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description) |  |
-| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_a) |  |
-| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_w) |  |
-| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name) |  |
-| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_a) |  |
-| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_w) |  |
-| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll) |  |
-| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_a) |  |
-| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_w) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_a) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_o) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_w) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_a) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl_o) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_o) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_w) |  |
-| static readonly [PR_EMS_AB_ANCESTOR_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ancestor_id) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_access) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_a) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_w) |  |
-| static readonly [PR_EMS_AB_ASSOCIATION_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_association_lifetime) |  |
-| static readonly [PR_EMS_AB_ASSOC_NT_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_nt_account) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_a) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_o) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_w) |  |
-| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa) |  |
-| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa_o) |  |
-| static readonly [PR_EMS_AB_ATTRIBUTE_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_attribute_certificate) |  |
-| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use) |  |
-| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_a) |  |
-| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_w) |  |
-| static readonly [PR_EMS_AB_AUTHORITY_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authority_revocation_list) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_a) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_w) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password_confirm) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_USER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_a) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_USER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_w) |  |
-| static readonly [PR_EMS_AB_AUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl) |  |
-| static readonly [PR_EMS_AB_AUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl_o) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_a) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_w) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_a) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_w) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_authorization_packages) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_a) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_w) |  |
-| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers) |  |
-| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers_o) |  |
-| static readonly [PR_EMS_AB_BUSINESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_category) |  |
-| static readonly [PR_EMS_AB_BUSINESS_ROLES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_roles) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_o) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_o) |  |
-| static readonly [PR_EMS_AB_CAN_PRESERVE_DNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_preserve_dns) |  |
-| static readonly [PR_EMS_AB_CA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ca_certificate) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_CHAIN_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_chain_v3) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v1) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v3) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_a) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_list) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_w) |  |
-| static readonly [PR_EMS_AB_CHILD_RDNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_child_rdns) |  |
-| static readonly [PR_EMS_AB_CLIENT_ACCESS_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_client_access_enabled) |  |
-| static readonly [PR_EMS_AB_CLOCK_ALERT_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_offset) |  |
-| static readonly [PR_EMS_AB_CLOCK_ALERT_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_repair) |  |
-| static readonly [PR_EMS_AB_CLOCK_WARNING_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_offset) |  |
-| static readonly [PR_EMS_AB_CLOCK_WARNING_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_repair) |  |
-| static readonly [PR_EMS_AB_COMPROMISED_KEY_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_compromised_key_list) |  |
-| static readonly [PR_EMS_AB_COMPUTER_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name) |  |
-| static readonly [PR_EMS_AB_COMPUTER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_a) |  |
-| static readonly [PR_EMS_AB_COMPUTER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_w) |  |
-| static readonly [PR_EMS_AB_CONNECTED_DOMAINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connected_domains) |  |
-| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter) |  |
-| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter_type) |  |
-| static readonly [PR_EMS_AB_CONNECTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_type) |  |
-| static readonly [PR_EMS_AB_CONTAINERID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_containerid) |  |
-| static readonly [PR_EMS_AB_CONTAINER_INFO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_container_info) |  |
-| static readonly [PR_EMS_AB_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_content_type) |  |
-| static readonly [PR_EMS_AB_CONTROL_MSG_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_folder_id) |  |
-| static readonly [PR_EMS_AB_CONTROL_MSG_RULES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_rules) |  |
-| static readonly [PR_EMS_AB_COST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cost) |  |
-| static readonly [PR_EMS_AB_COUNTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name) |  |
-| static readonly [PR_EMS_AB_COUNTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_a) |  |
-| static readonly [PR_EMS_AB_COUNTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_w) |  |
-| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_CRL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_crl) |  |
-| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_PAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_pair) |  |
-| static readonly [PR_EMS_AB_DEFAULT_MESSAGE_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_default_message_format) |  |
-| static readonly [PR_EMS_AB_DELEGATE_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delegate_user) |  |
-| static readonly [PR_EMS_AB_DELIVERY_MECHANISM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delivery_mechanism) |  |
-| static readonly [PR_EMS_AB_DELIVER_AND_REDIRECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliver_and_redirect) |  |
-| static readonly [PR_EMS_AB_DELIV_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_cont_length) |  |
-| static readonly [PR_EMS_AB_DELIV_EITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_eits) |  |
-| static readonly [PR_EMS_AB_DELIV_EXT_CONT_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_ext_cont_types) |  |
-| static readonly [PR_EMS_AB_DELTA_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delta_revocation_list) |  |
-| static readonly [PR_EMS_AB_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_description) |  |
-| static readonly [PR_EMS_AB_DESTINATION_INDICATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_destination_indicator) |  |
-| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key) |  |
-| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_a) |  |
-| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_w) |  |
-| static readonly [PR_EMS_AB_DISABLED_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disabled_gateway_proxy) |  |
-| static readonly [PR_EMS_AB_DISABLE_DEFERRED_COMMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disable_deferred_commit) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_OVERRIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_override) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_a) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_w) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_a) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_w) |  |
-| static readonly [PR_EMS_AB_DL_MEMBER_RULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_member_rule) |  |
-| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl) |  |
-| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl_o) |  |
-| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl) |  |
-| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl_o) |  |
-| static readonly [PR_EMS_AB_DMD_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name) |  |
-| static readonly [PR_EMS_AB_DMD_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_a) |  |
-| static readonly [PR_EMS_AB_DMD_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_w) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_a) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_o) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_w) |  |
-| static readonly [PR_EMS_AB_DOMAIN_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name) |  |
-| static readonly [PR_EMS_AB_DOMAIN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_a) |  |
-| static readonly [PR_EMS_AB_DOMAIN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_w) |  |
-| static readonly [PR_EMS_AB_DOS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dos_entryid) |  |
-| static readonly [PR_EMS_AB_DO_OAB_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_do_oab_version) |  |
-| static readonly [PR_EMS_AB_DSA_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dsa_signature) |  |
-| static readonly [PR_EMS_AB_DXA_ADMIN_COPY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_copy) |  |
-| static readonly [PR_EMS_AB_DXA_ADMIN_FORWARD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_forward) |  |
-| static readonly [PR_EMS_AB_DXA_ADMIN_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_update) |  |
-| static readonly [PR_EMS_AB_DXA_APPEND_REQCN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_append_reqcn) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list_o) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_REQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_req_time) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_exchange_options) |  |
-| static readonly [PR_EMS_AB_DXA_EXPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_export_now) |  |
-| static readonly [PR_EMS_AB_DXA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_flags) |  |
-| static readonly [PR_EMS_AB_DXA_IMPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_import_now) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_time) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_IN_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_in_template_map) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_a) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_o) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_w) |  |
-| static readonly [PR_EMS_AB_DXA_LOGGING_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_logging_level) |  |
-| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type) |  |
-| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_a) |  |
-| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_w) |  |
-| static readonly [PR_EMS_AB_DXA_OUT_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_out_template_map) |  |
-| static readonly [PR_EMS_AB_DXA_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password) |  |
-| static readonly [PR_EMS_AB_DXA_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_a) |  |
-| static readonly [PR_EMS_AB_DXA_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_w) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_exchange_options) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_export_native_only) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_in_exchange_sensitivity) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_a) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_o) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_w) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_replication_sensitivity) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_template_options) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_types) |  |
-| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp) |  |
-| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_a) |  |
-| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_w) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_a) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_o) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_w) |  |
-| static readonly [PR_EMS_AB_DXA_REQNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname) |  |
-| static readonly [PR_EMS_AB_DXA_REQNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_a) |  |
-| static readonly [PR_EMS_AB_DXA_REQNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_w) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_time) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_time) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_TASK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_task) |  |
-| static readonly [PR_EMS_AB_DXA_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_options) |  |
-| static readonly [PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_timestamp) |  |
-| static readonly [PR_EMS_AB_DXA_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_types) |  |
-| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list) |  |
-| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list_o) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_a) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_w) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_a) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_w) |  |
-| static readonly [PR_EMS_AB_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled) |  |
-| static readonly [PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_authorization_packages) |  |
-| static readonly [PR_EMS_AB_ENABLED_PROTOCOLS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocols) |  |
-| static readonly [PR_EMS_AB_ENABLED_PROTOCOL_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocol_cfg) |  |
-| static readonly [PR_EMS_AB_ENABLE_COMPATIBILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enable_compatibility) |  |
-| static readonly [PR_EMS_AB_ENCAPSULATION_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encapsulation_method) |  |
-| static readonly [PR_EMS_AB_ENCRYPT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_na) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_other) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_a) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_w) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_a) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_w) |  |
-| static readonly [PR_EMS_AB_EXPAND_DLS_LOCALLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expand_dls_locally) |  |
-| static readonly [PR_EMS_AB_EXPIRATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expiration_time) |  |
-| static readonly [PR_EMS_AB_EXPORT_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers) |  |
-| static readonly [PR_EMS_AB_EXPORT_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers_o) |  |
-| static readonly [PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_custom_recipients) |  |
-| static readonly [PR_EMS_AB_EXTENDED_CHARS_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extended_chars_allowed) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_data) |  |
-| static readonly [PR_EMS_AB_EXTENSION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name) |  |
-| static readonly [PR_EMS_AB_EXTENSION_NAME_INHERITED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name_inherited) |  |
-| static readonly [PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_facsimile_telephone_number) |  |
-| static readonly [PR_EMS_AB_FILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_file_version) |  |
-| static readonly [PR_EMS_AB_FILTER_LOCAL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_filter_local_addresses) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_a) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_o) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_w) |  |
-| static readonly [PR_EMS_AB_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname) |  |
-| static readonly [PR_EMS_AB_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_a) |  |
-| static readonly [PR_EMS_AB_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_w) |  |
-| static readonly [PR_EMS_AB_FORM_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_form_data) |  |
-| static readonly [PR_EMS_AB_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address) |  |
-| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_a) |  |
-| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_w) |  |
-| static readonly [PR_EMS_AB_GARBAGE_COLL_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_garbage_coll_period) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_a) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_w) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_a) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_w) |  |
-| static readonly [PR_EMS_AB_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_proxy) |  |
-| static readonly [PR_EMS_AB_GATEWAY_ROUTING_TREE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_routing_tree) |  |
-| static readonly [PR_EMS_AB_GENERATION_QUALIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier) |  |
-| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_a) |  |
-| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_o) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_w) |  |
-| static readonly [PR_EMS_AB_GWART_LAST_MODIFIED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gwart_last_modified) |  |
-| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs) |  |
-| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs_o) |  |
-| static readonly [PR_EMS_AB_HAS_MASTER_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs) |  |
-| static readonly [PR_EMS_AB_HAS_MASTER_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs_o) |  |
-| static readonly [PR_EMS_AB_HELP_DATA16](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data16) |  |
-| static readonly [PR_EMS_AB_HELP_DATA32](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data32) |  |
-| static readonly [PR_EMS_AB_HELP_FILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name) |  |
-| static readonly [PR_EMS_AB_HELP_FILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_a) |  |
-| static readonly [PR_EMS_AB_HELP_FILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_w) |  |
-| static readonly [PR_EMS_AB_HEURISTICS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_heuristics) |  |
-| static readonly [PR_EMS_AB_HIDE_DL_MEMBERSHIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_dl_membership) |  |
-| static readonly [PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_from_address_book) |  |
-| static readonly [PR_EMS_AB_HIERARCHY_PATH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path) |  |
-| static readonly [PR_EMS_AB_HIERARCHY_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_a) |  |
-| static readonly [PR_EMS_AB_HIERARCHY_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_w) |  |
-| static readonly [PR_EMS_AB_HOME_MDB](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_a) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl_o) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_o) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_w) |  |
-| static readonly [PR_EMS_AB_HOME_MTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta) |  |
-| static readonly [PR_EMS_AB_HOME_MTA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_a) |  |
-| static readonly [PR_EMS_AB_HOME_MTA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_o) |  |
-| static readonly [PR_EMS_AB_HOME_MTA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_w) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_a) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_o) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_w) |  |
-| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier) |  |
-| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_a) |  |
-| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_w) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_ab_attributes) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_GAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_GAL_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal_limit) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_pf) |  |
-| static readonly [PR_EMS_AB_HTTP_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_servers) |  |
-| static readonly [PR_EMS_AB_IMPORTED_FROM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from) |  |
-| static readonly [PR_EMS_AB_IMPORTED_FROM_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_a) |  |
-| static readonly [PR_EMS_AB_IMPORTED_FROM_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_w) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_a) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_o) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_w) |  |
-| static readonly [PR_EMS_AB_IMPORT_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_sensitivity) |  |
-| static readonly [PR_EMS_AB_INBOUND_ACCEPT_ALL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_accept_all) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_a) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_o) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_w) |  |
-| static readonly [PR_EMS_AB_INBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_host) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_a) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_type) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_w) |  |
-| static readonly [PR_EMS_AB_INBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites) |  |
-| static readonly [PR_EMS_AB_INBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites_o) |  |
-| static readonly [PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_msg_size_limit) |  |
-| static readonly [PR_EMS_AB_INCOMING_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_password) |  |
-| static readonly [PR_EMS_AB_INSADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin) |  |
-| static readonly [PR_EMS_AB_INSADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_a) |  |
-| static readonly [PR_EMS_AB_INSADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_o) |  |
-| static readonly [PR_EMS_AB_INSADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_w) |  |
-| static readonly [PR_EMS_AB_INSTANCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_instance_type) |  |
-| static readonly [PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_international_isdn_number) |  |
-| static readonly [PR_EMS_AB_INVOCATION_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_invocation_id) |  |
-| static readonly [PR_EMS_AB_IS_DELETED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_deleted) |  |
-| static readonly [PR_EMS_AB_IS_MASTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_master) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_a) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_w) |  |
-| static readonly [PR_EMS_AB_IS_SINGLE_VALUED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_single_valued) |  |
-| static readonly [PR_EMS_AB_KCC_STATUS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_kcc_status) |  |
-| static readonly [PR_EMS_AB_KM_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server) |  |
-| static readonly [PR_EMS_AB_KM_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_a) |  |
-| static readonly [PR_EMS_AB_KM_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_o) |  |
-| static readonly [PR_EMS_AB_KM_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_w) |  |
-| static readonly [PR_EMS_AB_KNOWLEDGE_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_knowledge_information) |  |
-| static readonly [PR_EMS_AB_LABELEDURI](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri) |  |
-| static readonly [PR_EMS_AB_LABELEDURI_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_a) |  |
-| static readonly [PR_EMS_AB_LABELEDURI_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_w) |  |
-| static readonly [PR_EMS_AB_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language) |  |
-| static readonly [PR_EMS_AB_LANGUAGE_ISO639](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639) |  |
-| static readonly [PR_EMS_AB_LANGUAGE_ISO639_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_a) |  |
-| static readonly [PR_EMS_AB_LANGUAGE_ISO639_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_w) |  |
-| static readonly [PR_EMS_AB_LDAP_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_display_name) |  |
-| static readonly [PR_EMS_AB_LDAP_SEARCH_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_search_cfg) |  |
-| static readonly [PR_EMS_AB_LINE_WRAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_line_wrap) |  |
-| static readonly [PR_EMS_AB_LINK_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_link_id) |  |
-| static readonly [PR_EMS_AB_LIST_PUBLIC_FOLDERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_list_public_folders) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_a) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_a) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_w) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_w) |  |
-| static readonly [PR_EMS_AB_LOCAL_INITIAL_TURN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_initial_turn) |  |
-| static readonly [PR_EMS_AB_LOCAL_SCOPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope) |  |
-| static readonly [PR_EMS_AB_LOCAL_SCOPE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope_o) |  |
-| static readonly [PR_EMS_AB_LOG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename) |  |
-| static readonly [PR_EMS_AB_LOG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_a) |  |
-| static readonly [PR_EMS_AB_LOG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_w) |  |
-| static readonly [PR_EMS_AB_LOG_ROLLOVER_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_rollover_interval) |  |
-| static readonly [PR_EMS_AB_MAIL_DROP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop) |  |
-| static readonly [PR_EMS_AB_MAIL_DROP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_a) |  |
-| static readonly [PR_EMS_AB_MAIL_DROP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_w) |  |
-| static readonly [PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maintain_autoreply_history) |  |
-| static readonly [PR_EMS_AB_MANAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager) |  |
-| static readonly [PR_EMS_AB_MANAGER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t) |  |
-| static readonly [PR_EMS_AB_MANAGER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_a) |  |
-| static readonly [PR_EMS_AB_MANAGER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_w) |  |
-| static readonly [PR_EMS_AB_MAPI_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_display_type) |  |
-| static readonly [PR_EMS_AB_MAPI_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_id) |  |
-| static readonly [PR_EMS_AB_MAXIMUM_OBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maximum_object_id) |  |
-| static readonly [PR_EMS_AB_MDB_BACKOFF_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_backoff_interval) |  |
-| static readonly [PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_msg_time_out_period) |  |
-| static readonly [PR_EMS_AB_MDB_OVER_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_over_quota_limit) |  |
-| static readonly [PR_EMS_AB_MDB_STORAGE_QUOTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_storage_quota) |  |
-| static readonly [PR_EMS_AB_MDB_UNREAD_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_unread_limit) |  |
-| static readonly [PR_EMS_AB_MDB_USE_DEFAULTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_use_defaults) |  |
-| static readonly [PR_EMS_AB_MEMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member) |  |
-| static readonly [PR_EMS_AB_MEMBER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t) |  |
-| static readonly [PR_EMS_AB_MEMBER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_a) |  |
-| static readonly [PR_EMS_AB_MEMBER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_w) |  |
-| static readonly [PR_EMS_AB_MESSAGE_TRACKING_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_message_tracking_enabled) |  |
-| static readonly [PR_EMS_AB_MIME_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mime_types) |  |
-| static readonly [PR_EMS_AB_MODERATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderated) |  |
-| static readonly [PR_EMS_AB_MODERATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator) |  |
-| static readonly [PR_EMS_AB_MODERATOR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_a) |  |
-| static readonly [PR_EMS_AB_MODERATOR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_w) |  |
-| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations) |  |
-| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations_o) |  |
-| static readonly [PR_EMS_AB_MONITORED_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers) |  |
-| static readonly [PR_EMS_AB_MONITORED_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers_o) |  |
-| static readonly [PR_EMS_AB_MONITORED_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_services) |  |
-| static readonly [PR_EMS_AB_MONITORING_ALERT_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_delay) |  |
-| static readonly [PR_EMS_AB_MONITORING_ALERT_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_style) |  |
-| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_window) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_escalation_procedure) |  |
-| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_WARNING_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_delay) |  |
-| static readonly [PR_EMS_AB_MONITORING_WARNING_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_units) |  |
-| static readonly [PR_EMS_AB_MONITOR_CLOCK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_clock) |  |
-| static readonly [PR_EMS_AB_MONITOR_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_servers) |  |
-| static readonly [PR_EMS_AB_MONITOR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_services) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_a) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_w) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_a) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_w) |  |
-| static readonly [PR_EMS_AB_NETWORK_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_network_address) |  |
-| static readonly [PR_EMS_AB_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsfeed_type) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_a) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_list) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_w) |  |
-| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set) |  |
-| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_a) |  |
-| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_w) |  |
-| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format) |  |
-| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_a) |  |
-| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_w) |  |
-| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions) |  |
-| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions_flag) |  |
-| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds) |  |
-| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds_o) |  |
-| static readonly [PR_EMS_AB_NT_MACHINE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name) |  |
-| static readonly [PR_EMS_AB_NT_MACHINE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_a) |  |
-| static readonly [PR_EMS_AB_NT_MACHINE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_w) |  |
-| static readonly [PR_EMS_AB_NT_SECURITY_DESCRIPTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_security_descriptor) |  |
-| static readonly [PR_EMS_AB_NUM_OF_OPEN_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_open_retries) |  |
-| static readonly [PR_EMS_AB_NUM_OF_TRANSFER_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_transfer_retries) |  |
-| static readonly [PR_EMS_AB_N_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address) |  |
-| static readonly [PR_EMS_AB_N_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address_type) |  |
-| static readonly [PR_EMS_AB_OBJECT_CLASS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_class_category) |  |
-| static readonly [PR_EMS_AB_OBJECT_OID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_oid) |  |
-| static readonly [PR_EMS_AB_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_version) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_a) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_o) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_w) |  |
-| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers) |  |
-| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers_o) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers_o) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_schedule) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_a) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_o) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_w) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_style) |  |
-| static readonly [PR_EMS_AB_OID_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oid_type) |  |
-| static readonly [PR_EMS_AB_OM_OBJECT_CLASS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_object_class) |  |
-| static readonly [PR_EMS_AB_OM_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_syntax) |  |
-| static readonly [PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oof_reply_to_originator) |  |
-| static readonly [PR_EMS_AB_OPEN_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_open_retry_interval) |  |
-| static readonly [PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organizational_unit_name) |  |
-| static readonly [PR_EMS_AB_ORGANIZATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organization_name) |  |
-| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table) |  |
-| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table_msdos) |  |
-| static readonly [PR_EMS_AB_OTHER_RECIPS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_other_recips) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_HOST_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host_type) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_a) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_w) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites_o) |  |
-| static readonly [PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outgoing_msg_size_limit) |  |
-| static readonly [PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_override_nntp_content_format) |  |
-| static readonly [PR_EMS_AB_OWA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server) |  |
-| static readonly [PR_EMS_AB_OWA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_a) |  |
-| static readonly [PR_EMS_AB_OWA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_w) |  |
-| static readonly [PR_EMS_AB_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner) |  |
-| static readonly [PR_EMS_AB_OWNER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_a) |  |
-| static readonly [PR_EMS_AB_OWNER_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl) |  |
-| static readonly [PR_EMS_AB_OWNER_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl_o) |  |
-| static readonly [PR_EMS_AB_OWNER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_o) |  |
-| static readonly [PR_EMS_AB_OWNER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_w) |  |
-| static readonly [PR_EMS_AB_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_parent_entryid) |  |
-| static readonly [PR_EMS_AB_PERIOD_REPL_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_repl_stagger) |  |
-| static readonly [PR_EMS_AB_PERIOD_REP_SYNC_TIMES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_rep_sync_times) |  |
-| static readonly [PR_EMS_AB_PERSONAL_TITLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title) |  |
-| static readonly [PR_EMS_AB_PERSONAL_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_a) |  |
-| static readonly [PR_EMS_AB_PERSONAL_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_w) |  |
-| static readonly [PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_msg_dialog_display_table) |  |
-| static readonly [PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_recip_dialog_display_table) |  |
-| static readonly [PR_EMS_AB_PF_CONTACTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts) |  |
-| static readonly [PR_EMS_AB_PF_CONTACTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts_o) |  |
-| static readonly [PR_EMS_AB_POP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set) |  |
-| static readonly [PR_EMS_AB_POP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_a) |  |
-| static readonly [PR_EMS_AB_POP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_w) |  |
-| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format) |  |
-| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_a) |  |
-| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_w) |  |
-| static readonly [PR_EMS_AB_PORT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_port_number) |  |
-| static readonly [PR_EMS_AB_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_postal_address) |  |
-| static readonly [PR_EMS_AB_PREFERRED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preferred_delivery_method) |  |
-| static readonly [PR_EMS_AB_PRESERVE_INTERNET_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preserve_internet_content) |  |
-| static readonly [PR_EMS_AB_PRMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd) |  |
-| static readonly [PR_EMS_AB_PRMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_a) |  |
-| static readonly [PR_EMS_AB_PRMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_w) |  |
-| static readonly [PR_EMS_AB_PROMO_EXPIRATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_promo_expiration) |  |
-| static readonly [PR_EMS_AB_PROTOCOL_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_protocol_settings) |  |
-| static readonly [PR_EMS_AB_PROXY_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_addresses) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATION_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generation_enabled) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_a) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_w) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl_o) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_a) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_w) |  |
-| static readonly [PR_EMS_AB_P_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector) |  |
-| static readonly [PR_EMS_AB_P_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector_inbound) |  |
-| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_schedule) |  |
-| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_style) |  |
-| static readonly [PR_EMS_AB_RANGE_LOWER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_lower) |  |
-| static readonly [PR_EMS_AB_RANGE_UPPER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_upper) |  |
-| static readonly [PR_EMS_AB_RAS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account) |  |
-| static readonly [PR_EMS_AB_RAS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_a) |  |
-| static readonly [PR_EMS_AB_RAS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_w) |  |
-| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number) |  |
-| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_a) |  |
-| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_w) |  |
-| static readonly [PR_EMS_AB_RAS_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_password) |  |
-| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name) |  |
-| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_a) |  |
-| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_w) |  |
-| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number) |  |
-| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_a) |  |
-| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_w) |  |
-| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name) |  |
-| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_a) |  |
-| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_w) |  |
-| static readonly [PR_EMS_AB_REFERRAL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_referral_list) |  |
-| static readonly [PR_EMS_AB_REGISTERED_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_registered_address) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_w) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_w) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_o) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_w) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_o) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_w) |  |
-| static readonly [PR_EMS_AB_REPLICATED_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replicated_object_version) |  |
-| static readonly [PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_mail_msg_size) |  |
-| static readonly [PR_EMS_AB_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_sensitivity) |  |
-| static readonly [PR_EMS_AB_REPLICATION_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_stagger) |  |
-| static readonly [PR_EMS_AB_REPORTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports) |  |
-| static readonly [PR_EMS_AB_REPORTS_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports_t) |  |
-| static readonly [PR_EMS_AB_REPORT_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_originator) |  |
-| static readonly [PR_EMS_AB_REPORT_TO_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_owner) |  |
-| static readonly [PR_EMS_AB_REQUIRE_SSL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_require_ssl) |  |
-| static readonly [PR_EMS_AB_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_req_seq) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_a) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_o) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_w) |  |
-| static readonly [PR_EMS_AB_RETURN_EXACT_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_return_exact_msg_size) |  |
-| static readonly [PR_EMS_AB_RID_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server) |  |
-| static readonly [PR_EMS_AB_RID_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_a) |  |
-| static readonly [PR_EMS_AB_RID_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_o) |  |
-| static readonly [PR_EMS_AB_RID_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_w) |  |
-| static readonly [PR_EMS_AB_ROLE_OCCUPANT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant) |  |
-| static readonly [PR_EMS_AB_ROLE_OCCUPANT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant_o) |  |
-| static readonly [PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_root_newsgroups_folder_id) |  |
-| static readonly [PR_EMS_AB_ROUTING_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_routing_list) |  |
-| static readonly [PR_EMS_AB_RTS_CHECKPOINT_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_checkpoint_size) |  |
-| static readonly [PR_EMS_AB_RTS_RECOVERY_TIMEOUT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_recovery_timeout) |  |
-| static readonly [PR_EMS_AB_RTS_WINDOW_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_window_size) |  |
-| static readonly [PR_EMS_AB_RUNS_ON](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on) |  |
-| static readonly [PR_EMS_AB_RUNS_ON_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on_o) |  |
-| static readonly [PR_EMS_AB_SCHEMA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_flags) |  |
-| static readonly [PR_EMS_AB_SCHEMA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_version) |  |
-| static readonly [PR_EMS_AB_SEARCH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_flags) |  |
-| static readonly [PR_EMS_AB_SEARCH_GUIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_guide) |  |
-| static readonly [PR_EMS_AB_SECURITY_POLICY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_policy) |  |
-| static readonly [PR_EMS_AB_SECURITY_PROTOCOL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_protocol) |  |
-| static readonly [PR_EMS_AB_SEE_ALSO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also) |  |
-| static readonly [PR_EMS_AB_SEE_ALSO_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also_o) |  |
-| static readonly [PR_EMS_AB_SEND_EMAIL_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_email_message) |  |
-| static readonly [PR_EMS_AB_SEND_TNEF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_tnef) |  |
-| static readonly [PR_EMS_AB_SERIAL_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_serial_number) |  |
-| static readonly [PR_EMS_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server) |  |
-| static readonly [PR_EMS_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_a) |  |
-| static readonly [PR_EMS_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_w) |  |
-| static readonly [PR_EMS_AB_SERVICE_ACTION_FIRST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_first) |  |
-| static readonly [PR_EMS_AB_SERVICE_ACTION_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_other) |  |
-| static readonly [PR_EMS_AB_SERVICE_ACTION_SECOND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_second) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_delay) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_a) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_w) |  |
-| static readonly [PR_EMS_AB_SESSION_DISCONNECT_TIMER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_session_disconnect_timer) |  |
-| static readonly [PR_EMS_AB_SITE_AFFINITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_affinity) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_guid) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_a) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_o) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_w) |  |
-| static readonly [PR_EMS_AB_SITE_PROXY_SPACE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_proxy_space) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_na) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_other) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_a) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_w) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_a) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_w) |  |
-| static readonly [PR_EMS_AB_SPACE_LAST_COMPUTED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_space_last_computed) |  |
-| static readonly [PR_EMS_AB_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address) |  |
-| static readonly [PR_EMS_AB_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_a) |  |
-| static readonly [PR_EMS_AB_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_w) |  |
-| static readonly [PR_EMS_AB_SUBMISSION_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_submission_cont_length) |  |
-| static readonly [PR_EMS_AB_SUB_REFS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs) |  |
-| static readonly [PR_EMS_AB_SUB_REFS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs_o) |  |
-| static readonly [PR_EMS_AB_SUB_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site) |  |
-| static readonly [PR_EMS_AB_SUB_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_a) |  |
-| static readonly [PR_EMS_AB_SUB_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_w) |  |
-| static readonly [PR_EMS_AB_SUPPORTED_ALGORITHMS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_algorithms) |  |
-| static readonly [PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_application_context) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl_o) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_o) |  |
-| static readonly [PR_EMS_AB_SUPPORT_SMIME_SIGNATURES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_support_smime_signatures) |  |
-| static readonly [PR_EMS_AB_S_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector) |  |
-| static readonly [PR_EMS_AB_S_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector_inbound) |  |
-| static readonly [PR_EMS_AB_TAGGED_X509_CERT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tagged_x509_cert) |  |
-| static readonly [PR_EMS_AB_TARGET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address) |  |
-| static readonly [PR_EMS_AB_TARGET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_a) |  |
-| static readonly [PR_EMS_AB_TARGET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_w) |  |
-| static readonly [PR_EMS_AB_TARGET_MTAS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_mtas) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_number) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_a) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_w) |  |
-| static readonly [PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_teletex_terminal_identifier) |  |
-| static readonly [PR_EMS_AB_TEMP_ASSOC_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_temp_assoc_threshold) |  |
-| static readonly [PR_EMS_AB_TOMBSTONE_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tombstone_lifetime) |  |
-| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name) |  |
-| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_a) |  |
-| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_w) |  |
-| static readonly [PR_EMS_AB_TRANSFER_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_retry_interval) |  |
-| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_non_urgent) |  |
-| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_normal) |  |
-| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_urgent) |  |
-| static readonly [PR_EMS_AB_TRANSLATION_TABLE_USED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_translation_table_used) |  |
-| static readonly [PR_EMS_AB_TRANSPORT_EXPEDITED_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transport_expedited_data) |  |
-| static readonly [PR_EMS_AB_TRANS_RETRY_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_retry_mins) |  |
-| static readonly [PR_EMS_AB_TRANS_TIMEOUT_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_timeout_mins) |  |
-| static readonly [PR_EMS_AB_TRUST_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trust_level) |  |
-| static readonly [PR_EMS_AB_TURN_REQUEST_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_turn_request_threshold) |  |
-| static readonly [PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_two_way_alternate_facility) |  |
-| static readonly [PR_EMS_AB_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type) |  |
-| static readonly [PR_EMS_AB_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_a) |  |
-| static readonly [PR_EMS_AB_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_w) |  |
-| static readonly [PR_EMS_AB_T_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector) |  |
-| static readonly [PR_EMS_AB_T_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector_inbound) |  |
-| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl) |  |
-| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl_o) |  |
-| static readonly [PR_EMS_AB_USENET_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name) |  |
-| static readonly [PR_EMS_AB_USENET_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_a) |  |
-| static readonly [PR_EMS_AB_USENET_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_w) |  |
-| static readonly [PR_EMS_AB_USER_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_user_password) |  |
-| static readonly [PR_EMS_AB_USE_SERVER_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_server_values) |  |
-| static readonly [PR_EMS_AB_USE_SITE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_site_values) |  |
-| static readonly [PR_EMS_AB_USN_CHANGED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_changed) |  |
-| static readonly [PR_EMS_AB_USN_CREATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_created) |  |
-| static readonly [PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_dsa_last_obj_removed) |  |
-| static readonly [PR_EMS_AB_USN_INTERSITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_intersite) |  |
-| static readonly [PR_EMS_AB_USN_LAST_OBJ_REM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_last_obj_rem) |  |
-| static readonly [PR_EMS_AB_USN_SOURCE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_source) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_a) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_w) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_a) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_w) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_a) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_w) |  |
-| static readonly [PR_EMS_AB_VIEW_DEFINITION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_definition) |  |
-| static readonly [PR_EMS_AB_VIEW_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_flags) |  |
-| static readonly [PR_EMS_AB_VIEW_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site) |  |
-| static readonly [PR_EMS_AB_VIEW_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_a) |  |
-| static readonly [PR_EMS_AB_VIEW_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_w) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_flags) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_GREETINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_greetings) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_a) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_w) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDED_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recorded_name) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recording_length) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_SPEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_speed) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_system_guid) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_a) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_w) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_VOLUME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_volume) |  |
-| static readonly [PR_EMS_AB_WWW_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page) |  |
-| static readonly [PR_EMS_AB_WWW_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_a) |  |
-| static readonly [PR_EMS_AB_WWW_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_w) |  |
-| static readonly [PR_EMS_AB_X121_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x121_address) |  |
-| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_incoming) |  |
-| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_outgoing) |  |
-| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_incoming) |  |
-| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_outgoing) |  |
-| static readonly [PR_EMS_AB_X25_LEASED_LINE_PORT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_line_port) |  |
-| static readonly [PR_EMS_AB_X25_LEASED_OR_SWITCHED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_or_switched) |  |
-| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone) |  |
-| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_a) |  |
-| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_w) |  |
-| static readonly [PR_EMS_AB_X400_ATTACHMENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_attachment_type) |  |
-| static readonly [PR_EMS_AB_X400_SELECTOR_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_selector_syntax) |  |
-| static readonly [PR_EMS_AB_X500_ACCESS_CONTROL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_access_control_list) |  |
-| static readonly [PR_EMS_AB_X500_NC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc) |  |
-| static readonly [PR_EMS_AB_X500_NC_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_a) |  |
-| static readonly [PR_EMS_AB_X500_NC_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_w) |  |
-| static readonly [PR_EMS_AB_X500_RDN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn) |  |
-| static readonly [PR_EMS_AB_X500_RDN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_a) |  |
-| static readonly [PR_EMS_AB_X500_RDN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_w) |  |
-| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_non_urgent) |  |
-| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_normal) |  |
-| static readonly [PR_EMS_AB_XMIT_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_urgent) |  |
-| static readonly [PR_END_DATE](../../aspose.email.mapi/mapipropertytag/pr_end_date) |  |
-| static readonly [PR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_entryid) |  |
-| static readonly [PR_EVENTS_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_events_root_folder_entryid) |  |
-| static readonly [PR_EXCEPTION_ENDTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_endtime) | 包含创建异常时计算机本地时区中异常的结束日期和时间。 |
-| static readonly [PR_EXCEPTION_REPLACETIME](../../aspose.email.mapi/mapipropertytag/pr_exception_replacetime) | 以 UTC 表示的原始日期和时间，如果不是异常，重复模式中的实例将在该日期和时间发生。 |
-| static readonly [PR_EXCEPTION_STARTTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_starttime) | 包含创建异常时计算机本地时区中异常的开始日期和时间。 |
-| static readonly [PR_EXCESS_STORAGE_USED](../../aspose.email.mapi/mapipropertytag/pr_excess_storage_used) |  |
-| static readonly [PR_EXPIRY_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_expiry_number) |  |
-| static readonly [PR_EXPIRY_TIME](../../aspose.email.mapi/mapipropertytag/pr_expiry_time) |  |
-| static readonly [PR_EXPIRY_UNITS](../../aspose.email.mapi/mapipropertytag/pr_expiry_units) |  |
-| static readonly [PR_EXPLICIT_CONVERSION](../../aspose.email.mapi/mapipropertytag/pr_explicit_conversion) |  |
-| static readonly [PR_EXTENDED_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_extended_acl_data) |  |
-| static readonly [PR_FAST_TRANSFER](../../aspose.email.mapi/mapipropertytag/pr_fast_transfer) |  |
-| static readonly [PR_FAVORITES_DEFAULT_NAME](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name) |  |
-| static readonly [PR_FAVORITES_DEFAULT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_a) |  |
-| static readonly [PR_FAVORITES_DEFAULT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_w) |  |
-| static readonly [PR_FILTERING_HOOKS](../../aspose.email.mapi/mapipropertytag/pr_filtering_hooks) |  |
-| static readonly [PR_FINDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_finder_entryid) |  |
-| static readonly [PR_FLAG_COMPLETE_TIME](../../aspose.email.mapi/mapipropertytag/pr_flag_complete_time) | 指定消息对象被标记为已完成的协调世界时 (UTC) 日期和时间。 |
-| static readonly [PR_FLAG_ICON](../../aspose.email.mapi/mapipropertytag/pr_flag_icon) | 指定消息对象的标志图标。 |
-| static readonly [PR_FLAG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_flag_status) | 指定消息对象的标志状态。 |
-| static readonly [PR_FOLDER_ASSOCIATED_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_folder_associated_contents) |  |
-| static readonly [PR_FOLDER_CHILD_COUNT](../../aspose.email.mapi/mapipropertytag/pr_folder_child_count) |  |
-| static readonly [PR_FOLDER_DESIGN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_design_flags) |  |
-| static readonly [PR_FOLDER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_flags) |  |
-| static readonly [PR_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname) |  |
-| static readonly [PR_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_a) |  |
-| static readonly [PR_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_w) |  |
-| static readonly [PR_FOLDER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_folder_type) |  |
-| static readonly [PR_FOREIGN_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_id) |  |
-| static readonly [PR_FOREIGN_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_report_id) |  |
-| static readonly [PR_FOREIGN_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_subject_id) |  |
-| static readonly [PR_FORM_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_form_category) |  |
-| static readonly [PR_FORM_CATEGORY_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_a) |  |
-| static readonly [PR_FORM_CATEGORY_SUB](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub) |  |
-| static readonly [PR_FORM_CATEGORY_SUB_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_a) |  |
-| static readonly [PR_FORM_CATEGORY_SUB_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_w) |  |
-| static readonly [PR_FORM_CATEGORY_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_w) |  |
-| static readonly [PR_FORM_CLSID](../../aspose.email.mapi/mapipropertytag/pr_form_clsid) |  |
-| static readonly [PR_FORM_CONTACT_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name) |  |
-| static readonly [PR_FORM_CONTACT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_a) |  |
-| static readonly [PR_FORM_CONTACT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_w) |  |
-| static readonly [PR_FORM_DESIGNER_GUID](../../aspose.email.mapi/mapipropertytag/pr_form_designer_guid) |  |
-| static readonly [PR_FORM_DESIGNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name) |  |
-| static readonly [PR_FORM_DESIGNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_a) |  |
-| static readonly [PR_FORM_DESIGNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_w) |  |
-| static readonly [PR_FORM_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_form_hidden) |  |
-| static readonly [PR_FORM_HOST_MAP](../../aspose.email.mapi/mapipropertytag/pr_form_host_map) |  |
-| static readonly [PR_FORM_MESSAGE_BEHAVIOR](../../aspose.email.mapi/mapipropertytag/pr_form_message_behavior) |  |
-| static readonly [PR_FORM_VERSION](../../aspose.email.mapi/mapipropertytag/pr_form_version) |  |
-| static readonly [PR_FORM_VERSION_A](../../aspose.email.mapi/mapipropertytag/pr_form_version_a) |  |
-| static readonly [PR_FORM_VERSION_W](../../aspose.email.mapi/mapipropertytag/pr_form_version_w) |  |
-| static readonly [PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_free_busy_for_local_site_entryid) |  |
-| static readonly [PR_FTP_SITE](../../aspose.email.mapi/mapipropertytag/pr_ftp_site) |  |
-| static readonly [PR_FTP_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_a) |  |
-| static readonly [PR_FTP_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_w) |  |
-| static readonly [PR_GENDER](../../aspose.email.mapi/mapipropertytag/pr_gender) |  |
-| static readonly [PR_GENERATION](../../aspose.email.mapi/mapipropertytag/pr_generation) |  |
-| static readonly [PR_GENERATION_A](../../aspose.email.mapi/mapipropertytag/pr_generation_a) |  |
-| static readonly [PR_GENERATION_W](../../aspose.email.mapi/mapipropertytag/pr_generation_w) |  |
-| static readonly [PR_GIVEN_NAME](../../aspose.email.mapi/mapipropertytag/pr_given_name) |  |
-| static readonly [PR_GIVEN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_given_name_a) |  |
-| static readonly [PR_GIVEN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_given_name_w) |  |
-| static readonly [PR_GOVERNMENT_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_government_id_number) |  |
-| static readonly [PR_GOVERNMENT_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_a) |  |
-| static readonly [PR_GOVERNMENT_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_w) |  |
-| static readonly [PR_GW_ADMIN_OPERATIONS](../../aspose.email.mapi/mapipropertytag/pr_gw_admin_operations) |  |
-| static readonly [PR_GW_MTSIN_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsin_entryid) |  |
-| static readonly [PR_GW_MTSOUT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsout_entryid) |  |
-| static readonly [PR_HASATTACH](../../aspose.email.mapi/mapipropertytag/pr_hasattach) |  |
-| static readonly [PR_HAS_DAMS](../../aspose.email.mapi/mapipropertytag/pr_has_dams) |  |
-| static readonly [PR_HAS_MODERATOR_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_moderator_rules) |  |
-| static readonly [PR_HAS_NAMED_PROPERTIES](../../aspose.email.mapi/mapipropertytag/pr_has_named_properties) |  |
-| static readonly [PR_HAS_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_rules) |  |
-| static readonly [PR_HEADER_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_header_folder_entryid) |  |
-| static readonly [PR_HIERARCHY_CHANGE_NUM](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_change_num) |  |
-| static readonly [PR_HIERARCHY_SERVER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server) |  |
-| static readonly [PR_HIERARCHY_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_a) |  |
-| static readonly [PR_HIERARCHY_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_w) |  |
-| static readonly [PR_HIERARCHY_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_synchronizer) |  |
-| static readonly [PR_HOBBIES](../../aspose.email.mapi/mapipropertytag/pr_hobbies) |  |
-| static readonly [PR_HOBBIES_A](../../aspose.email.mapi/mapipropertytag/pr_hobbies_a) |  |
-| static readonly [PR_HOBBIES_W](../../aspose.email.mapi/mapipropertytag/pr_hobbies_w) |  |
-| static readonly [PR_HOME2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number) |  |
-| static readonly [PR_HOME2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_a) |  |
-| static readonly [PR_HOME2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_w) |  |
-| static readonly [PR_HOME_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_home_address_city) |  |
-| static readonly [PR_HOME_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_a) |  |
-| static readonly [PR_HOME_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_w) |  |
-| static readonly [PR_HOME_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_home_address_country) |  |
-| static readonly [PR_HOME_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_a) |  |
-| static readonly [PR_HOME_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_w) |  |
-| static readonly [PR_HOME_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code) |  |
-| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_a) |  |
-| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_w) |  |
-| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box) |  |
-| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_a) |  |
-| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_w) |  |
-| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province) |  |
-| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_a) |  |
-| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_w) |  |
-| static readonly [PR_HOME_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_home_address_street) |  |
-| static readonly [PR_HOME_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_a) |  |
-| static readonly [PR_HOME_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_w) |  |
-| static readonly [PR_HOME_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number) |  |
-| static readonly [PR_HOME_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_a) |  |
-| static readonly [PR_HOME_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_w) |  |
-| static readonly [PR_HOME_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number) |  |
-| static readonly [PR_HOME_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_a) |  |
-| static readonly [PR_HOME_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_w) |  |
-| static readonly [PR_HTML](../../aspose.email.mapi/mapipropertytag/pr_html) |  |
-| static readonly [PR_ICON](../../aspose.email.mapi/mapipropertytag/pr_icon) |  |
-| static readonly [PR_IDENTITY_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_identity_display) |  |
-| static readonly [PR_IDENTITY_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_identity_display_a) |  |
-| static readonly [PR_IDENTITY_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_identity_display_w) |  |
-| static readonly [PR_IDENTITY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_identity_entryid) |  |
-| static readonly [PR_IDENTITY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_identity_search_key) |  |
-| static readonly [PR_IMAP_INTERNAL_DATE](../../aspose.email.mapi/mapipropertytag/pr_imap_internal_date) |  |
-| static readonly [PR_IMPLICIT_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_implicit_conversion_prohibited) |  |
-| static readonly [PR_IMPORTANCE](../../aspose.email.mapi/mapipropertytag/pr_importance) |  |
-| static readonly [PR_INBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn) |  |
-| static readonly [PR_INBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_a) |  |
-| static readonly [PR_INBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_w) |  |
-| static readonly [PR_INCOMPLETE_COPY](../../aspose.email.mapi/mapipropertytag/pr_incomplete_copy) |  |
-| static readonly [PR_INITIALS](../../aspose.email.mapi/mapipropertytag/pr_initials) |  |
-| static readonly [PR_INITIALS_A](../../aspose.email.mapi/mapipropertytag/pr_initials_a) |  |
-| static readonly [PR_INITIALS_W](../../aspose.email.mapi/mapipropertytag/pr_initials_w) |  |
-| static readonly [PR_INITIAL_DETAILS_PANE](../../aspose.email.mapi/mapipropertytag/pr_initial_details_pane) |  |
-| static readonly [PR_INSTANCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_instance_key) |  |
-| static readonly [PR_INTERNAL_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_internal_trace_info) |  |
-| static readonly [PR_INTERNET_APPROVED](../../aspose.email.mapi/mapipropertytag/pr_internet_approved) |  |
-| static readonly [PR_INTERNET_APPROVED_A](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_a) |  |
-| static readonly [PR_INTERNET_APPROVED_W](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_w) |  |
-| static readonly [PR_INTERNET_ARTICLE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_internet_article_number) |  |
-| static readonly [PR_INTERNET_CHARSET](../../aspose.email.mapi/mapipropertytag/pr_internet_charset) |  |
-| static readonly [PR_INTERNET_CHARSET_A](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_a) |  |
-| static readonly [PR_INTERNET_CHARSET_W](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_w) |  |
-| static readonly [PR_INTERNET_CONTROL](../../aspose.email.mapi/mapipropertytag/pr_internet_control) |  |
-| static readonly [PR_INTERNET_CONTROL_A](../../aspose.email.mapi/mapipropertytag/pr_internet_control_a) |  |
-| static readonly [PR_INTERNET_CONTROL_W](../../aspose.email.mapi/mapipropertytag/pr_internet_control_w) |  |
-| static readonly [PR_INTERNET_CPID](../../aspose.email.mapi/mapipropertytag/pr_internet_cpid) |  |
-| static readonly [PR_INTERNET_DISTRIBUTION](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution) |  |
-| static readonly [PR_INTERNET_DISTRIBUTION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_a) |  |
-| static readonly [PR_INTERNET_DISTRIBUTION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_w) |  |
-| static readonly [PR_INTERNET_FOLLOWUP_TO](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to) |  |
-| static readonly [PR_INTERNET_FOLLOWUP_TO_A](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_a) |  |
-| static readonly [PR_INTERNET_FOLLOWUP_TO_W](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_w) |  |
-| static readonly [PR_INTERNET_LINES](../../aspose.email.mapi/mapipropertytag/pr_internet_lines) |  |
-| static readonly [PR_INTERNET_MESSAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id) |  |
-| static readonly [PR_INTERNET_MESSAGE_ID_A](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_a) |  |
-| static readonly [PR_INTERNET_MESSAGE_ID_W](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_w) |  |
-| static readonly [PR_INTERNET_NEWSGROUPS](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups) |  |
-| static readonly [PR_INTERNET_NEWSGROUPS_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_a) |  |
-| static readonly [PR_INTERNET_NEWSGROUPS_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_w) |  |
-| static readonly [PR_INTERNET_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name) |  |
-| static readonly [PR_INTERNET_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_a) |  |
-| static readonly [PR_INTERNET_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_w) |  |
-| static readonly [PR_INTERNET_NNTP_PATH](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path) |  |
-| static readonly [PR_INTERNET_NNTP_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_a) |  |
-| static readonly [PR_INTERNET_NNTP_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_w) |  |
-| static readonly [PR_INTERNET_ORGANIZATION](../../aspose.email.mapi/mapipropertytag/pr_internet_organization) |  |
-| static readonly [PR_INTERNET_ORGANIZATION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_a) |  |
-| static readonly [PR_INTERNET_ORGANIZATION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_w) |  |
-| static readonly [PR_INTERNET_PRECEDENCE](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence) |  |
-| static readonly [PR_INTERNET_PRECEDENCE_A](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_a) |  |
-| static readonly [PR_INTERNET_PRECEDENCE_W](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_w) |  |
-| static readonly [PR_INTERNET_REFERENCES](../../aspose.email.mapi/mapipropertytag/pr_internet_references) |  |
-| static readonly [PR_INTERNET_REFERENCES_A](../../aspose.email.mapi/mapipropertytag/pr_internet_references_a) |  |
-| static readonly [PR_INTERNET_REFERENCES_W](../../aspose.email.mapi/mapipropertytag/pr_internet_references_w) |  |
-| static readonly [PR_IN_CONFLICT](../../aspose.email.mapi/mapipropertytag/pr_in_conflict) |  |
-| static readonly [PR_IN_REPLY_TO_ID](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id) |  |
-| static readonly [PR_IN_REPLY_TO_ID_A](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_a) |  |
-| static readonly [PR_IN_REPLY_TO_ID_W](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_w) |  |
-| static readonly [PR_IN_TRANSIT](../../aspose.email.mapi/mapipropertytag/pr_in_transit) |  |
-| static readonly [PR_IPM_APPOINTMENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_appointment_entryid) | 包含 Outlook 日历文件夹的 EntryID。 |
-| static readonly [PR_IPM_CONTACT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_contact_entryid) | 包含 Outlook 联系人文件夹的 EntryID。 |
-| static readonly [PR_IPM_DAF_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_daf_entryid) |  |
-| static readonly [PR_IPM_DRAFTS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_drafts_entryid) | 包含 Outlook 草稿文件夹的 EntryID。 |
-| static readonly [PR_IPM_FAVORITES_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_favorites_entryid) |  |
-| static readonly [PR_IPM_ID](../../aspose.email.mapi/mapipropertytag/pr_ipm_id) |  |
-| static readonly [PR_IPM_JOURNAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_journal_entryid) | 包含 Outlook 日记文件夹的 EntryID。 |
-| static readonly [PR_IPM_NOTE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_note_entryid) | 包含 Outlook Notes 文件夹的 EntryID。 |
-| static readonly [PR_IPM_OUTBOX_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_entryid) |  |
-| static readonly [PR_IPM_OUTBOX_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_search_key) |  |
-| static readonly [PR_IPM_PUBLIC_FOLDERS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_public_folders_entryid) |  |
-| static readonly [PR_IPM_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_ipm_return_requested) |  |
-| static readonly [PR_IPM_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_entryid) |  |
-| static readonly [PR_IPM_SENTMAIL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_search_key) |  |
-| static readonly [PR_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_entryid) |  |
-| static readonly [PR_IPM_SUBTREE_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_search_key) |  |
-| static readonly [PR_IPM_TASK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_task_entryid) | 包含 Outlook 任务文件夹的 EntryID。 |
-| static readonly [PR_IPM_WASTEBASKET_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_entryid) |  |
-| static readonly [PR_IPM_WASTEBASKET_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_search_key) |  |
-| static readonly [PR_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_isdn_number) |  |
-| static readonly [PR_ISDN_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_a) |  |
-| static readonly [PR_ISDN_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_w) |  |
-| static readonly [PR_IS_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup) |  |
-| static readonly [PR_IS_NEWSGROUP_ANCHOR](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup_anchor) |  |
-| static readonly [PR_KEYWORD](../../aspose.email.mapi/mapipropertytag/pr_keyword) |  |
-| static readonly [PR_KEYWORD_A](../../aspose.email.mapi/mapipropertytag/pr_keyword_a) |  |
-| static readonly [PR_KEYWORD_W](../../aspose.email.mapi/mapipropertytag/pr_keyword_w) |  |
-| static readonly [PR_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_language) |  |
-| static readonly [PR_LANGUAGES](../../aspose.email.mapi/mapipropertytag/pr_languages) |  |
-| static readonly [PR_LANGUAGES_A](../../aspose.email.mapi/mapipropertytag/pr_languages_a) |  |
-| static readonly [PR_LANGUAGES_W](../../aspose.email.mapi/mapipropertytag/pr_languages_w) |  |
-| static readonly [PR_LANGUAGE_A](../../aspose.email.mapi/mapipropertytag/pr_language_a) |  |
-| static readonly [PR_LANGUAGE_W](../../aspose.email.mapi/mapipropertytag/pr_language_w) |  |
-| static readonly [PR_LAST_ACCESS_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_access_time) |  |
-| static readonly [PR_LAST_FULL_BACKUP](../../aspose.email.mapi/mapipropertytag/pr_last_full_backup) |  |
-| static readonly [PR_LAST_LOGOFF_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logoff_time) |  |
-| static readonly [PR_LAST_LOGON_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logon_time) |  |
-| static readonly [PR_LAST_MODIFICATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_modification_time) |  |
-| static readonly [PR_LAST_MODIFIER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_entryid) |  |
-| static readonly [PR_LAST_MODIFIER_NAME](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name) |  |
-| static readonly [PR_LAST_MODIFIER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_a) |  |
-| static readonly [PR_LAST_MODIFIER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_w) |  |
-| static readonly [PR_LAST_VERB_EXECUTED](../../aspose.email.mapi/mapipropertytag/pr_last_verb_executed) | 指定为与其相关的消息项执行的最后一个动词 |
-| static readonly [PR_LAST_VERB_EXECUTION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_verb_execution_time) | 包含执行最后一个动词的时间。 |
-| static readonly [PR_LATEST_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_latest_delivery_time) |  |
-| static readonly [PR_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_locale_id) |  |
-| static readonly [PR_LOCALITY](../../aspose.email.mapi/mapipropertytag/pr_locality) |  |
-| static readonly [PR_LOCALITY_A](../../aspose.email.mapi/mapipropertytag/pr_locality_a) |  |
-| static readonly [PR_LOCALITY_W](../../aspose.email.mapi/mapipropertytag/pr_locality_w) |  |
-| static readonly [PR_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_location) |  |
-| static readonly [PR_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_location_a) |  |
-| static readonly [PR_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_location_w) |  |
-| static readonly [PR_LONGTERM_ENTRYID_FROM_TABLE](../../aspose.email.mapi/mapipropertytag/pr_longterm_entryid_from_table) |  |
-| static readonly [PR_LTP_ROW_ID](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_id) | LTP 行 ID. |
-| static readonly [PR_LTP_ROW_VER](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_ver) | LTP 行版本 |
-| static readonly [PR_MAILBOX_OWNER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_entryid) |  |
-| static readonly [PR_MAILBOX_OWNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name) |  |
-| static readonly [PR_MAILBOX_OWNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_a) |  |
-| static readonly [PR_MAILBOX_OWNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_w) |  |
-| static readonly [PR_MAIL_PERMISSION](../../aspose.email.mapi/mapipropertytag/pr_mail_permission) |  |
-| static readonly [PR_MANAGER_NAME](../../aspose.email.mapi/mapipropertytag/pr_manager_name) |  |
-| static readonly [PR_MANAGER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_manager_name_a) |  |
-| static readonly [PR_MANAGER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_manager_name_w) |  |
-| static readonly [PR_MAPPING_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_mapping_signature) |  |
-| static readonly [PR_MDB_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_mdb_provider) |  |
-| static readonly [PR_MEMBER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_member_entryid) |  |
-| static readonly [PR_MEMBER_ID](../../aspose.email.mapi/mapipropertytag/pr_member_id) |  |
-| static readonly [PR_MEMBER_NAME](../../aspose.email.mapi/mapipropertytag/pr_member_name) |  |
-| static readonly [PR_MEMBER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_member_name_a) |  |
-| static readonly [PR_MEMBER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_member_name_w) |  |
-| static readonly [PR_MEMBER_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_member_rights) |  |
-| static readonly [PR_MESSAGE_ATTACHMENTS](../../aspose.email.mapi/mapipropertytag/pr_message_attachments) |  |
-| static readonly [PR_MESSAGE_CC_ME](../../aspose.email.mapi/mapipropertytag/pr_message_cc_me) |  |
-| static readonly [PR_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_message_class) |  |
-| static readonly [PR_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_message_class_a) |  |
-| static readonly [PR_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_message_class_w) |  |
-| static readonly [PR_MESSAGE_CODEPAGE](../../aspose.email.mapi/mapipropertytag/pr_message_codepage) |  |
-| static readonly [PR_MESSAGE_DELIVERY_ID](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_id) |  |
-| static readonly [PR_MESSAGE_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_time) |  |
-| static readonly [PR_MESSAGE_DOWNLOAD_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_download_time) |  |
-| static readonly [PR_MESSAGE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_message_flags) |  |
-| static readonly [PR_MESSAGE_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_message_locale_id) |  |
-| static readonly [PR_MESSAGE_PROCESSED](../../aspose.email.mapi/mapipropertytag/pr_message_processed) |  |
-| static readonly [PR_MESSAGE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_message_recipients) |  |
-| static readonly [PR_MESSAGE_RECIP_ME](../../aspose.email.mapi/mapipropertytag/pr_message_recip_me) |  |
-| static readonly [PR_MESSAGE_SECURITY_LABEL](../../aspose.email.mapi/mapipropertytag/pr_message_security_label) |  |
-| static readonly [PR_MESSAGE_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_message_site_name) |  |
-| static readonly [PR_MESSAGE_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_a) |  |
-| static readonly [PR_MESSAGE_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_w) |  |
-| static readonly [PR_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_message_size) |  |
-| static readonly [PR_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_message_size_extended) |  |
-| static readonly [PR_MESSAGE_SUBMISSION_ID](../../aspose.email.mapi/mapipropertytag/pr_message_submission_id) |  |
-| static readonly [PR_MESSAGE_TOKEN](../../aspose.email.mapi/mapipropertytag/pr_message_token) |  |
-| static readonly [PR_MESSAGE_TO_ME](../../aspose.email.mapi/mapipropertytag/pr_message_to_me) |  |
-| static readonly [PR_MHS_COMMON_NAME](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name) |  |
-| static readonly [PR_MHS_COMMON_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_a) |  |
-| static readonly [PR_MHS_COMMON_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_w) |  |
-| static readonly [PR_MIDDLE_NAME](../../aspose.email.mapi/mapipropertytag/pr_middle_name) |  |
-| static readonly [PR_MIDDLE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_middle_name_a) |  |
-| static readonly [PR_MIDDLE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_middle_name_w) |  |
-| static readonly [PR_MINI_ICON](../../aspose.email.mapi/mapipropertytag/pr_mini_icon) |  |
-| static readonly [PR_MOBILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number) |  |
-| static readonly [PR_MOBILE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_a) |  |
-| static readonly [PR_MOBILE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_w) |  |
-| static readonly [PR_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_modify_version) |  |
-| static readonly [PR_MOVE_TO_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_folder_entryid) |  |
-| static readonly [PR_MOVE_TO_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_store_entryid) |  |
-| static readonly [PR_MSG_BODY_ID](../../aspose.email.mapi/mapipropertytag/pr_msg_body_id) |  |
-| static readonly [PR_MSG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_msg_status) |  |
-| static readonly [PR_MTS_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_id) |  |
-| static readonly [PR_MTS_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_report_id) |  |
-| static readonly [PR_MTS_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_subject_id) |  |
-| static readonly [PR_NDR_DIAG_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_diag_code) |  |
-| static readonly [PR_NDR_REASON_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_reason_code) |  |
-| static readonly [PR_NEWSFEED_INFO](../../aspose.email.mapi/mapipropertytag/pr_newsfeed_info) |  |
-| static readonly [PR_NEWSGROUP_COMPONENT](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component) |  |
-| static readonly [PR_NEWSGROUP_COMPONENT_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_a) |  |
-| static readonly [PR_NEWSGROUP_COMPONENT_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_w) |  |
-| static readonly [PR_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name) |  |
-| static readonly [PR_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_a) |  |
-| static readonly [PR_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_w) |  |
-| static readonly [PR_NEWSGROUP_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_root_folder_entryid) |  |
-| static readonly [PR_NEW_SUBS_GET_AUTO_ADD](../../aspose.email.mapi/mapipropertytag/pr_new_subs_get_auto_add) |  |
-| static readonly [PR_NICKNAME](../../aspose.email.mapi/mapipropertytag/pr_nickname) |  |
-| static readonly [PR_NICKNAME_A](../../aspose.email.mapi/mapipropertytag/pr_nickname_a) |  |
-| static readonly [PR_NICKNAME_W](../../aspose.email.mapi/mapipropertytag/pr_nickname_w) |  |
-| static readonly [PR_NNTP_ARTICLE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_article_folder_entryid) |  |
-| static readonly [PR_NNTP_CONTROL_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_control_folder_entryid) |  |
-| static readonly [PR_NNTP_XREF](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref) |  |
-| static readonly [PR_NNTP_XREF_A](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_a) |  |
-| static readonly [PR_NNTP_XREF_W](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_w) |  |
-| static readonly [PR_NON_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_non_ipm_subtree_entryid) |  |
-| static readonly [PR_NON_RECEIPT_NOTIFICATION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_notification_requested) |  |
-| static readonly [PR_NON_RECEIPT_REASON](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_reason) |  |
-| static readonly [PR_NORMALIZED_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject) |  |
-| static readonly [PR_NORMALIZED_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_a) |  |
-| static readonly [PR_NORMALIZED_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_w) |  |
-| static readonly [PR_NORMAL_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size) |  |
-| static readonly [PR_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size_extended) |  |
-| static readonly [PR_NORMAL_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_normal_msg_w_attach_count) |  |
-| static readonly [PR_NT_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name) |  |
-| static readonly [PR_NT_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_a) |  |
-| static readonly [PR_NT_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_w) |  |
-| static readonly [PR_OBJECT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_object_type) |  |
-| static readonly [PR_OBSOLETED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_obsoleted_ipms) |  |
-| static readonly [PR_OFFICE2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number) |  |
-| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_a) |  |
-| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_w) |  |
-| static readonly [PR_OFFICE_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_office_location) |  |
-| static readonly [PR_OFFICE_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_office_location_a) |  |
-| static readonly [PR_OFFICE_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_office_location_w) |  |
-| static readonly [PR_OFFICE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number) |  |
-| static readonly [PR_OFFICE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_a) |  |
-| static readonly [PR_OFFICE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_w) |  |
-| static readonly [PR_OFFLINE_ADDRBOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_addrbook_entryid) |  |
-| static readonly [PR_OFFLINE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_offline_flags) |  |
-| static readonly [PR_OFFLINE_MESSAGE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_message_entryid) |  |
-| static readonly [PR_OLDEST_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_oldest_deleted_on) |  |
-| static readonly [PR_OOF_STATE](../../aspose.email.mapi/mapipropertytag/pr_oof_state) |  |
-| static readonly [PR_ORGANIZATIONAL_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number) |  |
-| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_a) |  |
-| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_w) |  |
-| static readonly [PR_ORG_EMAIL_ADDR](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr) |  |
-| static readonly [PR_ORG_EMAIL_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_a) |  |
-| static readonly [PR_ORG_EMAIL_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_w) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIPIENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recipient_name) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_a) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_w) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_a) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_w) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_entryid) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_a) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_w) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_a) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_w) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_author_entryid) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_author_name) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_a) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_w) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_author_search_key) |  |
-| static readonly [PR_ORIGINAL_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_delivery_time) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_w) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_w) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_display_name) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_w) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_original_display_to) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_w) |  |
-| static readonly [PR_ORIGINAL_EITS](../../aspose.email.mapi/mapipropertytag/pr_original_eits) |  |
-| static readonly [PR_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_entryid) |  |
-| static readonly [PR_ORIGINAL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_search_key) |  |
-| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype) |  |
-| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_a) |  |
-| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_w) |  |
-| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address) |  |
-| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_a) |  |
-| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_w) |  |
-| static readonly [PR_ORIGINAL_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sender_entryid) |  |
-| static readonly [PR_ORIGINAL_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name) |  |
-| static readonly [PR_ORIGINAL_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_a) |  |
-| static readonly [PR_ORIGINAL_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_w) |  |
-| static readonly [PR_ORIGINAL_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sender_search_key) |  |
-| static readonly [PR_ORIGINAL_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_original_sensitivity) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_a) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_w) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_a) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_w) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_entryid) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_a) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_w) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_search_key) |  |
-| static readonly [PR_ORIGINAL_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_original_subject) |  |
-| static readonly [PR_ORIGINAL_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_original_subject_a) |  |
-| static readonly [PR_ORIGINAL_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_original_subject_w) |  |
-| static readonly [PR_ORIGINAL_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_submit_time) |  |
-| static readonly [PR_ORIGINATING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originating_mta_certificate) |  |
-| static readonly [PR_ORIGINATOR_ADDR](../../aspose.email.mapi/mapipropertytag/pr_originator_addr) |  |
-| static readonly [PR_ORIGINATOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype) |  |
-| static readonly [PR_ORIGINATOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_a) |  |
-| static readonly [PR_ORIGINATOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_w) |  |
-| static readonly [PR_ORIGINATOR_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_a) |  |
-| static readonly [PR_ORIGINATOR_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_w) |  |
-| static readonly [PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_originator_and_dl_expansion_history) |  |
-| static readonly [PR_ORIGINATOR_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originator_certificate) |  |
-| static readonly [PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_delivery_report_requested) |  |
-| static readonly [PR_ORIGINATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originator_entryid) |  |
-| static readonly [PR_ORIGINATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_originator_name) |  |
-| static readonly [PR_ORIGINATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_originator_name_a) |  |
-| static readonly [PR_ORIGINATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_originator_name_w) |  |
-| static readonly [PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_non_delivery_report_requested) |  |
-| static readonly [PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_originator_requested_alternate_recipient) |  |
-| static readonly [PR_ORIGINATOR_RETURN_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originator_return_address) |  |
-| static readonly [PR_ORIGIN_CHECK](../../aspose.email.mapi/mapipropertytag/pr_origin_check) |  |
-| static readonly [PR_ORIG_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class) |  |
-| static readonly [PR_ORIG_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_a) |  |
-| static readonly [PR_ORIG_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_w) |  |
-| static readonly [PR_OST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_ost_encryption) |  |
-| static readonly [PR_OTHER_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_other_address_city) |  |
-| static readonly [PR_OTHER_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_a) |  |
-| static readonly [PR_OTHER_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_w) |  |
-| static readonly [PR_OTHER_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_other_address_country) |  |
-| static readonly [PR_OTHER_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_a) |  |
-| static readonly [PR_OTHER_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_w) |  |
-| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code) |  |
-| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_a) |  |
-| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_w) |  |
-| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box) |  |
-| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_a) |  |
-| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_w) |  |
-| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province) |  |
-| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_a) |  |
-| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_w) |  |
-| static readonly [PR_OTHER_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_other_address_street) |  |
-| static readonly [PR_OTHER_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_a) |  |
-| static readonly [PR_OTHER_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_w) |  |
-| static readonly [PR_OTHER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number) |  |
-| static readonly [PR_OTHER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_a) |  |
-| static readonly [PR_OTHER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_w) |  |
-| static readonly [PR_OUTBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn) |  |
-| static readonly [PR_OUTBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_a) |  |
-| static readonly [PR_OUTBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_w) |  |
-| static readonly [PR_OVERALL_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_age_limit) |  |
-| static readonly [PR_OVERALL_MSG_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_msg_age_limit) |  |
-| static readonly [PR_OWA_URL](../../aspose.email.mapi/mapipropertytag/pr_owa_url) |  |
-| static readonly [PR_OWA_URL_A](../../aspose.email.mapi/mapipropertytag/pr_owa_url_a) |  |
-| static readonly [PR_OWA_URL_W](../../aspose.email.mapi/mapipropertytag/pr_owa_url_w) |  |
-| static readonly [PR_OWNER_APPT_ID](../../aspose.email.mapi/mapipropertytag/pr_owner_appt_id) |  |
-| static readonly [PR_OWNER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_owner_count) |  |
-| static readonly [PR_OWN_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_own_store_entryid) |  |
-| static readonly [PR_P1_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_p1_content) |  |
-| static readonly [PR_P1_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_p1_content_type) |  |
-| static readonly [PR_PAGER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number) |  |
-| static readonly [PR_PAGER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_a) |  |
-| static readonly [PR_PAGER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_w) |  |
-| static readonly [PR_PARENT_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_parent_display) |  |
-| static readonly [PR_PARENT_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_parent_display_a) |  |
-| static readonly [PR_PARENT_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_parent_display_w) |  |
-| static readonly [PR_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_parent_entryid) |  |
-| static readonly [PR_PARENT_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_key) |  |
-| static readonly [PR_PARENT_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_source_key) |  |
-| static readonly [PR_PERSONAL_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page) |  |
-| static readonly [PR_PERSONAL_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_a) |  |
-| static readonly [PR_PERSONAL_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_w) |  |
-| static readonly [PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_bureau_fax_delivery) |  |
-| static readonly [PR_PHYSICAL_DELIVERY_MODE](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_mode) |  |
-| static readonly [PR_PHYSICAL_DELIVERY_REPORT_REQUEST](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_report_request) |  |
-| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address) |  |
-| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address_requested) |  |
-| static readonly [PR_PHYSICAL_FORWARDING_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_prohibited) |  |
-| static readonly [PR_PHYSICAL_RENDITION_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_physical_rendition_attributes) |  |
-| static readonly [PR_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_postal_address) |  |
-| static readonly [PR_POSTAL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_postal_address_a) |  |
-| static readonly [PR_POSTAL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_postal_address_w) |  |
-| static readonly [PR_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_postal_code) |  |
-| static readonly [PR_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_postal_code_a) |  |
-| static readonly [PR_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_postal_code_w) |  |
-| static readonly [PR_POST_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_entries) |  |
-| static readonly [PR_POST_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names) |  |
-| static readonly [PR_POST_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_a) |  |
-| static readonly [PR_POST_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_w) |  |
-| static readonly [PR_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_post_office_box) |  |
-| static readonly [PR_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_a) |  |
-| static readonly [PR_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_w) |  |
-| static readonly [PR_POST_REPLY_DENIED](../../aspose.email.mapi/mapipropertytag/pr_post_reply_denied) |  |
-| static readonly [PR_POST_REPLY_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_entries) |  |
-| static readonly [PR_POST_REPLY_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names) |  |
-| static readonly [PR_POST_REPLY_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_a) |  |
-| static readonly [PR_POST_REPLY_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_w) |  |
-| static readonly [PR_PREDECESSOR_CHANGE_LIST](../../aspose.email.mapi/mapipropertytag/pr_predecessor_change_list) |  |
-| static readonly [PR_PREFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name) |  |
-| static readonly [PR_PREFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_a) |  |
-| static readonly [PR_PREFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_w) |  |
-| static readonly [PR_PREPROCESS](../../aspose.email.mapi/mapipropertytag/pr_preprocess) |  |
-| static readonly [PR_PREVENT_MSG_CREATE](../../aspose.email.mapi/mapipropertytag/pr_prevent_msg_create) |  |
-| static readonly [PR_PREVIEW](../../aspose.email.mapi/mapipropertytag/pr_preview) |  |
-| static readonly [PR_PREVIEW_A](../../aspose.email.mapi/mapipropertytag/pr_preview_a) |  |
-| static readonly [PR_PREVIEW_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_preview_unread) |  |
-| static readonly [PR_PREVIEW_UNREAD_A](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_a) |  |
-| static readonly [PR_PREVIEW_UNREAD_W](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_w) |  |
-| static readonly [PR_PREVIEW_W](../../aspose.email.mapi/mapipropertytag/pr_preview_w) |  |
-| static readonly [PR_PRIMARY_CAPABILITY](../../aspose.email.mapi/mapipropertytag/pr_primary_capability) |  |
-| static readonly [PR_PRIMARY_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number) |  |
-| static readonly [PR_PRIMARY_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_a) |  |
-| static readonly [PR_PRIMARY_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_w) |  |
-| static readonly [PR_PRIMARY_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number) |  |
-| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_a) |  |
-| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_w) |  |
-| static readonly [PR_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_priority) |  |
-| static readonly [PR_PROFESSION](../../aspose.email.mapi/mapipropertytag/pr_profession) |  |
-| static readonly [PR_PROFESSION_A](../../aspose.email.mapi/mapipropertytag/pr_profession_a) |  |
-| static readonly [PR_PROFESSION_W](../../aspose.email.mapi/mapipropertytag/pr_profession_w) |  |
-| static readonly [PR_PROFILE_AB_FILES_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path) |  |
-| static readonly [PR_PROFILE_AB_FILES_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_a) |  |
-| static readonly [PR_PROFILE_AB_FILES_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_w) |  |
-| static readonly [PR_PROFILE_ADDR_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_addr_info) |  |
-| static readonly [PR_PROFILE_ALLPUB_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment) |  |
-| static readonly [PR_PROFILE_ALLPUB_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_a) |  |
-| static readonly [PR_PROFILE_ALLPUB_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_w) |  |
-| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name) |  |
-| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_a) |  |
-| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_w) |  |
-| static readonly [PR_PROFILE_AUTH_PACKAGE](../../aspose.email.mapi/mapipropertytag/pr_profile_auth_package) |  |
-| static readonly [PR_PROFILE_BINDING_ORDER](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order) |  |
-| static readonly [PR_PROFILE_BINDING_ORDER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_a) |  |
-| static readonly [PR_PROFILE_BINDING_ORDER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_w) |  |
-| static readonly [PR_PROFILE_CONFIG_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_config_flags) |  |
-| static readonly [PR_PROFILE_CONNECT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_connect_flags) |  |
-| static readonly [PR_PROFILE_FAVFLD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment) |  |
-| static readonly [PR_PROFILE_FAVFLD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_a) |  |
-| static readonly [PR_PROFILE_FAVFLD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_w) |  |
-| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name) |  |
-| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_a) |  |
-| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_w) |  |
-| static readonly [PR_PROFILE_HOME_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_a) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_ADDRS](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_addrs) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_a) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_w) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_w) |  |
-| static readonly [PR_PROFILE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox) |  |
-| static readonly [PR_PROFILE_MAILBOX_A](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_a) |  |
-| static readonly [PR_PROFILE_MAILBOX_W](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_w) |  |
-| static readonly [PR_PROFILE_MAX_RESTRICT](../../aspose.email.mapi/mapipropertytag/pr_profile_max_restrict) |  |
-| static readonly [PR_PROFILE_MOAB](../../aspose.email.mapi/mapipropertytag/pr_profile_moab) |  |
-| static readonly [PR_PROFILE_MOAB_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_a) |  |
-| static readonly [PR_PROFILE_MOAB_GUID](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid) |  |
-| static readonly [PR_PROFILE_MOAB_GUID_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_a) |  |
-| static readonly [PR_PROFILE_MOAB_GUID_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_w) |  |
-| static readonly [PR_PROFILE_MOAB_SEQ](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_seq) |  |
-| static readonly [PR_PROFILE_MOAB_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_w) |  |
-| static readonly [PR_PROFILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_name) |  |
-| static readonly [PR_PROFILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_name_a) |  |
-| static readonly [PR_PROFILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_name_w) |  |
-| static readonly [PR_PROFILE_OFFLINE_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_info) |  |
-| static readonly [PR_PROFILE_OFFLINE_STORE_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path) |  |
-| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_a) |  |
-| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_w) |  |
-| static readonly [PR_PROFILE_OPEN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_open_flags) |  |
-| static readonly [PR_PROFILE_OPTIONS_DATA](../../aspose.email.mapi/mapipropertytag/pr_profile_options_data) |  |
-| static readonly [PR_PROFILE_SECURE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_secure_mailbox) |  |
-| static readonly [PR_PROFILE_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_server) |  |
-| static readonly [PR_PROFILE_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_a) |  |
-| static readonly [PR_PROFILE_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn) |  |
-| static readonly [PR_PROFILE_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_a) |  |
-| static readonly [PR_PROFILE_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_w) |  |
-| static readonly [PR_PROFILE_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_w) |  |
-| static readonly [PR_PROFILE_TRANSPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_transport_flags) |  |
-| static readonly [PR_PROFILE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_profile_type) |  |
-| static readonly [PR_PROFILE_UI_STATE](../../aspose.email.mapi/mapipropertytag/pr_profile_ui_state) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_a) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_w) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_a) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_w) |  |
-| static readonly [PR_PROFILE_USER](../../aspose.email.mapi/mapipropertytag/pr_profile_user) |  |
-| static readonly [PR_PROFILE_USER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_user_a) |  |
-| static readonly [PR_PROFILE_USER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_user_w) |  |
-| static readonly [PR_PROFILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_profile_version) |  |
-| static readonly [PR_PROMOTE_PROP_ID_LIST](../../aspose.email.mapi/mapipropertytag/pr_promote_prop_id_list) |  |
-| static readonly [PR_PROOF_OF_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery) |  |
-| static readonly [PR_PROOF_OF_DELIVERY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery_requested) |  |
-| static readonly [PR_PROOF_OF_SUBMISSION](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission) |  |
-| static readonly [PR_PROOF_OF_SUBMISSION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission_requested) |  |
-| static readonly [PR_PROVIDER_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_provider_display) |  |
-| static readonly [PR_PROVIDER_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_provider_display_a) |  |
-| static readonly [PR_PROVIDER_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_provider_display_w) |  |
-| static readonly [PR_PROVIDER_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name) |  |
-| static readonly [PR_PROVIDER_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_a) |  |
-| static readonly [PR_PROVIDER_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_w) |  |
-| static readonly [PR_PROVIDER_ORDINAL](../../aspose.email.mapi/mapipropertytag/pr_provider_ordinal) |  |
-| static readonly [PR_PROVIDER_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_provider_submit_time) |  |
-| static readonly [PR_PROVIDER_UID](../../aspose.email.mapi/mapipropertytag/pr_provider_uid) |  |
-| static readonly [PR_PST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_pst_encryption) |  |
-| static readonly [PR_PST_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_pst_password) | 包含 PST 密码字符串的 CRC-32 哈希值。 如果属性存在且非零，则 PST 文件受密码保护。 |
-| static readonly [PR_PST_PATH](../../aspose.email.mapi/mapipropertytag/pr_pst_path) |  |
-| static readonly [PR_PST_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_pst_path_a) |  |
-| static readonly [PR_PST_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_pst_path_w) |  |
-| static readonly [PR_PST_PW_SZ_NEW](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new) |  |
-| static readonly [PR_PST_PW_SZ_NEW_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_a) |  |
-| static readonly [PR_PST_PW_SZ_NEW_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_w) |  |
-| static readonly [PR_PST_PW_SZ_OLD](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old) |  |
-| static readonly [PR_PST_PW_SZ_OLD_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_a) |  |
-| static readonly [PR_PST_PW_SZ_OLD_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_w) |  |
-| static readonly [PR_PST_REMEMBER_PW](../../aspose.email.mapi/mapipropertytag/pr_pst_remember_pw) |  |
-| static readonly [PR_PUBLIC_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_public_folder_entryid) |  |
-| static readonly [PR_PUBLISH_IN_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_publish_in_address_book) |  |
-| static readonly [PR_RADIO_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number) |  |
-| static readonly [PR_RADIO_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_a) |  |
-| static readonly [PR_RADIO_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype) |  |
-| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_a) |  |
-| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address) |  |
-| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_a) |  |
-| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_entryid) |  |
-| static readonly [PR_RCVD_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name) |  |
-| static readonly [PR_RCVD_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_a) |  |
-| static readonly [PR_RCVD_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_search_key) |  |
-| static readonly [PR_READ_RECEIPT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_entryid) |  |
-| static readonly [PR_READ_RECEIPT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_requested) |  |
-| static readonly [PR_READ_RECEIPT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_search_key) |  |
-| static readonly [PR_RECEIPT_TIME](../../aspose.email.mapi/mapipropertytag/pr_receipt_time) |  |
-| static readonly [PR_RECEIVED_BY_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype) |  |
-| static readonly [PR_RECEIVED_BY_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_a) |  |
-| static readonly [PR_RECEIVED_BY_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_w) |  |
-| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address) |  |
-| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_a) |  |
-| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_w) |  |
-| static readonly [PR_RECEIVED_BY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_received_by_entryid) |  |
-| static readonly [PR_RECEIVED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_received_by_name) |  |
-| static readonly [PR_RECEIVED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_a) |  |
-| static readonly [PR_RECEIVED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_w) |  |
-| static readonly [PR_RECEIVED_BY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_received_by_search_key) |  |
-| static readonly [PR_RECEIVE_FOLDER_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_receive_folder_settings) |  |
-| static readonly [PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE](../../aspose.email.mapi/mapipropertytag/pr_recipient_autoresponse_prop_response) |  |
-| static readonly [PR_RECIPIENT_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_recipient_certificate) |  |
-| static readonly [PR_RECIPIENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_recipient_flags) | 指定描述收件人状态的位字段。 |
-| static readonly [PR_RECIPIENT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_recipient_number) |  |
-| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice) |  |
-| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_A](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_a) |  |
-| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_W](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_w) |  |
-| static readonly [PR_RECIPIENT_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_assoc_msg_count) |  |
-| static readonly [PR_RECIPIENT_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_normal_msg_count) |  |
-| static readonly [PR_RECIPIENT_REASSIGNMENT_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_recipient_reassignment_prohibited) |  |
-| static readonly [PR_RECIPIENT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_status) |  |
-| static readonly [PR_RECIPIENT_TRACKSTATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus) |  |
-| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time) | 表示与会者响应的日期和时间。该值以 UTC. 指定 |
-| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_delivery) | 指示传递消息的日期和时间。该值以 UTC. 指定 |
-| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_READ](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_read) | 表示收件人阅读邮件的日期和时间。该值以 UTC. 指定 |
-| static readonly [PR_RECIPIENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_recipient_type) |  |
-| static readonly [PR_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_record_key) |  |
-| static readonly [PR_REDIRECTION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_redirection_history) |  |
-| static readonly [PR_REFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name) |  |
-| static readonly [PR_REFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_a) |  |
-| static readonly [PR_REFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_w) |  |
-| static readonly [PR_REGISTERED_MAIL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_registered_mail_type) |  |
-| static readonly [PR_RELATED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_related_ipms) |  |
-| static readonly [PR_REMOTE_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_remote_progress) |  |
-| static readonly [PR_REMOTE_PROGRESS_TEXT](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text) |  |
-| static readonly [PR_REMOTE_PROGRESS_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_a) |  |
-| static readonly [PR_REMOTE_PROGRESS_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_w) |  |
-| static readonly [PR_REMOTE_VALIDATE_OK](../../aspose.email.mapi/mapipropertytag/pr_remote_validate_ok) |  |
-| static readonly [PR_RENDERING_POSITION](../../aspose.email.mapi/mapipropertytag/pr_rendering_position) |  |
-| static readonly [PR_REPLICATION_ALWAYS_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_replication_always_interval) |  |
-| static readonly [PR_REPLICATION_MESSAGE_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_replication_message_priority) |  |
-| static readonly [PR_REPLICATION_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_replication_msg_size) |  |
-| static readonly [PR_REPLICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_replication_schedule) |  |
-| static readonly [PR_REPLICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_replication_style) |  |
-| static readonly [PR_REPLICA_LIST](../../aspose.email.mapi/mapipropertytag/pr_replica_list) |  |
-| static readonly [PR_REPLICA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_replica_server) |  |
-| static readonly [PR_REPLICA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_replica_server_a) |  |
-| static readonly [PR_REPLICA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_replica_server_w) |  |
-| static readonly [PR_REPLICA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_replica_version) |  |
-| static readonly [PR_REPLY_RECIPIENT_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_entries) |  |
-| static readonly [PR_REPLY_RECIPIENT_NAMES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names) |  |
-| static readonly [PR_REPLY_RECIPIENT_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_a) |  |
-| static readonly [PR_REPLY_RECIPIENT_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_w) |  |
-| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies) |  |
-| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_a) |  |
-| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_w) |  |
-| static readonly [PR_REPLY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_reply_requested) |  |
-| static readonly [PR_REPLY_TIME](../../aspose.email.mapi/mapipropertytag/pr_reply_time) |  |
-| static readonly [PR_REPORTING_DL_NAME](../../aspose.email.mapi/mapipropertytag/pr_reporting_dl_name) |  |
-| static readonly [PR_REPORTING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_reporting_mta_certificate) |  |
-| static readonly [PR_REPORT_DESTINATION_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_destination_entryid) |  |
-| static readonly [PR_REPORT_DESTINATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name) |  |
-| static readonly [PR_REPORT_DESTINATION_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_a) |  |
-| static readonly [PR_REPORT_DESTINATION_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_w) |  |
-| static readonly [PR_REPORT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_entryid) |  |
-| static readonly [PR_REPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_name) |  |
-| static readonly [PR_REPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_name_a) |  |
-| static readonly [PR_REPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_name_w) |  |
-| static readonly [PR_REPORT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_report_search_key) |  |
-| static readonly [PR_REPORT_TAG](../../aspose.email.mapi/mapipropertytag/pr_report_tag) |  |
-| static readonly [PR_REPORT_TEXT](../../aspose.email.mapi/mapipropertytag/pr_report_text) |  |
-| static readonly [PR_REPORT_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_report_text_a) |  |
-| static readonly [PR_REPORT_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_report_text_w) |  |
-| static readonly [PR_REPORT_TIME](../../aspose.email.mapi/mapipropertytag/pr_report_time) |  |
-| static readonly [PR_REQUESTED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_requested_delivery_method) |  |
-| static readonly [PR_RESOLVE_METHOD](../../aspose.email.mapi/mapipropertytag/pr_resolve_method) |  |
-| static readonly [PR_RESOURCE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_resource_flags) |  |
-| static readonly [PR_RESOURCE_METHODS](../../aspose.email.mapi/mapipropertytag/pr_resource_methods) |  |
-| static readonly [PR_RESOURCE_PATH](../../aspose.email.mapi/mapipropertytag/pr_resource_path) |  |
-| static readonly [PR_RESOURCE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_resource_path_a) |  |
-| static readonly [PR_RESOURCE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_resource_path_w) |  |
-| static readonly [PR_RESOURCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_resource_type) |  |
-| static readonly [PR_RESPONSE_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_response_requested) |  |
-| static readonly [PR_RESPONSIBILITY](../../aspose.email.mapi/mapipropertytag/pr_responsibility) |  |
-| static readonly [PR_RESTRICTION_COUNT](../../aspose.email.mapi/mapipropertytag/pr_restriction_count) |  |
-| static readonly [PR_RETENTION_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_retention_age_limit) |  |
-| static readonly [PR_RETURNED_IPM](../../aspose.email.mapi/mapipropertytag/pr_returned_ipm) |  |
-| static readonly [PR_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_rights) |  |
-| static readonly [PR_ROWID](../../aspose.email.mapi/mapipropertytag/pr_rowid) |  |
-| static readonly [PR_ROW_TYPE](../../aspose.email.mapi/mapipropertytag/pr_row_type) |  |
-| static readonly [PR_RTF_COMPRESSED](../../aspose.email.mapi/mapipropertytag/pr_rtf_compressed) |  |
-| static readonly [PR_RTF_IN_SYNC](../../aspose.email.mapi/mapipropertytag/pr_rtf_in_sync) |  |
-| static readonly [PR_RTF_SYNC_BODY_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_count) |  |
-| static readonly [PR_RTF_SYNC_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_crc) |  |
-| static readonly [PR_RTF_SYNC_BODY_TAG](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag) |  |
-| static readonly [PR_RTF_SYNC_BODY_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_a) |  |
-| static readonly [PR_RTF_SYNC_BODY_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_w) |  |
-| static readonly [PR_RTF_SYNC_PREFIX_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_prefix_count) |  |
-| static readonly [PR_RTF_SYNC_TRAILING_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_trailing_count) |  |
-| static readonly [PR_RULES_DATA](../../aspose.email.mapi/mapipropertytag/pr_rules_data) |  |
-| static readonly [PR_RULES_TABLE](../../aspose.email.mapi/mapipropertytag/pr_rules_table) |  |
-| static readonly [PR_RULE_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_rule_actions) |  |
-| static readonly [PR_RULE_ACTION_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_rule_action_number) |  |
-| static readonly [PR_RULE_ACTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_rule_action_type) |  |
-| static readonly [PR_RULE_CONDITION](../../aspose.email.mapi/mapipropertytag/pr_rule_condition) |  |
-| static readonly [PR_RULE_ERROR](../../aspose.email.mapi/mapipropertytag/pr_rule_error) |  |
-| static readonly [PR_RULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rule_folder_entryid) |  |
-| static readonly [PR_RULE_ID](../../aspose.email.mapi/mapipropertytag/pr_rule_id) |  |
-| static readonly [PR_RULE_IDS](../../aspose.email.mapi/mapipropertytag/pr_rule_ids) |  |
-| static readonly [PR_RULE_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_rule_level) |  |
-| static readonly [PR_RULE_NAME](../../aspose.email.mapi/mapipropertytag/pr_rule_name) |  |
-| static readonly [PR_RULE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rule_name_a) |  |
-| static readonly [PR_RULE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rule_name_w) |  |
-| static readonly [PR_RULE_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_rule_provider) |  |
-| static readonly [PR_RULE_PROVIDER_A](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_a) |  |
-| static readonly [PR_RULE_PROVIDER_DATA](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_data) |  |
-| static readonly [PR_RULE_PROVIDER_W](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_w) |  |
-| static readonly [PR_RULE_SEQUENCE](../../aspose.email.mapi/mapipropertytag/pr_rule_sequence) |  |
-| static readonly [PR_RULE_STATE](../../aspose.email.mapi/mapipropertytag/pr_rule_state) |  |
-| static readonly [PR_RULE_TRIGGER_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_rule_trigger_history) |  |
-| static readonly [PR_RULE_USER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_rule_user_flags) |  |
-| static readonly [PR_SCHEDULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_schedule_folder_entryid) |  |
-| static readonly [PR_SEARCH](../../aspose.email.mapi/mapipropertytag/pr_search) |  |
-| static readonly [PR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_search_key) |  |
-| static readonly [PR_SECURE_IN_SITE](../../aspose.email.mapi/mapipropertytag/pr_secure_in_site) |  |
-| static readonly [PR_SECURE_ORIGINATION](../../aspose.email.mapi/mapipropertytag/pr_secure_origination) |  |
-| static readonly [PR_SECURITY](../../aspose.email.mapi/mapipropertytag/pr_security) |  |
-| static readonly [PR_SELECTABLE](../../aspose.email.mapi/mapipropertytag/pr_selectable) |  |
-| static readonly [PR_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype) |  |
-| static readonly [PR_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_a) |  |
-| static readonly [PR_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_w) |  |
-| static readonly [PR_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address) |  |
-| static readonly [PR_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_a) |  |
-| static readonly [PR_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_w) |  |
-| static readonly [PR_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sender_entryid) |  |
-| static readonly [PR_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_sender_name) |  |
-| static readonly [PR_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sender_name_a) |  |
-| static readonly [PR_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sender_name_w) |  |
-| static readonly [PR_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sender_search_key) |  |
-| static readonly [PR_SENDER_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address) |  |
-| static readonly [PR_SENDER_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_a) |  |
-| static readonly [PR_SENDER_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_w) |  |
-| static readonly [PR_SEND_INTERNET_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_send_internet_encoding) |  |
-| static readonly [PR_SEND_RICH_INFO](../../aspose.email.mapi/mapipropertytag/pr_send_rich_info) |  |
-| static readonly [PR_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_sensitivity) |  |
-| static readonly [PR_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sentmail_entryid) |  |
-| static readonly [PR_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype) |  |
-| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_a) |  |
-| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_w) |  |
-| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address) |  |
-| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_a) |  |
-| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_w) |  |
-| static readonly [PR_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_entryid) |  |
-| static readonly [PR_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name) |  |
-| static readonly [PR_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_a) |  |
-| static readonly [PR_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_w) |  |
-| static readonly [PR_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_search_key) |  |
-| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address) |  |
-| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_a) |  |
-| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_w) |  |
-| static readonly [PR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_services) |  |
-| static readonly [PR_SERVICE_DELETE_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_delete_files) |  |
-| static readonly [PR_SERVICE_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name) |  |
-| static readonly [PR_SERVICE_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_a) |  |
-| static readonly [PR_SERVICE_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_w) |  |
-| static readonly [PR_SERVICE_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name) |  |
-| static readonly [PR_SERVICE_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_a) |  |
-| static readonly [PR_SERVICE_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_w) |  |
-| static readonly [PR_SERVICE_EXTRA_UIDS](../../aspose.email.mapi/mapipropertytag/pr_service_extra_uids) |  |
-| static readonly [PR_SERVICE_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_name) |  |
-| static readonly [PR_SERVICE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_name_a) |  |
-| static readonly [PR_SERVICE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_name_w) |  |
-| static readonly [PR_SERVICE_SUPPORT_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_support_files) |  |
-| static readonly [PR_SERVICE_UID](../../aspose.email.mapi/mapipropertytag/pr_service_uid) |  |
-| static readonly [PR_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_smtp_address) |  |
-| static readonly [PR_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_smtp_address_w) |  |
-| static readonly [PR_SORT_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_sort_locale_id) |  |
-| static readonly [PR_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_source_key) |  |
-| static readonly [PR_SPLUS_FREE_BUSY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_splus_free_busy_entryid) |  |
-| static readonly [PR_SPOOLER_STATUS](../../aspose.email.mapi/mapipropertytag/pr_spooler_status) |  |
-| static readonly [PR_SPOUSE_NAME](../../aspose.email.mapi/mapipropertytag/pr_spouse_name) |  |
-| static readonly [PR_SPOUSE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_a) |  |
-| static readonly [PR_SPOUSE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_w) |  |
-| static readonly [PR_START_DATE](../../aspose.email.mapi/mapipropertytag/pr_start_date) |  |
-| static readonly [PR_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_state_or_province) |  |
-| static readonly [PR_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_a) |  |
-| static readonly [PR_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_w) |  |
-| static readonly [PR_STATUS](../../aspose.email.mapi/mapipropertytag/pr_status) |  |
-| static readonly [PR_STATUS_CODE](../../aspose.email.mapi/mapipropertytag/pr_status_code) |  |
-| static readonly [PR_STATUS_STRING](../../aspose.email.mapi/mapipropertytag/pr_status_string) |  |
-| static readonly [PR_STATUS_STRING_A](../../aspose.email.mapi/mapipropertytag/pr_status_string_a) |  |
-| static readonly [PR_STATUS_STRING_W](../../aspose.email.mapi/mapipropertytag/pr_status_string_w) |  |
-| static readonly [PR_STORAGE_LIMIT_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_storage_limit_information) |  |
-| static readonly [PR_STORAGE_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_storage_quota_limit) |  |
-| static readonly [PR_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_store_entryid) |  |
-| static readonly [PR_STORE_OFFLINE](../../aspose.email.mapi/mapipropertytag/pr_store_offline) |  |
-| static readonly [PR_STORE_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_store_providers) |  |
-| static readonly [PR_STORE_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_store_record_key) |  |
-| static readonly [PR_STORE_SLOWLINK](../../aspose.email.mapi/mapipropertytag/pr_store_slowlink) |  |
-| static readonly [PR_STORE_STATE](../../aspose.email.mapi/mapipropertytag/pr_store_state) |  |
-| static readonly [PR_STORE_SUPPORT_MASK](../../aspose.email.mapi/mapipropertytag/pr_store_support_mask) |  |
-| static readonly [PR_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_street_address) |  |
-| static readonly [PR_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_street_address_a) |  |
-| static readonly [PR_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_street_address_w) |  |
-| static readonly [PR_SUBFOLDERS](../../aspose.email.mapi/mapipropertytag/pr_subfolders) |  |
-| static readonly [PR_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_subject) |  |
-| static readonly [PR_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_subject_a) |  |
-| static readonly [PR_SUBJECT_IPM](../../aspose.email.mapi/mapipropertytag/pr_subject_ipm) |  |
-| static readonly [PR_SUBJECT_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix) |  |
-| static readonly [PR_SUBJECT_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_a) |  |
-| static readonly [PR_SUBJECT_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_w) |  |
-| static readonly [PR_SUBJECT_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_subject_trace_info) |  |
-| static readonly [PR_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_subject_w) |  |
-| static readonly [PR_SUBMIT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_submit_flags) |  |
-| static readonly [PR_SUPERSEDES](../../aspose.email.mapi/mapipropertytag/pr_supersedes) |  |
-| static readonly [PR_SUPERSEDES_A](../../aspose.email.mapi/mapipropertytag/pr_supersedes_a) |  |
-| static readonly [PR_SUPERSEDES_W](../../aspose.email.mapi/mapipropertytag/pr_supersedes_w) |  |
-| static readonly [PR_SUPPLEMENTARY_INFO](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info) |  |
-| static readonly [PR_SUPPLEMENTARY_INFO_A](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_a) |  |
-| static readonly [PR_SUPPLEMENTARY_INFO_W](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_w) |  |
-| static readonly [PR_SURNAME](../../aspose.email.mapi/mapipropertytag/pr_surname) |  |
-| static readonly [PR_SURNAME_A](../../aspose.email.mapi/mapipropertytag/pr_surname_a) |  |
-| static readonly [PR_SURNAME_W](../../aspose.email.mapi/mapipropertytag/pr_surname_w) |  |
-| static readonly [PR_SVR_GENERATING_QUOTA_MSG](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg) |  |
-| static readonly [PR_SVR_GENERATING_QUOTA_MSG_A](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_a) |  |
-| static readonly [PR_SVR_GENERATING_QUOTA_MSG_W](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_w) |  |
-| static readonly [PR_SWAPPED_TODO_DATA](../../aspose.email.mapi/mapipropertytag/pr_swapped_todo_data) | 维护不影响消息对象的标记状态的第二组属性值。 |
-| static readonly [PR_SYNCHRONIZE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_synchronize_flags) |  |
-| static readonly [PR_SYS_CONFIG_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sys_config_folder_entryid) |  |
-| static readonly [PR_TELEX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_telex_number) |  |
-| static readonly [PR_TELEX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_telex_number_a) |  |
-| static readonly [PR_TELEX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_telex_number_w) |  |
-| static readonly [PR_TEMPLATEID](../../aspose.email.mapi/mapipropertytag/pr_templateid) |  |
-| static readonly [PR_TEST_LINE_SPEED](../../aspose.email.mapi/mapipropertytag/pr_test_line_speed) |  |
-| static readonly [PR_TITLE](../../aspose.email.mapi/mapipropertytag/pr_title) |  |
-| static readonly [PR_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_title_a) |  |
-| static readonly [PR_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_title_w) |  |
-| static readonly [PR_TNEF_CORRELATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_tnef_correlation_key) |  |
-| static readonly [PR_TODO_ITEM_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_todo_item_flags) | 表示待办事项的标记条件。 |
-| static readonly [PR_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_trace_info) |  |
-| static readonly [PR_TRANSFER_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_transfer_enabled) |  |
-| static readonly [PR_TRANSMITABLE_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name) |  |
-| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_a) |  |
-| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_w) |  |
-| static readonly [PR_TRANSPORT_KEY](../../aspose.email.mapi/mapipropertytag/pr_transport_key) |  |
-| static readonly [PR_TRANSPORT_MESSAGE_HEADERS](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers) |  |
-| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_A](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_a) |  |
-| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_W](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_w) |  |
-| static readonly [PR_TRANSPORT_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_transport_providers) |  |
-| static readonly [PR_TRANSPORT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_transport_status) |  |
-| static readonly [PR_TTYTDD_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number) |  |
-| static readonly [PR_TTYTDD_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_a) |  |
-| static readonly [PR_TTYTDD_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_w) |  |
-| static readonly [PR_TYPE_OF_MTS_USER](../../aspose.email.mapi/mapipropertytag/pr_type_of_mts_user) |  |
-| static readonly [PR_USER_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_certificate) |  |
-| static readonly [PR_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_user_entryid) |  |
-| static readonly [PR_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_user_name) |  |
-| static readonly [PR_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_user_name_a) |  |
-| static readonly [PR_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_user_name_w) |  |
-| static readonly [PR_USER_X509_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_x509_certificate) |  |
-| static readonly [PR_VALID_FOLDER_MASK](../../aspose.email.mapi/mapipropertytag/pr_valid_folder_mask) |  |
-| static readonly [PR_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_views_entryid) |  |
-| static readonly [PR_WEDDING_ANNIVERSARY](../../aspose.email.mapi/mapipropertytag/pr_wedding_anniversary) |  |
-| static readonly [PR_X400_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_content_type) |  |
-| static readonly [PR_X400_DEFERRED_DELIVERY_CANCEL](../../aspose.email.mapi/mapipropertytag/pr_x400_deferred_delivery_cancel) |  |
-| static readonly [PR_X400_ENVELOPE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_envelope_type) |  |
-| static readonly [PR_XPOS](../../aspose.email.mapi/mapipropertytag/pr_xpos) |  |
-| static readonly [PR_YPOS](../../aspose.email.mapi/mapipropertytag/pr_ypos) |  |
+| static readonly [PidTagUrlName](../../aspose.email.mapi/mapipropertytag/pidtagurlname/) | PidTagUrlName MAPI 属性的标签。属性标签：0x6707001E (PT_STRING8)。 |
+| static readonly [PR_7BIT_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name/) | PR_7BIT_DISPLAY_NAME 属性包含消息用户名称的 7 位 ASCII 版本。 |
+| static readonly [PR_7BIT_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_a/) | PR_7BIT_DISPLAY_NAME 的 ASCII 对等体。 |
+| static readonly [PR_7BIT_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_w/) | PR_7BIT_DISPLAY_NAME 的 Unicode 对等体。 |
+| static readonly [PR_ABSTRACT](../../aspose.email.mapi/mapipropertytag/pr_abstract/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FDA001E (PT_STRING8)。 |
+| static readonly [PR_ABSTRACT_A](../../aspose.email.mapi/mapipropertytag/pr_abstract_a/) | `PR_ABSTRACT` 的 ANSI 形式。属性标签：0x3FDA001E (PT_STRING8)。 |
+| static readonly [PR_ABSTRACT_W](../../aspose.email.mapi/mapipropertytag/pr_abstract_w/) | Unicode 形式的 [`PR_ABSTRACT`](./pr_abstract/)。属性标签: 0x3FDA001F (PT_UNICODE)。 |
+| static readonly [PR_AB_DEFAULT_DIR](../../aspose.email.mapi/mapipropertytag/pr_ab_default_dir/) | PR_AB_DEFAULT_DIR 属性包含要首先向用户显示的地址簿容器的条目标识符。 |
+| static readonly [PR_AB_DEFAULT_PAB](../../aspose.email.mapi/mapipropertytag/pr_ab_default_pab/) | PR_AB_DEFAULT_PAB 属性包含用作个人地址簿的地址簿容器的条目标识符。 |
+| static readonly [PR_AB_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_ab_providers/) | PR_AB_PROVIDERS 属性包含当前配置文件中地址簿提供程序的标识符列表。 |
+| static readonly [PR_AB_PROVIDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ab_provider_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x36150102 (PT_BINARY)。 |
+| static readonly [PR_AB_SEARCH_PATH](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D051102 (PT_MV_BINARY)。 |
+| static readonly [PR_AB_SEARCH_PATH_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path_update/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D110102 (PT_BINARY)。 |
+| static readonly [PR_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_access/) | 指示客户端对该对象可用的操作。规范名称: PidTagAccess。属性标签: 0x0FF40003 (PT_LONG)。 |
+| static readonly [PR_ACCESS_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_access_level/) | 指示客户端对该对象的访问级别。规范名称: PidTagAccessLevel。属性标签: 0x0FF70003 (PT_LONG)。 |
+| static readonly [PR_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_account/) | 包含地址簿对象的别名，即可用于标识该对象的替代名称。规范名称: PidTagAccount。属性标签: 0x3A00001E (PT_STRING8)。 |
+| static readonly [PR_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_account_a/) | ANSI 形式的 [`PR_ACCOUNT`](./pr_account/)。属性标签: 0x3A00001E (PT_STRING8)。 |
+| static readonly [PR_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_account_w/) | Unicode 形式的 [`PR_ACCOUNT`](./pr_account/)。属性标签: 0x3A00001F (PT_UNICODE)。 |
+| static readonly [PR_ACKNOWLEDGEMENT_MODE](../../aspose.email.mapi/mapipropertytag/pr_acknowledgement_mode/) | 描述用于检索地址簿信息的模板中的控件。规范名称: PidTagTemplateData。属性标签: 0x00010003 (PT_LONG)。 |
+| static readonly [PR_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_acl_data/) | 包含文件夹的权限列表。规范名称: PidTagAccessControlListData。属性标签: 0x3FE00102 (PT_BINARY)。 |
+| static readonly [PR_ACL_TABLE](../../aspose.email.mapi/mapipropertytag/pr_acl_table/) | 包含文件夹的权限列表。规范名称: PidTagAccessControlListData。属性标签: 0x3FE0000D (PT_OBJECT)。 |
+| static readonly [PR_ACTIVE_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_active_user_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66520102 (PT_BINARY)。 |
+| static readonly [PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_addrbook_for_local_site_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66260102 (PT_BINARY)。 |
+| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3FE8001E (PT_STRING8)。 |
+| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_a/) | ANSI 形式的 [`PR_ADDRESS_BOOK_DISPLAY_NAME`](./pr_address_book_display_name/)。属性标签: 0x3FE8001E (PT_STRING8)。 |
+| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_w/) | Unicode 形式的 [`PR_ADDRESS_BOOK_DISPLAY_NAME`](./pr_address_book_display_name/)。属性标签: 0x3FE8001F (PT_UNICODE)。 |
+| static readonly [PR_ADDRESS_BOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_address_book_entryid/) | 包含指向公共文件夹的目录对象的名称服务 EntryID。规范名称: PidTagAddressBookEntryId。属性标签: 0x663B0102 (PT_BINARY)。 |
+| static readonly [PR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_addrtype/) | 包含消息对象的电子邮件地址类型。规范名称: PidTagAddressType。属性标签: 0x3002001E (PT_STRING8)。 |
+| static readonly [PR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_addrtype_a/) | ANSI 形式的 [`PR_ADDRTYPE`](./pr_addrtype/)。属性标签: 0x3002001E (PT_STRING8)。 |
+| static readonly [PR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_addrtype_w/) | Unicode 形式的 [`PR_ADDRTYPE`](./pr_addrtype/)。属性标签: 0x3002001F (PT_UNICODE)。 |
+| static readonly [PR_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3A010102 (PT_BINARY)。 |
+| static readonly [PR_ALTERNATE_RECIPIENT_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient_allowed/) | 指定发送者是否允许自动转发该消息。规范名称：PidTagAlternateRecipientAllowed。属性标签：0x0002000B (PT_BOOLEAN)。 |
+| static readonly [PR_ANR](../../aspose.email.mapi/mapipropertytag/pr_anr/) | 包含在模糊名称解析中使用的过滤值。规范名称：PidTagAnr。属性标签：0x360C001E (PT_STRING8)。 |
+| static readonly [PR_ANR_A](../../aspose.email.mapi/mapipropertytag/pr_anr_a/) | [`PR_ANR`](./pr_anr/) 的 ANSI 形式。属性标签：0x360C001E (PT_STRING8)。 |
+| static readonly [PR_ANR_W](../../aspose.email.mapi/mapipropertytag/pr_anr_w/) | [`PR_ANR`](./pr_anr/) 的 Unicode 形式。属性标签：0x360C001F (PT_UNICODE)。 |
+| static readonly [PR_ARRIVAL_TIME](../../aspose.email.mapi/mapipropertytag/pr_arrival_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x665F0040 (PT_SYSTIME)。 |
+| static readonly [PR_ASSISTANT](../../aspose.email.mapi/mapipropertytag/pr_assistant/) | 包含邮件用户的行政助理的姓名。规范名称：PidTagAssistant。属性标签：0x3A30001E (PT_STRING8)。 |
+| static readonly [PR_ASSISTANT_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_a/) | [`PR_ASSISTANT`](./pr_assistant/) 的 ANSI 形式。属性标签：0x3A30001E (PT_STRING8)。 |
+| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number/) | 包含邮件用户的行政助理的电话号码。规范名称：PidTagAssistantTelephoneNumber。属性标签：0x3A2E001E (PT_STRING8)。 |
+| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_a/) | [`PR_ASSISTANT_TELEPHONE_NUMBER`](./pr_assistant_telephone_number/) 的 ANSI 形式。属性标签：0x3A2E001E (PT_STRING8)。 |
+| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_w/) | [`PR_ASSISTANT_TELEPHONE_NUMBER`](./pr_assistant_telephone_number/) 的 Unicode 形式。属性标签：0x3A2E001F (PT_UNICODE)。 |
+| static readonly [PR_ASSISTANT_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_w/) | [`PR_ASSISTANT`](./pr_assistant/) 的 Unicode 形式。属性标签：0x3A30001F (PT_UNICODE)。 |
+| static readonly [PR_ASSOC_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_content_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x36170003 (PT_LONG)。 |
+| static readonly [PR_ASSOC_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B40003 (PT_LONG)。 |
+| static readonly [PR_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size_extended/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B40014 (PT_LONGLONG)。 |
+| static readonly [PR_ASSOC_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_msg_w_attach_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66AE0003 (PT_LONG)。 |
+| static readonly [PR_ATTACHMENT_CONTACTPHOTO](../../aspose.email.mapi/mapipropertytag/pr_attachment_contactphoto/) | 指示联系人照片附件已附加到 Contact 对象。规范名称：PidTagAttachmentContactPhoto。属性标签：0x7FFF000B (PT_BOOLEAN)。 |
+| static readonly [PR_ATTACHMENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attachment_flags/) | 指示对 Attachment 对象的特殊处理。规范名称：PidTagAttachmentFlags。属性标签：0x7FFD0003 (PT_LONG)。 |
+| static readonly [PR_ATTACHMENT_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_attachment_hidden/) | 指示 Attachment 对象是否对最终用户隐藏。规范名称：PidTagAttachmentHidden。属性标签：0x7FFE000B (PT_BOOLEAN)。 |
+| static readonly [PR_ATTACHMENT_X400_PARAMETERS](../../aspose.email.mapi/mapipropertytag/pr_attachment_x400_parameters/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x37000102 (PT_BINARY)。 |
+| static readonly [PR_ATTACH_ADDITIONAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_attach_additional_info/) | 包含附件编码信息。规范名称：PidTagAttachAdditionalInformation。属性标签：0x370F0102 (PT_BINARY)。 |
+| static readonly [PR_ATTACH_CONTENT_ID](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id/) | 包含 MIME 消息附件的内容标识头。此属性用于 MHTML 支持。 |
+| static readonly [PR_ATTACH_CONTENT_ID_A](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_a/) | 包含 MIME 消息附件的内容标识头。此属性用于 MHTML 支持。非 Unicode 编译。 |
+| static readonly [PR_ATTACH_CONTENT_ID_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_w/) | 包含 MIME 消息附件的内容标识头。此属性用于 MHTML 支持。Unicode 编译。 |
+| static readonly [PR_ATTACH_CONTENT_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_attach_content_location/) | 包含与 Message 对象的 HTML 正文中相应引用匹配的相对或完整 URI。规范名称：PidTagAttachContentLocation。属性标签：0x3713001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_CONTENT_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_location_w/) | [`PR_ATTACH_CONTENT_LOCATION`](./pr_attach_content_location/) 的 Unicode 形式。属性标签：0x3713001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_DATA_BIN](../../aspose.email.mapi/mapipropertytag/pr_attach_data_bin/) | 包含要附加的文件内容。规范名称：PidTagAttachDataBinary。属性标签：0x37010102 (PT_BINARY)。 |
+| static readonly [PR_ATTACH_DATA_OBJ](../../aspose.email.mapi/mapipropertytag/pr_attach_data_obj/) | 包含以应用程序特定格式表示的附件对象的二进制表示。规范名称：PidTagAttachDataObject。属性标签：0x3701000D (PT_OBJECT)。 |
+| static readonly [PR_ATTACH_DISPOSITION](../../aspose.email.mapi/mapipropertytag/pr_attach_disposition/) | 包含附件的 Content-Disposition MIME 头的值。 |
+| static readonly [PR_ATTACH_DISPOSITION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_disposition_w/) | [`PR_ATTACH_DISPOSITION`](./pr_attach_disposition/) 的 Unicode 形式。 |
+| static readonly [PR_ATTACH_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_attach_encoding/) | 包含关于附件对象的编码信息。规范名称：PidTagAttachEncoding。属性标签：0x37020102 (PT_BINARY)。 |
+| static readonly [PR_ATTACH_EXTENSION](../../aspose.email.mapi/mapipropertytag/pr_attach_extension/) | 包含指示附件文档类型的文件扩展名。规范名称：PidTagAttachExtension。属性标签：0x3703001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_EXTENSION_A](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_a/) | [`PR_ATTACH_EXTENSION`](./pr_attach_extension/) 的 ANSI 形式。属性标签：0x3703001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_EXTENSION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_w/) | [`PR_ATTACH_EXTENSION`](./pr_attach_extension/) 的 Unicode 形式。属性标签：0x3703001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_filename/) | 包含 PidTagAttachLongFilename 属性的 8.3 名称（第 2.586 节）。规范名称：PidTagAttachFilename。属性标签：0x3704001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_a/) | [`PR_ATTACH_FILENAME`](./pr_attach_filename/) 的 ANSI 形式。属性标签：0x3704001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_w/) | [`PR_ATTACH_FILENAME`](./pr_attach_filename/) 的 Unicode 形式。属性标签：0x3704001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attach_flags/) | 包含附件标志的位掩码。 |
+| static readonly [PR_ATTACH_LONG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename/) | 包含附件对象的完整文件名和扩展名。规范名称：PidTagAttachLongFilename。属性标签：0x3707001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_LONG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_a/) | [`PR_ATTACH_LONG_FILENAME`](./pr_attach_long_filename/) 的 ANSI 形式。属性标签：0x3707001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_LONG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_w/) | [`PR_ATTACH_LONG_FILENAME`](./pr_attach_long_filename/) 的 Unicode 形式。属性标签：0x3707001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_LONG_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname/) | 包含完整限定的路径及带扩展名的文件名。规范名称：PidTagAttachLongPathname。属性标签：0x370D001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_LONG_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_a/) | [`PR_ATTACH_LONG_PATHNAME`](./pr_attach_long_pathname/) 的 ANSI 形式。属性标签：0x370D001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_LONG_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_w/) | [`PR_ATTACH_LONG_PATHNAME`](./pr_attach_long_pathname/) 的 Unicode 形式。属性标签：0x370D001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_METHOD](../../aspose.email.mapi/mapipropertytag/pr_attach_method/) | 表示访问附件内容的方式。规范名称：PidTagAttachMethod。属性标签：0x37050003 (PT_LONG)。 |
+| static readonly [PR_ATTACH_MIME_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag/) | 包含 content-type MIME 头。规范名称：PidTagAttachMimeTag。属性标签：0x370E001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_MIME_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_a/) | [`PR_ATTACH_MIME_TAG`](./pr_attach_mime_tag/) 的 ANSI 形式。属性标签：0x370E001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_MIME_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_w/) | [`PR_ATTACH_MIME_TAG`](./pr_attach_mime_tag/) 的 Unicode 形式。属性标签：0x370E001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_NUM](../../aspose.email.mapi/mapipropertytag/pr_attach_num/) | 标识其所在消息对象中的附件对象。规范名称：PidTagAttachNumber。属性标签：0x0E210003 (PT_LONG)。 |
+| static readonly [PR_ATTACH_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_assoc_msg_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B20003 (PT_LONG)。 |
+| static readonly [PR_ATTACH_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_normal_msg_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B10003 (PT_LONG)。 |
+| static readonly [PR_ATTACH_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname/) | 包含 PidTagAttachLongPathname 属性的 8.3 名称（第 2.587 节）。规范名称：PidTagAttachPathname。属性标签：0x3708001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_a/) | [`PR_ATTACH_PATHNAME`](./pr_attach_pathname/) 的 ANSI 形式。属性标签：0x3708001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_w/) | [`PR_ATTACH_PATHNAME`](./pr_attach_pathname/) 的 Unicode 形式。属性标签：0x3708001F (PT_UNICODE)。 |
+| static readonly [PR_ATTACH_RENDERING](../../aspose.email.mapi/mapipropertytag/pr_attach_rendering/) | 包含一个 Windows Metafile（如 [MS-WMF] 中所指定），用于 Attachment 对象。规范名称：PidTagAttachRendering。属性标签：0x37090102 (PT_BINARY)。 |
+| static readonly [PR_ATTACH_SIZE](../../aspose.email.mapi/mapipropertytag/pr_attach_size/) | 包含在服务器上 Attachment 对象占用的大小（以字节为单位）。规范名称：PidTagAttachSize。属性标签：0x0E200003 (PT_LONG)。 |
+| static readonly [PR_ATTACH_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_tag/) | 包含提供 Attachment 对象数据的应用程序的标识信息。规范名称：PidTagAttachTag。属性标签：0x370A0102 (PT_BINARY)。 |
+| static readonly [PR_ATTACH_TRANSPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name/) | 包含附件文件的名称，已修改以便与 TNEF 消息关联。规范名称：PidTagAttachTransportName。属性标签：0x370C001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_TRANSPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_a/) | [`PR_ATTACH_TRANSPORT_NAME`](./pr_attach_transport_name/) 的 ANSI 形式。属性标签：0x370C001E (PT_STRING8)。 |
+| static readonly [PR_ATTACH_TRANSPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_w/) | [`PR_ATTACH_TRANSPORT_NAME`](./pr_attach_transport_name/) 的 Unicode 形式。属性标签：0x370C001F (PT_UNICODE)。 |
+| static readonly [PR_AUTHORIZING_USERS](../../aspose.email.mapi/mapipropertytag/pr_authorizing_users/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00030102 (PT_BINARY)。 |
+| static readonly [PR_AUTO_ADD_NEW_SUBS](../../aspose.email.mapi/mapipropertytag/pr_auto_add_new_subs/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x65E5000B (PT_BOOLEAN)。 |
+| static readonly [PR_AUTO_FORWARDED](../../aspose.email.mapi/mapipropertytag/pr_auto_forwarded/) | 指示 Message 对象已被自动生成或自动转发。规范名称：PidTagAutoForwarded。属性标签：0x0005000B (PT_BOOLEAN)。 |
+| static readonly [PR_AUTO_FORWARD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment/) | 包含自动生成的消息中包含的文本。规范名称：PidTagAutoForwardComment。属性标签：0x0004001E (PT_STRING8)。 |
+| static readonly [PR_AUTO_FORWARD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_a/) | [`PR_AUTO_FORWARD_COMMENT`](./pr_auto_forward_comment/) 的 ANSI 形式。属性标签：0x0004001E (PT_STRING8)。 |
+| static readonly [PR_AUTO_FORWARD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_w/) | [`PR_AUTO_FORWARD_COMMENT`](./pr_auto_forward_comment/) 的 Unicode 形式。属性标签：0x0004001F (PT_UNICODE)。 |
+| static readonly [PR_AUTO_RESPONSE_SUPPRESS](../../aspose.email.mapi/mapipropertytag/pr_auto_response_suppress/) | 指定客户端或服务器应用程序是否应放弃对该消息发送自动回复。规范名称：PidTagAutoResponseSuppress。属性标签：0x3FDF0003 (PT_LONG)。 |
+| static readonly [PR_BEEPER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number/) | 包含邮件用户的寻呼机电话号码。规范名称：PidTagPagerTelephoneNumber。属性标签：0x3A21001E (PT_STRING8)。 |
+| static readonly [PR_BEEPER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_a/) | [`PR_BEEPER_TELEPHONE_NUMBER`](./pr_beeper_telephone_number/) 的 ANSI 形式。属性标签：0x3A21001E (PT_STRING8)。 |
+| static readonly [PR_BEEPER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_w/) | [`PR_BEEPER_TELEPHONE_NUMBER`](./pr_beeper_telephone_number/) 的 Unicode 形式。属性标签：0x3A21001F (PT_UNICODE)。 |
+| static readonly [PR_BILATERAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_bilateral_info/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FDC0102 (PT_BINARY)。 |
+| static readonly [PR_BIRTHDAY](../../aspose.email.mapi/mapipropertytag/pr_birthday/) | 包含邮件用户生日的日期（午夜时分）。规范名称：PidTagBirthday。属性标签：0x3A420040 (PT_SYSTIME)。 |
+| static readonly [PR_BODY](../../aspose.email.mapi/mapipropertytag/pr_body/) | 包含纯文本格式的消息正文。规范名称：PidTagBody。属性标签：0x1000001E (PT_STRING8)。 |
+| static readonly [PR_BODY_A](../../aspose.email.mapi/mapipropertytag/pr_body_a/) | [`PR_BODY`](./pr_body/) 的 ANSI 形式。属性标签：0x1000001E (PT_STRING8)。 |
+| static readonly [PR_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_body_crc/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E1C0003 (PT_LONG)。 |
+| static readonly [PR_BODY_HTML](../../aspose.email.mapi/mapipropertytag/pr_body_html/) | 包含超文本标记语言 (HTML) 编码的文本正文。 |
+| static readonly [PR_BODY_HTML_A](../../aspose.email.mapi/mapipropertytag/pr_body_html_a/) | 包含 HTML 编码的文本正文。非 UNICODE 编译。 |
+| static readonly [PR_BODY_HTML_W](../../aspose.email.mapi/mapipropertytag/pr_body_html_w/) | 包含 HTML 编码的文本正文。UNICODE 编译。 |
+| static readonly [PR_BODY_W](../../aspose.email.mapi/mapipropertytag/pr_body_w/) | [`PR_BODY`](./pr_body/) 的 Unicode 形式。属性标签：0x1000001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number/) | PR_BUSINESS2_TELEPHONE_NUMBER MAPI 属性的标签。属性标签：0x3A1B001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_a/) | [`PR_BUSINESS2_TELEPHONE_NUMBER`](./pr_business2_telephone_number/) 的 ANSI 形式。属性标签：0x3A1B001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_w/) | [`PR_BUSINESS2_TELEPHONE_NUMBER`](./pr_business2_telephone_number/) 的 Unicode 形式。属性标签：0x3A1B001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_business_address_city/) | 包含邮件用户所在地区的名称，例如城镇或城市。规范名称：PidTagLocality。属性标签：0x3A27001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_a/) | [`PR_BUSINESS_ADDRESS_CITY`](./pr_business_address_city/) 的 ANSI 形式。属性标签：0x3A27001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_w/) | [`PR_BUSINESS_ADDRESS_CITY`](./pr_business_address_city/) 的 Unicode 形式。属性标签：0x3A27001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_business_address_country/) | 包含邮件用户的国家/地区名称。规范名称：PidTagCountry。属性标签：0x3A26001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_a/) | [`PR_BUSINESS_ADDRESS_COUNTRY`](./pr_business_address_country/) 的 ANSI 形式。属性标签：0x3A26001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_w/) | [`PR_BUSINESS_ADDRESS_COUNTRY`](./pr_business_address_country/) 的 Unicode 形式。属性标签：0x3A26001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code/) | 包含邮件用户邮政地址的邮政编码。规范名称：PidTagPostalCode。属性标签：0x3A2A001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_a/) | [`PR_BUSINESS_ADDRESS_POSTAL_CODE`](./pr_business_address_postal_code/) 的 ANSI 形式。属性标签：0x3A2A001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_w/) | [`PR_BUSINESS_ADDRESS_POSTAL_CODE`](./pr_business_address_postal_code/) 的 Unicode 形式。属性标签：0x3A2A001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box/) | 包含邮件用户邮政信箱的号码或标识符。规范名称：PidTagPostOfficeBox。属性标签：0x3A2B001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_a/) | [`PR_BUSINESS_ADDRESS_POST_OFFICE_BOX`](./pr_business_address_post_office_box/) 的 ANSI 形式。属性标签：0x3A2B001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_w/) | [`PR_BUSINESS_ADDRESS_POST_OFFICE_BOX`](./pr_business_address_post_office_box/) 的 Unicode 形式。属性标签：0x3A2B001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province/) | 包含邮件用户所在州或省的名称。规范名称：PidTagStateOrProvince。属性标签：0x3A28001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_a/) | [`PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE`](./pr_business_address_state_or_province/) 的 ANSI 形式。属性标签：0x3A28001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_w/) | [`PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE`](./pr_business_address_state_or_province/) 的 Unicode 形式。属性标签：0x3A28001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_business_address_street/) | 包含邮件用户的街道地址。规范名称：PidTagStreetAddress。属性标签：0x3A29001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_a/) | [`PR_BUSINESS_ADDRESS_STREET`](./pr_business_address_street/) 的 ANSI 形式。属性标签：0x3A29001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_w/) | [`PR_BUSINESS_ADDRESS_STREET`](./pr_business_address_street/) 的 Unicode 形式。属性标签：0x3A29001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number/) | 包含邮件用户商务传真机的电话号码。规范名称：PidTagBusinessFaxNumber。属性标签：0x3A24001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_a/) | [`PR_BUSINESS_FAX_NUMBER`](./pr_business_fax_number/) 的 ANSI 形式。属性标签: 0x3A24001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_w/) | [`PR_BUSINESS_FAX_NUMBER`](./pr_business_fax_number/) 的 Unicode 形式。属性标签: 0x3A24001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_business_home_page/) | 包含邮件用户业务主页的 URL。规范名称: PidTagBusinessHomePage。属性标签: 0x3A51001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_a/) | [`PR_BUSINESS_HOME_PAGE`](./pr_business_home_page/) 的 ANSI 形式。属性标签: 0x3A51001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_w/) | [`PR_BUSINESS_HOME_PAGE`](./pr_business_home_page/) 的 Unicode 形式。属性标签: 0x3A51001F (PT_UNICODE)。 |
+| static readonly [PR_BUSINESS_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number/) | 包含邮件用户工作地点的主要电话号码。规范名称: PidTagBusinessTelephoneNumber。属性标签: 0x3A08001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_a/) | [`PR_BUSINESS_TELEPHONE_NUMBER`](./pr_business_telephone_number/) 的 ANSI 形式。属性标签: 0x3A08001E (PT_STRING8)。 |
+| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_w/) | [`PR_BUSINESS_TELEPHONE_NUMBER`](./pr_business_telephone_number/) 的 Unicode 形式。属性标签: 0x3A08001F (PT_UNICODE)。 |
+| static readonly [PR_CACHED_COLUMN_COUNT](../../aspose.email.mapi/mapipropertytag/pr_cached_column_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66AC0003 (PT_LONG)。 |
+| static readonly [PR_CALLBACK_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number/) | 包含用于联系邮件用户的电话号码。规范名称: PidTagCallbackTelephoneNumber。属性标签: 0x3A02001E (PT_STRING8)。 |
+| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_a/) | [`PR_CALLBACK_TELEPHONE_NUMBER`](./pr_callback_telephone_number/) 的 ANSI 形式。属性标签: 0x3A02001E (PT_STRING8)。 |
+| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_w/) | [`PR_CALLBACK_TELEPHONE_NUMBER`](./pr_callback_telephone_number/) 的 Unicode 形式。属性标签: 0x3A02001F (PT_UNICODE)。 |
+| static readonly [PR_CAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number/) | 包含邮件用户的车载电话号码。规范名称: PidTagCarTelephoneNumber。属性标签: 0x3A1E001E (PT_STRING8)。 |
+| static readonly [PR_CAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_a/) | [`PR_CAR_TELEPHONE_NUMBER`](./pr_car_telephone_number/) 的 ANSI 形式。属性标签: 0x3A1E001E (PT_STRING8)。 |
+| static readonly [PR_CAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_w/) | [`PR_CAR_TELEPHONE_NUMBER`](./pr_car_telephone_number/) 的 Unicode 形式。属性标签: 0x3A1E001F (PT_UNICODE)。 |
+| static readonly [PR_CATEG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_categ_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66AB0003 (PT_LONG)。 |
+| static readonly [PR_CELLULAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number/) | 包含邮件用户的移动电话号码。规范名称: PidTagMobileTelephoneNumber。属性标签: 0x3A1C001E (PT_STRING8)。 |
+| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_a/) | [`PR_CELLULAR_TELEPHONE_NUMBER`](./pr_cellular_telephone_number/) 的 ANSI 形式。属性标签: 0x3A1C001E (PT_STRING8)。 |
+| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_w/) | [`PR_CELLULAR_TELEPHONE_NUMBER`](./pr_cellular_telephone_number/) 的 Unicode 形式。属性标签: 0x3A1C001F (PT_UNICODE)。 |
+| static readonly [PR_CHANGE_ADVISOR](../../aspose.email.mapi/mapipropertytag/pr_change_advisor/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x6634000D (PT_OBJECT)。 |
+| static readonly [PR_CHANGE_KEY](../../aspose.email.mapi/mapipropertytag/pr_change_key/) | 包含标识对象最近更改的结构。规范名称: PidTagChangeKey。属性标签: 0x65E20102 (PT_BINARY)。 |
+| static readonly [PR_CHANGE_NOTIFICATION_GUID](../../aspose.email.mapi/mapipropertytag/pr_change_notification_guid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66370048 (PT_CLSID)。 |
+| static readonly [PR_CHILDRENS_NAMES](../../aspose.email.mapi/mapipropertytag/pr_childrens_names/) | 指定联系人的子女姓名。规范名称: PidTagChildrensNames。属性标签: 0x3A58101E (PT_MV_STRING8)。 |
+| static readonly [PR_CLIENT_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_client_actions/) | 指定客户端需要对消息执行的操作。规范名称: PidTagClientActions。属性标签: 0x66450102 (PT_BINARY)。 |
+| static readonly [PR_CLIENT_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_client_submit_time/) | 包含电子邮件消息提交时的当前 UTC 时间。规范名称: PidTagClientSubmitTime。属性标签: 0x00390040 (PT_SYSTIME)。 |
+| static readonly [PR_CODE_PAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_code_page_id/) | 包含用于 Unicode 到双字节字符集 (DBCS) 字符串转换的客户端代码页标识符。规范名称：PidTagCodePageId。属性标签：0x66C30003 (PT_LONG)。 |
+| static readonly [PR_COLLECTOR](../../aspose.email.mapi/mapipropertytag/pr_collector/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x662E000D (PT_OBJECT)。 |
+| static readonly [PR_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_comment/) | 包含关于通讯簿对象的目的或内容的注释。规范名称：PidTagComment。属性标签：0x3004001E (PT_STRING8)。 |
+| static readonly [PR_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_comment_a/) | [`PR_COMMENT`](./pr_comment/) 的 ANSI 形式。属性标签：0x3004001E (PT_STRING8)。 |
+| static readonly [PR_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_comment_w/) | [`PR_COMMENT`](./pr_comment/) 的 Unicode 形式。属性标签：0x3004001F (PT_UNICODE)。 |
+| static readonly [PR_COMMON_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_common_views_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E60102 (PT_BINARY)。 |
+| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number/) | 包含邮件用户公司主电话号码。规范名称：PidTagCompanyMainTelephoneNumber。属性标签：0x3A57001E (PT_STRING8)。 |
+| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_a/) | [`PR_COMPANY_MAIN_PHONE_NUMBER`](./pr_company_main_phone_number/) 的 ANSI 形式。属性标签：0x3A57001E (PT_STRING8)。 |
+| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_w/) | [`PR_COMPANY_MAIN_PHONE_NUMBER`](./pr_company_main_phone_number/) 的 Unicode 形式。属性标签：0x3A57001F (PT_UNICODE)。 |
+| static readonly [PR_COMPANY_NAME](../../aspose.email.mapi/mapipropertytag/pr_company_name/) | 包含邮件用户的公司名称。规范名称：PidTagCompanyName。属性标签：0x3A16001E (PT_STRING8)。 |
+| static readonly [PR_COMPANY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_company_name_a/) | [`PR_COMPANY_NAME`](./pr_company_name/) 的 ANSI 形式。属性标签：0x3A16001E (PT_STRING8)。 |
+| static readonly [PR_COMPANY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_company_name_w/) | [`PR_COMPANY_NAME`](./pr_company_name/) 的 Unicode 形式。属性标签：0x3A16001F (PT_UNICODE)。 |
+| static readonly [PR_COMPUTER_NETWORK_NAME](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name/) | 包含邮件用户计算机网络的名称。规范名称：PidTagComputerNetworkName。属性标签：0x3A49001E (PT_STRING8)。 |
+| static readonly [PR_COMPUTER_NETWORK_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_a/) | [`PR_COMPUTER_NETWORK_NAME`](./pr_computer_network_name/) 的 ANSI 形式。属性标签：0x3A49001E (PT_STRING8)。 |
+| static readonly [PR_COMPUTER_NETWORK_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_w/) | [`PR_COMPUTER_NETWORK_NAME`](./pr_computer_network_name/) 的 Unicode 形式。属性标签：0x3A49001F (PT_UNICODE)。 |
+| static readonly [PR_CONFLICT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_conflict_entryid/) | 包含冲突解决消息的 EntryID。规范名称：PidTagConflictEntryId。属性标签：0x3FF00102 (PT_BINARY)。 |
+| static readonly [PR_CONTACT_ADDRTYPES](../../aspose.email.mapi/mapipropertytag/pr_contact_addrtypes/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A54101E (PT_MV_STRING8)。 |
+| static readonly [PR_CONTACT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_contact_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B70003 (PT_LONG)。 |
+| static readonly [PR_CONTACT_DEFAULT_ADDRESS_INDEX](../../aspose.email.mapi/mapipropertytag/pr_contact_default_address_index/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A550003 (PT_LONG)。 |
+| static readonly [PR_CONTACT_EMAIL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_contact_email_addresses/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A56101E (PT_MV_STRING8)。 |
+| static readonly [PR_CONTACT_ENTRYIDS](../../aspose.email.mapi/mapipropertytag/pr_contact_entryids/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A531102 (PT_MV_BINARY)。 |
+| static readonly [PR_CONTACT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_contact_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A520048 (PT_CLSID)。 |
+| static readonly [PR_CONTAINER_CLASS](../../aspose.email.mapi/mapipropertytag/pr_container_class/) | 包含描述文件夹中消息对象类型的字符串值。规范名称：PidTagContainerClass。属性标签：0x3613001E (PT_STRING8)。 |
+| static readonly [PR_CONTAINER_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_container_class_a/) | [`PR_CONTAINER_CLASS`](./pr_container_class/) 的 ANSI 形式。属性标签：0x3613001E (PT_STRING8)。 |
+| static readonly [PR_CONTAINER_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_container_class_w/) | [`PR_CONTAINER_CLASS`](./pr_container_class/) 的 Unicode 形式。属性标签：0x3613001F (PT_UNICODE)。 |
+| static readonly [PR_CONTAINER_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_container_contents/) | 始终为空。NSPI 服务器为分发列表定义此值，其他对象则不存在此值。规范名称：PidTagContainerContents。属性标签：0x360F000D (PT_OBJECT)。 |
+| static readonly [PR_CONTAINER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_container_flags/) | 包含描述地址簿容器功能的标志位掩码。规范名称：PidTagContainerFlags。属性标签：0x36000003 (PT_LONG)。 |
+| static readonly [PR_CONTAINER_HIERARCHY](../../aspose.email.mapi/mapipropertytag/pr_container_hierarchy/) | 标识当前文件夹的所有子文件夹。规范名称：PidTagContainerHierarchy。属性标签：0x360E000D (PT_OBJECT)。 |
+| static readonly [PR_CONTAINER_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_container_modify_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x36140014 (PT_LONGLONG)。 |
+| static readonly [PR_CONTENTS_SORT_ORDER](../../aspose.email.mapi/mapipropertytag/pr_contents_sort_order/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x360D1003 (PT_MV_LONG)。 |
+| static readonly [PR_CONTENTS_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_contents_synchronizer/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x662D000D (PT_OBJECT)。 |
+| static readonly [PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID](../../aspose.email.mapi/mapipropertytag/pr_content_confidentiality_algorithm_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00060102 (PT_BINARY)。 |
+| static readonly [PR_CONTENT_CORRELATOR](../../aspose.email.mapi/mapipropertytag/pr_content_correlator/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00070102 (PT_BINARY)。 |
+| static readonly [PR_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_content_count/) | 指定标题行下的行数。规范名称：PidTagContentCount。属性标签：0x36020003 (PT_LONG)。 |
+| static readonly [PR_CONTENT_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_content_identifier/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0008001E (PT_STRING8)。 |
+| static readonly [PR_CONTENT_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_a/) | [`PR_CONTENT_IDENTIFIER`](./pr_content_identifier/) 的 ANSI 形式。属性标签：0x0008001E (PT_STRING8)。 |
+| static readonly [PR_CONTENT_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_w/) | [`PR_CONTENT_IDENTIFIER`](./pr_content_identifier/) 的 Unicode 形式。属性标签：0x0008001F (PT_UNICODE)。 |
+| static readonly [PR_CONTENT_INTEGRITY_CHECK](../../aspose.email.mapi/mapipropertytag/pr_content_integrity_check/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C000102 (PT_BINARY)。 |
+| static readonly [PR_CONTENT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_content_length/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00090003 (PT_LONG)。 |
+| static readonly [PR_CONTENT_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_content_return_requested/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x000A000B (PT_BOOLEAN)。 |
+| static readonly [PR_CONTENT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_content_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66660102 (PT_BINARY)。 |
+| static readonly [PR_CONTENT_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_content_unread/) | 指定标题行下且 PidTagRead 属性（第 2.869 节）设置为 FALSE 的行数。规范名称：PidTagContentUnreadCount。属性标签：0x36030003 (PT_LONG)。 |
+| static readonly [PR_CONTROL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_control_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F000003 (PT_LONG)。 |
+| static readonly [PR_CONTROL_ID](../../aspose.email.mapi/mapipropertytag/pr_control_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F070102 (PT_BINARY)。 |
+| static readonly [PR_CONTROL_STRUCTURE](../../aspose.email.mapi/mapipropertytag/pr_control_structure/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F010102 (PT_BINARY)。 |
+| static readonly [PR_CONTROL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_control_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F020003 (PT_LONG)。 |
+| static readonly [PR_CONVERSATION_INDEX](../../aspose.email.mapi/mapipropertytag/pr_conversation_index/) | 指示此消息在会话线程中的相对位置。规范名称：PidTagConversationIndex。属性标签：0x00710102 (PT_BINARY)。 |
+| static readonly [PR_CONVERSATION_INDEX_TRACKING](../../aspose.email.mapi/mapipropertytag/pr_conversation_index_tracking/) | 指示是否使用 PidTagConversationIndex 属性（第 2.641 节）的 GUID 部分来计算 PidTagConversationId 属性（第 2.640 节）。规范名称：PidTagConversationIndexTracking。属性标签：0x3016000B (PT_BOOLEAN)。 |
+| static readonly [PR_CONVERSATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_conversation_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x000B0102 (PT_BINARY)。 |
+| static readonly [PR_CONVERSATION_TOPIC](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic/) | 包含原始主题的不变副本。规范名称：PidTagConversationTopic。属性标签：0x0070001E (PT_STRING8)。 |
+| static readonly [PR_CONVERSATION_TOPIC_A](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_a/) | [`PR_CONVERSATION_TOPIC`](./pr_conversation_topic/) 的 ANSI 形式。属性标签：0x0070001E (PT_STRING8)。 |
+| static readonly [PR_CONVERSATION_TOPIC_W](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_w/) | [`PR_CONVERSATION_TOPIC`](./pr_conversation_topic/) 的 Unicode 形式。属性标签：0x0070001F (PT_UNICODE)。 |
+| static readonly [PR_CONVERSION_EITS](../../aspose.email.mapi/mapipropertytag/pr_conversion_eits/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x000C0102 (PT_BINARY)。 |
+| static readonly [PR_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_prohibited/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A03000B (PT_BOOLEAN)。 |
+| static readonly [PR_CONVERSION_WITH_LOSS_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_with_loss_prohibited/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x000D000B (PT_BOOLEAN)。 |
+| static readonly [PR_CONVERTED_EITS](../../aspose.email.mapi/mapipropertytag/pr_converted_eits/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x000E0102 (PT_BINARY)。 |
+| static readonly [PR_CORRELATE](../../aspose.email.mapi/mapipropertytag/pr_correlate/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E0C000B (PT_BOOLEAN)。 |
+| static readonly [PR_CORRELATE_MTSID](../../aspose.email.mapi/mapipropertytag/pr_correlate_mtsid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E0D0102 (PT_BINARY)。 |
+| static readonly [PR_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_country/) | 包含邮件用户的国家/地区名称。规范名称：PidTagCountry。属性标签：0x3A26001E (PT_STRING8)。 |
+| static readonly [PR_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_country_a/) | [`PR_COUNTRY`](./pr_country/) 的 ANSI 形式。属性标签：0x3A26001E (PT_STRING8)。 |
+| static readonly [PR_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_country_w/) | [`PR_COUNTRY`](./pr_country/) 的 Unicode 形式。属性标签：0x3A26001F (PT_UNICODE)。 |
+| static readonly [PR_CREATE_TEMPLATES](../../aspose.email.mapi/mapipropertytag/pr_create_templates/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3604000D (PT_OBJECT)。 |
+| static readonly [PR_CREATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_creation_time/) | 包含对象创建时的 UTC 时间。规范名称：PidTagCreationTime。属性标签：0x30070040 (PT_SYSTIME)。 |
+| static readonly [PR_CREATION_VERSION](../../aspose.email.mapi/mapipropertytag/pr_creation_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E190014 (PT_LONGLONG)。 |
+| static readonly [PR_CREATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_creator_entryid/) | 指定根据其通讯簿 EntryID 的消息原始作者。规范名称：PidTagCreatorEntryId。属性标签：0x3FF90102 (PT_BINARY)。 |
+| static readonly [PR_CREATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_creator_name/) | 包含 Message 对象创建者的名称。规范名称：PidTagCreatorName。属性标签：0x3FF8001E (PT_STRING8)。 |
+| static readonly [PR_CREATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_creator_name_a/) | [`PR_CREATOR_NAME`](./pr_creator_name/) 的 ANSI 形式。属性标签：0x3FF8001E (PT_STRING8)。 |
+| static readonly [PR_CREATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_creator_name_w/) | [`PR_CREATOR_NAME`](./pr_creator_name/) 的 Unicode 形式。属性标签：0x3FF8001F (PT_UNICODE)。 |
+| static readonly [PR_CURRENT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_current_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E000014 (PT_LONGLONG)。 |
+| static readonly [PR_CUSTOMER_ID](../../aspose.email.mapi/mapipropertytag/pr_customer_id/) | 包含邮件用户的客户识别号。规范名称：PidTagCustomerId。属性标签：0x3A4A001E (PT_STRING8)。 |
+| static readonly [PR_CUSTOMER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_customer_id_a/) | [`PR_CUSTOMER_ID`](./pr_customer_id/) 的 ANSI 形式。属性标签：0x3A4A001E (PT_STRING8)。 |
+| static readonly [PR_CUSTOMER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_customer_id_w/) | [`PR_CUSTOMER_ID`](./pr_customer_id/) 的 Unicode 形式。属性标签：0x3A4A001F (PT_UNICODE)。 |
+| static readonly [PR_DAM_BACK_PATCHED](../../aspose.email.mapi/mapipropertytag/pr_dam_back_patched/) | 指示服务器是否已更新延迟操作消息 (DAM)。规范名称：PidTagDamBackPatched。属性标签：0x6647000B (PT_BOOLEAN)。 |
+| static readonly [PR_DAM_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_dam_original_entryid/) | 包含客户端需要处理的已投递消息的 EntryID。规范名称：PidTagDamOriginalEntryId。属性标签：0x66460102 (PT_BINARY)。 |
+| static readonly [PR_DEFAULT_PROFILE](../../aspose.email.mapi/mapipropertytag/pr_default_profile/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3D04000B (PT_BOOLEAN)。 |
+| static readonly [PR_DEFAULT_STORE](../../aspose.email.mapi/mapipropertytag/pr_default_store/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3400000B (PT_BOOLEAN)。 |
+| static readonly [PR_DEFAULT_VIEW_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_default_view_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x36160102 (PT_BINARY)。 |
+| static readonly [PR_DEFERRED_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_delivery_time/) | 包含发送者希望消息递送的日期和时间（UTC）。规范名称：PidTagDeferredDeliveryTime。属性标签：0x000F0040 (PT_SYSTIME)。 |
+| static readonly [PR_DEFERRED_SEND_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_number/) | 包含用于计算延迟发送消息时长的数字。规范名称：PidTagDeferredSendNumber。属性标签：0x3FEB0003 (PT_LONG)。 |
+| static readonly [PR_DEFERRED_SEND_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_time/) | 包含客户端希望延迟发送消息的时间量。规范名称：PidTagDeferredSendTime。属性标签：0x3FEF0040 (PT_SYSTIME)。 |
+| static readonly [PR_DEFERRED_SEND_UNITS](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_units/) | 指定与 PidTagDeferredSendNumber 属性（第 2.654 节）值一起使用的时间单位乘数。规范名称：PidTagDeferredSendUnits。属性标签：0x3FEC0003 (PT_LONG)。 |
+| static readonly [PR_DEF_CREATE_DL](../../aspose.email.mapi/mapipropertytag/pr_def_create_dl/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x36110102 (PT_BINARY)。 |
+| static readonly [PR_DEF_CREATE_MAILUSER](../../aspose.email.mapi/mapipropertytag/pr_def_create_mailuser/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x36120102 (PT_BINARY)。 |
+| static readonly [PR_DELEGATED_BY_RULE](../../aspose.email.mapi/mapipropertytag/pr_delegated_by_rule/) | 指定消息是否因触发委托转发规则而被转发。规范名称：PidTagDelegatedByRule。属性标签：0x3FE3000B (PT_BOOLEAN)。 |
+| static readonly [PR_DELEGATION](../../aspose.email.mapi/mapipropertytag/pr_delegation/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x007E0102 (PT_BINARY)。 |
+| static readonly [PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_message_size_extended/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x669D0014 (PT_LONGLONG)。 |
+| static readonly [PR_DELETED_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_msg_count/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66430003 (PT_LONG)。 |
+| static readonly [PR_DELETED_FOLDER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_folder_count/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66410003 (PT_LONG)。 |
+| static readonly [PR_DELETED_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_message_size_extended/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x669B0014 (PT_LONGLONG)。 |
+| static readonly [PR_DELETED_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_msg_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66400003 (PT_LONG)。 |
+| static readonly [PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_normal_message_size_extended/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x669C0014 (PT_LONGLONG)。 |
+| static readonly [PR_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_deleted_on/) | 指定项目或文件夹在 UTC 时间下被软删除的时间。规范名称：PidTagDeletedOn。属性标签：0x668F0040 (PT_SYSTIME)。 |
+| static readonly [PR_DELETE_AFTER_SUBMIT](../../aspose.email.mapi/mapipropertytag/pr_delete_after_submit/) | 指示原始邮件在发送后将被删除。规范名称：PidTagDeleteAfterSubmit。属性标签：0x0E01000B (PT_BOOLEAN)。 |
+| static readonly [PR_DELIVERY_POINT](../../aspose.email.mapi/mapipropertytag/pr_delivery_point/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C070003 (PT_LONG)。 |
+| static readonly [PR_DELIVER_TIME](../../aspose.email.mapi/mapipropertytag/pr_deliver_time/) | 包含送达状态通知（如 [RFC3464] 所规定）或消息处置通知（如 [RFC3798] 所规定）的投递时间。规范名称：PidTagDeliverTime。属性标签：0x00100040 (PT_SYSTIME)。 |
+| static readonly [PR_DELTAX](../../aspose.email.mapi/mapipropertytag/pr_deltax/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F030003 (PT_LONG)。 |
+| static readonly [PR_DELTAY](../../aspose.email.mapi/mapipropertytag/pr_deltay/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F040003 (PT_LONG)。 |
+| static readonly [PR_DEPARTMENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_department_name/) | 包含邮件用户所在部门的名称。规范名称：PidTagDepartmentName。属性标签：0x3A18001E (PT_STRING8)。 |
+| static readonly [PR_DEPARTMENT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_department_name_a/) | [`PR_DEPARTMENT_NAME`](./pr_department_name/) 的 ANSI 形式。属性标签：0x3A18001E (PT_STRING8)。 |
+| static readonly [PR_DEPARTMENT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_department_name_w/) | [`PR_DEPARTMENT_NAME`](./pr_department_name/) 的 Unicode 形式。属性标签：0x3A18001F (PT_UNICODE)。 |
+| static readonly [PR_DEPTH](../../aspose.email.mapi/mapipropertytag/pr_depth/) | 指定给定行所在的嵌套类别数量。规范名称：PidTagDepth。属性标签：0x30050003 (PT_LONG)。 |
+| static readonly [PR_DESIGN_IN_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_design_in_progress/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FE4000B (PT_BOOLEAN)。 |
+| static readonly [PR_DETAILS_TABLE](../../aspose.email.mapi/mapipropertytag/pr_details_table/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3605000D (PT_OBJECT)。 |
+| static readonly [PR_DISABLE_FULL_FIDELITY](../../aspose.email.mapi/mapipropertytag/pr_disable_full_fidelity/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10F2000B (PT_BOOLEAN)。 |
+| static readonly [PR_DISABLE_WINSOCK](../../aspose.email.mapi/mapipropertytag/pr_disable_winsock/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66180003 (PT_LONG)。 |
+| static readonly [PR_DISCARD_REASON](../../aspose.email.mapi/mapipropertytag/pr_discard_reason/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00110003 (PT_LONG)。 |
+| static readonly [PR_DISCLOSE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclose_recipients/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A04000B (PT_BOOLEAN)。 |
+| static readonly [PR_DISCLOSURE_OF_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclosure_of_recipients/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0012000B (PT_BOOLEAN)。 |
+| static readonly [PR_DISCRETE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_discrete_values/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E0E000B (PT_BOOLEAN)。 |
+| static readonly [PR_DISC_VAL](../../aspose.email.mapi/mapipropertytag/pr_disc_val/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x004A000B (PT_BOOLEAN)。 |
+| static readonly [PR_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_display_bcc/) | 包含盲目抄送 (Bcc) 收件人的显示名称列表。规范名称：PidTagDisplayBcc。属性标签：0x0E02001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_a/) | [`PR_DISPLAY_BCC`](./pr_display_bcc/) 的 ANSI 形式。属性标签：0x0E02001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_w/) | [`PR_DISPLAY_BCC`](./pr_display_bcc/) 的 Unicode 形式。属性标签：0x0E02001F (PT_UNICODE)。 |
+| static readonly [PR_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_display_cc/) | 包含抄送 (Cc) 收件人的显示名称列表。规范名称：PidTagDisplayCc。属性标签：0x0E03001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_display_cc_a/) | [`PR_DISPLAY_CC`](./pr_display_cc/) 的 ANSI 形式。属性标签：0x0E03001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_display_cc_w/) | [`PR_DISPLAY_CC`](./pr_display_cc/) 的 Unicode 形式。属性标签：0x0E03001F (PT_UNICODE)。 |
+| static readonly [PR_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_display_name/) | 包含文件夹的显示名称。规范名称：PidTagDisplayName。属性标签：0x3001001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_a/) | [`PR_DISPLAY_NAME`](./pr_display_name/) 的 ANSI 形式。属性标签：0x3001001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_NAME_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix/) | 包含邮件用户的尊称。规范名称：PidTagDisplayNamePrefix。属性标签：0x3A45001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_NAME_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_a/) | [`PR_DISPLAY_NAME_PREFIX`](./pr_display_name_prefix/) 的 ANSI 形式。属性标签：0x3A45001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_NAME_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_w/) | [`PR_DISPLAY_NAME_PREFIX`](./pr_display_name_prefix/) 的 Unicode 形式。属性标签：0x3A45001F (PT_UNICODE)。 |
+| static readonly [PR_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_w/) | [`PR_DISPLAY_NAME`](./pr_display_name/) 的 Unicode 形式。属性标签：0x3001001F (PT_UNICODE)。 |
+| static readonly [PR_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_display_to/) | 当电子邮件有主要收件人时，包含主要收件人显示名称的列表，使用分号分隔。规范名称：PidTagDisplayTo。属性标签：0x0E04001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_display_to_a/) | [`PR_DISPLAY_TO`](./pr_display_to/) 的 ANSI 形式。属性标签：0x0E04001E (PT_STRING8)。 |
+| static readonly [PR_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_display_to_w/) | [`PR_DISPLAY_TO`](./pr_display_to/) 的 Unicode 形式。属性标签：0x0E04001F (PT_UNICODE)。 |
+| static readonly [PR_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_display_type/) | 包含一个整数值，指示如何在表格中或在消息上作为收件人显示地址簿对象。规范名称：PidTagDisplayType。属性标签：0x39000003 (PT_LONG)。 |
+| static readonly [PR_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_history/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00130102 (PT_BINARY)。 |
+| static readonly [PR_DL_EXPANSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_prohibited/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0014000B (PT_BOOLEAN)。 |
+| static readonly [PR_DL_REPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_dl_report_flags/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FDB0003 (PT_LONG)。 |
+| static readonly [PR_EFORMS_FOR_LOCALE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_for_locale_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66240102 (PT_BINARY)。 |
+| static readonly [PR_EFORMS_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_eforms_locale_id/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FE90003 (PT_LONG)。 |
+| static readonly [PR_EFORMS_REGISTRY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_registry_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66210102 (PT_BINARY)。 |
+| static readonly [PR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_email_address/) | 包含 Message 对象的电子邮件地址。规范名称：PidTagEmailAddress。属性标签：0x3003001E (PT_STRING8)。 |
+| static readonly [PR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_email_address_a/) | [`PR_EMAIL_ADDRESS`](./pr_email_address/) 的 ANSI 形式。属性标签：0x3003001E (PT_STRING8)。 |
+| static readonly [PR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_email_address_w/) | [`PR_EMAIL_ADDRESS`](./pr_email_address/) 的 Unicode 形式。属性标签：0x3003001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ACCESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_access_category/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80440003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_ACTIVATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_schedule/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80450102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ACTIVATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_style/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80460003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80170102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table_msdos/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80470102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ADDRESS_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_syntax/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80180102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8048001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_a/) | [`PR_EMS_AB_ADDRESS_TYPE`](./pr_ems_ab_address_type/) 的 ANSI 形式。属性标签：0x8048001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_w/) | [`PR_EMS_AB_ADDRESS_TYPE`](./pr_ems_ab_address_type/) 的 Unicode 形式。属性标签：0x8048001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ADMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8049001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_a/) | [`PR_EMS_AB_ADMD`](./pr_ems_ab_admd/) 的 ANSI 形式。属性标签：0x8049001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_w/) | [`PR_EMS_AB_ADMD`](./pr_ems_ab_admd/) 的 Unicode 形式。属性标签：0x8049001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_a/) | [`PR_EMS_AB_ADMIN_DESCRIPTION`](./pr_ems_ab_admin_description/) 的 ANSI 形式。属性标签：0x804A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_w/) | [`PR_EMS_AB_ADMIN_DESCRIPTION`](./pr_ems_ab_admin_description/) 的 Unicode 形式。属性标签：0x804A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_a/) | ANSI 形式的 [`PR_EMS_AB_ADMIN_DISPLAY_NAME`](./pr_ems_ab_admin_display_name/)。属性标签：0x804B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_w/) | Unicode 形式的 [`PR_EMS_AB_ADMIN_DISPLAY_NAME`](./pr_ems_ab_admin_display_name/)。属性标签：0x804B001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_a/) | ANSI 形式的 [`PR_EMS_AB_ADMIN_EXTENSION_DLL`](./pr_ems_ab_admin_extension_dll/)。属性标签：0x804C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_w/) | Unicode 形式的 [`PR_EMS_AB_ADMIN_EXTENSION_DLL`](./pr_ems_ab_admin_extension_dll/)。属性标签：0x804C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_a/) | ANSI 形式的 [`PR_EMS_AB_ALIASED_OBJECT_NAME`](./pr_ems_ab_aliased_object_name/)。属性标签：0x804D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804D000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_w/) | Unicode 形式的 [`PR_EMS_AB_ALIASED_OBJECT_NAME`](./pr_ems_ab_aliased_object_name/)。属性标签：0x804D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_a/) | ANSI 形式的 [`PR_EMS_AB_ALT_RECIPIENT`](./pr_ems_ab_alt_recipient/)。属性标签：0x804E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804F000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x804E000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_w/) | Unicode 形式的 [`PR_EMS_AB_ALT_RECIPIENT`](./pr_ems_ab_alt_recipient/)。属性标签：0x804E001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ANCESTOR_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ancestor_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80500102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_access/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8187000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C26001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_a/) | ANSI 形式的 [`PR_EMS_AB_ANONYMOUS_ACCOUNT`](./pr_ems_ab_anonymous_account/)。属性标签：0x8C26001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_w/) | Unicode 形式的 [`PR_EMS_AB_ANONYMOUS_ACCOUNT`](./pr_ems_ab_anonymous_account/)。属性标签：0x8C26001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ASSOCIATION_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_association_lifetime/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80520003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_ASSOC_NT_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_nt_account/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80270102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A5001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_a/) | ANSI 形式的 [`PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP`](./pr_ems_ab_assoc_protocol_cfg_nntp/)。属性标签：0x81A5001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A5000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_w/) | Unicode 形式的 [`PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP`](./pr_ems_ab_assoc_protocol_cfg_nntp/)。属性标签: 0x81A5001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8051101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8051000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_ATTRIBUTE_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_attribute_certificate/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C451102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x819A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_a/) | ANSI 形式的 [`PR_EMS_AB_AUTHENTICATION_TO_USE`](./pr_ems_ab_authentication_to_use/)。属性标签: 0x819A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_w/) | Unicode 形式的 [`PR_EMS_AB_AUTHENTICATION_TO_USE`](./pr_ems_ab_authentication_to_use/)。属性标签: 0x819A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_AUTHORITY_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authority_revocation_list/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80261102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8054001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_a/) | ANSI 形式的 [`PR_EMS_AB_AUTHORIZED_DOMAIN`](./pr_ems_ab_authorized_domain/)。属性标签: 0x8054001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_w/) | Unicode 形式的 [`PR_EMS_AB_AUTHORIZED_DOMAIN`](./pr_ems_ab_authorized_domain/)。属性标签: 0x8054001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80550102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password_confirm/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81920102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8056001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_USER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_a/) | ANSI 形式的 [`PR_EMS_AB_AUTHORIZED_USER`](./pr_ems_ab_authorized_user/)。属性标签: 0x8056001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTHORIZED_USER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_w/) | Unicode 形式的 [`PR_EMS_AB_AUTHORIZED_USER`](./pr_ems_ab_authorized_user/)。属性标签: 0x8056001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_AUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8053101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8053000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x800B000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x800A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_a/) | ANSI 形式的 [`PR_EMS_AB_AUTOREPLY_MESSAGE`](./pr_ems_ab_autoreply_message/)。属性标签: 0x800A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_w/) | Unicode 形式的 [`PR_EMS_AB_AUTOREPLY_MESSAGE`](./pr_ems_ab_autoreply_message/)。属性标签: 0x800A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x803E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_a/) | ANSI 形式的 [`PR_EMS_AB_AUTOREPLY_SUBJECT`](./pr_ems_ab_autoreply_subject/)。属性标签: 0x803E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_w/) | Unicode 形式的 [`PR_EMS_AB_AUTOREPLY_SUBJECT`](./pr_ems_ab_autoreply_subject/)。属性标签: 0x803E001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_authorization_packages/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8181101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x818B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_a/) | ANSI 形式的 [`PR_EMS_AB_AVAILABLE_DISTRIBUTIONS`](./pr_ems_ab_available_distributions/)。属性标签：0x818B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_w/) | Unicode 形式的 [`PR_EMS_AB_AVAILABLE_DISTRIBUTIONS`](./pr_ems_ab_available_distributions/)。属性标签：0x818B001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8174101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8174000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_BUSINESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_category/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8057101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_BUSINESS_ROLES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_roles/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80230102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8058101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8059101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8059000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805A101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805B101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805B000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805A000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8058000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805C101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805D101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805D000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805E101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805F000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805E000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x805C000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_CAN_PRESERVE_DNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_preserve_dns/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8060000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_CA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ca_certificate/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80031102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_CERTIFICATE_CHAIN_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_chain_v3/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C270102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80160102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v1/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C290102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v3/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C280102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8185001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_a/) | [`PR_EMS_AB_CHARACTER_SET`](./pr_ems_ab_character_set/) 的 ANSI 形式。属性标签: 0x8185001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_CHARACTER_SET_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_list/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8182101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_w/) | [`PR_EMS_AB_CHARACTER_SET`](./pr_ems_ab_character_set/) 的 Unicode 形式。属性标签: 0x8185001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_CHILD_RDNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_child_rdns/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0xFFF8101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CLIENT_ACCESS_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_client_access_enabled/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C24000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_CLOCK_ALERT_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_offset/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80610003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_CLOCK_ALERT_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_repair/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8062000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_CLOCK_WARNING_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_offset/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80630003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_CLOCK_WARNING_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_repair/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8064000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_COMPROMISED_KEY_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_compromised_key_list/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81C40102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_COMPUTER_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8065001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_COMPUTER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_a/) | [`PR_EMS_AB_COMPUTER_NAME`](./pr_ems_ab_computer_name/) 的 ANSI 形式。属性标签: 0x8065001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_COMPUTER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_w/) | [`PR_EMS_AB_COMPUTER_NAME`](./pr_ems_ab_computer_name/) 的 Unicode 形式。属性标签: 0x8065001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_CONNECTED_DOMAINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connected_domains/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8066101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81800102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter_type/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81B40003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_CONNECTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_type/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81B3000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_CONTAINERID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_containerid/) | 包含 NSPI 服务器上容器的 ID。规范名称: PidTagAddressBookContainerId。属性标签: 0xFFFD0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_CONTAINER_INFO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_container_info/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80670003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_content_type/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81860003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_CONTROL_MSG_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_folder_id/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81880102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_CONTROL_MSG_RULES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_rules/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x818A0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_COST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cost/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80680003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_COUNTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8069001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_COUNTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_a/) | [`PR_EMS_AB_COUNTRY_NAME`](./pr_ems_ab_country_name/) 的 ANSI 形式。属性标签：0x8069001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_COUNTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_w/) | [`PR_EMS_AB_COUNTRY_NAME`](./pr_ems_ab_country_name/) 的 Unicode 形式。属性标签：0x8069001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_CRL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_crl/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C301102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_PAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_pair/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80251102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_DEFAULT_MESSAGE_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_default_message_format/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C37000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DELEGATE_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delegate_user/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C49000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DELIVERY_MECHANISM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delivery_mechanism/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x806E0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DELIVER_AND_REDIRECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliver_and_redirect/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x806D000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DELIV_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_cont_length/) | 指定收件人可以接收的消息的最大大小（字节）。规范名称：PidTagAddressBookDeliveryContentLength。属性标签：0x806A0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DELIV_EITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_eits/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x806B1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_DELIV_EXT_CONT_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_ext_cont_types/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x806C1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_DELTA_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delta_revocation_list/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C461102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_description/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x806F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DESTINATION_INDICATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_destination_indicator/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8070101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8071001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_a/) | [`PR_EMS_AB_DIAGNOSTIC_REG_KEY`](./pr_ems_ab_diagnostic_reg_key/) 的 ANSI 形式。属性标签：0x8071001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_w/) | [`PR_EMS_AB_DIAGNOSTIC_REG_KEY`](./pr_ems_ab_diagnostic_reg_key/) 的 Unicode 形式。属性标签：0x8071001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DISABLED_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disabled_gateway_proxy/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C3101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DISABLE_DEFERRED_COMMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disable_deferred_commit/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C23000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_OVERRIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_override/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8001000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable/) | 包含显示名称的可打印字符串版本。规范名称：PidTagAddressBookDisplayNamePrintable。属性标签：0x39FF001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_a/) | [`PR_EMS_AB_DISPLAY_NAME_PRINTABLE`](./pr_ems_ab_display_name_printable/) 的 ANSI 形式。属性标签：0x39FF001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_w/) | [`PR_EMS_AB_DISPLAY_NAME_PRINTABLE`](./pr_ems_ab_display_name_printable/) 的 Unicode 形式。属性标签：0x39FF001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C44001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_a/) | [`PR_EMS_AB_DISPLAY_NAME_SUFFIX`](./pr_ems_ab_display_name_suffix/) 的 ANSI 形式。属性标签：0x8C44001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_w/) | [`PR_EMS_AB_DISPLAY_NAME_SUFFIX`](./pr_ems_ab_display_name_suffix/) 的 Unicode 形式。属性标签：0x8C44001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DL_MEMBER_RULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_member_rule/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80741102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8072101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8072000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl/) | PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL MAPI 属性的标签。属性标签：0x8073101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl_o/) | 指示收件人存在投递限制。规范名称：PidTagAddressBookDistributionListMemberSubmitAccepted。属性标签：0x8073000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DMD_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C56001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DMD_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_a/) | [`PR_EMS_AB_DMD_NAME`](./pr_ems_ab_dmd_name/) 的 ANSI 形式。属性标签：0x8C56001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DMD_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_w/) | [`PR_EMS_AB_DMD_NAME`](./pr_ems_ab_dmd_name/) 的 Unicode 形式。属性标签：0x8C56001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8075001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_a/) | [`PR_EMS_AB_DOMAIN_DEF_ALT_RECIP`](./pr_ems_ab_domain_def_alt_recip/) 的 ANSI 形式。属性标签：0x8075001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8075000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_w/) | [`PR_EMS_AB_DOMAIN_DEF_ALT_RECIP`](./pr_ems_ab_domain_def_alt_recip/) 的 Unicode 形式。属性标签：0x8075001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DOMAIN_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8076001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DOMAIN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_a/) | [`PR_EMS_AB_DOMAIN_NAME`](./pr_ems_ab_domain_name/) 的 ANSI 形式。属性标签：0x8076001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DOMAIN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_w/) | [`PR_EMS_AB_DOMAIN_NAME`](./pr_ems_ab_domain_name/) 的 Unicode 形式。属性标签：0x8076001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DOS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dos_entryid/) | PR_EMS_AB_DOS_ENTRYID MAPI 属性的标签。属性标签：0xFFFD0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DO_OAB_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_do_oab_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C3A0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DSA_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dsa_signature/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80770102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_DXA_ADMIN_COPY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_copy/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8078000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DXA_ADMIN_FORWARD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_forward/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8079000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DXA_ADMIN_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_update/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807A0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_APPEND_REQCN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_append_reqcn/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807B000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807C101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807C000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_REQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_req_time/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807D0040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_a/) | [`PR_EMS_AB_DXA_CONF_SEQ`](./pr_ems_ab_dxa_conf_seq/) 的 ANSI 形式。属性标签: 0x807E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_usn/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x807F0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_w/) | [`PR_EMS_AB_DXA_CONF_SEQ`](./pr_ems_ab_dxa_conf_seq/) 的 Unicode 形式。属性标签: 0x807E001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_exchange_options/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80800003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_EXPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_export_now/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8081000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DXA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_flags/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80820003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_IMPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_import_now/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8086000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8083001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_a/) | [`PR_EMS_AB_DXA_IMP_SEQ`](./pr_ems_ab_dxa_imp_seq/) 的 ANSI 形式。属性标签: 0x8083001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_time/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80840040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_usn/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80850003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_w/) | [`PR_EMS_AB_DXA_IMP_SEQ`](./pr_ems_ab_dxa_imp_seq/) 的 Unicode 形式。属性标签: 0x8083001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_IN_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_in_template_map/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8087101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8088001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_a/) | [`PR_EMS_AB_DXA_LOCAL_ADMIN`](./pr_ems_ab_dxa_local_admin/) 的 ANSI 形式。属性标签: 0x8088001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8088000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_w/) | [`PR_EMS_AB_DXA_LOCAL_ADMIN`](./pr_ems_ab_dxa_local_admin/) 的 Unicode 形式。属性标签: 0x8088001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_LOGGING_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_logging_level/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80890003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x808A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_a/) | [`PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE`](./pr_ems_ab_dxa_native_address_type/) 的 ANSI 形式。属性标签：0x808A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_w/) | [`PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE`](./pr_ems_ab_dxa_native_address_type/) 的 Unicode 形式。属性标签：0x808A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_OUT_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_out_template_map/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x808B101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x808C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_a/) | [`PR_EMS_AB_DXA_PASSWORD`](./pr_ems_ab_dxa_password/) 的 ANSI 形式。属性标签：0x808C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_w/) | [`PR_EMS_AB_DXA_PASSWORD`](./pr_ems_ab_dxa_password/) 的 Unicode 形式。属性标签：0x808C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_exchange_options/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x808D0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_export_native_only/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x808E000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_in_exchange_sensitivity/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x808F0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8090001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_a/) | [`PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES`](./pr_ems_ab_dxa_prev_remote_entries/) 的 ANSI 形式。属性标签：0x8090001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8090000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_w/) | [`PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES`](./pr_ems_ab_dxa_prev_remote_entries/) 的 Unicode 形式。属性标签：0x8090001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_replication_sensitivity/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80910003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_template_options/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80920003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_PREV_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_types/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80930003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8094001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_a/) | [`PR_EMS_AB_DXA_RECIPIENT_CP`](./pr_ems_ab_dxa_recipient_cp/) 的 ANSI 形式。属性标签：0x8094001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_w/) | [`PR_EMS_AB_DXA_RECIPIENT_CP`](./pr_ems_ab_dxa_recipient_cp/) 的 Unicode 形式。属性标签：0x8094001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8095001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_a/) | [`PR_EMS_AB_DXA_REMOTE_CLIENT`](./pr_ems_ab_dxa_remote_client/) 的 ANSI 形式。属性标签：0x8095001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8095000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_w/) | [`PR_EMS_AB_DXA_REMOTE_CLIENT`](./pr_ems_ab_dxa_remote_client/) 的 Unicode 形式。属性标签：0x8095001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_REQNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8099001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_REQNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_a/) | [`PR_EMS_AB_DXA_REQNAME`](./pr_ems_ab_dxa_reqname/) 的 ANSI 形式。属性标签：0x8099001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_REQNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_w/) | [`PR_EMS_AB_DXA_REQNAME`](./pr_ems_ab_dxa_reqname/) 的 Unicode 形式。属性标签：0x8099001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8096001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_a/) | [`PR_EMS_AB_DXA_REQ_SEQ`](./pr_ems_ab_dxa_req_seq/) 的 ANSI 形式。属性标签：0x8096001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80970040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_usn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80980003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_w/) | [`PR_EMS_AB_DXA_REQ_SEQ`](./pr_ems_ab_dxa_req_seq/) 的 Unicode 形式。属性标签：0x8096001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x809A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_a/) | [`PR_EMS_AB_DXA_SVR_SEQ`](./pr_ems_ab_dxa_svr_seq/) 的 ANSI 形式。属性标签：0x809A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x809B0040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_usn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x809C0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_w/) | [`PR_EMS_AB_DXA_SVR_SEQ`](./pr_ems_ab_dxa_svr_seq/) 的 Unicode 形式。属性标签：0x809A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_DXA_TASK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_task/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x809D0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_options/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x809E0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_timestamp/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x809F0040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_DXA_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_types/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A00003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A1101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A1000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C67001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_a/) | [`PR_EMS_AB_EMPLOYEE_NUMBER`](./pr_ems_ab_employee_number/) 的 ANSI 形式。属性标签：0x8C67001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_w/) | [`PR_EMS_AB_EMPLOYEE_NUMBER`](./pr_ems_ab_employee_number/) 的 Unicode 形式。属性标签：0x8C67001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EMPLOYEE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C69001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_a/) | [`PR_EMS_AB_EMPLOYEE_TYPE`](./pr_ems_ab_employee_type/) 的 ANSI 形式。属性标签：0x8C69001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_w/) | [`PR_EMS_AB_EMPLOYEE_TYPE`](./pr_ems_ab_employee_type/) 的 Unicode 形式。属性标签：0x8C69001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C21000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_authorization_packages/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8184101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ENABLED_PROTOCOLS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocols/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x817F0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_ENABLED_PROTOCOL_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocol_cfg/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A8000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_ENABLE_COMPATIBILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enable_compatibility/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C32000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_ENCAPSULATION_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encapsulation_method/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A20003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_ENCRYPT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A3000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_na/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8040101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_other/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8041101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8043001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_a/) | ANSI 形式的 [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA`](./pr_ems_ab_encrypt_alg_selected_na/)。属性标签：0x8043001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_w/) | Unicode 形式的 [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA`](./pr_ems_ab_encrypt_alg_selected_na/)。属性标签：0x8043001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x803D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_a/) | ANSI 形式的 [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER`](./pr_ems_ab_encrypt_alg_selected_other/)。属性标签：0x803D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_w/) | Unicode 形式的 [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER`](./pr_ems_ab_encrypt_alg_selected_other/)。属性标签：0x803D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXPAND_DLS_LOCALLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expand_dls_locally/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A4000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_EXPIRATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expiration_time/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80280040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_EXPORT_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A5101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_EXPORT_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A5000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_custom_recipients/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A6000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_EXTENDED_CHARS_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extended_chars_allowed/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A7000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute1。属性标签：0x802D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute10。属性标签：0x8036001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_a/) | ANSI 形式的 [`PR_EMS_AB_EXTENSION_ATTRIBUTE_10`](./pr_ems_ab_extension_attribute_10/)。属性标签：0x8036001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_w/) | Unicode 形式的 [`PR_EMS_AB_EXTENSION_ATTRIBUTE_10`](./pr_ems_ab_extension_attribute_10/)。属性标签：0x8036001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute11。属性标签：0x8C57001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_11`](./pr_ems_ab_extension_attribute_11/) 的 ANSI 形式。属性标记：0x8C57001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_11`](./pr_ems_ab_extension_attribute_11/) 的 Unicode 形式。属性标记：0x8C57001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute12。属性标记：0x8C58001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_12`](./pr_ems_ab_extension_attribute_12/) 的 ANSI 形式。属性标记：0x8C58001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_12`](./pr_ems_ab_extension_attribute_12/) 的 Unicode 形式。属性标记：0x8C58001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute13。属性标记：0x8C59001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_13`](./pr_ems_ab_extension_attribute_13/) 的 ANSI 形式。属性标记：0x8C59001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_13`](./pr_ems_ab_extension_attribute_13/) 的 Unicode 形式。属性标记：0x8C59001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute14。属性标记：0x8C60001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_14`](./pr_ems_ab_extension_attribute_14/) 的 ANSI 形式。属性标记：0x8C60001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_14`](./pr_ems_ab_extension_attribute_14/) 的 Unicode 形式。属性标记：0x8C60001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute15。属性标记：0x8C61001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_15`](./pr_ems_ab_extension_attribute_15/) 的 ANSI 形式。属性标记：0x8C61001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_15`](./pr_ems_ab_extension_attribute_15/) 的 Unicode 形式。属性标记：0x8C61001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_1`](./pr_ems_ab_extension_attribute_1/) 的 ANSI 形式。属性标记：0x802D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_1`](./pr_ems_ab_extension_attribute_1/) 的 Unicode 形式。属性标记：0x802D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute2。属性标记：0x802E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_2`](./pr_ems_ab_extension_attribute_2/) 的 ANSI 形式。属性标记：0x802E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_2`](./pr_ems_ab_extension_attribute_2/) 的 Unicode 形式。属性标记：0x802E001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute3。属性标记：0x802F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_3`](./pr_ems_ab_extension_attribute_3/) 的 ANSI 形式。属性标记：0x802F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_3`](./pr_ems_ab_extension_attribute_3/) 的 Unicode 形式。属性标记：0x802F001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute4。属性标记：0x8030001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_4`](./pr_ems_ab_extension_attribute_4/) 的 ANSI 形式。属性标记：0x8030001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_4`](./pr_ems_ab_extension_attribute_4/) 的 Unicode 形式。属性标记：0x8030001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute5。属性标签：0x8031001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_5`](./pr_ems_ab_extension_attribute_5/) 的 ANSI 形式。属性标签：0x8031001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_5`](./pr_ems_ab_extension_attribute_5/) 的 Unicode 形式。属性标签：0x8031001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute6。属性标签：0x8032001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_6`](./pr_ems_ab_extension_attribute_6/) 的 ANSI 形式。属性标签：0x8032001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_6`](./pr_ems_ab_extension_attribute_6/) 的 Unicode 形式。属性标签：0x8032001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute7。属性标签：0x8033001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_7`](./pr_ems_ab_extension_attribute_7/) 的 ANSI 形式。属性标签：0x8033001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_7`](./pr_ems_ab_extension_attribute_7/) 的 Unicode 形式。属性标签：0x8033001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute8。属性标签：0x8034001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_8`](./pr_ems_ab_extension_attribute_8/) 的 ANSI 形式。属性标签：0x8034001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_8`](./pr_ems_ab_extension_attribute_8/) 的 Unicode 形式。属性标签：0x8034001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9/) | 包含由修改显示模板的组织定义并填充的自定义值。规范名称：PidTagAddressBookExtensionAttribute9。属性标签：0x8035001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_a/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_9`](./pr_ems_ab_extension_attribute_9/) 的 ANSI 形式。属性标签：0x8035001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_w/) | [`PR_EMS_AB_EXTENSION_ATTRIBUTE_9`](./pr_ems_ab_extension_attribute_9/) 的 Unicode 形式。属性标签：0x8035001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_EXTENSION_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_data/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A81102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_EXTENSION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80A9101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_EXTENSION_NAME_INHERITED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name_inherited/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AA101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_facsimile_telephone_number/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AB1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_FILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_file_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AC0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_FILTER_LOCAL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_filter_local_addresses/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AD000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AE001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_a/) | [`PR_EMS_AB_FOLDERS_CONTAINER`](./pr_ems_ab_folders_container/) 的 ANSI 形式。属性标签：0x80AE001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AE000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_w/) | [`PR_EMS_AB_FOLDERS_CONTAINER`](./pr_ems_ab_folders_container/) 的 Unicode 形式。属性标签：0x80AE001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname/) | 此属性已弃用，应予以忽略。规范名称：PidTagAddressBookFolderPathname。属性标签：0x8004001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_a/) | [`PR_EMS_AB_FOLDER_PATHNAME`](./pr_ems_ab_folder_pathname/) 的 ANSI 形式。属性标签：0x8004001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_w/) | [`PR_EMS_AB_FOLDER_PATHNAME`](./pr_ems_ab_folder_pathname/) 的 Unicode 形式。属性标签：0x8004001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_FORM_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_form_data/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C650102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C64001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_a/) | [`PR_EMS_AB_FORWARDING_ADDRESS`](./pr_ems_ab_forwarding_address/) 的 ANSI 形式。属性标签：0x8C64001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_w/) | [`PR_EMS_AB_FORWARDING_ADDRESS`](./pr_ems_ab_forwarding_address/) 的 Unicode 形式。属性标签：0x8C64001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GARBAGE_COLL_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_garbage_coll_period/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80AF0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80B0001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_a/) | [`PR_EMS_AB_GATEWAY_LOCAL_CRED`](./pr_ems_ab_gateway_local_cred/) 的 ANSI 形式。属性标签：0x80B0001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_w/) | [`PR_EMS_AB_GATEWAY_LOCAL_CRED`](./pr_ems_ab_gateway_local_cred/) 的 Unicode 形式。属性标签：0x80B0001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80B1001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_a/) | [`PR_EMS_AB_GATEWAY_LOCAL_DESIG`](./pr_ems_ab_gateway_local_desig/) 的 ANSI 形式。属性标签：0x80B1001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_w/) | [`PR_EMS_AB_GATEWAY_LOCAL_DESIG`](./pr_ems_ab_gateway_local_desig/) 的 Unicode 形式。属性标签：0x80B1001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_proxy/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80B2101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_GATEWAY_ROUTING_TREE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_routing_tree/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80B30102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_GENERATION_QUALIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C53001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_a/) | [`PR_EMS_AB_GENERATION_QUALIFIER`](./pr_ems_ab_generation_qualifier/) 的 ANSI 形式。属性标签：0x8C53001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_w/) | [`PR_EMS_AB_GENERATION_QUALIFIER`](./pr_ems_ab_generation_qualifier/) 的 Unicode 形式。属性标签：0x8C53001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B7001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_a/) | [`PR_EMS_AB_GROUP_BY_ATTR_1`](./pr_ems_ab_group_by_attr_1/) 的 ANSI 形式。属性标签：0x81B7001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_w/) | [`PR_EMS_AB_GROUP_BY_ATTR_1`](./pr_ems_ab_group_by_attr_1/) 的 Unicode 形式。属性标签：0x81B7001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B8001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_a/) | [`PR_EMS_AB_GROUP_BY_ATTR_2`](./pr_ems_ab_group_by_attr_2/) 的 ANSI 形式。属性标签：0x81B8001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_w/) | [`PR_EMS_AB_GROUP_BY_ATTR_2`](./pr_ems_ab_group_by_attr_2/) 的 Unicode 形式。属性标签：0x81B8001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81B9001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_a/) | [`PR_EMS_AB_GROUP_BY_ATTR_3`](./pr_ems_ab_group_by_attr_3/) 的 ANSI 形式。属性标签: 0x81B9001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_w/) | [`PR_EMS_AB_GROUP_BY_ATTR_3`](./pr_ems_ab_group_by_attr_3/) 的 Unicode 形式。属性标签: 0x81B9001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81BA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_a/) | [`PR_EMS_AB_GROUP_BY_ATTR_4`](./pr_ems_ab_group_by_attr_4/) 的 ANSI 形式。属性标签: 0x81BA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_w/) | [`PR_EMS_AB_GROUP_BY_ATTR_4`](./pr_ems_ab_group_by_attr_4/) 的 Unicode 形式。属性标签: 0x81BA001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C1A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_a/) | [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN`](./pr_ems_ab_group_by_attr_value_dn/) 的 ANSI 形式。属性标签: 0x8C1A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C1A000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_w/) | [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN`](./pr_ems_ab_group_by_attr_value_dn/) 的 Unicode 形式。属性标签: 0x8C1A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C19001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_a/) | [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR`](./pr_ems_ab_group_by_attr_value_str/) 的 ANSI 形式。属性标签: 0x8C19001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_w/) | [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR`](./pr_ems_ab_group_by_attr_value_str/) 的 Unicode 形式。属性标签: 0x8C19001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_GWART_LAST_MODIFIED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gwart_last_modified/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B40040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B5101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B5000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_HAS_MASTER_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B6101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_HAS_MASTER_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B6000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_HELP_DATA16](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data16/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x803A0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_HELP_DATA32](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data32/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80100102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_HELP_FILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x803B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HELP_FILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_a/) | [`PR_EMS_AB_HELP_FILE_NAME`](./pr_ems_ab_help_file_name/) 的 ANSI 形式。属性标签: 0x803B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HELP_FILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_w/) | [`PR_EMS_AB_HELP_FILE_NAME`](./pr_ems_ab_help_file_name/) 的 Unicode 形式。属性标签: 0x803B001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_HEURISTICS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_heuristics/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B70003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_HIDE_DL_MEMBERSHIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_dl_membership/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80B8000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_from_address_book/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80B9000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_HIERARCHY_PATH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0xFFF9001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HIERARCHY_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_a/) | [`PR_EMS_AB_HIERARCHY_PATH`](./pr_ems_ab_hierarchy_path/) 的 ANSI 形式。属性标签：0xFFF9001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HIERARCHY_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_w/) | [`PR_EMS_AB_HIERARCHY_PATH`](./pr_ems_ab_hierarchy_path/) 的 Unicode 形式。属性标签：0xFFF9001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_HOME_MDB](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb/) | 包含以 X500 DN 格式表示的 DN。此属性从 PtypString8 返回。规范名称：PidTagAddressBookHomeMessageDatabase。属性标签：0x8006001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_MDB_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_a/) | [`PR_EMS_AB_HOME_MDB`](./pr_ems_ab_home_mdb/) 的 ANSI 形式。属性标签：0x8006001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_MDB_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8014101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_MDB_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8014000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_HOME_MDB_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_o/) | PR_EMS_AB_HOME_MDB_O MAPI 属性的标签。属性标签：0x8006000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_HOME_MDB_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_w/) | [`PR_EMS_AB_HOME_MDB`](./pr_ems_ab_home_mdb/) 的 Unicode 形式。属性标签：0x8006001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_HOME_MTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8007001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_MTA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_a/) | [`PR_EMS_AB_HOME_MTA`](./pr_ems_ab_home_mta/) 的 ANSI 形式。属性标签：0x8007001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_MTA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8007000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_HOME_MTA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_w/) | [`PR_EMS_AB_HOME_MTA`](./pr_ems_ab_home_mta/) 的 Unicode 形式。属性标签：0x8007001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x803F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_a/) | [`PR_EMS_AB_HOME_PUBLIC_SERVER`](./pr_ems_ab_home_public_server/) 的 ANSI 形式。属性标签：0x803F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x803F000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_w/) | [`PR_EMS_AB_HOME_PUBLIC_SERVER`](./pr_ems_ab_home_public_server/) 的 Unicode 形式。属性标签：0x803F001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C54001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_a/) | [`PR_EMS_AB_HOUSE_IDENTIFIER`](./pr_ems_ab_house_identifier/) 的 ANSI 形式。属性标签：0x8C54001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_w/) | [`PR_EMS_AB_HOUSE_IDENTIFIER`](./pr_ems_ab_house_identifier/) 的 Unicode 形式。属性标签：0x8C54001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_ab_attributes/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A9101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_HTTP_PUB_GAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x819B000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_HTTP_PUB_GAL_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal_limit/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x819C0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_HTTP_PUB_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_pf/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x819E1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_HTTP_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_servers/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81AB101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_IMPORTED_FROM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8042001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_IMPORTED_FROM_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_a/) | [`PR_EMS_AB_IMPORTED_FROM`](./pr_ems_ab_imported_from/) 的 ANSI 形式。属性标签：0x8042001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_IMPORTED_FROM_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_w/) | [`PR_EMS_AB_IMPORTED_FROM`](./pr_ems_ab_imported_from/) 的 Unicode 形式。属性标签：0x8042001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_a/) | [`PR_EMS_AB_IMPORT_CONTAINER`](./pr_ems_ab_import_container/) 的 ANSI 形式。属性标签：0x80BA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BA000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_w/) | [`PR_EMS_AB_IMPORT_CONTAINER`](./pr_ems_ab_import_container/) 的 Unicode 形式。属性标签：0x80BA001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_IMPORT_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_sensitivity/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BB0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_INBOUND_ACCEPT_ALL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_accept_all/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C20000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_INBOUND_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C1E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_INBOUND_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_a/) | [`PR_EMS_AB_INBOUND_DN`](./pr_ems_ab_inbound_dn/) 的 ANSI 形式。属性标签：0x8C1E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_INBOUND_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C1E000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_INBOUND_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_w/) | [`PR_EMS_AB_INBOUND_DN`](./pr_ems_ab_inbound_dn/) 的 Unicode 形式。属性标签：0x8C1E001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_INBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_host/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x818E101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8193001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_a/) | [`PR_EMS_AB_INBOUND_NEWSFEED`](./pr_ems_ab_inbound_newsfeed/) 的 ANSI 形式。属性标签：0x8193001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_type/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C1F000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_w/) | [`PR_EMS_AB_INBOUND_NEWSFEED`](./pr_ems_ab_inbound_newsfeed/) 的 Unicode 形式。属性标签：0x8193001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_INBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BC101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_INBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BC000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_msg_size_limit/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81900003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_INCOMING_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_password/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81AF0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_INSADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C5001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_INSADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_a/) | [`PR_EMS_AB_INSADMIN`](./pr_ems_ab_insadmin/) 的 ANSI 形式。属性标签：0x81C5001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_INSADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C5000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_INSADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_w/) | [`PR_EMS_AB_INSADMIN`](./pr_ems_ab_insadmin/) 的 Unicode 形式。属性标签：0x81C5001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_INSTANCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_instance_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BD0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_international_isdn_number/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BE101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_INVOCATION_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_invocation_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80BF0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_IS_DELETED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_deleted/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C0000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_IS_MASTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_master/) | 如果可以在该容器中创建地址簿对象，则包含布尔值 TRUE，否则为 FALSE。规范名称：PidTagAddressBookIsMaster。属性标签：0xFFFB000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl/) | 列出对象所属的所有分发列表。此属性从 NSPI 服务器返回为 PtypEmbeddedTable。否则，数据类型为 PtypString8。规范名称：PidTagAddressBookIsMemberOfDistributionList。属性标签：0x8008000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t/) | PR_EMS_AB_IS_MEMBER_OF_DL_T MAPI 属性的标签。属性标签：0x8008001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_a/) | [`PR_EMS_AB_IS_MEMBER_OF_DL_T`](./pr_ems_ab_is_member_of_dl_t/) 的 ANSI 形式。属性标签：0x8008001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_w/) | [`PR_EMS_AB_IS_MEMBER_OF_DL_T`](./pr_ems_ab_is_member_of_dl_t/) 的 Unicode 形式。属性标签：0x8008001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_IS_SINGLE_VALUED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_single_valued/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C1000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_KCC_STATUS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_kcc_status/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C21102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_KM_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x800D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_KM_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_a/) | [`PR_EMS_AB_KM_SERVER`](./pr_ems_ab_km_server/) 的 ANSI 形式。属性标签：0x800D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_KM_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x800D000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_KM_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_w/) | [`PR_EMS_AB_KM_SERVER`](./pr_ems_ab_km_server/) 的 Unicode 形式。属性标签：0x800D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_KNOWLEDGE_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_knowledge_information/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C3101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_LABELEDURI](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C51001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LABELEDURI_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_a/) | [`PR_EMS_AB_LABELEDURI`](./pr_ems_ab_labeleduri/) 的 ANSI 形式。属性标签：0x8C51001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LABELEDURI_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_w/) | [`PR_EMS_AB_LABELEDURI`](./pr_ems_ab_labeleduri/) 的 Unicode 形式。属性标签：0x8C51001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81780003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_LANGUAGE_ISO639](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C6C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LANGUAGE_ISO639_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_a/) | [`PR_EMS_AB_LANGUAGE_ISO639`](./pr_ems_ab_language_iso639/) 的 ANSI 形式。属性标签：0x8C6C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LANGUAGE_ISO639_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_w/) | [`PR_EMS_AB_LANGUAGE_ISO639`](./pr_ems_ab_language_iso639/) 的 Unicode 形式。属性标签：0x8C6C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_LDAP_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_display_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8171101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_LDAP_SEARCH_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_search_cfg/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C1D0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_LINE_WRAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_line_wrap/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C40003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_LINK_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_link_id/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C50003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_LIST_PUBLIC_FOLDERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_list_public_folders/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C50000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C6001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_a/) | [`PR_EMS_AB_LOCAL_BRIDGE_HEAD`](./pr_ems_ab_local_bridge_head/) 的 ANSI 形式。属性标签：0x80C6001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C7001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_a/) | [`PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_local_bridge_head_address/) 的 ANSI 形式。属性标签：0x80C7001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_w/) | [`PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_local_bridge_head_address/) 的 Unicode 形式。属性标签：0x80C7001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_w/) | [`PR_EMS_AB_LOCAL_BRIDGE_HEAD`](./pr_ems_ab_local_bridge_head/) 的 Unicode 形式。属性标签：0x80C6001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_LOCAL_INITIAL_TURN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_initial_turn/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C8000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_LOCAL_SCOPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C9101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_LOCAL_SCOPE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80C9000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_LOG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80CA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LOG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_a/) | [`PR_EMS_AB_LOG_FILENAME`](./pr_ems_ab_log_filename/) 的 ANSI 形式。属性标签：0x80CA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_LOG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_w/) | [`PR_EMS_AB_LOG_FILENAME`](./pr_ems_ab_log_filename/) 的 Unicode 形式。属性标签：0x80CA001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_LOG_ROLLOVER_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_rollover_interval/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80CB0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MAIL_DROP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C63001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MAIL_DROP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_a/) | [`PR_EMS_AB_MAIL_DROP`](./pr_ems_ab_mail_drop/) 的 ANSI 形式。属性标签：0x8C63001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MAIL_DROP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_w/) | [`PR_EMS_AB_MAIL_DROP`](./pr_ems_ab_mail_drop/) 的 Unicode 形式。属性标签：0x8C63001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maintain_autoreply_history/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80CC000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MANAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager/) | 包含一行引用邮件用户的管理员。规范名称：PidTagAddressBookManager。属性标签：0x8005000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MANAGER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t/) | 包含邮件用户管理员的 DN。规范名称：PidTagAddressBookManagerDistinguishedName。属性标签：0x8005001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MANAGER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_a/) | [`PR_EMS_AB_MANAGER_T`](./pr_ems_ab_manager_t/) 的 ANSI 形式。属性标签：0x8005001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MANAGER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_w/) | Unicode 形式的 [`PR_EMS_AB_MANAGER_T`](./pr_ems_ab_manager_t/)。属性标签: 0x8005001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_MAPI_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_display_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80CD0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MAPI_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80CE0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MAXIMUM_OBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maximum_object_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81690102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_MDB_BACKOFF_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_backoff_interval/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80CF0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_msg_time_out_period/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D00003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MDB_OVER_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_over_quota_limit/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D10003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MDB_STORAGE_QUOTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_storage_quota/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D20003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MDB_UNREAD_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_unread_limit/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D30003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MDB_USE_DEFAULTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_use_defaults/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D4000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MEMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member/) | 包含分发列表的成员。规范名称: PidTagAddressBookMember。属性标签: 0x8009000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MEMBER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t/) | PR_EMS_AB_MEMBER_T MAPI 属性的标签。属性标签: 0x8009001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MEMBER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_a/) | ANSI 形式的 [`PR_EMS_AB_MEMBER_T`](./pr_ems_ab_member_t/)。属性标签: 0x8009001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MEMBER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_w/) | Unicode 形式的 [`PR_EMS_AB_MEMBER_T`](./pr_ems_ab_member_t/)。属性标签: 0x8009001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_MESSAGE_TRACKING_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_message_tracking_enabled/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D5000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MIME_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mime_types/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C1C0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_MODERATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderated/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81AC000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MODERATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8199001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MODERATOR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_a/) | ANSI 形式的 [`PR_EMS_AB_MODERATOR`](./pr_ems_ab_moderator/)。属性标签: 0x8199001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MODERATOR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_w/) | Unicode 形式的 [`PR_EMS_AB_MODERATOR`](./pr_ems_ab_moderator/)。属性标签: 0x8199001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D9101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80D9000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MONITORED_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80DA101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORED_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80DA000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MONITORED_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_services/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x80DB101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORING_ALERT_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_delay/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80DC0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_ALERT_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_units/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80DD0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_style/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80DE0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_window/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80DF0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E0101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E0000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E1101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E1000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_escalation_procedure/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E21102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_interval/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E30003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_units/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E40003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_interval/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E50003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_units/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E60003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_interval/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E70003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_units/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E80003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E9101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80EA101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80EA000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80E9000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_interval/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80EB0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_units/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80EC0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_WARNING_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_delay/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80ED0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITORING_WARNING_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_units/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80EE0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_MONITOR_CLOCK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_clock/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80D6000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MONITOR_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_servers/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x80D7000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MONITOR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_services/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80D8000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_MTA_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80EF001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_a/) | [`PR_EMS_AB_MTA_LOCAL_CRED`](./pr_ems_ab_mta_local_cred/) 的 ANSI 形式。属性标签：0x80EF001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_w/) | [`PR_EMS_AB_MTA_LOCAL_CRED`](./pr_ems_ab_mta_local_cred/) 的 Unicode 形式。属性标签：0x80EF001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F0001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_a/) | [`PR_EMS_AB_MTA_LOCAL_DESIG`](./pr_ems_ab_mta_local_desig/) 的 ANSI 形式。属性标签：0x80F0001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_w/) | [`PR_EMS_AB_MTA_LOCAL_DESIG`](./pr_ems_ab_mta_local_desig/) 的 Unicode 形式。属性标签：0x80F0001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_NETWORK_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_network_address/) | 包含一个服务器在网络中使用的各种传输方式所知道的名称列表。规范名称：PidTagAddressBookNetworkAddress。属性标签：0x8170101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsfeed_type/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81940003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8198001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NEWSGROUP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_a/) | [`PR_EMS_AB_NEWSGROUP`](./pr_ems_ab_newsgroup/) 的 ANSI 形式。属性标签：0x8198001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NEWSGROUP_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_list/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81960102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_NEWSGROUP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_w/) | [`PR_EMS_AB_NEWSGROUP`](./pr_ems_ab_newsgroup/) 的 Unicode 形式。属性标签：0x8198001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x817D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_a/) | [`PR_EMS_AB_NNTP_CHARACTER_SET`](./pr_ems_ab_nntp_character_set/) 的 ANSI 形式。属性标签：0x817D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_w/) | [`PR_EMS_AB_NNTP_CHARACTER_SET`](./pr_ems_ab_nntp_character_set/) 的 Unicode 形式。属性标签：0x817D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8176001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_a/) | [`PR_EMS_AB_NNTP_CONTENT_FORMAT`](./pr_ems_ab_nntp_content_format/) 的 ANSI 形式。属性标签：0x8176001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_w/) | [`PR_EMS_AB_NNTP_CONTENT_FORMAT`](./pr_ems_ab_nntp_content_format/) 的 Unicode 形式。属性标签：0x8176001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8197101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions_flag/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A4000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A6101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A6000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_NT_MACHINE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F3001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NT_MACHINE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_a/) | [`PR_EMS_AB_NT_MACHINE_NAME`](./pr_ems_ab_nt_machine_name/) 的 ANSI 形式。属性标签：0x80F3001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_NT_MACHINE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_w/) | Unicode 形式的 [`PR_EMS_AB_NT_MACHINE_NAME`](./pr_ems_ab_nt_machine_name/)。属性标签：0x80F3001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_NT_SECURITY_DESCRIPTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_security_descriptor/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80130102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_NUM_OF_OPEN_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_open_retries/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F40003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_NUM_OF_TRANSFER_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_transfer_retries/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F50003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_N_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F10102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_N_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F20003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OBJECT_CLASS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_class_category/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F60003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OBJECT_OID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_oid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0xFFFA0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F70003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name/) | 包含地址簿对象的 DN。规范名称：PidTagAddressBookObjectDistinguishedName。属性标签：0x803C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_a/) | ANSI 形式的 [`PR_EMS_AB_OBJ_DIST_NAME`](./pr_ems_ab_obj_dist_name/)。属性标签：0x803C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_o/) | PR_EMS_AB_OBJ_DIST_NAME_O MAPI 属性的标签。属性标签：0x803C000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_w/) | Unicode 形式的 [`PR_EMS_AB_OBJ_DIST_NAME`](./pr_ems_ab_obj_dist_name/)。属性标签：0x803C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C7101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C7000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F8101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F8000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_schedule/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80F90102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_a/) | ANSI 形式的 [`PR_EMS_AB_OFF_LINE_AB_SERVER`](./pr_ems_ab_off_line_ab_server/)。属性标签：0x80FA001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FA000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_w/) | Unicode 形式的 [`PR_EMS_AB_OFF_LINE_AB_SERVER`](./pr_ems_ab_off_line_ab_server/)。属性标签：0x80FA001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_style/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FB0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OID_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oid_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FC0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OM_OBJECT_CLASS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_object_class/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FD0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_OM_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_syntax/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FE0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oof_reply_to_originator/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80FF000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_OPEN_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_open_retry_interval/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81000003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organizational_unit_name/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8102101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ORGANIZATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organization_name/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8101101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81030102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table_msdos/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81040102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_OTHER_RECIPS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_other_recips/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0xF000000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x818D0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_HOST_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host_type/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B0000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8195001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_a/) | [`PR_EMS_AB_OUTBOUND_NEWSFEED`](./pr_ems_ab_outbound_newsfeed/) 的 ANSI 形式。属性标签：0x8195001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_w/) | [`PR_EMS_AB_OUTBOUND_NEWSFEED`](./pr_ems_ab_outbound_newsfeed/) 的 Unicode 形式。属性标签：0x8195001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8105101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_OUTBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8105000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outgoing_msg_size_limit/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x818F0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_override_nntp_content_format/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C6000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_OWA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C66001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OWA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_a/) | [`PR_EMS_AB_OWA_SERVER`](./pr_ems_ab_owa_server/) 的 ANSI 形式。属性标签：0x8C66001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OWA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_w/) | [`PR_EMS_AB_OWA_SERVER`](./pr_ems_ab_owa_server/) 的 Unicode 形式。属性标签：0x8C66001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner/) | PR_EMS_AB_OWNER MAPI 属性的标签。属性标签：0x800C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OWNER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_a/) | [`PR_EMS_AB_OWNER`](./pr_ems_ab_owner/) 的 ANSI 形式。属性标签：0x800C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_OWNER_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl/) | PR_EMS_AB_OWNER_BL MAPI 属性的标签。属性标签：0x8024101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_OWNER_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl_o/) | 包含邮件用户拥有的通讯组列表。规范名称：PidTagAddressBookOwnerBackLink。属性标签：0x8024000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OWNER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_o/) | 包含一行引用该通讯组所有者的记录。规范名称：PidTagAddressBookOwner。属性标签：0x800C000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_OWNER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_w/) | Unicode 形式的 [`PR_EMS_AB_OWNER`](./pr_ems_ab_owner/)。属性标签：0x800C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_parent_entryid/) | 包含地址簿容器层次结构中父容器的 EntryID。规范名称：PidTagAddressBookParentEntryId。属性标签：0xFFFC0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_PERIOD_REPL_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_repl_stagger/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x810B0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_PERIOD_REP_SYNC_TIMES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_rep_sync_times/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x810A0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_PERSONAL_TITLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C6B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PERSONAL_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_a/) | ANSI 形式的 [`PR_EMS_AB_PERSONAL_TITLE`](./pr_ems_ab_personal_title/)。属性标签：0x8C6B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PERSONAL_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_w/) | Unicode 形式的 [`PR_EMS_AB_PERSONAL_TITLE`](./pr_ems_ab_personal_title/)。属性标签：0x8C6B001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_msg_dialog_display_table/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81080102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_recip_dialog_display_table/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81090102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_PF_CONTACTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8038101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_PF_CONTACTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts_o/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8038000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_POP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8179001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_POP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_a/) | ANSI 形式的 [`PR_EMS_AB_POP_CHARACTER_SET`](./pr_ems_ab_pop_character_set/)。属性标签：0x8179001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_POP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_w/) | Unicode 形式的 [`PR_EMS_AB_POP_CHARACTER_SET`](./pr_ems_ab_pop_character_set/)。属性标签：0x8179001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8177001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_a/) | ANSI 形式的 [`PR_EMS_AB_POP_CONTENT_FORMAT`](./pr_ems_ab_pop_content_format/)。属性标签：0x8177001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_w/) | Unicode 形式的 [`PR_EMS_AB_POP_CONTENT_FORMAT`](./pr_ems_ab_pop_content_format/)。属性标签：0x8177001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_PORT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_port_number/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B50003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_postal_address/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x810C1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_PREFERRED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preferred_delivery_method/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x810D1003 (PT_MV_LONG)。 |
+| static readonly [PR_EMS_AB_PRESERVE_INTERNET_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preserve_internet_content/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C22000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_PRMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x810E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PRMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_a/) | ANSI 形式的 [`PR_EMS_AB_PRMD`](./pr_ems_ab_prmd/)。属性标签：0x810E001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PRMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_w/) | Unicode 形式的 [`PR_EMS_AB_PRMD`](./pr_ems_ab_prmd/)。属性标签：0x810E001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_PROMO_EXPIRATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_promo_expiration/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C20040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_PROTOCOL_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_protocol_settings/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B6101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_PROXY_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_addresses/) | 包含地址簿对象的备用电子邮件地址。规范名称：PidTagAddressBookProxyAddresses。属性标签：0x800F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_PROXY_GENERATION_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generation_enabled/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B1000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x810F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_a/) | [`PR_EMS_AB_PROXY_GENERATOR_DLL`](./pr_ems_ab_proxy_generator_dll/) 的 ANSI 形式。属性标签：0x810F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_w/) | [`PR_EMS_AB_PROXY_GENERATOR_DLL`](./pr_ems_ab_proxy_generator_dll/) 的 Unicode 形式。属性标签：0x810F001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates/) | 包含被允许代表邮箱所有者发送电子邮件的邮件用户列表。规范名称：PidTagAddressBookPublicDelegates。属性标签：0x8015000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8110101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8110000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t/) | PR_EMS_AB_PUBLIC_DELEGATES_T MAPI 属性的标签。属性标签：0x8015001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_a/) | [`PR_EMS_AB_PUBLIC_DELEGATES_T`](./pr_ems_ab_public_delegates_t/) 的 ANSI 形式。属性标签：0x8015001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_w/) | [`PR_EMS_AB_PUBLIC_DELEGATES_T`](./pr_ems_ab_public_delegates_t/) 的 Unicode 形式。属性标签：0x8015001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_P_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81060102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_P_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector_inbound/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81070102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_schedule/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81110102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_style/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81120003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RANGE_LOWER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_lower/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81130003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RANGE_UPPER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_upper/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81140003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RAS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81AD001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_a/) | [`PR_EMS_AB_RAS_ACCOUNT`](./pr_ems_ab_ras_account/) 的 ANSI 形式。属性标签：0x81AD001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_w/) | [`PR_EMS_AB_RAS_ACCOUNT`](./pr_ems_ab_ras_account/) 的 Unicode 形式。属性标签：0x81AD001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8115001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_a/) | [`PR_EMS_AB_RAS_CALLBACK_NUMBER`](./pr_ems_ab_ras_callback_number/) 的 ANSI 形式。属性标签：0x8115001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_w/) | [`PR_EMS_AB_RAS_CALLBACK_NUMBER`](./pr_ems_ab_ras_callback_number/) 的 Unicode 形式。属性标签：0x8115001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_RAS_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_password/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81AE0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8117001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_a/) | [`PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME`](./pr_ems_ab_ras_phonebook_entry_name/) 的 ANSI 形式。属性标签：0x8117001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_w/) | [`PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME`](./pr_ems_ab_ras_phonebook_entry_name/) 的 Unicode 形式。属性标签：0x8117001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8116001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_a/) | [`PR_EMS_AB_RAS_PHONE_NUMBER`](./pr_ems_ab_ras_phone_number/) 的 ANSI 形式。属性标签：0x8116001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_w/) | [`PR_EMS_AB_RAS_PHONE_NUMBER`](./pr_ems_ab_ras_phone_number/) 的 Unicode 形式。属性标签：0x8116001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8118001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_a/) | [`PR_EMS_AB_RAS_REMOTE_SRVR_NAME`](./pr_ems_ab_ras_remote_srvr_name/) 的 ANSI 形式。属性标签：0x8118001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_w/) | [`PR_EMS_AB_RAS_REMOTE_SRVR_NAME`](./pr_ems_ab_ras_remote_srvr_name/) 的 Unicode 形式。属性标签：0x8118001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_REFERRAL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_referral_list/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A3101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_REGISTERED_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_registered_address/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81191102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_a/) | [`PR_EMS_AB_REMOTE_BRIDGE_HEAD`](./pr_ems_ab_remote_bridge_head/) 的 ANSI 形式。属性标签：0x811A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_a/) | [`PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_remote_bridge_head_address/) 的 ANSI 形式。属性标签：0x811B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_w/) | [`PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_remote_bridge_head_address/) 的 Unicode 形式。属性标签：0x811B001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_w/) | [`PR_EMS_AB_REMOTE_BRIDGE_HEAD`](./pr_ems_ab_remote_bridge_head/) 的 Unicode 形式。属性标签：0x811A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_a/) | [`PR_EMS_AB_REMOTE_OUT_BH_SERVER`](./pr_ems_ab_remote_out_bh_server/) 的 ANSI 形式。属性标签：0x811C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811C000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_w/) | [`PR_EMS_AB_REMOTE_OUT_BH_SERVER`](./pr_ems_ab_remote_out_bh_server/) 的 Unicode 形式。属性标签：0x811C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_REMOTE_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_a/) | [`PR_EMS_AB_REMOTE_SITE`](./pr_ems_ab_remote_site/) 的 ANSI 形式。属性标签：0x811D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_REMOTE_SITE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811D000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_REMOTE_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_w/) | [`PR_EMS_AB_REMOTE_SITE`](./pr_ems_ab_remote_site/) 的 Unicode 形式。属性标签：0x811D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_REPLICATED_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replicated_object_version/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C620003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_mail_msg_size/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81680003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_sensitivity/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811E0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_REPLICATION_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_stagger/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x811F0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_REPORTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports/) | 列出所有邮件用户的直接报告。规范名称：PidTagAddressBookReports。属性标签：0x800E000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_REPORTS_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports_t/) | PR_EMS_AB_REPORTS_T MAPI 属性的标签。属性标签：0x800E000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_REPORT_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_originator/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8120000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_REPORT_TO_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_owner/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8121000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_REQUIRE_SSL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_require_ssl/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C25000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_req_seq/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81220003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8123001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_a/) | [`PR_EMS_AB_RESPONSIBLE_LOCAL_DXA`](./pr_ems_ab_responsible_local_dxa/) 的 ANSI 形式。属性标签：0x8123001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8123000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_w/) | [`PR_EMS_AB_RESPONSIBLE_LOCAL_DXA`](./pr_ems_ab_responsible_local_dxa/) 的 Unicode 形式。属性标签：0x8123001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_RETURN_EXACT_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_return_exact_msg_size/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C52000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_RID_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8124001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RID_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_a/) | [`PR_EMS_AB_RID_SERVER`](./pr_ems_ab_rid_server/) 的 ANSI 形式。属性标签：0x8124001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_RID_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8124000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_RID_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_w/) | [`PR_EMS_AB_RID_SERVER`](./pr_ems_ab_rid_server/) 的 Unicode 形式。属性标签：0x8124001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_ROLE_OCCUPANT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8125101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_ROLE_OCCUPANT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8125000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_root_newsgroups_folder_id/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81B20102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_ROUTING_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_routing_list/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8126101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_RTS_CHECKPOINT_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_checkpoint_size/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81270003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RTS_RECOVERY_TIMEOUT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_recovery_timeout/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81280003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RTS_WINDOW_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_window_size/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81290003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_RUNS_ON](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812A101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_RUNS_ON_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812A000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_SCHEMA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_flags/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81730003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SCHEMA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_version/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x817C1003 (PT_MV_LONG)。 |
+| static readonly [PR_EMS_AB_SEARCH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_flags/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812D0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SEARCH_GUIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_guide/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812E1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_SECURITY_POLICY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_policy/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C471102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_SECURITY_PROTOCOL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_protocol/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80371102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_SEE_ALSO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SEE_ALSO_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812F000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_SEND_EMAIL_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_email_message/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C31000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_SEND_TNEF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_tnef/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8191000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_SERIAL_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_serial_number/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8130101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0xFFFE001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_a/) | ANSI 形式的 [`PR_EMS_AB_SERVER`](./pr_ems_ab_server/)。属性标签：0xFFFE001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_w/) | Unicode 形式的 [`PR_EMS_AB_SERVER`](./pr_ems_ab_server/)。属性标签：0xFFFE001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SERVICE_ACTION_FIRST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_first/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81310003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SERVICE_ACTION_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_other/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81320003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SERVICE_ACTION_SECOND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_second/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81330003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_delay/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81340003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8135001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_a/) | ANSI 形式的 [`PR_EMS_AB_SERVICE_RESTART_MESSAGE`](./pr_ems_ab_service_restart_message/)。属性标签：0x8135001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_w/) | Unicode 形式的 [`PR_EMS_AB_SERVICE_RESTART_MESSAGE`](./pr_ems_ab_service_restart_message/)。属性标签：0x8135001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SESSION_DISCONNECT_TIMER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_session_disconnect_timer/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81360003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SITE_AFFINITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_affinity/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8137101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SITE_FOLDER_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_guid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81660102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8167001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_a/) | [`PR_EMS_AB_SITE_FOLDER_SERVER`](./pr_ems_ab_site_folder_server/) 的 ANSI 形式。属性标签：0x8167001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8167000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_w/) | [`PR_EMS_AB_SITE_FOLDER_SERVER`](./pr_ems_ab_site_folder_server/) 的 Unicode 形式。属性标签：0x8167001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SITE_PROXY_SPACE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_proxy_space/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8138101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_na/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C33101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_other/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C34101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C35001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_a/) | [`PR_EMS_AB_SMIME_ALG_SELECTED_NA`](./pr_ems_ab_smime_alg_selected_na/) 的 ANSI 形式。属性标签：0x8C35001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_w/) | [`PR_EMS_AB_SMIME_ALG_SELECTED_NA`](./pr_ems_ab_smime_alg_selected_na/) 的 Unicode 形式。属性标签：0x8C35001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C36001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_a/) | [`PR_EMS_AB_SMIME_ALG_SELECTED_OTHER`](./pr_ems_ab_smime_alg_selected_other/) 的 ANSI 形式。属性标签：0x8C36001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_w/) | [`PR_EMS_AB_SMIME_ALG_SELECTED_OTHER`](./pr_ems_ab_smime_alg_selected_other/) 的 Unicode 形式。属性标签：0x8C36001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SPACE_LAST_COMPUTED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_space_last_computed/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81390040 (PT_SYSTIME)。 |
+| static readonly [PR_EMS_AB_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_a/) | [`PR_EMS_AB_STREET_ADDRESS`](./pr_ems_ab_street_address/) 的 ANSI 形式。属性标签：0x813A001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_w/) | [`PR_EMS_AB_STREET_ADDRESS`](./pr_ems_ab_street_address/) 的 Unicode 形式。属性标签：0x813A001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SUBMISSION_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_submission_cont_length/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813C0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_SUB_REFS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813B101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SUB_REFS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813B000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_SUB_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x817B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SUB_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_a/) | [`PR_EMS_AB_SUB_SITE`](./pr_ems_ab_sub_site/) 的 ANSI 形式。属性标签：0x817B001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_SUB_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_w/) | [`PR_EMS_AB_SUB_SITE`](./pr_ems_ab_sub_site/) 的 Unicode 形式。属性标签：0x817B001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_SUPPORTED_ALGORITHMS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_algorithms/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C550102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_application_context/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813D1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813E101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813F000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_o/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x813E000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_SUPPORT_SMIME_SIGNATURES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_support_smime_signatures/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C48000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_S_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812B0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_S_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector_inbound/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x812C0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_TAGGED_X509_CERT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tagged_x509_cert/) | PR_EMS_AB_TAGGED_X509_CERT MAPI 属性的标签。属性标签：0x8C6A1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_TARGET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address/) | 包含地址簿对象的外部系统电子邮件地址。规范名称：PidTagAddressBookTargetAddress。属性标签：0x8011001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TARGET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_a/) | [`PR_EMS_AB_TARGET_ADDRESS`](./pr_ems_ab_target_address/) 的 ANSI 形式。属性标签：0x8011001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TARGET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_w/) | [`PR_EMS_AB_TARGET_ADDRESS`](./pr_ems_ab_target_address/) 的 Unicode 形式。属性标签：0x8011001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_TARGET_MTAS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_mtas/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8142101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_number/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8012101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C68001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_a/) | [`PR_EMS_AB_TELEPHONE_PERSONAL_PAGER`](./pr_ems_ab_telephone_personal_pager/) 的 ANSI 形式。属性标签：0x8C68001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_w/) | [`PR_EMS_AB_TELEPHONE_PERSONAL_PAGER`](./pr_ems_ab_telephone_personal_pager/) 的 Unicode 形式。属性标签：0x8C68001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_teletex_terminal_identifier/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81431102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_TEMP_ASSOC_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_temp_assoc_threshold/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81440003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TOMBSTONE_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tombstone_lifetime/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81450003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8146001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_a/) | [`PR_EMS_AB_TRACKING_LOG_PATH_NAME`](./pr_ems_ab_tracking_log_path_name/) 的 ANSI 形式。属性标签：0x8146001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_w/) | [`PR_EMS_AB_TRACKING_LOG_PATH_NAME`](./pr_ems_ab_tracking_log_path_name/) 的 Unicode 形式。属性标签：0x8146001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_TRANSFER_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_retry_interval/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81490003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_non_urgent/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x814A0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_normal/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x814B0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_urgent/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x814C0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRANSLATION_TABLE_USED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_translation_table_used/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x814D0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRANSPORT_EXPEDITED_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transport_expedited_data/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x814E000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_TRANS_RETRY_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_retry_mins/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81470003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRANS_TIMEOUT_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_timeout_mins/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81480003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TRUST_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trust_level/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x814F0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TURN_REQUEST_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_turn_request_threshold/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81500003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_two_way_alternate_facility/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8151000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C38001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_a/) | [`PR_EMS_AB_TYPE`](./pr_ems_ab_type/) 的 ANSI 形式。属性标签：0x8C38001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_w/) | [`PR_EMS_AB_TYPE`](./pr_ems_ab_type/) 的 Unicode 形式。属性标签：0x8C38001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_T_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81400102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_T_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector_inbound/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81410102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8152101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl_o/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8152000D (PT_OBJECT)。 |
+| static readonly [PR_EMS_AB_USENET_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8189001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_USENET_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_a/) | [`PR_EMS_AB_USENET_SITE_NAME`](./pr_ems_ab_usenet_site_name/) 的 ANSI 形式。属性标签：0x8189001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_USENET_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_w/) | [`PR_EMS_AB_USENET_SITE_NAME`](./pr_ems_ab_usenet_site_name/) 的 Unicode 形式。属性标签：0x8189001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_USER_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_user_password/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81531102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_USE_SERVER_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_server_values/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x817E000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_USE_SITE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_site_values/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8183000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_USN_CHANGED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_changed/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x80290003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_USN_CREATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_created/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81540003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_dsa_last_obj_removed/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81550003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_USN_INTERSITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_intersite/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x817A0003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_USN_LAST_OBJ_REM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_last_obj_rem/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81560003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_USN_SOURCE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_source/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81570003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81BF001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_a/) | [`PR_EMS_AB_VIEW_CONTAINER_1`](./pr_ems_ab_view_container_1/) 的 ANSI 形式。属性标签：0x81BF001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_w/) | [`PR_EMS_AB_VIEW_CONTAINER_1`](./pr_ems_ab_view_container_1/) 的 Unicode 形式。属性标签：0x81BF001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C0001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_a/) | [`PR_EMS_AB_VIEW_CONTAINER_2`](./pr_ems_ab_view_container_2/) 的 ANSI 形式。属性标签：0x81C0001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_w/) | [`PR_EMS_AB_VIEW_CONTAINER_2`](./pr_ems_ab_view_container_2/) 的 Unicode 形式。属性标签：0x81C0001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81C1001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_a/) | [`PR_EMS_AB_VIEW_CONTAINER_3`](./pr_ems_ab_view_container_3/) 的 ANSI 形式。属性标签：0x81C1001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_w/) | [`PR_EMS_AB_VIEW_CONTAINER_3`](./pr_ems_ab_view_container_3/) 的 Unicode 形式。属性标签：0x81C1001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_VIEW_DEFINITION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_definition/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C1B1102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_VIEW_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_flags/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C180003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_VIEW_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81BE001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_a/) | [`PR_EMS_AB_VIEW_SITE`](./pr_ems_ab_view_site/) 的 ANSI 形式。属性标签：0x81BE001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VIEW_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_w/) | [`PR_EMS_AB_VIEW_SITE`](./pr_ems_ab_view_site/) 的 Unicode 形式。属性标签：0x81BE001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_flags/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C401102 (PT_MV_BINARY)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_GREETINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_greetings/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C3F101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C3D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_a/) | [`PR_EMS_AB_VOICE_MAIL_PASSWORD`](./pr_ems_ab_voice_mail_password/) 的 ANSI 形式。属性标签：0x8C3D001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_w/) | [`PR_EMS_AB_VOICE_MAIL_PASSWORD`](./pr_ems_ab_voice_mail_password/) 的 Unicode 形式。属性标签：0x8C3D001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDED_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recorded_name/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C3E0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recording_length/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x8C431003 (PT_MV_LONG)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_SPEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_speed/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C420003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_system_guid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C3B0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C3C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_a/) | ANSI 形式的 [`PR_EMS_AB_VOICE_MAIL_USER_ID`](./pr_ems_ab_voice_mail_user_id/)。属性标签: 0x8C3C001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_w/) | Unicode 形式的 [`PR_EMS_AB_VOICE_MAIL_USER_ID`](./pr_ems_ab_voice_mail_user_id/)。属性标签: 0x8C3C001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_VOICE_MAIL_VOLUME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_volume/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8C410003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_WWW_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8175001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_WWW_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_a/) | ANSI 形式的 [`PR_EMS_AB_WWW_HOME_PAGE`](./pr_ems_ab_www_home_page/)。属性标签: 0x8175001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_WWW_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_w/) | Unicode 形式的 [`PR_EMS_AB_WWW_HOME_PAGE`](./pr_ems_ab_www_home_page/)。属性标签: 0x8175001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_X121_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x121_address/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x8158101E (PT_MV_STRING8)。 |
+| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_incoming/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81590102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_outgoing/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x815A0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_incoming/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x815B0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_outgoing/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x815C0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X25_LEASED_LINE_PORT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_line_port/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x815D0102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X25_LEASED_OR_SWITCHED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_or_switched/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x815E000B (PT_BOOLEAN)。 |
+| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x815F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_a/) | ANSI 形式的 [`PR_EMS_AB_X25_REMOTE_MTA_PHONE`](./pr_ems_ab_x25_remote_mta_phone/)。属性标签: 0x815F001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_w/) | Unicode 形式的 [`PR_EMS_AB_X25_REMOTE_MTA_PHONE`](./pr_ems_ab_x25_remote_mta_phone/)。属性标签: 0x815F001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_X400_ATTACHMENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_attachment_type/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81600102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X400_SELECTOR_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_selector_syntax/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81610003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_X500_ACCESS_CONTROL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_access_control_list/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81620102 (PT_BINARY)。 |
+| static readonly [PR_EMS_AB_X500_NC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x81A2001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_X500_NC_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_a/) | ANSI 形式的 [`PR_EMS_AB_X500_NC`](./pr_ems_ab_x500_nc/)。属性标签: 0x81A2001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_X500_NC_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_w/) | Unicode 形式的 [`PR_EMS_AB_X500_NC`](./pr_ems_ab_x500_nc/)。属性标签: 0x81A2001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_X500_RDN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81A1001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_X500_RDN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_a/) | [`PR_EMS_AB_X500_RDN`](./pr_ems_ab_x500_rdn/) 的 ANSI 形式。属性标签：0x81A1001E (PT_STRING8)。 |
+| static readonly [PR_EMS_AB_X500_RDN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_w/) | [`PR_EMS_AB_X500_RDN`](./pr_ems_ab_x500_rdn/) 的 Unicode 形式。属性标签：0x81A1001F (PT_UNICODE)。 |
+| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_non_urgent/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81630003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_normal/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81640003 (PT_LONG)。 |
+| static readonly [PR_EMS_AB_XMIT_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_urgent/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x81650003 (PT_LONG)。 |
+| static readonly [PR_END_DATE](../../aspose.email.mapi/mapipropertytag/pr_end_date/) | 包含 PidLidAppointmentEndWhole 属性（第 2.14 节）的值。规范名称：PidTagEndDate。属性标签：0x00610040 (PT_SYSTIME)。 |
+| static readonly [PR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_entryid/) | 包含用于标识多种不同类型消息对象的信息。规范名称：PidTagEntryId。属性标签：0x0FFF0102 (PT_BINARY)。 |
+| static readonly [PR_EVENTS_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_events_root_folder_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x668A0102 (PT_BINARY)。 |
+| static readonly [PR_EXCEPTION_ENDTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_endtime/) | 包含在异常创建时，计算机本地时区的异常结束日期和时间。 |
+| static readonly [PR_EXCEPTION_REPLACETIME](../../aspose.email.mapi/mapipropertytag/pr_exception_replacetime/) | 指示如果不是异常，重复模式中的实例本应发生的原始 UTC 日期和时间。 |
+| static readonly [PR_EXCEPTION_STARTTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_starttime/) | 包含在异常创建时，计算机本地时区的异常开始日期和时间。 |
+| static readonly [PR_EXCESS_STORAGE_USED](../../aspose.email.mapi/mapipropertytag/pr_excess_storage_used/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FF60003 (PT_LONG)。 |
+| static readonly [PR_EXPIRY_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_expiry_number/) | 包含一个整数值，该值与 PidTagExpiryUnits 属性（第 2.681 节）一起用于定义过期发送时间。规范名称：PidTagExpiryNumber。属性标签：0x3FED0003 (PT_LONG)。 |
+| static readonly [PR_EXPIRY_TIME](../../aspose.email.mapi/mapipropertytag/pr_expiry_time/) | 包含 UTC 时间，在此之后如果消息迟到，客户端希望接收过期事件。规范名称：PidTagExpiryTime。属性标签：0x00150040 (PT_SYSTIME)。 |
+| static readonly [PR_EXPIRY_UNITS](../../aspose.email.mapi/mapipropertytag/pr_expiry_units/) | 包含时间单位，该单位用于乘以 PidTagExpiryNumber 属性（第 2.679 节）的值。规范名称：PidTagExpiryUnits。属性标签：0x3FEE0003 (PT_LONG)。 |
+| static readonly [PR_EXPLICIT_CONVERSION](../../aspose.email.mapi/mapipropertytag/pr_explicit_conversion/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C010003 (PT_LONG)。 |
+| static readonly [PR_EXTENDED_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_extended_acl_data/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FFE0102 (PT_BINARY)。 |
+| static readonly [PR_FAST_TRANSFER](../../aspose.email.mapi/mapipropertytag/pr_fast_transfer/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x662F000D (PT_OBJECT)。 |
+| static readonly [PR_FAVORITES_DEFAULT_NAME](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6635001E (PT_STRING8)。 |
+| static readonly [PR_FAVORITES_DEFAULT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_a/) | [`PR_FAVORITES_DEFAULT_NAME`](./pr_favorites_default_name/) 的 ANSI 形式。属性标签：0x6635001E (PT_STRING8)。 |
+| static readonly [PR_FAVORITES_DEFAULT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_w/) | [`PR_FAVORITES_DEFAULT_NAME`](./pr_favorites_default_name/) 的 Unicode 形式。属性标签：0x6635001F (PT_UNICODE)。 |
+| static readonly [PR_FILTERING_HOOKS](../../aspose.email.mapi/mapipropertytag/pr_filtering_hooks/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3D080102 (PT_BINARY)。 |
+| static readonly [PR_FINDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_finder_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E70102 (PT_BINARY)。 |
+| static readonly [PR_FLAG_COMPLETE_TIME](../../aspose.email.mapi/mapipropertytag/pr_flag_complete_time/) | 指定消息对象在协调世界时 (UTC) 中被标记为完成的日期和时间。 |
+| static readonly [PR_FLAG_ICON](../../aspose.email.mapi/mapipropertytag/pr_flag_icon/) | 指定消息对象的标志图标。 |
+| static readonly [PR_FLAG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_flag_status/) | 指定消息对象的标志状态。 |
+| static readonly [PR_FOLDER_ASSOCIATED_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_folder_associated_contents/) | 标识当前文件夹中的所有 FAI 消息。规范名称：PidTagFolderAssociatedContents。属性标签：0x3610000D (PT_OBJECT)。 |
+| static readonly [PR_FOLDER_CHILD_COUNT](../../aspose.email.mapi/mapipropertytag/pr_folder_child_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66380003 (PT_LONG)。 |
+| static readonly [PR_FOLDER_DESIGN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_design_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FE20003 (PT_LONG)。 |
+| static readonly [PR_FOLDER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_flags/) | 包含一个计算值，用于指定文件夹的类型或状态。规范名称：PidTagFolderFlags。属性标签：0x66A80003 (PT_LONG)。 |
+| static readonly [PR_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B5001E (PT_STRING8)。 |
+| static readonly [PR_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_a/) | [`PR_FOLDER_PATHNAME`](./pr_folder_pathname/) 的 ANSI 形式。属性标签：0x66B5001E (PT_STRING8)。 |
+| static readonly [PR_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_w/) | [`PR_FOLDER_PATHNAME`](./pr_folder_pathname/) 的 Unicode 形式。属性标签：0x66B5001F (PT_UNICODE)。 |
+| static readonly [PR_FOLDER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_folder_type/) | 指定文件夹的类型，包括根文件夹、通用文件夹和搜索文件夹。规范名称：PidTagFolderType。属性标签：0x36010003 (PT_LONG)。 |
+| static readonly [PR_FOREIGN_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66670102 (PT_BINARY)。 |
+| static readonly [PR_FOREIGN_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_report_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66680102 (PT_BINARY)。 |
+| static readonly [PR_FOREIGN_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_subject_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66690102 (PT_BINARY)。 |
+| static readonly [PR_FORM_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_form_category/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3304001E (PT_STRING8)。 |
+| static readonly [PR_FORM_CATEGORY_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_a/) | [`PR_FORM_CATEGORY`](./pr_form_category/) 的 ANSI 形式。属性标签：0x3304001E (PT_STRING8)。 |
+| static readonly [PR_FORM_CATEGORY_SUB](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3305001E (PT_STRING8)。 |
+| static readonly [PR_FORM_CATEGORY_SUB_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_a/) | [`PR_FORM_CATEGORY_SUB`](./pr_form_category_sub/) 的 ANSI 形式。属性标签：0x3305001E (PT_STRING8)。 |
+| static readonly [PR_FORM_CATEGORY_SUB_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_w/) | [`PR_FORM_CATEGORY_SUB`](./pr_form_category_sub/) 的 Unicode 形式。属性标签：0x3305001F (PT_UNICODE)。 |
+| static readonly [PR_FORM_CATEGORY_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_w/) | [`PR_FORM_CATEGORY`](./pr_form_category/) 的 Unicode 形式。属性标签：0x3304001F (PT_UNICODE)。 |
+| static readonly [PR_FORM_CLSID](../../aspose.email.mapi/mapipropertytag/pr_form_clsid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x33020048 (PT_CLSID)。 |
+| static readonly [PR_FORM_CONTACT_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3303001E (PT_STRING8)。 |
+| static readonly [PR_FORM_CONTACT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_a/) | [`PR_FORM_CONTACT_NAME`](./pr_form_contact_name/) 的 ANSI 形式。属性标签：0x3303001E (PT_STRING8)。 |
+| static readonly [PR_FORM_CONTACT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_w/) | [`PR_FORM_CONTACT_NAME`](./pr_form_contact_name/) 的 Unicode 形式。属性标签：0x3303001F (PT_UNICODE)。 |
+| static readonly [PR_FORM_DESIGNER_GUID](../../aspose.email.mapi/mapipropertytag/pr_form_designer_guid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x33090048 (PT_CLSID)。 |
+| static readonly [PR_FORM_DESIGNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3308001E (PT_STRING8)。 |
+| static readonly [PR_FORM_DESIGNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_a/) | [`PR_FORM_DESIGNER_NAME`](./pr_form_designer_name/) 的 ANSI 形式。属性标签：0x3308001E (PT_STRING8)。 |
+| static readonly [PR_FORM_DESIGNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_w/) | [`PR_FORM_DESIGNER_NAME`](./pr_form_designer_name/) 的 Unicode 形式。属性标签：0x3308001F (PT_UNICODE)。 |
+| static readonly [PR_FORM_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_form_hidden/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3307000B (PT_BOOLEAN)。 |
+| static readonly [PR_FORM_HOST_MAP](../../aspose.email.mapi/mapipropertytag/pr_form_host_map/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x33061003 (PT_MV_LONG)。 |
+| static readonly [PR_FORM_MESSAGE_BEHAVIOR](../../aspose.email.mapi/mapipropertytag/pr_form_message_behavior/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x330A0003 (PT_LONG)。 |
+| static readonly [PR_FORM_VERSION](../../aspose.email.mapi/mapipropertytag/pr_form_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3301001E (PT_STRING8)。 |
+| static readonly [PR_FORM_VERSION_A](../../aspose.email.mapi/mapipropertytag/pr_form_version_a/) | [`PR_FORM_VERSION`](./pr_form_version/) 的 ANSI 形式。属性标签：0x3301001E (PT_STRING8)。 |
+| static readonly [PR_FORM_VERSION_W](../../aspose.email.mapi/mapipropertytag/pr_form_version_w/) | [`PR_FORM_VERSION`](./pr_form_version/) 的 Unicode 形式。属性标签：0x3301001F (PT_UNICODE)。 |
+| static readonly [PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_free_busy_for_local_site_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66250102 (PT_BINARY)。 |
+| static readonly [PR_FTP_SITE](../../aspose.email.mapi/mapipropertytag/pr_ftp_site/) | 包含邮件用户的文件传输协议 (FTP) 站点地址。规范名称：PidTagFtpSite。属性标签：0x3A4C001E (PT_STRING8)。 |
+| static readonly [PR_FTP_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_a/) | [`PR_FTP_SITE`](./pr_ftp_site/) 的 ANSI 形式。属性标签：0x3A4C001E (PT_STRING8)。 |
+| static readonly [PR_FTP_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_w/) | [`PR_FTP_SITE`](./pr_ftp_site/) 的 Unicode 形式。属性标签：0x3A4C001F (PT_UNICODE)。 |
+| static readonly [PR_GENDER](../../aspose.email.mapi/mapipropertytag/pr_gender/) | 包含表示邮件用户性别的值。规范名称：PidTagGender。属性标签：0x3A4D0002 (PT_SHORT)。 |
+| static readonly [PR_GENERATION](../../aspose.email.mapi/mapipropertytag/pr_generation/) | 包含在邮件用户全名后面的世代缩写。规范名称：PidTagGeneration。属性标签：0x3A05001E (PT_STRING8)。 |
+| static readonly [PR_GENERATION_A](../../aspose.email.mapi/mapipropertytag/pr_generation_a/) | [`PR_GENERATION`](./pr_generation/) 的 ANSI 形式。属性标签：0x3A05001E (PT_STRING8)。 |
+| static readonly [PR_GENERATION_W](../../aspose.email.mapi/mapipropertytag/pr_generation_w/) | [`PR_GENERATION`](./pr_generation/) 的 Unicode 形式。属性标签：0x3A05001F (PT_UNICODE)。 |
+| static readonly [PR_GIVEN_NAME](../../aspose.email.mapi/mapipropertytag/pr_given_name/) | 包含邮件用户的名。规范名称：PidTagGivenName。属性标签：0x3A06001E (PT_STRING8)。 |
+| static readonly [PR_GIVEN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_given_name_a/) | [`PR_GIVEN_NAME`](./pr_given_name/) 的 ANSI 形式。属性标签：0x3A06001E (PT_STRING8)。 |
+| static readonly [PR_GIVEN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_given_name_w/) | [`PR_GIVEN_NAME`](./pr_given_name/) 的 Unicode 形式。属性标签：0x3A06001F (PT_UNICODE)。 |
+| static readonly [PR_GOVERNMENT_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_government_id_number/) | 包含邮件用户的政府标识符。规范名称：PidTagGovernmentIdNumber。属性标签：0x3A07001E (PT_STRING8)。 |
+| static readonly [PR_GOVERNMENT_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_a/) | [`PR_GOVERNMENT_ID_NUMBER`](./pr_government_id_number/) 的 ANSI 形式。属性标签：0x3A07001E (PT_STRING8)。 |
+| static readonly [PR_GOVERNMENT_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_w/) | [`PR_GOVERNMENT_ID_NUMBER`](./pr_government_id_number/) 的 Unicode 形式。属性标签：0x3A07001F (PT_UNICODE)。 |
+| static readonly [PR_GW_ADMIN_OPERATIONS](../../aspose.email.mapi/mapipropertytag/pr_gw_admin_operations/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66580003 (PT_LONG)。 |
+| static readonly [PR_GW_MTSIN_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsin_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66280102 (PT_BINARY)。 |
+| static readonly [PR_GW_MTSOUT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsout_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66290102 (PT_BINARY)。 |
+| static readonly [PR_HASATTACH](../../aspose.email.mapi/mapipropertytag/pr_hasattach/) | 指示 Message 对象是否至少包含一个附件。规范名称：PidTagHasAttachments。属性标签：0x0E1B000B (PT_BOOLEAN)。 |
+| static readonly [PR_HAS_DAMS](../../aspose.email.mapi/mapipropertytag/pr_has_dams/) | 指示 Message 对象是否具有与之关联的延迟操作消息。规范名称：PidTagHasDeferredActionMessages。属性标签：0x3FEA000B (PT_BOOLEAN)。 |
+| static readonly [PR_HAS_MODERATOR_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_moderator_rules/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x663F000B (PT_BOOLEAN)。 |
+| static readonly [PR_HAS_NAMED_PROPERTIES](../../aspose.email.mapi/mapipropertytag/pr_has_named_properties/) | 指示 Message 对象是否具有命名属性。规范名称：PidTagHasNamedProperties。属性标签：0x664A000B (PT_BOOLEAN)。 |
+| static readonly [PR_HAS_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_rules/) | 指示 Folder 对象是否具有规则。规范名称：PidTagHasRules。属性标签：0x663A000B (PT_BOOLEAN)。 |
+| static readonly [PR_HEADER_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_header_folder_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E0A0102 (PT_BINARY)。 |
+| static readonly [PR_HIERARCHY_CHANGE_NUM](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_change_num/) | 包含一个数字，每次向此文件夹添加或删除子文件夹时单调递增。规范名称：PidTagHierarchyChangeNumber。属性标签：0x663E0003 (PT_LONG)。 |
+| static readonly [PR_HIERARCHY_SERVER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6623001E (PT_STRING8)。 |
+| static readonly [PR_HIERARCHY_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_a/) | [`PR_HIERARCHY_SERVER`](./pr_hierarchy_server/) 的 ANSI 形式。属性标签：0x6623001E (PT_STRING8)。 |
+| static readonly [PR_HIERARCHY_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_w/) | [`PR_HIERARCHY_SERVER`](./pr_hierarchy_server/) 的 Unicode 形式。属性标签：0x6623001F (PT_UNICODE)。 |
+| static readonly [PR_HIERARCHY_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_synchronizer/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x662C000D (PT_OBJECT)。 |
+| static readonly [PR_HOBBIES](../../aspose.email.mapi/mapipropertytag/pr_hobbies/) | 包含邮件用户爱好的名称。规范名称：PidTagHobbies。属性标签：0x3A43001E (PT_STRING8)。 |
+| static readonly [PR_HOBBIES_A](../../aspose.email.mapi/mapipropertytag/pr_hobbies_a/) | [`PR_HOBBIES`](./pr_hobbies/) 的 ANSI 形式。属性标签：0x3A43001E (PT_STRING8)。 |
+| static readonly [PR_HOBBIES_W](../../aspose.email.mapi/mapipropertytag/pr_hobbies_w/) | [`PR_HOBBIES`](./pr_hobbies/) 的 Unicode 形式。属性标签：0x3A43001F (PT_UNICODE)。 |
+| static readonly [PR_HOME2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number/) | 包含邮件用户家庭的第二电话号码。规范名称：PidTagHome2TelephoneNumber。属性标签：0x3A2F001E (PT_STRING8)。 |
+| static readonly [PR_HOME2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_a/) | [`PR_HOME2_TELEPHONE_NUMBER`](./pr_home2_telephone_number/) 的 ANSI 形式。属性标签：0x3A2F001E (PT_STRING8)。 |
+| static readonly [PR_HOME2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_w/) | [`PR_HOME2_TELEPHONE_NUMBER`](./pr_home2_telephone_number/) 的 Unicode 形式。属性标签：0x3A2F001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_home_address_city/) | 包含邮件用户家庭所在地的名称，例如城镇或城市。规范名称：PidTagHomeAddressCity。属性标签：0x3A59001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_a/) | [`PR_HOME_ADDRESS_CITY`](./pr_home_address_city/) 的 ANSI 形式。属性标签：0x3A59001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_w/) | [`PR_HOME_ADDRESS_CITY`](./pr_home_address_city/) 的 Unicode 形式。属性标签：0x3A59001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_home_address_country/) | 包含邮件用户家庭国家/地区的名称。规范名称：PidTagHomeAddressCountry。属性标签：0x3A5A001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_a/) | [`PR_HOME_ADDRESS_COUNTRY`](./pr_home_address_country/) 的 ANSI 形式。属性标签：0x3A5A001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_w/) | [`PR_HOME_ADDRESS_COUNTRY`](./pr_home_address_country/) 的 Unicode 形式。属性标签：0x3A5A001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code/) | 包含邮件用户家庭邮政地址的邮政编码。规范名称：PidTagHomeAddressPostalCode。属性标签：0x3A5B001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_a/) | [`PR_HOME_ADDRESS_POSTAL_CODE`](./pr_home_address_postal_code/) 的 ANSI 形式。属性标签：0x3A5B001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_w/) | Unicode 形式的 [`PR_HOME_ADDRESS_POSTAL_CODE`](./pr_home_address_postal_code/)。属性标签：0x3A5B001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box/) | 包含邮件用户家庭邮政信箱的号码或标识符。规范名称：PidTagHomeAddressPostOfficeBox。属性标签：0x3A5E001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_a/) | ANSI 形式的 [`PR_HOME_ADDRESS_POST_OFFICE_BOX`](./pr_home_address_post_office_box/)。属性标签：0x3A5E001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_w/) | Unicode 形式的 [`PR_HOME_ADDRESS_POST_OFFICE_BOX`](./pr_home_address_post_office_box/)。属性标签：0x3A5E001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province/) | 包含邮件用户家庭所在州或省的名称。规范名称：PidTagHomeAddressStateOrProvince。属性标签：0x3A5C001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_a/) | ANSI 形式的 [`PR_HOME_ADDRESS_STATE_OR_PROVINCE`](./pr_home_address_state_or_province/)。属性标签：0x3A5C001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_w/) | Unicode 形式的 [`PR_HOME_ADDRESS_STATE_OR_PROVINCE`](./pr_home_address_state_or_province/)。属性标签：0x3A5C001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_home_address_street/) | 包含邮件用户家庭街道地址。规范名称：PidTagHomeAddressStreet。属性标签：0x3A5D001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_a/) | ANSI 形式的 [`PR_HOME_ADDRESS_STREET`](./pr_home_address_street/)。属性标签：0x3A5D001E (PT_STRING8)。 |
+| static readonly [PR_HOME_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_w/) | Unicode 形式的 [`PR_HOME_ADDRESS_STREET`](./pr_home_address_street/)。属性标签：0x3A5D001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number/) | 包含邮件用户家庭传真机的电话号码。规范名称：PidTagHomeFaxNumber。属性标签：0x3A25001E (PT_STRING8)。 |
+| static readonly [PR_HOME_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_a/) | ANSI 形式的 [`PR_HOME_FAX_NUMBER`](./pr_home_fax_number/)。属性标签：0x3A25001E (PT_STRING8)。 |
+| static readonly [PR_HOME_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_w/) | Unicode 形式的 [`PR_HOME_FAX_NUMBER`](./pr_home_fax_number/)。属性标签：0x3A25001F (PT_UNICODE)。 |
+| static readonly [PR_HOME_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number/) | 包含邮件用户家庭的主要电话号码。规范名称：PidTagHomeTelephoneNumber。属性标签：0x3A09001E (PT_STRING8)。 |
+| static readonly [PR_HOME_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_a/) | ANSI 形式的 [`PR_HOME_TELEPHONE_NUMBER`](./pr_home_telephone_number/)。属性标签：0x3A09001E (PT_STRING8)。 |
+| static readonly [PR_HOME_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_w/) | Unicode 形式的 [`PR_HOME_TELEPHONE_NUMBER`](./pr_home_telephone_number/)。属性标签：0x3A09001F (PT_UNICODE)。 |
+| static readonly [PR_HTML](../../aspose.email.mapi/mapipropertytag/pr_html/) | 包含 HTML 格式的邮件正文文本。规范名称：PidTagHtml。属性标签：0x10130102 (PT_BINARY)。 |
+| static readonly [PR_ICON](../../aspose.email.mapi/mapipropertytag/pr_icon/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0FFD0102 (PT_BINARY)。 |
+| static readonly [PR_IDENTITY_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_identity_display/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E00001E (PT_STRING8)。 |
+| static readonly [PR_IDENTITY_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_identity_display_a/) | ANSI 形式的 [`PR_IDENTITY_DISPLAY`](./pr_identity_display/)。属性标签：0x3E00001E (PT_STRING8)。 |
+| static readonly [PR_IDENTITY_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_identity_display_w/) | Unicode 形式的 [`PR_IDENTITY_DISPLAY`](./pr_identity_display/)。属性标签：0x3E00001F (PT_UNICODE)。 |
+| static readonly [PR_IDENTITY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_identity_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E010102 (PT_BINARY)。 |
+| static readonly [PR_IDENTITY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_identity_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E050102 (PT_BINARY)。 |
+| static readonly [PR_IMAP_INTERNAL_DATE](../../aspose.email.mapi/mapipropertytag/pr_imap_internal_date/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x65F50040 (PT_SYSTIME)。 |
+| static readonly [PR_IMPLICIT_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_implicit_conversion_prohibited/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0016000B (PT_BOOLEAN)。 |
+| static readonly [PR_IMPORTANCE](../../aspose.email.mapi/mapipropertytag/pr_importance/) | 指示最终用户分配给 Message 对象的重要性级别。规范名称：PidTagImportance。属性标签：0x00170003 (PT_LONG)。 |
+| static readonly [PR_INBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x668D001E (PT_STRING8)。 |
+| static readonly [PR_INBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_a/) | [`PR_INBOUND_NEWSFEED_DN`](./pr_inbound_newsfeed_dn/) 的 ANSI 形式。属性标签：0x668D001E (PT_STRING8)。 |
+| static readonly [PR_INBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_w/) | [`PR_INBOUND_NEWSFEED_DN`](./pr_inbound_newsfeed_dn/) 的 Unicode 形式。属性标签：0x668D001F (PT_UNICODE)。 |
+| static readonly [PR_INCOMPLETE_COPY](../../aspose.email.mapi/mapipropertytag/pr_incomplete_copy/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0035000B (PT_BOOLEAN)。 |
+| static readonly [PR_INITIALS](../../aspose.email.mapi/mapipropertytag/pr_initials/) | 包含邮件用户全名各部分的首字母。规范名称：PidTagInitials。属性标签：0x3A0A001E (PT_STRING8)。 |
+| static readonly [PR_INITIALS_A](../../aspose.email.mapi/mapipropertytag/pr_initials_a/) | [`PR_INITIALS`](./pr_initials/) 的 ANSI 形式。属性标签：0x3A0A001E (PT_STRING8)。 |
+| static readonly [PR_INITIALS_W](../../aspose.email.mapi/mapipropertytag/pr_initials_w/) | [`PR_INITIALS`](./pr_initials/) 的 Unicode 形式。属性标签：0x3A0A001F (PT_UNICODE)。 |
+| static readonly [PR_INITIAL_DETAILS_PANE](../../aspose.email.mapi/mapipropertytag/pr_initial_details_pane/) | 指示显示模板的哪一页首先显示。规范名称：PidTagInitialDetailsPane。属性标签：0x3F080003 (PT_LONG)。 |
+| static readonly [PR_INSTANCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_instance_key/) | 包含 NSPI 服务器上的对象。规范名称：PidTagInstanceKey。属性标签：0x0FF60102 (PT_BINARY)。 |
+| static readonly [PR_INTERNAL_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_internal_trace_info/) | 用户在邮箱中允许累计的最大大小（千字节），超过此大小后将不再向其邮箱投递邮件。规范名称：PidTagProhibitReceiveQuota。属性标签：0x666A0102 (PT_BINARY)。 |
+| static readonly [PR_INTERNET_APPROVED](../../aspose.email.mapi/mapipropertytag/pr_internet_approved/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1030001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_APPROVED_A](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_a/) | [`PR_INTERNET_APPROVED`](./pr_internet_approved/) 的 ANSI 形式。属性标签：0x1030001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_APPROVED_W](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_w/) | [`PR_INTERNET_APPROVED`](./pr_internet_approved/) 的 Unicode 形式。属性标签：0x1030001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_ARTICLE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_internet_article_number/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E230003 (PT_LONG)。 |
+| static readonly [PR_INTERNET_CHARSET](../../aspose.email.mapi/mapipropertytag/pr_internet_charset/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x669A001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_CHARSET_A](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_a/) | [`PR_INTERNET_CHARSET`](./pr_internet_charset/) 的 ANSI 形式。属性标签：0x669A001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_CHARSET_W](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_w/) | [`PR_INTERNET_CHARSET`](./pr_internet_charset/) 的 Unicode 形式。属性标签：0x669A001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_CONTROL](../../aspose.email.mapi/mapipropertytag/pr_internet_control/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1031001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_CONTROL_A](../../aspose.email.mapi/mapipropertytag/pr_internet_control_a/) | [`PR_INTERNET_CONTROL`](./pr_internet_control/) 的 ANSI 形式。属性标签：0x1031001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_CONTROL_W](../../aspose.email.mapi/mapipropertytag/pr_internet_control_w/) | [`PR_INTERNET_CONTROL`](./pr_internet_control/) 的 Unicode 形式。属性标签：0x1031001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_CPID](../../aspose.email.mapi/mapipropertytag/pr_internet_cpid/) | 指示用于 PidTagBody 属性（第 2.609 节）或 PidTagBodyHtml 属性（第 2.612 节）的代码页。规范名称：PidTagInternetCodepage。属性标签：0x3FDE0003 (PT_LONG)。 |
+| static readonly [PR_INTERNET_DISTRIBUTION](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1032001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_DISTRIBUTION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_a/) | [`PR_INTERNET_DISTRIBUTION`](./pr_internet_distribution/) 的 ANSI 形式。属性标签：0x1032001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_DISTRIBUTION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_w/) | [`PR_INTERNET_DISTRIBUTION`](./pr_internet_distribution/) 的 Unicode 形式。属性标签：0x1032001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_FOLLOWUP_TO](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1033001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_FOLLOWUP_TO_A](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_a/) | `[`PR_INTERNET_FOLLOWUP_TO`](./pr_internet_followup_to/)` 的 ANSI 形式。属性标签：0x1033001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_FOLLOWUP_TO_W](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_w/) | `[`PR_INTERNET_FOLLOWUP_TO`](./pr_internet_followup_to/)` 的 Unicode 形式。属性标签：0x1033001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_LINES](../../aspose.email.mapi/mapipropertytag/pr_internet_lines/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10340003 (PT_LONG)。 |
+| static readonly [PR_INTERNET_MESSAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id/) | 对应于 message-id 字段。规范名称：PidTagInternetMessageId。属性标签：0x1035001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_MESSAGE_ID_A](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_a/) | `[`PR_INTERNET_MESSAGE_ID`](./pr_internet_message_id/)` 的 ANSI 形式。属性标签：0x1035001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_MESSAGE_ID_W](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_w/) | `[`PR_INTERNET_MESSAGE_ID`](./pr_internet_message_id/)` 的 Unicode 形式。属性标签：0x1035001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_NEWSGROUPS](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1036001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_NEWSGROUPS_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_a/) | `[`PR_INTERNET_NEWSGROUPS`](./pr_internet_newsgroups/)` 的 ANSI 形式。属性标签：0x1036001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_NEWSGROUPS_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_w/) | `[`PR_INTERNET_NEWSGROUPS`](./pr_internet_newsgroups/)` 的 Unicode 形式。属性标签：0x1036001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66A7001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_a/) | `[`PR_INTERNET_NEWSGROUP_NAME`](./pr_internet_newsgroup_name/)` 的 ANSI 形式。属性标签：0x66A7001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_w/) | `[`PR_INTERNET_NEWSGROUP_NAME`](./pr_internet_newsgroup_name/)` 的 Unicode 形式。属性标签：0x66A7001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_NNTP_PATH](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1038001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_NNTP_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_a/) | `[`PR_INTERNET_NNTP_PATH`](./pr_internet_nntp_path/)` 的 ANSI 形式。属性标签：0x1038001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_NNTP_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_w/) | `[`PR_INTERNET_NNTP_PATH`](./pr_internet_nntp_path/)` 的 Unicode 形式。属性标签：0x1038001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_ORGANIZATION](../../aspose.email.mapi/mapipropertytag/pr_internet_organization/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1037001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_ORGANIZATION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_a/) | `[`PR_INTERNET_ORGANIZATION`](./pr_internet_organization/)` 的 ANSI 形式。属性标签：0x1037001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_ORGANIZATION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_w/) | `[`PR_INTERNET_ORGANIZATION`](./pr_internet_organization/)` 的 Unicode 形式。属性标签：0x1037001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_PRECEDENCE](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1041001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_PRECEDENCE_A](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_a/) | `[`PR_INTERNET_PRECEDENCE`](./pr_internet_precedence/)` 的 ANSI 形式。属性标签：0x1041001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_PRECEDENCE_W](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_w/) | `[`PR_INTERNET_PRECEDENCE`](./pr_internet_precedence/)` 的 Unicode 形式。属性标签：0x1041001F (PT_UNICODE)。 |
+| static readonly [PR_INTERNET_REFERENCES](../../aspose.email.mapi/mapipropertytag/pr_internet_references/) | 包含一组消息 ID，指定此回复相关的消息。规范名称：PidTagInternetReferences。属性标签：0x1039001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_REFERENCES_A](../../aspose.email.mapi/mapipropertytag/pr_internet_references_a/) | `[`PR_INTERNET_REFERENCES`](./pr_internet_references/)` 的 ANSI 形式。属性标签：0x1039001E (PT_STRING8)。 |
+| static readonly [PR_INTERNET_REFERENCES_W](../../aspose.email.mapi/mapipropertytag/pr_internet_references_w/) | `[`PR_INTERNET_REFERENCES`](./pr_internet_references/)` 的 Unicode 形式。属性标签：0x1039001F (PT_UNICODE)。 |
+| static readonly [PR_IN_CONFLICT](../../aspose.email.mapi/mapipropertytag/pr_in_conflict/) | 指定附件是否表示备用副本。规范名称：PidTagInConflict。属性标签：0x666C000B (PT_BOOLEAN)。 |
+| static readonly [PR_IN_REPLY_TO_ID](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id/) | 包含原始邮件的 PidTagInternetMessageId 属性（第 2.739 节）的值。规范名称：PidTagInReplyToId。属性标签：0x1042001E (PT_STRING8)。 |
+| static readonly [PR_IN_REPLY_TO_ID_A](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_a/) | ANSI 形式的 [`PR_IN_REPLY_TO_ID`](./pr_in_reply_to_id/)。属性标签：0x1042001E (PT_STRING8)。 |
+| static readonly [PR_IN_REPLY_TO_ID_W](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_w/) | Unicode 形式的 [`PR_IN_REPLY_TO_ID`](./pr_in_reply_to_id/)。属性标签：0x1042001F (PT_UNICODE)。 |
+| static readonly [PR_IN_TRANSIT](../../aspose.email.mapi/mapipropertytag/pr_in_transit/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6618000B (PT_BOOLEAN)。 |
+| static readonly [PR_IPM_APPOINTMENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_appointment_entryid/) | 包含 Outlook 日历文件夹的 EntryID。 |
+| static readonly [PR_IPM_CONTACT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_contact_entryid/) | 包含 Outlook 联系人文件夹的 EntryID。 |
+| static readonly [PR_IPM_DAF_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_daf_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x661F0102 (PT_BINARY)。 |
+| static readonly [PR_IPM_DRAFTS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_drafts_entryid/) | 包含 Outlook 草稿文件夹的 EntryID。 |
+| static readonly [PR_IPM_FAVORITES_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_favorites_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66300102 (PT_BINARY)。 |
+| static readonly [PR_IPM_ID](../../aspose.email.mapi/mapipropertytag/pr_ipm_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00180102 (PT_BINARY)。 |
+| static readonly [PR_IPM_JOURNAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_journal_entryid/) | 包含 Outlook 日志文件夹的 EntryID。 |
+| static readonly [PR_IPM_NOTE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_note_entryid/) | 包含 Outlook 笔记文件夹的 EntryID。 |
+| static readonly [PR_IPM_OUTBOX_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E20102 (PT_BINARY)。 |
+| static readonly [PR_IPM_OUTBOX_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x34110102 (PT_BINARY)。 |
+| static readonly [PR_IPM_PUBLIC_FOLDERS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_public_folders_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66310102 (PT_BINARY)。 |
+| static readonly [PR_IPM_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_ipm_return_requested/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C02000B (PT_BOOLEAN)。 |
+| static readonly [PR_IPM_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E40102 (PT_BINARY)。 |
+| static readonly [PR_IPM_SENTMAIL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x34130102 (PT_BINARY)。 |
+| static readonly [PR_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E00102 (PT_BINARY)。 |
+| static readonly [PR_IPM_SUBTREE_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x34100102 (PT_BINARY)。 |
+| static readonly [PR_IPM_TASK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_task_entryid/) | 包含 Outlook 任务文件夹的 EntryID。 |
+| static readonly [PR_IPM_WASTEBASKET_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E30102 (PT_BINARY)。 |
+| static readonly [PR_IPM_WASTEBASKET_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x34120102 (PT_BINARY)。 |
+| static readonly [PR_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_isdn_number/) | 包含邮件用户的综合业务数字网络 (ISDN) 电话号码。规范名称：PidTagIsdnNumber。属性标签：0x3A2D001E (PT_STRING8)。 |
+| static readonly [PR_ISDN_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_a/) | [`PR_ISDN_NUMBER`](./pr_isdn_number/) 的 ANSI 形式。属性标签: 0x3A2D001E (PT_STRING8)。 |
+| static readonly [PR_ISDN_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_w/) | [`PR_ISDN_NUMBER`](./pr_isdn_number/) 的 Unicode 形式。属性标签: 0x3A2D001F (PT_UNICODE)。 |
+| static readonly [PR_IS_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x6697000B (PT_BOOLEAN)。 |
+| static readonly [PR_IS_NEWSGROUP_ANCHOR](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup_anchor/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x6696000B (PT_BOOLEAN)。 |
+| static readonly [PR_KEYWORD](../../aspose.email.mapi/mapipropertytag/pr_keyword/) | 包含一个关键字，用于向邮件用户的系统管理员标识该邮件用户。规范名称: PidTagKeyword。属性标签: 0x3A0B001E (PT_STRING8)。 |
+| static readonly [PR_KEYWORD_A](../../aspose.email.mapi/mapipropertytag/pr_keyword_a/) | [`PR_KEYWORD`](./pr_keyword/) 的 ANSI 形式。属性标签: 0x3A0B001E (PT_STRING8)。 |
+| static readonly [PR_KEYWORD_W](../../aspose.email.mapi/mapipropertytag/pr_keyword_w/) | [`PR_KEYWORD`](./pr_keyword/) 的 Unicode 形式。属性标签: 0x3A0B001F (PT_UNICODE)。 |
+| static readonly [PR_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_language/) | 包含一个值，指示消息用户撰写消息时使用的语言。规范名称: PidTagLanguage。属性标签: 0x3A0C001E (PT_STRING8)。 |
+| static readonly [PR_LANGUAGES](../../aspose.email.mapi/mapipropertytag/pr_languages/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x002F001E (PT_STRING8)。 |
+| static readonly [PR_LANGUAGES_A](../../aspose.email.mapi/mapipropertytag/pr_languages_a/) | [`PR_LANGUAGES`](./pr_languages/) 的 ANSI 形式。属性标签: 0x002F001E (PT_STRING8)。 |
+| static readonly [PR_LANGUAGES_W](../../aspose.email.mapi/mapipropertytag/pr_languages_w/) | [`PR_LANGUAGES`](./pr_languages/) 的 Unicode 形式。属性标签: 0x002F001F (PT_UNICODE)。 |
+| static readonly [PR_LANGUAGE_A](../../aspose.email.mapi/mapipropertytag/pr_language_a/) | [`PR_LANGUAGE`](./pr_language/) 的 ANSI 形式。属性标签: 0x3A0C001E (PT_STRING8)。 |
+| static readonly [PR_LANGUAGE_W](../../aspose.email.mapi/mapipropertytag/pr_language_w/) | [`PR_LANGUAGE`](./pr_language/) 的 Unicode 形式。属性标签: 0x3A0C001F (PT_UNICODE)。 |
+| static readonly [PR_LAST_ACCESS_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_access_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66A90040 (PT_SYSTIME)。 |
+| static readonly [PR_LAST_FULL_BACKUP](../../aspose.email.mapi/mapipropertytag/pr_last_full_backup/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66850040 (PT_SYSTIME)。 |
+| static readonly [PR_LAST_LOGOFF_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logoff_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66A30040 (PT_SYSTIME)。 |
+| static readonly [PR_LAST_LOGON_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logon_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66A20040 (PT_SYSTIME)。 |
+| static readonly [PR_LAST_MODIFICATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_modification_time/) | 包含对象最近一次修改的 UTC 时间。规范名称: PidTagLastModificationTime。属性标签: 0x30080040 (PT_SYSTIME)。 |
+| static readonly [PR_LAST_MODIFIER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_entryid/) | 指定最后修改消息内容的用户的通讯簿 EntryID。规范名称: PidTagLastModifierEntryId。属性标签: 0x3FFB0102 (PT_BINARY)。 |
+| static readonly [PR_LAST_MODIFIER_NAME](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name/) | 包含最后更改 Message 对象的邮件用户的名称。规范名称: PidTagLastModifierName。属性标签: 0x3FFA001E (PT_STRING8)。 |
+| static readonly [PR_LAST_MODIFIER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_a/) | [`PR_LAST_MODIFIER_NAME`](./pr_last_modifier_name/) 的 ANSI 形式。属性标签: 0x3FFA001E (PT_STRING8)。 |
+| static readonly [PR_LAST_MODIFIER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_w/) | [`PR_LAST_MODIFIER_NAME`](./pr_last_modifier_name/) 的 Unicode 形式。属性标签: 0x3FFA001F (PT_UNICODE)。 |
+| static readonly [PR_LAST_VERB_EXECUTED](../../aspose.email.mapi/mapipropertytag/pr_last_verb_executed/) | 指定与其相关的消息项上执行的最后一个动词 |
+| static readonly [PR_LAST_VERB_EXECUTION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_verb_execution_time/) | 包含执行最后一次动词的时间。 |
+| static readonly [PR_LATEST_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_latest_delivery_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x00190040 (PT_SYSTIME)。 |
+| static readonly [PR_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_locale_id/) | 包含登录对象的 LocaleID。规范名称：PidTagLocaleId。属性标签：0x66A10003 (PT_LONG)。 |
+| static readonly [PR_LOCALITY](../../aspose.email.mapi/mapipropertytag/pr_locality/) | 包含邮件用户所在地区的名称，例如城镇或城市。规范名称：PidTagLocality。属性标签：0x3A27001E (PT_STRING8)。 |
+| static readonly [PR_LOCALITY_A](../../aspose.email.mapi/mapipropertytag/pr_locality_a/) | [`PR_LOCALITY`](./pr_locality/) 的 ANSI 形式。属性标签：0x3A27001E (PT_STRING8)。 |
+| static readonly [PR_LOCALITY_W](../../aspose.email.mapi/mapipropertytag/pr_locality_w/) | [`PR_LOCALITY`](./pr_locality/) 的 Unicode 形式。属性标签：0x3A27001F (PT_UNICODE)。 |
+| static readonly [PR_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_location/) | 包含邮件用户的位置。规范名称：PidTagLocation。属性标签：0x3A0D001E (PT_STRING8)。 |
+| static readonly [PR_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_location_a/) | [`PR_LOCATION`](./pr_location/) 的 ANSI 形式。属性标签：0x3A0D001E (PT_STRING8)。 |
+| static readonly [PR_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_location_w/) | [`PR_LOCATION`](./pr_location/) 的 Unicode 形式。属性标签：0x3A0D001F (PT_UNICODE)。 |
+| static readonly [PR_LONGTERM_ENTRYID_FROM_TABLE](../../aspose.email.mapi/mapipropertytag/pr_longterm_entryid_from_table/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66700102 (PT_BINARY)。 |
+| static readonly [PR_LTP_ROW_ID](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_id/) | LTP 行 ID。 |
+| static readonly [PR_LTP_ROW_VER](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_ver/) | LTP 行 版本。 |
+| static readonly [PR_MAILBOX_OWNER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_entryid/) | 包含邮箱所有者在全局地址列表 (GAL) 中的 EntryID。规范名称：PidTagMailboxOwnerEntryId。属性标签：0x661B0102 (PT_BINARY)。 |
+| static readonly [PR_MAILBOX_OWNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name/) | 包含邮箱所有者的显示名称。规范名称：PidTagMailboxOwnerName。属性标签：0x661C001E (PT_STRING8)。 |
+| static readonly [PR_MAILBOX_OWNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_a/) | [`PR_MAILBOX_OWNER_NAME`](./pr_mailbox_owner_name/) 的 ANSI 形式。属性标签：0x661C001E (PT_STRING8)。 |
+| static readonly [PR_MAILBOX_OWNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_w/) | [`PR_MAILBOX_OWNER_NAME`](./pr_mailbox_owner_name/) 的 Unicode 形式。属性标签：0x661C001F (PT_UNICODE)。 |
+| static readonly [PR_MAIL_PERMISSION](../../aspose.email.mapi/mapipropertytag/pr_mail_permission/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A0E000B (PT_BOOLEAN)。 |
+| static readonly [PR_MANAGER_NAME](../../aspose.email.mapi/mapipropertytag/pr_manager_name/) | 包含邮件用户经理的名称。规范名称：PidTagManagerName。属性标签：0x3A4E001E (PT_STRING8)。 |
+| static readonly [PR_MANAGER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_manager_name_a/) | [`PR_MANAGER_NAME`](./pr_manager_name/) 的 ANSI 形式。属性标签：0x3A4E001E (PT_STRING8)。 |
+| static readonly [PR_MANAGER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_manager_name_w/) | [`PR_MANAGER_NAME`](./pr_manager_name/) 的 Unicode 形式。属性标签：0x3A4E001F (PT_UNICODE)。 |
+| static readonly [PR_MAPPING_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_mapping_signature/) | 一个 16 字节的常量，存在于所有地址簿对象中，但在离线地址簿的对象中不存在。规范名称：PidTagMappingSignature。属性标签：0x0FF80102 (PT_BINARY)。 |
+| static readonly [PR_MDB_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_mdb_provider/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x34140102 (PT_BINARY)。 |
+| static readonly [PR_MEMBER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_member_entryid/) | 包含用于标识多种不同类型消息对象的信息。规范名称：PidTagEntryId。属性标签：0x0FFF0102 (PT_BINARY)。 |
+| static readonly [PR_MEMBER_ID](../../aspose.email.mapi/mapipropertytag/pr_member_id/) | 包含消息服务器为每个用户生成的唯一标识符。规范名称：PidTagMemberId。属性标签：0x66710014 (PT_LONGLONG)。 |
+| static readonly [PR_MEMBER_NAME](../../aspose.email.mapi/mapipropertytag/pr_member_name/) | 包含用户可读的名称。规范名称：PidTagMemberName。属性标签：0x6672001E (PT_STRING8)。 |
+| static readonly [PR_MEMBER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_member_name_a/) | [`PR_MEMBER_NAME`](./pr_member_name/) 的 ANSI 形式。属性标签：0x6672001E (PT_STRING8)。 |
+| static readonly [PR_MEMBER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_member_name_w/) | [`PR_MEMBER_NAME`](./pr_member_name/) 的 Unicode 形式。属性标签：0x6672001F (PT_UNICODE)。 |
+| static readonly [PR_MEMBER_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_member_rights/) | 包含指定用户的权限。规范名称：PidTagMemberRights。属性标签：0x66730003 (PT_LONG)。 |
+| static readonly [PR_MESSAGE_ATTACHMENTS](../../aspose.email.mapi/mapipropertytag/pr_message_attachments/) | 标识当前消息的所有附件。规范名称：PidTagMessageAttachments。属性标签：0x0E13000D (PT_OBJECT)。 |
+| static readonly [PR_MESSAGE_CC_ME](../../aspose.email.mapi/mapipropertytag/pr_message_cc_me/) | 规范名称：PidTagMessageCcMe。属性标签：0x0058000B (PT_BOOLEAN)。 |
+| static readonly [PR_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_message_class/) | 表示 Message 对象的特定类型。规范名称：PidTagMessageClass。属性标签：0x001A001E (PT_STRING8)。 |
+| static readonly [PR_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_message_class_a/) | [`PR_MESSAGE_CLASS`](./pr_message_class/) 的 ANSI 形式。属性标签：0x001A001E (PT_STRING8)。 |
+| static readonly [PR_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_message_class_w/) | [`PR_MESSAGE_CLASS`](./pr_message_class/) 的 Unicode 形式。属性标签：0x001A001F (PT_UNICODE)。 |
+| static readonly [PR_MESSAGE_CODEPAGE](../../aspose.email.mapi/mapipropertytag/pr_message_codepage/) | 指定用于对该 Message 对象上的非 Unicode 字符串属性进行编码的代码页。规范名称：PidTagMessageCodepage。属性标签：0x3FFD0003 (PT_LONG)。 |
+| static readonly [PR_MESSAGE_DELIVERY_ID](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x001B0102 (PT_BINARY)。 |
+| static readonly [PR_MESSAGE_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_time/) | 指定服务器接收消息的时间（UTC）。规范名称：PidTagMessageDeliveryTime。属性标签：0x0E060040 (PT_SYSTIME)。 |
+| static readonly [PR_MESSAGE_DOWNLOAD_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_download_time/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E180003 (PT_LONG)。 |
+| static readonly [PR_MESSAGE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_message_flags/) | 指定 Message 对象的状态。规范名称：PidTagMessageFlags。属性标签：0x0E070003 (PT_LONG)。 |
+| static readonly [PR_MESSAGE_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_message_locale_id/) | 包含创建此消息的最终用户的 Windows 区域设置标识符。规范名称：PidTagMessageLocaleId。属性标签：0x3FF10003 (PT_LONG)。 |
+| static readonly [PR_MESSAGE_PROCESSED](../../aspose.email.mapi/mapipropertytag/pr_message_processed/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x65E8000B (PT_BOOLEAN)。 |
+| static readonly [PR_MESSAGE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_message_recipients/) | 标识当前消息的所有收件人。规范名称：PidTagMessageRecipients。属性标签：0x0E12000D (PT_OBJECT)。 |
+| static readonly [PR_MESSAGE_RECIP_ME](../../aspose.email.mapi/mapipropertytag/pr_message_recip_me/) | 指示接收邮箱所有者是此电子邮件的主要收件人或抄送（Cc）收件人。规范名称：PidTagMessageRecipientMe。属性标签：0x0059000B (PT_BOOLEAN)。 |
+| static readonly [PR_MESSAGE_SECURITY_LABEL](../../aspose.email.mapi/mapipropertytag/pr_message_security_label/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x001E0102 (PT_BINARY)。 |
+| static readonly [PR_MESSAGE_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_message_site_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x65E7001E (PT_STRING8)。 |
+| static readonly [PR_MESSAGE_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_a/) | [`PR_MESSAGE_SITE_NAME`](./pr_message_site_name/) 的 ANSI 形式。属性标签：0x65E7001E (PT_STRING8)。 |
+| static readonly [PR_MESSAGE_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_w/) | [`PR_MESSAGE_SITE_NAME`](./pr_message_site_name/) 的 Unicode 形式。属性标签：0x65E7001F (PT_UNICODE)。 |
+| static readonly [PR_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_message_size/) | 包含服务器上 Message 对象占用的大小（字节）。规范名称：PidTagMessageSize。属性标签：0x0E080003 (PT_LONG)。 |
+| static readonly [PR_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_message_size_extended/) | 指定 PidTagMessageSize 属性的 64 位版本（第 2.787 节）。规范名称：PidTagMessageSizeExtended。属性标签：0x0E080014 (PT_LONGLONG)。 |
+| static readonly [PR_MESSAGE_SUBMISSION_ID](../../aspose.email.mapi/mapipropertytag/pr_message_submission_id/) | 包含由消息传输代理分配的消息标识符。规范名称：PidTagMessageSubmissionId。属性标签：0x00470102 (PT_BINARY)。 |
+| static readonly [PR_MESSAGE_TOKEN](../../aspose.email.mapi/mapipropertytag/pr_message_token/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C030102 (PT_BINARY)。 |
+| static readonly [PR_MESSAGE_TO_ME](../../aspose.email.mapi/mapipropertytag/pr_message_to_me/) | 指示接收邮箱所有者是此电子邮件的主要收件人之一。规范名称：PidTagMessageToMe。属性标签：0x0057000B (PT_BOOLEAN)。 |
+| static readonly [PR_MHS_COMMON_NAME](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name/) | 包含用于消息头的消息用户的通用名称。规范名称：PidTagMessageHandlingSystemCommonName。属性标签：0x3A0F001E (PT_STRING8)。 |
+| static readonly [PR_MHS_COMMON_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_a/) | [`PR_MHS_COMMON_NAME`](./pr_mhs_common_name/) 的 ANSI 形式。属性标签：0x3A0F001E (PT_STRING8)。 |
+| static readonly [PR_MHS_COMMON_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_w/) | [`PR_MHS_COMMON_NAME`](./pr_mhs_common_name/) 的 Unicode 形式。属性标签：0x3A0F001F (PT_UNICODE)。 |
+| static readonly [PR_MIDDLE_NAME](../../aspose.email.mapi/mapipropertytag/pr_middle_name/) | 指定联系人的中间名（们）。规范名称：PidTagMiddleName。属性标签：0x3A44001E (PT_STRING8)。 |
+| static readonly [PR_MIDDLE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_middle_name_a/) | [`PR_MIDDLE_NAME`](./pr_middle_name/) 的 ANSI 形式。属性标签：0x3A44001E (PT_STRING8)。 |
+| static readonly [PR_MIDDLE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_middle_name_w/) | [`PR_MIDDLE_NAME`](./pr_middle_name/) 的 Unicode 形式。属性标签：0x3A44001F (PT_UNICODE)。 |
+| static readonly [PR_MINI_ICON](../../aspose.email.mapi/mapipropertytag/pr_mini_icon/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0FFC0102 (PT_BINARY)。 |
+| static readonly [PR_MOBILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number/) | 包含邮件用户的移动电话号码。规范名称: PidTagMobileTelephoneNumber。属性标签: 0x3A1C001E (PT_STRING8)。 |
+| static readonly [PR_MOBILE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_a/) | [`PR_MOBILE_TELEPHONE_NUMBER`](./pr_mobile_telephone_number/) 的 ANSI 形式。属性标签：0x3A1C001E (PT_STRING8)。 |
+| static readonly [PR_MOBILE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_w/) | [`PR_MOBILE_TELEPHONE_NUMBER`](./pr_mobile_telephone_number/) 的 Unicode 形式。属性标签：0x3A1C001F (PT_UNICODE)。 |
+| static readonly [PR_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_modify_version/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E1A0014 (PT_LONGLONG)。 |
+| static readonly [PR_MOVE_TO_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_folder_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FF40102 (PT_BINARY)。 |
+| static readonly [PR_MOVE_TO_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_store_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FF30102 (PT_BINARY)。 |
+| static readonly [PR_MSG_BODY_ID](../../aspose.email.mapi/mapipropertytag/pr_msg_body_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FDD0003 (PT_LONG)。 |
+| static readonly [PR_MSG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_msg_status/) | 指定内容表中消息的状态。规范名称：PidTagMessageStatus。属性标签：0x0E170003 (PT_LONG)。 |
+| static readonly [PR_MTS_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_id/) | 包含由消息传输代理分配的消息标识符。规范名称：PidTagMessageSubmissionId。属性标签：0x00470102 (PT_BINARY)。 |
+| static readonly [PR_MTS_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_report_id/) | 包含由消息传输代理分配的消息标识符。规范名称：PidTagMessageSubmissionId。属性标签：0x00470102 (PT_BINARY)。 |
+| static readonly [PR_MTS_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_subject_id/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66630102 (PT_BINARY)。 |
+| static readonly [PR_NDR_DIAG_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_diag_code/) | 包含交付状态通知的诊断代码，按照 [RFC3464] 的规定。规范名称：PidTagNonDeliveryReportDiagCode。属性标签：0x0C050003 (PT_LONG)。 |
+| static readonly [PR_NDR_REASON_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_reason_code/) | 包含一个整数值，指示交付失败的原因。规范名称：PidTagNonDeliveryReportReasonCode。属性标签：0x0C040003 (PT_LONG)。 |
+| static readonly [PR_NEWSFEED_INFO](../../aspose.email.mapi/mapipropertytag/pr_newsfeed_info/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66A60102 (PT_BINARY)。 |
+| static readonly [PR_NEWSGROUP_COMPONENT](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66A5001E (PT_STRING8)。 |
+| static readonly [PR_NEWSGROUP_COMPONENT_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_a/) | [`PR_NEWSGROUP_COMPONENT`](./pr_newsgroup_component/) 的 ANSI 形式。属性标签：0x66A5001E (PT_STRING8)。 |
+| static readonly [PR_NEWSGROUP_COMPONENT_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_w/) | [`PR_NEWSGROUP_COMPONENT`](./pr_newsgroup_component/) 的 Unicode 形式。属性标签：0x66A5001F (PT_UNICODE)。 |
+| static readonly [PR_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E24001E (PT_STRING8)。 |
+| static readonly [PR_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_a/) | [`PR_NEWSGROUP_NAME`](./pr_newsgroup_name/) 的 ANSI 形式。属性标签：0x0E24001E (PT_STRING8)。 |
+| static readonly [PR_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_w/) | [`PR_NEWSGROUP_NAME`](./pr_newsgroup_name/) 的 Unicode 形式。属性标签：0x0E24001F (PT_UNICODE)。 |
+| static readonly [PR_NEWSGROUP_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_root_folder_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x668C0102 (PT_BINARY)。 |
+| static readonly [PR_NEW_SUBS_GET_AUTO_ADD](../../aspose.email.mapi/mapipropertytag/pr_new_subs_get_auto_add/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x65E6000B (PT_BOOLEAN)。 |
+| static readonly [PR_NICKNAME](../../aspose.email.mapi/mapipropertytag/pr_nickname/) | 包含邮件用户的昵称。规范名称：PidTagNickname。属性标签：0x3A4F001E (PT_STRING8)。 |
+| static readonly [PR_NICKNAME_A](../../aspose.email.mapi/mapipropertytag/pr_nickname_a/) | [`PR_NICKNAME`](./pr_nickname/) 的 ANSI 形式。属性标签：0x3A4F001E (PT_STRING8)。 |
+| static readonly [PR_NICKNAME_W](../../aspose.email.mapi/mapipropertytag/pr_nickname_w/) | Unicode 形式的 [`PR_NICKNAME`](./pr_nickname/)。属性标签：0x3A4F001F (PT_UNICODE)。 |
+| static readonly [PR_NNTP_ARTICLE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_article_folder_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x668A0102 (PT_BINARY)。 |
+| static readonly [PR_NNTP_CONTROL_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_control_folder_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x668B0102 (PT_BINARY)。 |
+| static readonly [PR_NNTP_XREF](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x1040001E (PT_STRING8)。 |
+| static readonly [PR_NNTP_XREF_A](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_a/) | ANSI 形式的 [`PR_NNTP_XREF`](./pr_nntp_xref/)。属性标签：0x1040001E (PT_STRING8)。 |
+| static readonly [PR_NNTP_XREF_W](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_w/) | Unicode 形式的 [`PR_NNTP_XREF`](./pr_nntp_xref/)。属性标签：0x1040001F (PT_UNICODE)。 |
+| static readonly [PR_NON_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_non_ipm_subtree_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66200102 (PT_BINARY)。 |
+| static readonly [PR_NON_RECEIPT_NOTIFICATION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_notification_requested/) | 指定客户端是否发送未读回执。规范名称：PidTagNonReceiptNotificationRequested。属性标签：0x0C06000B (PT_BOOLEAN)。 |
+| static readonly [PR_NON_RECEIPT_REASON](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_reason/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x003E0003 (PT_LONG)。 |
+| static readonly [PR_NORMALIZED_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject/) | 包含消息的标准化主题。规范名称：PidTagNormalizedSubject。属性标签：0x0E1D001E (PT_STRING8)。 |
+| static readonly [PR_NORMALIZED_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_a/) | ANSI 形式的 [`PR_NORMALIZED_SUBJECT`](./pr_normalized_subject/)。属性标签：0x0E1D001E (PT_STRING8)。 |
+| static readonly [PR_NORMALIZED_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_w/) | Unicode 形式的 [`PR_NORMALIZED_SUBJECT`](./pr_normalized_subject/)。属性标签：0x0E1D001F (PT_UNICODE)。 |
+| static readonly [PR_NORMAL_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B30003 (PT_LONG)。 |
+| static readonly [PR_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size_extended/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B30014 (PT_LONGLONG)。 |
+| static readonly [PR_NORMAL_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_normal_msg_w_attach_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66AD0003 (PT_LONG)。 |
+| static readonly [PR_NT_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66A0001E (PT_STRING8)。 |
+| static readonly [PR_NT_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_a/) | ANSI 形式的 [`PR_NT_USER_NAME`](./pr_nt_user_name/)。属性标签：0x66A0001E (PT_STRING8)。 |
+| static readonly [PR_NT_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_w/) | Unicode 形式的 [`PR_NT_USER_NAME`](./pr_nt_user_name/)。属性标签：0x66A0001F (PT_UNICODE)。 |
+| static readonly [PR_OBJECT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_object_type/) | 指示服务器对象的类型。规范名称：PidTagObjectType。属性标签：0x0FFE0003 (PT_LONG)。 |
+| static readonly [PR_OBSOLETED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_obsoleted_ipms/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x001F0102 (PT_BINARY)。 |
+| static readonly [PR_OFFICE2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number/) | 包含邮件用户工作地点的第二个电话号码。规范名称：PidTagBusiness2TelephoneNumber。属性标签：0x3A1B001E (PT_STRING8)。 |
+| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_a/) | ANSI 形式的 [`PR_OFFICE2_TELEPHONE_NUMBER`](./pr_office2_telephone_number/)。属性标签：0x3A1B001E (PT_STRING8)。 |
+| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_w/) | Unicode 形式的 [`PR_OFFICE2_TELEPHONE_NUMBER`](./pr_office2_telephone_number/)。属性标签：0x3A1B001F (PT_UNICODE)。 |
+| static readonly [PR_OFFICE_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_office_location/) | 包含邮件用户的办公室位置。规范名称：PidTagOfficeLocation。属性标签：0x3A19001E (PT_STRING8)。 |
+| static readonly [PR_OFFICE_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_office_location_a/) | ANSI 形式的 [`PR_OFFICE_LOCATION`](./pr_office_location/)。属性标签：0x3A19001E (PT_STRING8)。 |
+| static readonly [PR_OFFICE_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_office_location_w/) | Unicode 形式的 [`PR_OFFICE_LOCATION`](./pr_office_location/)。属性标签：0x3A19001F (PT_UNICODE)。 |
+| static readonly [PR_OFFICE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number/) | 包含邮件用户工作地点的主要电话号码。规范名称: PidTagBusinessTelephoneNumber。属性标签: 0x3A08001E (PT_STRING8)。 |
+| static readonly [PR_OFFICE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_a/) | [`PR_OFFICE_TELEPHONE_NUMBER`](./pr_office_telephone_number/) 的 ANSI 形式。属性标签：0x3A08001E (PT_STRING8)。 |
+| static readonly [PR_OFFICE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_w/) | [`PR_OFFICE_TELEPHONE_NUMBER`](./pr_office_telephone_number/) 的 Unicode 形式。属性标签：0x3A08001F (PT_UNICODE)。 |
+| static readonly [PR_OFFLINE_ADDRBOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_addrbook_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66230102 (PT_BINARY)。 |
+| static readonly [PR_OFFLINE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_offline_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x663D0003 (PT_LONG)。 |
+| static readonly [PR_OFFLINE_MESSAGE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_message_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66270102 (PT_BINARY)。 |
+| static readonly [PR_OLDEST_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_oldest_deleted_on/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66420040 (PT_SYSTIME)。 |
+| static readonly [PR_OOF_STATE](../../aspose.email.mapi/mapipropertytag/pr_oof_state/) | 指示用户是否处于 OOF 状态。规范名称：PidTagOutOfOfficeState。属性标签：0x661D000B (PT_BOOLEAN)。 |
+| static readonly [PR_ORGANIZATIONAL_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number/) | 包含在邮件用户组织内部使用的邮件用户标识符。规范名称：PidTagOrganizationalIdNumber。属性标签：0x3A10001E (PT_STRING8)。 |
+| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_a/) | [`PR_ORGANIZATIONAL_ID_NUMBER`](./pr_organizational_id_number/) 的 ANSI 形式。属性标签：0x3A10001E (PT_STRING8)。 |
+| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_w/) | [`PR_ORGANIZATIONAL_ID_NUMBER`](./pr_organizational_id_number/) 的 Unicode 形式。属性标签：0x3A10001F (PT_UNICODE)。 |
+| static readonly [PR_ORG_EMAIL_ADDR](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr/) | PR_ORG_EMAIL_ADDR MAPI 属性的标签。属性标签：0x403E001E (PT_STRING8)。 |
+| static readonly [PR_ORG_EMAIL_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_a/) | [`PR_ORG_EMAIL_ADDR`](./pr_org_email_addr/) 的 ANSI 形式。属性标签：0x403E001E (PT_STRING8)。 |
+| static readonly [PR_ORG_EMAIL_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_w/) | [`PR_ORG_EMAIL_ADDR`](./pr_org_email_addr/) 的 Unicode 形式。属性标签：0x403E001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIPIENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recipient_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00200102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x007B001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_a/) | [`PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE`](./pr_originally_intended_recip_addrtype/) 的 ANSI 形式。属性标签：0x007B001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_w/) | [`PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE`](./pr_originally_intended_recip_addrtype/) 的 Unicode 形式。属性标签：0x007B001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x007C001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_a/) | [`PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS`](./pr_originally_intended_recip_email_address/) 的 ANSI 形式。属性标签：0x007C001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_w/) | [`PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS`](./pr_originally_intended_recip_email_address/) 的 Unicode 形式。属性标签：0x007C001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10120102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0079001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_a/) | [`PR_ORIGINAL_AUTHOR_ADDRTYPE`](./pr_original_author_addrtype/) 的 ANSI 形式。属性标签：0x0079001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_w/) | [`PR_ORIGINAL_AUTHOR_ADDRTYPE`](./pr_original_author_addrtype/) 的 Unicode 形式。属性标签：0x0079001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x007A001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_a/) | `[`PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS`](./pr_original_author_email_address/) 的 ANSI 形式。属性标签：0x007A001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_w/) | `[`PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS`](./pr_original_author_email_address/) 的 Unicode 形式。属性标签：0x007A001F (PT_UNICODE)。` |
+| static readonly [PR_ORIGINAL_AUTHOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_author_entryid/) | 包含地址簿 EntryID 结构（[MS-OXCDATA] 第 2.2.5.2 节），并在报告消息中定义以标识发送原始消息的用户。规范名称：PidTagOriginalAuthorEntryId。属性标签：0x004C0102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_author_name/) | 包含报告消息引用的原始消息发送者的显示名称。规范名称：PidTagOriginalAuthorName。属性标签：0x004D001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_AUTHOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_a/) | `[`PR_ORIGINAL_AUTHOR_NAME`](./pr_original_author_name/) 的 ANSI 形式。属性标签：0x004D001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_AUTHOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_w/) | `[`PR_ORIGINAL_AUTHOR_NAME`](./pr_original_author_name/) 的 Unicode 形式。属性标签：0x004D001F (PT_UNICODE)。` |
+| static readonly [PR_ORIGINAL_AUTHOR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_author_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00560102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_delivery_time/) | 包含原始消息的投递时间（UTC）。规范名称：PidTagOriginalDeliveryTime。属性标签：0x00550040 (PT_SYSTIME)。 |
+| static readonly [PR_ORIGINAL_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc/) | 包含原始消息中 PidTagDisplayBcc 属性（第 2.665 节）的值。规范名称：PidTagOriginalDisplayBcc。属性标签：0x0072001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_a/) | `[`PR_ORIGINAL_DISPLAY_BCC`](./pr_original_display_bcc/) 的 ANSI 形式。属性标签：0x0072001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_w/) | `[`PR_ORIGINAL_DISPLAY_BCC`](./pr_original_display_bcc/) 的 Unicode 形式。属性标签：0x0072001F (PT_UNICODE)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc/) | 包含原始消息中 PidTagDisplayCc 属性（第 2.666 节）的值。规范名称：PidTagOriginalDisplayCc。属性标签：0x0073001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_a/) | `[`PR_ORIGINAL_DISPLAY_CC`](./pr_original_display_cc/) 的 ANSI 形式。属性标签：0x0073001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_w/) | `[`PR_ORIGINAL_DISPLAY_CC`](./pr_original_display_cc/) 的 Unicode 形式。属性标签：0x0073001F (PT_UNICODE)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_display_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A13001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_a/) | `[`PR_ORIGINAL_DISPLAY_NAME`](./pr_original_display_name/) 的 ANSI 形式。属性标签：0x3A13001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_w/) | `[`PR_ORIGINAL_DISPLAY_NAME`](./pr_original_display_name/) 的 Unicode 形式。属性标签：0x3A13001F (PT_UNICODE)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_original_display_to/) | 包含原始消息中 PidTagDisplayTo 属性（第 2.669 节）的值。规范名称：PidTagOriginalDisplayTo。属性标签：0x0074001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_a/) | `[`PR_ORIGINAL_DISPLAY_TO`](./pr_original_display_to/) 的 ANSI 形式。属性标签：0x0074001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_w/) | `[`PR_ORIGINAL_DISPLAY_TO`](./pr_original_display_to/) 的 Unicode 形式。属性标签：0x0074001F (PT_UNICODE)。` |
+| static readonly [PR_ORIGINAL_EITS](../../aspose.email.mapi/mapipropertytag/pr_original_eits/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00210102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_entryid/) | 包含对象的原始 EntryID。规范名称：PidTagOriginalEntryId。属性标签：0x3A120102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_search_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3A140102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype/) | 包含原始消息发送者的 PidTagSenderAddressType 属性（第 2.991 节）的值。规范名称：PidTagOriginalSenderAddressType。属性标签：0x0066001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_a/) | `[`PR_ORIGINAL_SENDER_ADDRTYPE`](./pr_original_sender_addrtype/) 的 ANSI 形式。属性标签：0x0066001E (PT_STRING8)。` |
+| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_w/) | Unicode 形式的 [`PR_ORIGINAL_SENDER_ADDRTYPE`](./pr_original_sender_addrtype/)。属性标签: 0x0066001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address/) | 包含原始邮件发件人的 PidTagSenderEmailAddress 属性的值（第 2.992 节）。规范名称: PidTagOriginalSenderEmailAddress。属性标签: 0x0067001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_a/) | ANSI 形式的 [`PR_ORIGINAL_SENDER_EMAIL_ADDRESS`](./pr_original_sender_email_address/)。属性标签: 0x0067001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_w/) | Unicode 形式的 [`PR_ORIGINAL_SENDER_EMAIL_ADDRESS`](./pr_original_sender_email_address/)。属性标签: 0x0067001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sender_entryid/) | 包含在递送报告消息上设置的地址簿 EntryID。规范名称: PidTagOriginalSenderEntryId。属性标签: 0x005B0102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name/) | 包含原始邮件发件人的 PidTagSenderName 属性的值（第 2.995 节），并在递送报告消息上设置。规范名称: PidTagOriginalSenderName。属性标签: 0x005A001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_a/) | ANSI 形式的 [`PR_ORIGINAL_SENDER_NAME`](./pr_original_sender_name/)。属性标签: 0x005A001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_w/) | Unicode 形式的 [`PR_ORIGINAL_SENDER_NAME`](./pr_original_sender_name/)。属性标签: 0x005A001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sender_search_key/) | 包含在原始电子邮件消息上设置的地址簿搜索键。规范名称: PidTagOriginalSenderSearchKey。属性标签: 0x005C0102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_original_sensitivity/) | 包含原始电子邮件消息的敏感度值。规范名称: PidTagOriginalSensitivity。属性标签: 0x002E0003 (PT_LONG)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype/) | 包含由原始电子邮件消息发件人代表的最终用户的地址类型。规范名称: PidTagOriginalSentRepresentingAddressType。属性标签: 0x0068001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_a/) | ANSI 形式的 [`PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE`](./pr_original_sent_representing_addrtype/)。属性标签: 0x0068001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_w/) | Unicode 形式的 [`PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE`](./pr_original_sent_representing_addrtype/)。属性标签: 0x0068001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address/) | 包含由原始电子邮件消息发件人代表的最终用户的电子邮件地址。规范名称: PidTagOriginalSentRepresentingEmailAddress。属性标签: 0x0069001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_a/) | ANSI 形式的 [`PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_original_sent_representing_email_address/)。属性标签: 0x0069001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_w/) | Unicode 形式的 [`PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_original_sent_representing_email_address/)。属性标签: 0x0069001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_entryid/) | 标识包含由原始消息发件人代表的最终用户的条目标识符的地址簿 EntryID。规范名称: PidTagOriginalSentRepresentingEntryId。属性标签: 0x005E0102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name/) | 包含由原始电子邮件消息发件人代表的最终用户的显示名称。规范名称: PidTagOriginalSentRepresentingName。属性标签: 0x005D001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_a/) | ANSI 形式的 [`PR_ORIGINAL_SENT_REPRESENTING_NAME`](./pr_original_sent_representing_name/)。属性标签: 0x005D001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_w/) | Unicode 形式的 [`PR_ORIGINAL_SENT_REPRESENTING_NAME`](./pr_original_sent_representing_name/)。属性标签: 0x005D001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_search_key/) | 标识包含由原始消息发件人代表的最终用户的 SearchKey 的地址簿搜索键。规范名称: PidTagOriginalSentRepresentingSearchKey。属性标签: 0x005F0102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINAL_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_original_subject/) | 指定原始消息的主题。规范名称: PidTagOriginalSubject。属性标签: 0x0049001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_original_subject_a/) | ANSI 形式的 [`PR_ORIGINAL_SUBJECT`](./pr_original_subject/)。属性标签: 0x0049001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINAL_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_original_subject_w/) | Unicode 形式的 [`PR_ORIGINAL_SUBJECT`](./pr_original_subject/)。属性标签: 0x0049001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINAL_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_submit_time/) | 指定原始电子邮件消息的提交日期和时间（UTC）。规范名称: PidTagOriginalSubmitTime。属性标签: 0x004E0040 (PT_SYSTIME)。 |
+| static readonly [PR_ORIGINATING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originating_mta_certificate/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E250102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINATOR_ADDR](../../aspose.email.mapi/mapipropertytag/pr_originator_addr/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x665C001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINATOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x665D001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINATOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_a/) | [`PR_ORIGINATOR_ADDRTYPE`](./pr_originator_addrtype/) 的 ANSI 形式。属性标签：0x665D001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINATOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_w/) | [`PR_ORIGINATOR_ADDRTYPE`](./pr_originator_addrtype/) 的 Unicode 形式。属性标签：0x665D001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINATOR_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_a/) | [`PR_ORIGINATOR_ADDR`](./pr_originator_addr/) 的 ANSI 形式。属性标签：0x665C001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINATOR_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_w/) | [`PR_ORIGINATOR_ADDR`](./pr_originator_addr/) 的 Unicode 形式。属性标签：0x665C001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_originator_and_dl_expansion_history/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10020102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINATOR_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originator_certificate/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00220102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_delivery_report_requested/) | 指示电子邮件发送者是否请求从消息系统获取邮件送达回执。规范名称：PidTagOriginatorDeliveryReportRequested。属性标签：0x0023000B (PT_BOOLEAN)。 |
+| static readonly [PR_ORIGINATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originator_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x665E0102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_originator_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x665B001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_originator_name_a/) | [`PR_ORIGINATOR_NAME`](./pr_originator_name/) 的 ANSI 形式。属性标签：0x665B001E (PT_STRING8)。 |
+| static readonly [PR_ORIGINATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_originator_name_w/) | [`PR_ORIGINATOR_NAME`](./pr_originator_name/) 的 Unicode 形式。属性标签：0x665B001F (PT_UNICODE)。 |
+| static readonly [PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_non_delivery_report_requested/) | 指定电子邮件发送者是否请求抑制未送达回执。规范名称：PidTagOriginatorNonDeliveryReportRequested。属性标签：0x0C08000B (PT_BOOLEAN)。 |
+| static readonly [PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_originator_requested_alternate_recipient/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C090102 (PT_BINARY)。 |
+| static readonly [PR_ORIGINATOR_RETURN_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originator_return_address/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00240102 (PT_BINARY)。 |
+| static readonly [PR_ORIGIN_CHECK](../../aspose.email.mapi/mapipropertytag/pr_origin_check/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00270102 (PT_BINARY)。 |
+| static readonly [PR_ORIG_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class/) | 指定原始消息中的 PidTagMessageClass 属性（[MS-OXCMSG] 第 2.2.1.3 节）。规范名称：PidTagOriginalMessageClass。属性标签：0x004B001E (PT_STRING8)。 |
+| static readonly [PR_ORIG_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_a/) | [`PR_ORIG_MESSAGE_CLASS`](./pr_orig_message_class/) 的 ANSI 形式。属性标签：0x004B001E (PT_STRING8)。 |
+| static readonly [PR_ORIG_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_w/) | [`PR_ORIG_MESSAGE_CLASS`](./pr_orig_message_class/) 的 Unicode 形式。属性标签：0x004B001F (PT_UNICODE)。 |
+| static readonly [PR_OST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_ost_encryption/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x67020003 (PT_LONG)。 |
+| static readonly [PR_OTHER_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_other_address_city/) | 包含邮件用户的其他地区名称，例如城镇或城市。规范名称：PidTagOtherAddressCity。属性标签：0x3A5F001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_a/) | [`PR_OTHER_ADDRESS_CITY`](./pr_other_address_city/) 的 ANSI 形式。属性标签：0x3A5F001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_w/) | [`PR_OTHER_ADDRESS_CITY`](./pr_other_address_city/) 的 Unicode 形式。属性标签：0x3A5F001F (PT_UNICODE)。 |
+| static readonly [PR_OTHER_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_other_address_country/) | 包含邮件用户的其他国家/地区的名称。规范名称：PidTagOtherAddressCountry。属性标记：0x3A60001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_a/) | [`PR_OTHER_ADDRESS_COUNTRY`](./pr_other_address_country/) 的 ANSI 形式。属性标记：0x3A60001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_w/) | [`PR_OTHER_ADDRESS_COUNTRY`](./pr_other_address_country/) 的 Unicode 形式。属性标记：0x3A60001F (PT_UNICODE)。 |
+| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code/) | 包含邮件用户的其他邮政地址的邮政编码。规范名称：PidTagOtherAddressPostalCode。属性标记：0x3A61001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_a/) | [`PR_OTHER_ADDRESS_POSTAL_CODE`](./pr_other_address_postal_code/) 的 ANSI 形式。属性标记：0x3A61001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_w/) | [`PR_OTHER_ADDRESS_POSTAL_CODE`](./pr_other_address_postal_code/) 的 Unicode 形式。属性标记：0x3A61001F (PT_UNICODE)。 |
+| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box/) | 包含邮件用户的其他邮政信箱的编号或标识符。规范名称：PidTagOtherAddressPostOfficeBox。属性标记：0x3A64001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_a/) | [`PR_OTHER_ADDRESS_POST_OFFICE_BOX`](./pr_other_address_post_office_box/) 的 ANSI 形式。属性标记：0x3A64001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_w/) | [`PR_OTHER_ADDRESS_POST_OFFICE_BOX`](./pr_other_address_post_office_box/) 的 Unicode 形式。属性标记：0x3A64001F (PT_UNICODE)。 |
+| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province/) | 包含邮件用户的其他州或省的名称。规范名称：PidTagOtherAddressStateOrProvince。属性标记：0x3A62001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_a/) | [`PR_OTHER_ADDRESS_STATE_OR_PROVINCE`](./pr_other_address_state_or_province/) 的 ANSI 形式。属性标记：0x3A62001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_w/) | [`PR_OTHER_ADDRESS_STATE_OR_PROVINCE`](./pr_other_address_state_or_province/) 的 Unicode 形式。属性标记：0x3A62001F (PT_UNICODE)。 |
+| static readonly [PR_OTHER_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_other_address_street/) | 包含邮件用户的其他街道地址。规范名称：PidTagOtherAddressStreet。属性标记：0x3A63001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_a/) | [`PR_OTHER_ADDRESS_STREET`](./pr_other_address_street/) 的 ANSI 形式。属性标记：0x3A63001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_w/) | [`PR_OTHER_ADDRESS_STREET`](./pr_other_address_street/) 的 Unicode 形式。属性标记：0x3A63001F (PT_UNICODE)。 |
+| static readonly [PR_OTHER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number/) | 包含邮件用户的备用电话号码。规范名称：PidTagOtherTelephoneNumber。属性标记：0x3A1F001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_a/) | [`PR_OTHER_TELEPHONE_NUMBER`](./pr_other_telephone_number/) 的 ANSI 形式。属性标记：0x3A1F001E (PT_STRING8)。 |
+| static readonly [PR_OTHER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_w/) | [`PR_OTHER_TELEPHONE_NUMBER`](./pr_other_telephone_number/) 的 Unicode 形式。属性标记：0x3A1F001F (PT_UNICODE)。 |
+| static readonly [PR_OUTBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x668E001E (PT_STRING8)。 |
+| static readonly [PR_OUTBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_a/) | [`PR_OUTBOUND_NEWSFEED_DN`](./pr_outbound_newsfeed_dn/) 的 ANSI 形式。属性标记：0x668E001E (PT_STRING8)。 |
+| static readonly [PR_OUTBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_w/) | [`PR_OUTBOUND_NEWSFEED_DN`](./pr_outbound_newsfeed_dn/) 的 Unicode 形式。属性标记：0x668E001F (PT_UNICODE)。 |
+| static readonly [PR_OVERALL_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_age_limit/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x66990003 (PT_LONG)。 |
+| static readonly [PR_OVERALL_MSG_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_msg_age_limit/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x66930003 (PT_LONG)。 |
+| static readonly [PR_OWA_URL](../../aspose.email.mapi/mapipropertytag/pr_owa_url/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x10F1001E (PT_STRING8)。 |
+| static readonly [PR_OWA_URL_A](../../aspose.email.mapi/mapipropertytag/pr_owa_url_a/) | [`PR_OWA_URL`](./pr_owa_url/) 的 ANSI 形式。属性标记：0x10F1001E (PT_STRING8)。 |
+| static readonly [PR_OWA_URL_W](../../aspose.email.mapi/mapipropertytag/pr_owa_url_w/) | Unicode 形式的 [`PR_OWA_URL`](./pr_owa_url/)。属性标签: 0x10F1001F (PT_UNICODE)。 |
+| static readonly [PR_OWNER_APPT_ID](../../aspose.email.mapi/mapipropertytag/pr_owner_appt_id/) | 指定用户邮箱中所有日历对象之间的准唯一值。规范名称: PidTagOwnerAppointmentId。属性标签: 0x00620003 (PT_LONG)。 |
+| static readonly [PR_OWNER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_owner_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66B60003 (PT_LONG)。 |
+| static readonly [PR_OWN_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_own_store_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3E060102 (PT_BINARY)。 |
+| static readonly [PR_P1_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_p1_content/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x11000102 (PT_BINARY)。 |
+| static readonly [PR_P1_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_p1_content_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x11010102 (PT_BINARY)。 |
+| static readonly [PR_PAGER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number/) | 包含邮件用户的寻呼机电话号码。规范名称：PidTagPagerTelephoneNumber。属性标签：0x3A21001E (PT_STRING8)。 |
+| static readonly [PR_PAGER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_a/) | ANSI 形式的 [`PR_PAGER_TELEPHONE_NUMBER`](./pr_pager_telephone_number/)。属性标签: 0x3A21001E (PT_STRING8)。 |
+| static readonly [PR_PAGER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_w/) | Unicode 形式的 [`PR_PAGER_TELEPHONE_NUMBER`](./pr_pager_telephone_number/)。属性标签: 0x3A21001F (PT_UNICODE)。 |
+| static readonly [PR_PARENT_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_parent_display/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0E05001E (PT_STRING8)。 |
+| static readonly [PR_PARENT_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_parent_display_a/) | ANSI 形式的 [`PR_PARENT_DISPLAY`](./pr_parent_display/)。属性标签: 0x0E05001E (PT_STRING8)。 |
+| static readonly [PR_PARENT_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_parent_display_w/) | Unicode 形式的 [`PR_PARENT_DISPLAY`](./pr_parent_display/)。属性标签: 0x0E05001F (PT_UNICODE)。 |
+| static readonly [PR_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_parent_entryid/) | 包含消息或子文件夹所在文件夹的 EntryID。规范名称: PidTagParentEntryId。属性标签: 0x0E090102 (PT_BINARY)。 |
+| static readonly [PR_PARENT_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_key/) | 包含用于关联原始消息及其报告的搜索键。规范名称: PidTagParentKey。属性标签: 0x00250102 (PT_BINARY)。 |
+| static readonly [PR_PARENT_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_source_key/) | 包含父文件夹的 PidTagSourceKey 属性（第 2.1012 节）的文件夹值。规范名称: PidTagParentSourceKey。属性标签: 0x65E10102 (PT_BINARY)。 |
+| static readonly [PR_PERSONAL_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page/) | 包含邮件用户个人主页的 URL。规范名称: PidTagPersonalHomePage。属性标签: 0x3A50001E (PT_STRING8)。 |
+| static readonly [PR_PERSONAL_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_a/) | ANSI 形式的 [`PR_PERSONAL_HOME_PAGE`](./pr_personal_home_page/)。属性标签: 0x3A50001E (PT_STRING8)。 |
+| static readonly [PR_PERSONAL_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_w/) | Unicode 形式的 [`PR_PERSONAL_HOME_PAGE`](./pr_personal_home_page/)。属性标签: 0x3A50001F (PT_UNICODE)。 |
+| static readonly [PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_bureau_fax_delivery/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C0A000B (PT_BOOLEAN)。 |
+| static readonly [PR_PHYSICAL_DELIVERY_MODE](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_mode/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C0B0003 (PT_LONG)。 |
+| static readonly [PR_PHYSICAL_DELIVERY_REPORT_REQUEST](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_report_request/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C0C0003 (PT_LONG)。 |
+| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C0D0102 (PT_BINARY)。 |
+| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address_requested/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C0E000B (PT_BOOLEAN)。 |
+| static readonly [PR_PHYSICAL_FORWARDING_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_prohibited/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C0F000B (PT_BOOLEAN)。 |
+| static readonly [PR_PHYSICAL_RENDITION_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_physical_rendition_attributes/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0C100102 (PT_BINARY)。 |
+| static readonly [PR_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_postal_address/) | 包含邮件用户的邮政地址。规范名称: PidTagPostalAddress。属性标签: 0x3A15001E (PT_STRING8)。 |
+| static readonly [PR_POSTAL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_postal_address_a/) | ANSI 形式的 [`PR_POSTAL_ADDRESS`](./pr_postal_address/)。属性标签: 0x3A15001E (PT_STRING8)。 |
+| static readonly [PR_POSTAL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_postal_address_w/) | Unicode 形式的 [`PR_POSTAL_ADDRESS`](./pr_postal_address/)。属性标签: 0x3A15001F (PT_UNICODE)。 |
+| static readonly [PR_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_postal_code/) | 包含邮件用户邮政地址的邮政编码。规范名称：PidTagPostalCode。属性标签：0x3A2A001E (PT_STRING8)。 |
+| static readonly [PR_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_postal_code_a/) | ANSI 形式的 [`PR_POSTAL_CODE`](./pr_postal_code/)。属性标签: 0x3A2A001E (PT_STRING8)。 |
+| static readonly [PR_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_postal_code_w/) | Unicode 形式的 [`PR_POSTAL_CODE`](./pr_postal_code/)。属性标签: 0x3A2A001F (PT_UNICODE)。 |
+| static readonly [PR_POST_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_entries/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x103B0102 (PT_BINARY)。 |
+| static readonly [PR_POST_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x103C001E (PT_STRING8)。 |
+| static readonly [PR_POST_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_a/) | ANSI 形式的 [`PR_POST_FOLDER_NAMES`](./pr_post_folder_names/)。属性标签: 0x103C001E (PT_STRING8)。 |
+| static readonly [PR_POST_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_w/) | Unicode 形式的 [`PR_POST_FOLDER_NAMES`](./pr_post_folder_names/)。属性标签: 0x103C001F (PT_UNICODE)。 |
+| static readonly [PR_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_post_office_box/) | 包含邮件用户邮政信箱的号码或标识符。规范名称：PidTagPostOfficeBox。属性标签：0x3A2B001E (PT_STRING8)。 |
+| static readonly [PR_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_a/) | ANSI 形式的 [`PR_POST_OFFICE_BOX`](./pr_post_office_box/)。属性标签: 0x3A2B001E (PT_STRING8)。 |
+| static readonly [PR_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_w/) | Unicode 形式的 [`PR_POST_OFFICE_BOX`](./pr_post_office_box/)。属性标签: 0x3A2B001F (PT_UNICODE)。 |
+| static readonly [PR_POST_REPLY_DENIED](../../aspose.email.mapi/mapipropertytag/pr_post_reply_denied/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x103F0102 (PT_BINARY)。 |
+| static readonly [PR_POST_REPLY_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_entries/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x103D0102 (PT_BINARY)。 |
+| static readonly [PR_POST_REPLY_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x103E001E (PT_STRING8)。 |
+| static readonly [PR_POST_REPLY_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_a/) | ANSI 形式的 [`PR_POST_REPLY_FOLDER_NAMES`](./pr_post_reply_folder_names/)。属性标签: 0x103E001E (PT_STRING8)。 |
+| static readonly [PR_POST_REPLY_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_w/) | Unicode 形式的 [`PR_POST_REPLY_FOLDER_NAMES`](./pr_post_reply_folder_names/)。属性标签: 0x103E001F (PT_UNICODE)。 |
+| static readonly [PR_PREDECESSOR_CHANGE_LIST](../../aspose.email.mapi/mapipropertytag/pr_predecessor_change_list/) | 包含一个值，该值包含 PredecessorChangeList 结构的序列化表示。规范名称: PidTagPredecessorChangeList。属性标签: 0x65E30102 (PT_BINARY)。 |
+| static readonly [PR_PREFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name/) | 包含邮件用户推荐人的名称。规范名称: PidTagReferredByName。属性标签: 0x3A47001E (PT_STRING8)。 |
+| static readonly [PR_PREFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_a/) | ANSI 形式的 [`PR_PREFERRED_BY_NAME`](./pr_preferred_by_name/)。属性标签: 0x3A47001E (PT_STRING8)。 |
+| static readonly [PR_PREFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_w/) | Unicode 形式的 [`PR_PREFERRED_BY_NAME`](./pr_preferred_by_name/)。属性标签: 0x3A47001F (PT_UNICODE)。 |
+| static readonly [PR_PREPROCESS](../../aspose.email.mapi/mapipropertytag/pr_preprocess/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0E22000B (PT_BOOLEAN)。 |
+| static readonly [PR_PREVENT_MSG_CREATE](../../aspose.email.mapi/mapipropertytag/pr_prevent_msg_create/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x65F4000B (PT_BOOLEAN)。 |
+| static readonly [PR_PREVIEW](../../aspose.email.mapi/mapipropertytag/pr_preview/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3FD9001E (PT_STRING8)。 |
+| static readonly [PR_PREVIEW_A](../../aspose.email.mapi/mapipropertytag/pr_preview_a/) | ANSI 形式的 [`PR_PREVIEW`](./pr_preview/)。属性标签: 0x3FD9001E (PT_STRING8)。 |
+| static readonly [PR_PREVIEW_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_preview_unread/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3FD8001E (PT_STRING8)。 |
+| static readonly [PR_PREVIEW_UNREAD_A](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_a/) | ANSI 形式的 [`PR_PREVIEW_UNREAD`](./pr_preview_unread/)。属性标签: 0x3FD8001E (PT_STRING8)。 |
+| static readonly [PR_PREVIEW_UNREAD_W](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_w/) | [`PR_PREVIEW_UNREAD`](./pr_preview_unread/) 的 Unicode 形式。属性标签：0x3FD8001F (PT_UNICODE)。 |
+| static readonly [PR_PREVIEW_W](../../aspose.email.mapi/mapipropertytag/pr_preview_w/) | [`PR_PREVIEW`](./pr_preview/) 的 Unicode 形式。属性标签：0x3FD9001F (PT_UNICODE)。 |
+| static readonly [PR_PRIMARY_CAPABILITY](../../aspose.email.mapi/mapipropertytag/pr_primary_capability/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x39040102 (PT_BINARY)。 |
+| static readonly [PR_PRIMARY_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number/) | 包含邮件用户主传真机的电话号码。规范名称：PidTagPrimaryFaxNumber。属性标签：0x3A23001E (PT_STRING8)。 |
+| static readonly [PR_PRIMARY_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_a/) | [`PR_PRIMARY_FAX_NUMBER`](./pr_primary_fax_number/) 的 ANSI 形式。属性标签：0x3A23001E (PT_STRING8)。 |
+| static readonly [PR_PRIMARY_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_w/) | [`PR_PRIMARY_FAX_NUMBER`](./pr_primary_fax_number/) 的 Unicode 形式。属性标签：0x3A23001F (PT_UNICODE)。 |
+| static readonly [PR_PRIMARY_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number/) | 包含邮件用户的主要电话号码。规范名称：PidTagPrimaryTelephoneNumber。属性标签：0x3A1A001E (PT_STRING8)。 |
+| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_a/) | [`PR_PRIMARY_TELEPHONE_NUMBER`](./pr_primary_telephone_number/) 的 ANSI 形式。属性标签：0x3A1A001E (PT_STRING8)。 |
+| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_w/) | [`PR_PRIMARY_TELEPHONE_NUMBER`](./pr_primary_telephone_number/) 的 Unicode 形式。属性标签：0x3A1A001F (PT_UNICODE)。 |
+| static readonly [PR_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_priority/) | 指示客户端请求的消息发送优先级。规范名称：PidTagPriority。属性标签：0x00260003 (PT_LONG)。 |
+| static readonly [PR_PROFESSION](../../aspose.email.mapi/mapipropertytag/pr_profession/) | 包含邮件用户业务线的名称。规范名称：PidTagProfession。属性标签：0x3A46001E (PT_STRING8)。 |
+| static readonly [PR_PROFESSION_A](../../aspose.email.mapi/mapipropertytag/pr_profession_a/) | [`PR_PROFESSION`](./pr_profession/) 的 ANSI 形式。属性标签：0x3A46001E (PT_STRING8)。 |
+| static readonly [PR_PROFESSION_W](../../aspose.email.mapi/mapipropertytag/pr_profession_w/) | [`PR_PROFESSION`](./pr_profession/) 的 Unicode 形式。属性标签：0x3A46001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_AB_FILES_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x660E001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_AB_FILES_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_a/) | [`PR_PROFILE_AB_FILES_PATH`](./pr_profile_ab_files_path/) 的 ANSI 形式。属性标签：0x660E001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_AB_FILES_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_w/) | [`PR_PROFILE_AB_FILES_PATH`](./pr_profile_ab_files_path/) 的 Unicode 形式。属性标签：0x660E001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_ADDR_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_addr_info/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66870102 (PT_BINARY)。 |
+| static readonly [PR_PROFILE_ALLPUB_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6617001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_ALLPUB_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_a/) | [`PR_PROFILE_ALLPUB_COMMENT`](./pr_profile_allpub_comment/) 的 ANSI 形式。属性标签：0x6617001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_ALLPUB_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_w/) | [`PR_PROFILE_ALLPUB_COMMENT`](./pr_profile_allpub_comment/) 的 Unicode 形式。属性标签：0x6617001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6616001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_a/) | [`PR_PROFILE_ALLPUB_DISPLAY_NAME`](./pr_profile_allpub_display_name/) 的 ANSI 形式。属性标签：0x6616001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_w/) | [`PR_PROFILE_ALLPUB_DISPLAY_NAME`](./pr_profile_allpub_display_name/) 的 Unicode 形式。属性标签：0x6616001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_AUTH_PACKAGE](../../aspose.email.mapi/mapipropertytag/pr_profile_auth_package/) | 公共文件夹中登录用户的地址簿 EntryID。规范名称：PidTagUserEntryId。属性标签：0x66190003 (PT_LONG)。 |
+| static readonly [PR_PROFILE_BINDING_ORDER](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6609001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_BINDING_ORDER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_a/) | [`PR_PROFILE_BINDING_ORDER`](./pr_profile_binding_order/) 的 ANSI 形式。属性标记: 0x6609001E (PT_STRING8). |
+| static readonly [PR_PROFILE_BINDING_ORDER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_w/) | [`PR_PROFILE_BINDING_ORDER`](./pr_profile_binding_order/) 的 Unicode 形式。属性标记: 0x6609001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_CONFIG_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_config_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x66010003 (PT_LONG). |
+| static readonly [PR_PROFILE_CONNECT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_connect_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x66040003 (PT_LONG). |
+| static readonly [PR_PROFILE_FAVFLD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x6615001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_a/) | [`PR_PROFILE_FAVFLD_COMMENT`](./pr_profile_favfld_comment/) 的 ANSI 形式。属性标记: 0x6615001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_w/) | [`PR_PROFILE_FAVFLD_COMMENT`](./pr_profile_favfld_comment/) 的 Unicode 形式。属性标记: 0x6615001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x660F001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_a/) | [`PR_PROFILE_FAVFLD_DISPLAY_NAME`](./pr_profile_favfld_display_name/) 的 ANSI 形式。属性标记: 0x660F001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_w/) | [`PR_PROFILE_FAVFLD_DISPLAY_NAME`](./pr_profile_favfld_display_name/) 的 Unicode 形式。属性标记: 0x660F001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_HOME_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x6602001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_a/) | [`PR_PROFILE_HOME_SERVER`](./pr_profile_home_server/) 的 ANSI 形式。属性标记: 0x6602001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_ADDRS](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_addrs/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x6613101E (PT_MV_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x6612001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_a/) | [`PR_PROFILE_HOME_SERVER_DN`](./pr_profile_home_server_dn/) 的 ANSI 形式。属性标记: 0x6612001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_w/) | [`PR_PROFILE_HOME_SERVER_DN`](./pr_profile_home_server_dn/) 的 Unicode 形式。属性标记: 0x6612001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_HOME_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_w/) | [`PR_PROFILE_HOME_SERVER`](./pr_profile_home_server/) 的 Unicode 形式。属性标记: 0x6602001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x660B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MAILBOX_A](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_a/) | [`PR_PROFILE_MAILBOX`](./pr_profile_mailbox/) 的 ANSI 形式。属性标记: 0x660B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MAILBOX_W](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_w/) | [`PR_PROFILE_MAILBOX`](./pr_profile_mailbox/) 的 Unicode 形式。属性标记: 0x660B001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_MAX_RESTRICT](../../aspose.email.mapi/mapipropertytag/pr_profile_max_restrict/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x660D0003 (PT_LONG). |
+| static readonly [PR_PROFILE_MOAB](../../aspose.email.mapi/mapipropertytag/pr_profile_moab/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x667B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_a/) | [`PR_PROFILE_MOAB`](./pr_profile_moab/) 的 ANSI 形式。属性标记: 0x667B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_GUID](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x667C001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_GUID_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_a/) | [`PR_PROFILE_MOAB_GUID`](./pr_profile_moab_guid/) 的 ANSI 形式。属性标记: 0x667C001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_GUID_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_w/) | Unicode 形式的 [`PR_PROFILE_MOAB_GUID`](./pr_profile_moab_guid/)。属性标签：0x667C001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_MOAB_SEQ](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_seq/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x667D0003 (PT_LONG)。 |
+| static readonly [PR_PROFILE_MOAB_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_w/) | Unicode 形式的 [`PR_PROFILE_MOAB`](./pr_profile_moab/)。属性标签：0x667B001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3D12001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_name_a/) | ANSI 形式的 [`PR_PROFILE_NAME`](./pr_profile_name/)。属性标签：0x3D12001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_name_w/) | Unicode 形式的 [`PR_PROFILE_NAME`](./pr_profile_name/)。属性标签：0x3D12001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_OFFLINE_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_info/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66110102 (PT_BINARY)。 |
+| static readonly [PR_PROFILE_OFFLINE_STORE_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6610001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_a/) | ANSI 形式的 [`PR_PROFILE_OFFLINE_STORE_PATH`](./pr_profile_offline_store_path/)。属性标签：0x6610001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_w/) | Unicode 形式的 [`PR_PROFILE_OFFLINE_STORE_PATH`](./pr_profile_offline_store_path/)。属性标签：0x6610001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_OPEN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_open_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66090003 (PT_LONG)。 |
+| static readonly [PR_PROFILE_OPTIONS_DATA](../../aspose.email.mapi/mapipropertytag/pr_profile_options_data/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66890102 (PT_BINARY)。 |
+| static readonly [PR_PROFILE_SECURE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_secure_mailbox/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x67F00102 (PT_BINARY)。 |
+| static readonly [PR_PROFILE_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_server/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x660C001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_a/) | ANSI 形式的 [`PR_PROFILE_SERVER`](./pr_profile_server/)。属性标签：0x660C001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6614001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_a/) | ANSI 形式的 [`PR_PROFILE_SERVER_DN`](./pr_profile_server_dn/)。属性标签：0x6614001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_w/) | Unicode 形式的 [`PR_PROFILE_SERVER_DN`](./pr_profile_server_dn/)。属性标签：0x6614001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_w/) | Unicode 形式的 [`PR_PROFILE_SERVER`](./pr_profile_server/)。属性标签：0x660C001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_TRANSPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_transport_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66050003 (PT_LONG)。 |
+| static readonly [PR_PROFILE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_profile_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x660A0003 (PT_LONG)。 |
+| static readonly [PR_PROFILE_UI_STATE](../../aspose.email.mapi/mapipropertytag/pr_profile_ui_state/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66060003 (PT_LONG)。 |
+| static readonly [PR_PROFILE_UNRESOLVED_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6607001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_UNRESOLVED_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_a/) | ANSI 形式的 [`PR_PROFILE_UNRESOLVED_NAME`](./pr_profile_unresolved_name/)。属性标签：0x6607001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_UNRESOLVED_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_w/) | Unicode 形式的 [`PR_PROFILE_UNRESOLVED_NAME`](./pr_profile_unresolved_name/)。属性标签：0x6607001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_UNRESOLVED_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6608001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_UNRESOLVED_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_a/) | ANSI 形式的 [`PR_PROFILE_UNRESOLVED_SERVER`](./pr_profile_unresolved_server/)。属性标签：0x6608001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_UNRESOLVED_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_w/) | Unicode 形式的 [`PR_PROFILE_UNRESOLVED_SERVER`](./pr_profile_unresolved_server/)。属性标签：0x6608001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_USER](../../aspose.email.mapi/mapipropertytag/pr_profile_user/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6603001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_USER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_user_a/) | ANSI 形式的 [`PR_PROFILE_USER`](./pr_profile_user/)。属性标签：0x6603001E (PT_STRING8)。 |
+| static readonly [PR_PROFILE_USER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_user_w/) | Unicode 形式的 [`PR_PROFILE_USER`](./pr_profile_user/)。属性标签：0x6603001F (PT_UNICODE)。 |
+| static readonly [PR_PROFILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_profile_version/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66000003 (PT_LONG)。 |
+| static readonly [PR_PROMOTE_PROP_ID_LIST](../../aspose.email.mapi/mapipropertytag/pr_promote_prop_id_list/) | 用户在邮箱中允许累计的最大大小（千字节），超过此大小后将不再向其邮箱投递邮件。规范名称：PidTagProhibitReceiveQuota。属性标签：0x666A0102 (PT_BINARY)。 |
+| static readonly [PR_PROOF_OF_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C110102 (PT_BINARY)。 |
+| static readonly [PR_PROOF_OF_DELIVERY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery_requested/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C12000B (PT_BOOLEAN)。 |
+| static readonly [PR_PROOF_OF_SUBMISSION](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E260102 (PT_BINARY)。 |
+| static readonly [PR_PROOF_OF_SUBMISSION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission_requested/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0028000B (PT_BOOLEAN)。 |
+| static readonly [PR_PROVIDER_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_provider_display/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3006001E (PT_STRING8)。 |
+| static readonly [PR_PROVIDER_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_provider_display_a/) | ANSI 形式的 [`PR_PROVIDER_DISPLAY`](./pr_provider_display/)。属性标签：0x3006001E (PT_STRING8)。 |
+| static readonly [PR_PROVIDER_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_provider_display_w/) | Unicode 形式的 [`PR_PROVIDER_DISPLAY`](./pr_provider_display/)。属性标签：0x3006001F (PT_UNICODE)。 |
+| static readonly [PR_PROVIDER_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x300A001E (PT_STRING8)。 |
+| static readonly [PR_PROVIDER_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_a/) | ANSI 形式的 [`PR_PROVIDER_DLL_NAME`](./pr_provider_dll_name/)。属性标签：0x300A001E (PT_STRING8)。 |
+| static readonly [PR_PROVIDER_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_w/) | Unicode 形式的 [`PR_PROVIDER_DLL_NAME`](./pr_provider_dll_name/)。属性标签：0x300A001F (PT_UNICODE)。 |
+| static readonly [PR_PROVIDER_ORDINAL](../../aspose.email.mapi/mapipropertytag/pr_provider_ordinal/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x300D0003 (PT_LONG)。 |
+| static readonly [PR_PROVIDER_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_provider_submit_time/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00480040 (PT_SYSTIME)。 |
+| static readonly [PR_PROVIDER_UID](../../aspose.email.mapi/mapipropertytag/pr_provider_uid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x300C0102 (PT_BINARY)。 |
+| static readonly [PR_PST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_pst_encryption/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x67020003 (PT_LONG)。 |
+| static readonly [PR_PST_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_pst_password/) | 包含 PST 密码字符串的 CRC-32 哈希。如果该属性存在且非零，则 PST 文件受密码保护。 |
+| static readonly [PR_PST_PATH](../../aspose.email.mapi/mapipropertytag/pr_pst_path/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange Client 使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6700001E (PT_STRING8)。 |
+| static readonly [PR_PST_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_pst_path_a/) | ANSI 形式的 [`PR_PST_PATH`](./pr_pst_path/)。属性标签：0x6700001E (PT_STRING8)。 |
+| static readonly [PR_PST_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_pst_path_w/) | Unicode 形式的 [`PR_PST_PATH`](./pr_pst_path/)。属性标签：0x6700001F (PT_UNICODE)。 |
+| static readonly [PR_PST_PW_SZ_NEW](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new/) | 包含用于分发列表显示模板的信息。规范名称：PidTagAddressBookManageDistributionList。属性标签：0x6704001E (PT_STRING8)。 |
+| static readonly [PR_PST_PW_SZ_NEW_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_a/) | [`PR_PST_PW_SZ_NEW`](./pr_pst_pw_sz_new/) 的 ANSI 形式。属性标记: 0x6704001E (PT_STRING8)。 |
+| static readonly [PR_PST_PW_SZ_NEW_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_w/) | [`PR_PST_PW_SZ_NEW`](./pr_pst_pw_sz_new/) 的 Unicode 形式。属性标记: 0x6704001F (PT_UNICODE)。 |
+| static readonly [PR_PST_PW_SZ_OLD](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x6703001E (PT_STRING8)。 |
+| static readonly [PR_PST_PW_SZ_OLD_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_a/) | [`PR_PST_PW_SZ_OLD`](./pr_pst_pw_sz_old/) 的 ANSI 形式。属性标记: 0x6703001E (PT_STRING8)。 |
+| static readonly [PR_PST_PW_SZ_OLD_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_w/) | [`PR_PST_PW_SZ_OLD`](./pr_pst_pw_sz_old/) 的 Unicode 形式。属性标记: 0x6703001F (PT_UNICODE)。 |
+| static readonly [PR_PST_REMEMBER_PW](../../aspose.email.mapi/mapipropertytag/pr_pst_remember_pw/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x6701000B (PT_BOOLEAN)。 |
+| static readonly [PR_PUBLIC_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_public_folder_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x663C0102 (PT_BINARY)。 |
+| static readonly [PR_PUBLISH_IN_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_publish_in_address_book/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记: 0x3FE6000B (PT_BOOLEAN)。 |
+| static readonly [PR_RADIO_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number/) | 包含邮件用户的无线电话号码。规范名称: PidTagRadioTelephoneNumber。属性标记: 0x3A1D001E (PT_STRING8)。 |
+| static readonly [PR_RADIO_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_a/) | [`PR_RADIO_TELEPHONE_NUMBER`](./pr_radio_telephone_number/) 的 ANSI 形式。属性标记: 0x3A1D001E (PT_STRING8)。 |
+| static readonly [PR_RADIO_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_w/) | [`PR_RADIO_TELEPHONE_NUMBER`](./pr_radio_telephone_number/) 的 Unicode 形式。属性标记: 0x3A1D001F (PT_UNICODE)。 |
+| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype/) | 包含收件邮箱所有者所代表的最终用户的电子邮件地址类型。规范名称: PidTagReceivedRepresentingAddressType。属性标记: 0x0077001E (PT_STRING8)。 |
+| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_a/) | [`PR_RCVD_REPRESENTING_ADDRTYPE`](./pr_rcvd_representing_addrtype/) 的 ANSI 形式。属性标记: 0x0077001E (PT_STRING8)。 |
+| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_w/) | [`PR_RCVD_REPRESENTING_ADDRTYPE`](./pr_rcvd_representing_addrtype/) 的 Unicode 形式。属性标记: 0x0077001F (PT_UNICODE)。 |
+| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address/) | 包含收件邮箱所有者所代表的最终用户的电子邮件地址。规范名称: PidTagReceivedRepresentingEmailAddress。属性标记: 0x0078001E (PT_STRING8)。 |
+| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_a/) | [`PR_RCVD_REPRESENTING_EMAIL_ADDRESS`](./pr_rcvd_representing_email_address/) 的 ANSI 形式。属性标记: 0x0078001E (PT_STRING8)。 |
+| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_w/) | [`PR_RCVD_REPRESENTING_EMAIL_ADDRESS`](./pr_rcvd_representing_email_address/) 的 Unicode 形式。属性标记: 0x0078001F (PT_UNICODE)。 |
+| static readonly [PR_RCVD_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_entryid/) | 包含一个地址簿 EntryID，用于标识收件邮箱所有者所代表的最终用户。规范名称: PidTagReceivedRepresentingEntryId。属性标记: 0x00430102 (PT_BINARY)。 |
+| static readonly [PR_RCVD_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name/) | 包含收件邮箱所有者所代表的最终用户的显示名称。规范名称: PidTagReceivedRepresentingName。属性标记: 0x0044001E (PT_STRING8)。 |
+| static readonly [PR_RCVD_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_a/) | [`PR_RCVD_REPRESENTING_NAME`](./pr_rcvd_representing_name/) 的 ANSI 形式。属性标记: 0x0044001E (PT_STRING8)。 |
+| static readonly [PR_RCVD_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_w/) | [`PR_RCVD_REPRESENTING_NAME`](./pr_rcvd_representing_name/) 的 Unicode 形式。属性标记: 0x0044001F (PT_UNICODE)。 |
+| static readonly [PR_RCVD_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_search_key/) | 标识一个地址簿搜索键，其中包含收件邮箱所有者所代表的最终用户的二进制可比较键。规范名称: PidTagReceivedRepresentingSearchKey。属性标记: 0x00520102 (PT_BINARY)。 |
+| static readonly [PR_READ_RECEIPT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_entryid/) | 包含一个地址簿 EntryID。规范名称: PidTagReadReceiptEntryId。属性标记: 0x00460102 (PT_BINARY)。 |
+| static readonly [PR_READ_RECEIPT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_requested/) | 指定当此电子邮件被阅读或打开时，发件人是否请求所有收件人发送已读回执。规范名称: PidTagReadReceiptRequested。属性标记: 0x0029000B (PT_BOOLEAN)。 |
+| static readonly [PR_READ_RECEIPT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_search_key/) | 包含一个地址簿搜索键。规范名称: PidTagReadReceiptSearchKey。属性标记: 0x00530102 (PT_BINARY)。 |
+| static readonly [PR_RECEIPT_TIME](../../aspose.email.mapi/mapipropertytag/pr_receipt_time/) | 包含消息处置通知的发送时间，如 [RFC3798] 中所指定。规范名称：PidTagReceiptTime。属性标签：0x002A0040 (PT_SYSTIME)。 |
+| static readonly [PR_RECEIVED_BY_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype/) | 包含电子邮件消息接收者的电子邮件地址类型。规范名称：PidTagReceivedByAddressType。属性标签：0x0075001E (PT_STRING8)。 |
+| static readonly [PR_RECEIVED_BY_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_a/) | ANSI 形式的 [`PR_RECEIVED_BY_ADDRTYPE`](./pr_received_by_addrtype/)。属性标签：0x0075001E (PT_STRING8)。 |
+| static readonly [PR_RECEIVED_BY_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_w/) | Unicode 形式的 [`PR_RECEIVED_BY_ADDRTYPE`](./pr_received_by_addrtype/)。属性标签：0x0075001F (PT_UNICODE)。 |
+| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address/) | 包含电子邮件消息接收者的电子邮件地址。规范名称：PidTagReceivedByEmailAddress。属性标签：0x0076001E (PT_STRING8)。 |
+| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_a/) | ANSI 形式的 [`PR_RECEIVED_BY_EMAIL_ADDRESS`](./pr_received_by_email_address/)。属性标签：0x0076001E (PT_STRING8)。 |
+| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_w/) | Unicode 形式的 [`PR_RECEIVED_BY_EMAIL_ADDRESS`](./pr_received_by_email_address/)。属性标签：0x0076001F (PT_UNICODE)。 |
+| static readonly [PR_RECEIVED_BY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_received_by_entryid/) | 包含接收 Email 对象的邮箱的地址簿 EntryID。规范名称：PidTagReceivedByEntryId。属性标签：0x003F0102 (PT_BINARY)。 |
+| static readonly [PR_RECEIVED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_received_by_name/) | 包含电子邮件消息接收者的显示名称。规范名称：PidTagReceivedByName。属性标签：0x0040001E (PT_STRING8)。 |
+| static readonly [PR_RECEIVED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_a/) | ANSI 形式的 [`PR_RECEIVED_BY_NAME`](./pr_received_by_name/)。属性标签：0x0040001E (PT_STRING8)。 |
+| static readonly [PR_RECEIVED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_w/) | Unicode 形式的 [`PR_RECEIVED_BY_NAME`](./pr_received_by_name/)。属性标签：0x0040001F (PT_UNICODE)。 |
+| static readonly [PR_RECEIVED_BY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_received_by_search_key/) | 标识一个地址簿搜索键，其中包含用于在搜索中识别关联对象的二进制可比较键。规范名称：PidTagReceivedBySearchKey。属性标签：0x00510102 (PT_BINARY)。 |
+| static readonly [PR_RECEIVE_FOLDER_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_receive_folder_settings/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3415000D (PT_OBJECT)。 |
+| static readonly [PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE](../../aspose.email.mapi/mapipropertytag/pr_recipient_autoresponse_prop_response/) | PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE MAPI 属性的标签。属性标签：0x5FEC001F (PT_UNICODE)。 |
+| static readonly [PR_RECIPIENT_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_recipient_certificate/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C130102 (PT_BINARY)。 |
+| static readonly [PR_RECIPIENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_recipient_flags/) | 指定描述收件人状态的位字段。 |
+| static readonly [PR_RECIPIENT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_recipient_number/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66620003 (PT_LONG)。 |
+| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C14001E (PT_STRING8)。 |
+| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_A](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_a/) | ANSI 形式的 [`PR_RECIPIENT_NUMBER_FOR_ADVICE`](./pr_recipient_number_for_advice/)。属性标签：0x0C14001E (PT_STRING8)。 |
+| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_W](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_w/) | Unicode 形式的 [`PR_RECIPIENT_NUMBER_FOR_ADVICE`](./pr_recipient_number_for_advice/)。属性标签：0x0C14001F (PT_UNICODE)。 |
+| static readonly [PR_RECIPIENT_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_assoc_msg_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66B00003 (PT_LONG)。 |
+| static readonly [PR_RECIPIENT_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_normal_msg_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66AF0003 (PT_LONG)。 |
+| static readonly [PR_RECIPIENT_REASSIGNMENT_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_recipient_reassignment_prohibited/) | 指定在转发电子邮件时是否禁止为该电子邮件添加额外或不同的收件人。规范名称：PidTagRecipientReassignmentProhibited。属性标签：0x002B000B (PT_BOOLEAN)。 |
+| static readonly [PR_RECIPIENT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_status/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E150003 (PT_LONG)。 |
+| static readonly [PR_RECIPIENT_TRACKSTATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus/) | 指示与会者返回的响应状态。规范名称：PidTagRecipientTrackStatus。属性标签：0x5FFF0003 (PT_LONG)。 |
+| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time/) | 指示与会者响应的日期和时间。该值以 UTC 指定。 |
+| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_delivery/) | 指示消息被投递的日期和时间。该值以 UTC 指定。 |
+| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_READ](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_read/) | 指示收件人读取消息的日期和时间。该值以 UTC 指定。 |
+| static readonly [PR_RECIPIENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_recipient_type/) | 表示消息中收件人的收件人类型。规范名称：PidTagRecipientType。属性标签：0x0C150003 (PT_LONG)。 |
+| static readonly [PR_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_record_key/) | 包含特定对象的唯一二进制可比较标识符。规范名称：PidTagRecordKey。属性标签：0x0FF90102 (PT_BINARY)。 |
+| static readonly [PR_REDIRECTION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_redirection_history/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x002C0102 (PT_BINARY)。 |
+| static readonly [PR_REFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name/) | 包含邮件用户推荐人的名称。规范名称: PidTagReferredByName。属性标签: 0x3A47001E (PT_STRING8)。 |
+| static readonly [PR_REFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_a/) | [`PR_REFERRED_BY_NAME`](./pr_referred_by_name/) 的 ANSI 形式。属性标签：0x3A47001E (PT_STRING8)。 |
+| static readonly [PR_REFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_w/) | [`PR_REFERRED_BY_NAME`](./pr_referred_by_name/) 的 Unicode 形式。属性标签：0x3A47001F (PT_UNICODE)。 |
+| static readonly [PR_REGISTERED_MAIL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_registered_mail_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C160003 (PT_LONG)。 |
+| static readonly [PR_RELATED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_related_ipms/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x002D0102 (PT_BINARY)。 |
+| static readonly [PR_REMOTE_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_remote_progress/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E0B0003 (PT_LONG)。 |
+| static readonly [PR_REMOTE_PROGRESS_TEXT](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E0C001E (PT_STRING8)。 |
+| static readonly [PR_REMOTE_PROGRESS_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_a/) | [`PR_REMOTE_PROGRESS_TEXT`](./pr_remote_progress_text/) 的 ANSI 形式。属性标签：0x3E0C001E (PT_STRING8)。 |
+| static readonly [PR_REMOTE_PROGRESS_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_w/) | [`PR_REMOTE_PROGRESS_TEXT`](./pr_remote_progress_text/) 的 Unicode 形式。属性标签：0x3E0C001F (PT_UNICODE)。 |
+| static readonly [PR_REMOTE_VALIDATE_OK](../../aspose.email.mapi/mapipropertytag/pr_remote_validate_ok/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E0D000B (PT_BOOLEAN)。 |
+| static readonly [PR_RENDERING_POSITION](../../aspose.email.mapi/mapipropertytag/pr_rendering_position/) | 表示在渲染附件于主消息文本时使用的以渲染字符计的偏移量。规范名称：PidTagRenderingPosition。属性标签：0x370B0003 (PT_LONG)。 |
+| static readonly [PR_REPLICATION_ALWAYS_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_replication_always_interval/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66940003 (PT_LONG)。 |
+| static readonly [PR_REPLICATION_MESSAGE_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_replication_message_priority/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66920003 (PT_LONG)。 |
+| static readonly [PR_REPLICATION_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_replication_msg_size/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66950003 (PT_LONG)。 |
+| static readonly [PR_REPLICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_replication_schedule/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66910102 (PT_BINARY)。 |
+| static readonly [PR_REPLICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_replication_style/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66900003 (PT_LONG)。 |
+| static readonly [PR_REPLICA_LIST](../../aspose.email.mapi/mapipropertytag/pr_replica_list/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66980102 (PT_BINARY)。 |
+| static readonly [PR_REPLICA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_replica_server/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6644001E (PT_STRING8)。 |
+| static readonly [PR_REPLICA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_replica_server_a/) | [`PR_REPLICA_SERVER`](./pr_replica_server/) 的 ANSI 形式。属性标签：0x6644001E (PT_STRING8)。 |
+| static readonly [PR_REPLICA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_replica_server_w/) | [`PR_REPLICA_SERVER`](./pr_replica_server/) 的 Unicode 形式。属性标签：0x6644001F (PT_UNICODE)。 |
+| static readonly [PR_REPLICA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_replica_version/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x664B0014 (PT_LONGLONG)。 |
+| static readonly [PR_REPLY_RECIPIENT_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_entries/) | 标识一个 FlatEntryList 结构（[MS-OXCDATA] 第 2.3.3 节），用于收件人的地址簿 EntryID，以接收回复。规范名称：PidTagReplyRecipientEntries。属性标签：0x004F0102 (PT_BINARY)。 |
+| static readonly [PR_REPLY_RECIPIENT_NAMES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names/) | 包含一组收件人显示名称，以接收回复。规范名称：PidTagReplyRecipientNames。属性标签：0x0050001E (PT_STRING8)。 |
+| static readonly [PR_REPLY_RECIPIENT_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_a/) | `PR_REPLY_RECIPIENT_NAMES` 的 ANSI 形式。属性标签：0x0050001E (PT_STRING8)。 |
+| static readonly [PR_REPLY_RECIPIENT_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_w/) | `PR_REPLY_RECIPIENT_NAMES` 的 Unicode 形式。属性标签：0x0050001F (PT_UNICODE)。 |
+| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FFC001E (PT_STRING8)。 |
+| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_a/) | `PR_REPLY_RECIPIENT_SMTP_PROXIES` 的 ANSI 形式。属性标签：0x3FFC001E (PT_STRING8)。 |
+| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_w/) | `PR_REPLY_RECIPIENT_SMTP_PROXIES` 的 Unicode 形式。属性标签：0x3FFC001F (PT_UNICODE)。 |
+| static readonly [PR_REPLY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_reply_requested/) | 指示是否请求对 Message 对象进行回复。规范名称：PidTagReplyRequested。属性标签：0x0C17000B (PT_BOOLEAN)。 |
+| static readonly [PR_REPLY_TIME](../../aspose.email.mapi/mapipropertytag/pr_reply_time/) | 指定发送者为相关工作项设定的截止时间（UTC）。规范名称：PidTagReplyTime。属性标签：0x00300040 (PT_SYSTIME)。 |
+| static readonly [PR_REPORTING_DL_NAME](../../aspose.email.mapi/mapipropertytag/pr_reporting_dl_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10030102 (PT_BINARY)。 |
+| static readonly [PR_REPORTING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_reporting_mta_certificate/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10040102 (PT_BINARY)。 |
+| static readonly [PR_REPORT_DESTINATION_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_destination_entryid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66650102 (PT_BINARY)。 |
+| static readonly [PR_REPORT_DESTINATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6664001E (PT_STRING8)。 |
+| static readonly [PR_REPORT_DESTINATION_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_a/) | `PR_REPORT_DESTINATION_NAME` 的 ANSI 形式。属性标签：0x6664001E (PT_STRING8)。 |
+| static readonly [PR_REPORT_DESTINATION_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_w/) | `PR_REPORT_DESTINATION_NAME` 的 Unicode 形式。属性标签：0x6664001F (PT_UNICODE)。 |
+| static readonly [PR_REPORT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_entryid/) | 指定一个条目 ID，用于标识生成报告消息的应用程序。规范名称：PidTagReportEntryId。属性标签：0x00450102 (PT_BINARY)。 |
+| static readonly [PR_REPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_name/) | 包含生成报告消息的实体（通常是服务器代理）的显示名称。规范名称：PidTagReportName。属性标签：0x003A001E (PT_STRING8)。 |
+| static readonly [PR_REPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_name_a/) | `PR_REPORT_NAME` 的 ANSI 形式。属性标签：0x003A001E (PT_STRING8)。 |
+| static readonly [PR_REPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_name_w/) | `PR_REPORT_NAME` 的 Unicode 形式。属性标签：0x003A001F (PT_UNICODE)。 |
+| static readonly [PR_REPORT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_report_search_key/) | 包含一个地址簿搜索键，代表生成报告消息的实体（通常是服务器代理）。规范名称：PidTagReportSearchKey。属性标签：0x00540102 (PT_BINARY)。 |
+| static readonly [PR_REPORT_TAG](../../aspose.email.mapi/mapipropertytag/pr_report_tag/) | 包含用于关联报告和原始消息的数据。规范名称：PidTagReportTag。属性标签：0x00310102 (PT_BINARY)。 |
+| static readonly [PR_REPORT_TEXT](../../aspose.email.mapi/mapipropertytag/pr_report_text/) | 包含报告消息的可选文本。规范名称：PidTagReportText。属性标签：0x1001001E (PT_STRING8)。 |
+| static readonly [PR_REPORT_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_report_text_a/) | `PR_REPORT_TEXT` 的 ANSI 形式。属性标签：0x1001001E (PT_STRING8)。 |
+| static readonly [PR_REPORT_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_report_text_w/) | `PR_REPORT_TEXT` 的 Unicode 形式。属性标签：0x1001001F (PT_UNICODE)。 |
+| static readonly [PR_REPORT_TIME](../../aspose.email.mapi/mapipropertytag/pr_report_time/) | 指示由 PidTagJunkIncludeContacts 属性（第 2.749 节）控制的联系人列表上次更新时间。规范名称：PidTagReportTime。属性标记：0x00320040 (PT_SYSTIME)。 |
+| static readonly [PR_REQUESTED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_requested_delivery_method/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x0C180003 (PT_LONG)。 |
+| static readonly [PR_RESOLVE_METHOD](../../aspose.email.mapi/mapipropertytag/pr_resolve_method/) | 指定如何解决与该消息的任何冲突。规范名称：PidTagResolveMethod。属性标记：0x3FE70003 (PT_LONG)。 |
+| static readonly [PR_RESOURCE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_resource_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x30090003 (PT_LONG)。 |
+| static readonly [PR_RESOURCE_METHODS](../../aspose.email.mapi/mapipropertytag/pr_resource_methods/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x3E020003 (PT_LONG)。 |
+| static readonly [PR_RESOURCE_PATH](../../aspose.email.mapi/mapipropertytag/pr_resource_path/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x3E07001E (PT_STRING8)。 |
+| static readonly [PR_RESOURCE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_resource_path_a/) | [`PR_RESOURCE_PATH`](./pr_resource_path/) 的 ANSI 形式。属性标记：0x3E07001E (PT_STRING8)。 |
+| static readonly [PR_RESOURCE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_resource_path_w/) | [`PR_RESOURCE_PATH`](./pr_resource_path/) 的 Unicode 形式。属性标记：0x3E07001F (PT_UNICODE)。 |
+| static readonly [PR_RESOURCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_resource_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x3E030003 (PT_LONG)。 |
+| static readonly [PR_RESPONSE_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_response_requested/) | 指示是否对 Message 对象请求响应。规范名称：PidTagResponseRequested。属性标记：0x0063000B (PT_BOOLEAN)。 |
+| static readonly [PR_RESPONSIBILITY](../../aspose.email.mapi/mapipropertytag/pr_responsibility/) | 指定另一个邮件代理是否已确保该消息将被投递。规范名称：PidTagResponsibility。属性标记：0x0E0F000B (PT_BOOLEAN)。 |
+| static readonly [PR_RESTRICTION_COUNT](../../aspose.email.mapi/mapipropertytag/pr_restriction_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x66AA0003 (PT_LONG)。 |
+| static readonly [PR_RETENTION_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_retention_age_limit/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x66C40003 (PT_LONG)。 |
+| static readonly [PR_RETURNED_IPM](../../aspose.email.mapi/mapipropertytag/pr_returned_ipm/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x0033000B (PT_BOOLEAN)。 |
+| static readonly [PR_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_rights/) | 指定用户的文件夹权限。规范名称：PidTagRights。属性标记：0x66390003 (PT_LONG)。 |
+| static readonly [PR_ROWID](../../aspose.email.mapi/mapipropertytag/pr_rowid/) | 包含消息收件人表中收件人的唯一标识符。规范名称：PidTagRowid。属性标记：0x30000003 (PT_LONG)。 |
+| static readonly [PR_ROW_TYPE](../../aspose.email.mapi/mapipropertytag/pr_row_type/) | 标识该行的类型。规范名称：PidTagRowType。属性标记：0x0FF50003 (PT_LONG)。 |
+| static readonly [PR_RTF_COMPRESSED](../../aspose.email.mapi/mapipropertytag/pr_rtf_compressed/) | 包含压缩 RTF 格式的消息正文文本。规范名称：PidTagRtfCompressed。属性标记：0x10090102 (PT_BINARY)。 |
+| static readonly [PR_RTF_IN_SYNC](../../aspose.email.mapi/mapipropertytag/pr_rtf_in_sync/) | 指示 PidTagBody 属性（第 2.609 节）和 PidTagRtfCompressed 属性（第 2.932 节）是否包含相同的文本（忽略格式）。规范名称：PidTagRtfInSync。属性标记：0x0E1F000B (PT_BOOLEAN)。 |
+| static readonly [PR_RTF_SYNC_BODY_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x10070003 (PT_LONG)。 |
+| static readonly [PR_RTF_SYNC_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_crc/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x10060003 (PT_LONG)。 |
+| static readonly [PR_RTF_SYNC_BODY_TAG](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x1008001E (PT_STRING8)。 |
+| static readonly [PR_RTF_SYNC_BODY_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_a/) | [`PR_RTF_SYNC_BODY_TAG`](./pr_rtf_sync_body_tag/) 的 ANSI 形式。属性标记：0x1008001E (PT_STRING8)。 |
+| static readonly [PR_RTF_SYNC_BODY_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_w/) | [`PR_RTF_SYNC_BODY_TAG`](./pr_rtf_sync_body_tag/) 的 Unicode 形式。属性标记：0x1008001F (PT_UNICODE)。 |
+| static readonly [PR_RTF_SYNC_PREFIX_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_prefix_count/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标记：0x10100003 (PT_LONG)。 |
+| static readonly [PR_RTF_SYNC_TRAILING_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_trailing_count/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x10110003 (PT_LONG)。 |
+| static readonly [PR_RULES_DATA](../../aspose.email.mapi/mapipropertytag/pr_rules_data/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FE10102 (PT_BINARY)。 |
+| static readonly [PR_RULES_TABLE](../../aspose.email.mapi/mapipropertytag/pr_rules_table/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FE1000D (PT_OBJECT)。 |
+| static readonly [PR_RULE_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_rule_actions/) | 包含与规则关联的一组操作。规范名称：PidTagRuleActions。属性标签：0x668000FE (PT_ACTIONS)。 |
+| static readonly [PR_RULE_ACTION_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_rule_action_number/) | 包含失败的规则操作的索引。规范名称：PidTagRuleActionNumber。属性标签：0x66500003 (PT_LONG)。 |
+| static readonly [PR_RULE_ACTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_rule_action_type/) | 包含失败规则的 ActionType 字段（[MS-OXORULE] 第 2.2.5.1 节）。规范名称：PidTagRuleActionType。属性标签：0x66490003 (PT_LONG)。 |
+| static readonly [PR_RULE_CONDITION](../../aspose.email.mapi/mapipropertytag/pr_rule_condition/) | 定义执行规则操作的条件。规范名称：PidTagRuleCondition。属性标签：0x667900FD (PT_SRESTRICTION)。 |
+| static readonly [PR_RULE_ERROR](../../aspose.email.mapi/mapipropertytag/pr_rule_error/) | 包含指示规则执行期间出现错误原因的错误代码。规范名称：PidTagRuleError。属性标签：0x66480003 (PT_LONG)。 |
+| static readonly [PR_RULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rule_folder_entryid/) | 包含触发生成 DAM 的规则所在文件夹的 EntryID。规范名称：PidTagRuleFolderEntryId。属性标签：0x66510102 (PT_BINARY)。 |
+| static readonly [PR_RULE_ID](../../aspose.email.mapi/mapipropertytag/pr_rule_id/) | 指定由消息服务器在首次创建规则时为每个规则生成的唯一标识符。规范名称：PidTagRuleId。属性标签：0x66740014 (PT_LONGLONG)。 |
+| static readonly [PR_RULE_IDS](../../aspose.email.mapi/mapipropertytag/pr_rule_ids/) | 包含通过连接 PidTagRuleId 属性获得的缓冲区（第 2.625 节）。规范名称：PidTagRuleIds。属性标签：0x66750102 (PT_BINARY)。 |
+| static readonly [PR_RULE_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_rule_level/) | 包含 0x00000000。此属性未使用。规范名称：PidTagRuleLevel。属性标签：0x66830003 (PT_LONG)。 |
+| static readonly [PR_RULE_NAME](../../aspose.email.mapi/mapipropertytag/pr_rule_name/) | 指定规则的名称。规范名称：PidTagRuleName。属性标签：0x6682001E (PT_STRING8)。 |
+| static readonly [PR_RULE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rule_name_a/) | [`PR_RULE_NAME`](./pr_rule_name/) 的 ANSI 形式。属性标签：0x6682001E (PT_STRING8)。 |
+| static readonly [PR_RULE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rule_name_w/) | [`PR_RULE_NAME`](./pr_rule_name/) 的 Unicode 形式。属性标签：0x6682001F (PT_UNICODE)。 |
+| static readonly [PR_RULE_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_rule_provider/) | 标识拥有规则的客户端应用程序的字符串。规范名称：PidTagRuleProvider。属性标签：0x6681001E (PT_STRING8)。 |
+| static readonly [PR_RULE_PROVIDER_A](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_a/) | [`PR_RULE_PROVIDER`](./pr_rule_provider/) 的 ANSI 形式。属性标签：0x6681001E (PT_STRING8)。 |
+| static readonly [PR_RULE_PROVIDER_DATA](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_data/) | 包含客户端为其专用而设置的不透明数据。规范名称：PidTagRuleProviderData。属性标签：0x66840102 (PT_BINARY)。 |
+| static readonly [PR_RULE_PROVIDER_W](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_w/) | [`PR_RULE_PROVIDER`](./pr_rule_provider/) 的 Unicode 形式。属性标签：0x6681001F (PT_UNICODE)。 |
+| static readonly [PR_RULE_SEQUENCE](../../aspose.email.mapi/mapipropertytag/pr_rule_sequence/) | 包含用于确定规则评估和执行顺序的值。规范名称：PidTagRuleSequence。属性标签：0x66760003 (PT_LONG)。 |
+| static readonly [PR_RULE_STATE](../../aspose.email.mapi/mapipropertytag/pr_rule_state/) | 包含指定规则状态的标志。规范名称：PidTagRuleState。属性标签：0x66770003 (PT_LONG)。 |
+| static readonly [PR_RULE_TRIGGER_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_rule_trigger_history/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FF20102 (PT_BINARY)。 |
+| static readonly [PR_RULE_USER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_rule_user_flags/) | 包含客户端为其专用而设置的不透明属性。规范名称：PidTagRuleUserFlags。属性标签：0x66780003 (PT_LONG)。 |
+| static readonly [PR_SCHEDULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_schedule_folder_entryid/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x661E0102 (PT_BINARY)。 |
+| static readonly [PR_SEARCH](../../aspose.email.mapi/mapipropertytag/pr_search/) | Microsoft Exchange 的属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3607000D (PT_OBJECT)。 |
+| static readonly [PR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_search_key/) | 包含一个唯一的二进制可比较键，用于标识搜索对象。规范名称：PidTagSearchKey。属性标签：0x300B0102 (PT_BINARY)。 |
+| static readonly [PR_SECURE_IN_SITE](../../aspose.email.mapi/mapipropertytag/pr_secure_in_site/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x669E000B (PT_BOOLEAN)。 |
+| static readonly [PR_SECURE_ORIGINATION](../../aspose.email.mapi/mapipropertytag/pr_secure_origination/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FE5000B (PT_BOOLEAN)。 |
+| static readonly [PR_SECURITY](../../aspose.email.mapi/mapipropertytag/pr_security/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00340003 (PT_LONG)。 |
+| static readonly [PR_SELECTABLE](../../aspose.email.mapi/mapipropertytag/pr_selectable/) | 此属性未设置，若设置也会被忽略。规范名称：PidTagSelectable。属性标签：0x3609000B (PT_BOOLEAN)。 |
+| static readonly [PR_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype/) | 包含发送邮箱所有者的电子邮件地址类型。规范名称：PidTagSenderAddressType。属性标签：0x0C1E001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_a/) | [`PR_SENDER_ADDRTYPE`](./pr_sender_addrtype/) 的 ANSI 形式。属性标签：0x0C1E001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_w/) | [`PR_SENDER_ADDRTYPE`](./pr_sender_addrtype/) 的 Unicode 形式。属性标签：0x0C1E001F (PT_UNICODE)。 |
+| static readonly [PR_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address/) | 包含发送邮箱所有者的电子邮件地址。规范名称：PidTagSenderEmailAddress。属性标签：0x0C1F001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_a/) | [`PR_SENDER_EMAIL_ADDRESS`](./pr_sender_email_address/) 的 ANSI 形式。属性标签：0x0C1F001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_w/) | [`PR_SENDER_EMAIL_ADDRESS`](./pr_sender_email_address/) 的 Unicode 形式。属性标签：0x0C1F001F (PT_UNICODE)。 |
+| static readonly [PR_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sender_entryid/) | 标识一个地址簿 EntryID，其中包含发送邮箱所有者的地址簿 EntryID。规范名称：PidTagSenderEntryId。属性标签：0x0C190102 (PT_BINARY)。 |
+| static readonly [PR_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_sender_name/) | 包含发送邮箱所有者的显示名称。规范名称：PidTagSenderName。属性标签：0x0C1A001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sender_name_a/) | [`PR_SENDER_NAME`](./pr_sender_name/) 的 ANSI 形式。属性标签：0x0C1A001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sender_name_w/) | [`PR_SENDER_NAME`](./pr_sender_name/) 的 Unicode 形式。属性标签：0x0C1A001F (PT_UNICODE)。 |
+| static readonly [PR_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sender_search_key/) | 标识一个地址簿搜索键。规范名称：PidTagSenderSearchKey。属性标签：0x0C1D0102 (PT_BINARY)。 |
+| static readonly [PR_SENDER_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address/) | 包含发送邮箱所有者电子邮件地址的 SMTP 格式。规范名称：PidTagSenderSmtpAddress。属性标签：0x5D01001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_a/) | [`PR_SENDER_SMTP_ADDRESS`](./pr_sender_smtp_address/) 的 ANSI 形式。属性标签：0x5D01001E (PT_STRING8)。 |
+| static readonly [PR_SENDER_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_w/) | [`PR_SENDER_SMTP_ADDRESS`](./pr_sender_smtp_address/) 的 Unicode 形式。属性标签：0x5D01001F (PT_UNICODE)。 |
+| static readonly [PR_SEND_INTERNET_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_send_internet_encoding/) | 包含发送给此地址簿对象所代表的电子邮件实体的邮件编码首选项位掩码。规范名称：PidTagSendInternetEncoding。属性标签：0x3A710003 (PT_LONG)。 |
+| static readonly [PR_SEND_RICH_INFO](../../aspose.email.mapi/mapipropertytag/pr_send_rich_info/) | 指示此地址簿对象所代表的电子邮件实体是否能够接收所有邮件内容，包括富文本格式 (RTF) 和其他嵌入对象。规范名称：PidTagSendRichInfo。属性标签：0x3A40000B (PT_BOOLEAN)。 |
+| static readonly [PR_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_sensitivity/) | 指示发送者对消息对象敏感性的评估。规范名称：PidTagSensitivity。属性标签：0x00360003 (PT_LONG)。 |
+| static readonly [PR_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sentmail_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E0A0102 (PT_BINARY)。 |
+| static readonly [PR_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype/) | 包含电子邮件地址类型。规范名称：PidTagSentRepresentingAddressType。属性标签：0x0064001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_a/) | [`PR_SENT_REPRESENTING_ADDRTYPE`](./pr_sent_representing_addrtype/) 的 ANSI 形式。属性标签：0x0064001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_w/) | Unicode 形式的 [`PR_SENT_REPRESENTING_ADDRTYPE`](./pr_sent_representing_addrtype/)。属性标签: 0x0064001F (PT_UNICODE)。 |
+| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address/) | 包含由发送邮箱所有者代表的最终用户的电子邮件地址。规范名称: PidTagSentRepresentingEmailAddress。属性标签: 0x0065001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_a/) | ANSI 形式的 [`PR_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_sent_representing_email_address/)。属性标签: 0x0065001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_w/) | Unicode 形式的 [`PR_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_sent_representing_email_address/)。属性标签: 0x0065001F (PT_UNICODE)。 |
+| static readonly [PR_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_entryid/) | 包含由发送邮箱所有者代表的最终用户的标识符。规范名称: PidTagSentRepresentingEntryId。属性标签: 0x00410102 (PT_BINARY)。 |
+| static readonly [PR_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name/) | 包含由发送邮箱所有者代表的最终用户的显示名称。规范名称: PidTagSentRepresentingName。属性标签: 0x0042001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_a/) | ANSI 形式的 [`PR_SENT_REPRESENTING_NAME`](./pr_sent_representing_name/)。属性标签: 0x0042001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_w/) | Unicode 形式的 [`PR_SENT_REPRESENTING_NAME`](./pr_sent_representing_name/)。属性标签: 0x0042001F (PT_UNICODE)。 |
+| static readonly [PR_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_search_key/) | 包含一个可进行二进制比较的键，表示由发送邮箱所有者代表的最终用户。规范名称: PidTagSentRepresentingSearchKey。属性标签: 0x003B0102 (PT_BINARY)。 |
+| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address/) | 包含由发送邮箱所有者代表的最终用户的 SMTP 电子邮件地址。规范名称: PidTagSentRepresentingSmtpAddress。属性标签: 0x5D02001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_a/) | ANSI 形式的 [`PR_SENT_REPRESENTING_SMTP_ADDRESS`](./pr_sent_representing_smtp_address/)。属性标签: 0x5D02001E (PT_STRING8)。 |
+| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_w/) | Unicode 形式的 [`PR_SENT_REPRESENTING_SMTP_ADDRESS`](./pr_sent_representing_smtp_address/)。属性标签: 0x5D02001F (PT_UNICODE)。 |
+| static readonly [PR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_services/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D0E0102 (PT_BINARY)。 |
+| static readonly [PR_SERVICE_DELETE_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_delete_files/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D10101E (PT_MV_STRING8)。 |
+| static readonly [PR_SERVICE_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D0A001E (PT_STRING8)。 |
+| static readonly [PR_SERVICE_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_a/) | ANSI 形式的 [`PR_SERVICE_DLL_NAME`](./pr_service_dll_name/)。属性标签: 0x3D0A001E (PT_STRING8)。 |
+| static readonly [PR_SERVICE_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_w/) | Unicode 形式的 [`PR_SERVICE_DLL_NAME`](./pr_service_dll_name/)。属性标签: 0x3D0A001F (PT_UNICODE)。 |
+| static readonly [PR_SERVICE_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D0B001E (PT_STRING8)。 |
+| static readonly [PR_SERVICE_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_a/) | ANSI 形式的 [`PR_SERVICE_ENTRY_NAME`](./pr_service_entry_name/)。属性标签: 0x3D0B001E (PT_STRING8)。 |
+| static readonly [PR_SERVICE_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_w/) | Unicode 形式的 [`PR_SERVICE_ENTRY_NAME`](./pr_service_entry_name/)。属性标签: 0x3D0B001F (PT_UNICODE)。 |
+| static readonly [PR_SERVICE_EXTRA_UIDS](../../aspose.email.mapi/mapipropertytag/pr_service_extra_uids/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D0D0102 (PT_BINARY)。 |
+| static readonly [PR_SERVICE_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D09001E (PT_STRING8)。 |
+| static readonly [PR_SERVICE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_name_a/) | ANSI 形式的 [`PR_SERVICE_NAME`](./pr_service_name/)。属性标签: 0x3D09001E (PT_STRING8)。 |
+| static readonly [PR_SERVICE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_name_w/) | Unicode 形式的 [`PR_SERVICE_NAME`](./pr_service_name/)。属性标签: 0x3D09001F (PT_UNICODE)。 |
+| static readonly [PR_SERVICE_SUPPORT_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_support_files/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D0F101E (PT_MV_STRING8)。 |
+| static readonly [PR_SERVICE_UID](../../aspose.email.mapi/mapipropertytag/pr_service_uid/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3D0C0102 (PT_BINARY)。 |
+| static readonly [PR_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_smtp_address/) | 包含 Message 对象的 SMTP 地址。规范名称：PidTagSmtpAddress。属性标签：0x39FE001E (PT_STRING8)。 |
+| static readonly [PR_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_smtp_address_w/) | [`PR_SMTP_ADDRESS`](./pr_smtp_address/) 的 Unicode 形式。属性标签：0x39FE001F (PT_UNICODE)。 |
+| static readonly [PR_SORT_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_sort_locale_id/) | 包含区域标识符。规范名称：PidTagSortLocaleId。属性标签：0x67050003 (PT_LONG)。 |
+| static readonly [PR_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_source_key/) | 包含一个值，该值包含此文件夹或消息的内部全局标识符 (GID)。规范名称：PidTagSourceKey。属性标签：0x65E00102 (PT_BINARY)。 |
+| static readonly [PR_SPLUS_FREE_BUSY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_splus_free_busy_entryid/) | 包含公共文件夹消息存储的非 IPM 子树下名为 \"SCHEDULE+ FREE BUSY\" 的文件夹的 EntryID。规范名称：PidTagSchedulePlusFreeBusyEntryId。属性标签：0x66220102 (PT_BINARY)。 |
+| static readonly [PR_SPOOLER_STATUS](../../aspose.email.mapi/mapipropertytag/pr_spooler_status/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E100003 (PT_LONG)。 |
+| static readonly [PR_SPOUSE_NAME](../../aspose.email.mapi/mapipropertytag/pr_spouse_name/) | 包含邮件用户配偶/伴侣的姓名。规范名称：PidTagSpouseName。属性标签：0x3A48001E (PT_STRING8)。 |
+| static readonly [PR_SPOUSE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_a/) | [`PR_SPOUSE_NAME`](./pr_spouse_name/) 的 ANSI 形式。属性标签：0x3A48001E (PT_STRING8)。 |
+| static readonly [PR_SPOUSE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_w/) | [`PR_SPOUSE_NAME`](./pr_spouse_name/) 的 Unicode 形式。属性标签：0x3A48001F (PT_UNICODE)。 |
+| static readonly [PR_START_DATE](../../aspose.email.mapi/mapipropertytag/pr_start_date/) | 包含 PidLidAppointmentStartWhole 属性（第 2.29 节）的值。规范名称：PidTagStartDate。属性标签：0x00600040 (PT_SYSTIME)。 |
+| static readonly [PR_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_state_or_province/) | 包含邮件用户所在州或省的名称。规范名称：PidTagStateOrProvince。属性标签：0x3A28001E (PT_STRING8)。 |
+| static readonly [PR_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_a/) | [`PR_STATE_OR_PROVINCE`](./pr_state_or_province/) 的 ANSI 形式。属性标签：0x3A28001E (PT_STRING8)。 |
+| static readonly [PR_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_w/) | [`PR_STATE_OR_PROVINCE`](./pr_state_or_province/) 的 Unicode 形式。属性标签：0x3A28001F (PT_UNICODE)。 |
+| static readonly [PR_STATUS](../../aspose.email.mapi/mapipropertytag/pr_status/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x360B0003 (PT_LONG)。 |
+| static readonly [PR_STATUS_CODE](../../aspose.email.mapi/mapipropertytag/pr_status_code/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E040003 (PT_LONG)。 |
+| static readonly [PR_STATUS_STRING](../../aspose.email.mapi/mapipropertytag/pr_status_string/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E08001E (PT_STRING8)。 |
+| static readonly [PR_STATUS_STRING_A](../../aspose.email.mapi/mapipropertytag/pr_status_string_a/) | [`PR_STATUS_STRING`](./pr_status_string/) 的 ANSI 形式。属性标签：0x3E08001E (PT_STRING8)。 |
+| static readonly [PR_STATUS_STRING_W](../../aspose.email.mapi/mapipropertytag/pr_status_string_w/) | [`PR_STATUS_STRING`](./pr_status_string/) 的 Unicode 形式。属性标签：0x3E08001F (PT_UNICODE)。 |
+| static readonly [PR_STORAGE_LIMIT_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_storage_limit_information/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66A40003 (PT_LONG)。 |
+| static readonly [PR_STORAGE_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_storage_quota_limit/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FF50003 (PT_LONG)。 |
+| static readonly [PR_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_store_entryid/) | 包含对象所在消息存储的唯一 EntryID。规范名称：PidTagStoreEntryId。属性标签：0x0FFB0102 (PT_BINARY)。 |
+| static readonly [PR_STORE_OFFLINE](../../aspose.email.mapi/mapipropertytag/pr_store_offline/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x6632000B (PT_BOOLEAN)。 |
+| static readonly [PR_STORE_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_store_providers/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3D000102 (PT_BINARY)。 |
+| static readonly [PR_STORE_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_store_record_key/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0FFA0102 (PT_BINARY)。 |
+| static readonly [PR_STORE_SLOWLINK](../../aspose.email.mapi/mapipropertytag/pr_store_slowlink/) | 一个 Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x7C0A000B (PT_BOOLEAN)。 |
+| static readonly [PR_STORE_STATE](../../aspose.email.mapi/mapipropertytag/pr_store_state/) | 指示邮箱是否具有任何活动的搜索文件夹。规范名称：PidTagStoreState。属性标签：0x340E0003 (PT_LONG)。 |
+| static readonly [PR_STORE_SUPPORT_MASK](../../aspose.email.mapi/mapipropertytag/pr_store_support_mask/) | 指示 .msg 文件中的字符串属性是否为 Unicode 编码。规范名称：PidTagStoreSupportMask。属性标签：0x340D0003 (PT_LONG)。 |
+| static readonly [PR_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_street_address/) | 包含邮件用户的街道地址。规范名称：PidTagStreetAddress。属性标签：0x3A29001E (PT_STRING8)。 |
+| static readonly [PR_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_street_address_a/) | ANSI 形式的 [`PR_STREET_ADDRESS`](./pr_street_address/)。属性标签：0x3A29001E (PT_STRING8)。 |
+| static readonly [PR_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_street_address_w/) | Unicode 形式的 [`PR_STREET_ADDRESS`](./pr_street_address/)。属性标签：0x3A29001F (PT_UNICODE)。 |
+| static readonly [PR_SUBFOLDERS](../../aspose.email.mapi/mapipropertytag/pr_subfolders/) | 指定文件夹是否具有子文件夹。规范名称：PidTagSubfolders。属性标签：0x360A000B (PT_BOOLEAN)。 |
+| static readonly [PR_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_subject/) | 包含电子邮件消息的主题。规范名称：PidTagSubject。属性标签：0x0037001E (PT_STRING8)。 |
+| static readonly [PR_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_subject_a/) | ANSI 形式的 [`PR_SUBJECT`](./pr_subject/)。属性标签：0x0037001E (PT_STRING8)。 |
+| static readonly [PR_SUBJECT_IPM](../../aspose.email.mapi/mapipropertytag/pr_subject_ipm/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x00380102 (PT_BINARY)。 |
+| static readonly [PR_SUBJECT_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix/) | 包含消息主题的前缀。规范名称：PidTagSubjectPrefix。属性标签：0x003D001E (PT_STRING8)。 |
+| static readonly [PR_SUBJECT_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_a/) | ANSI 形式的 [`PR_SUBJECT_PREFIX`](./pr_subject_prefix/)。属性标签：0x003D001E (PT_STRING8)。 |
+| static readonly [PR_SUBJECT_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_w/) | Unicode 形式的 [`PR_SUBJECT_PREFIX`](./pr_subject_prefix/)。属性标签：0x003D001F (PT_UNICODE)。 |
+| static readonly [PR_SUBJECT_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_subject_trace_info/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66610102 (PT_BINARY)。 |
+| static readonly [PR_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_subject_w/) | Unicode 形式的 [`PR_SUBJECT`](./pr_subject/)。属性标签：0x0037001F (PT_UNICODE)。 |
+| static readonly [PR_SUBMIT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_submit_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0E140003 (PT_LONG)。 |
+| static readonly [PR_SUPERSEDES](../../aspose.email.mapi/mapipropertytag/pr_supersedes/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x103A001E (PT_STRING8)。 |
+| static readonly [PR_SUPERSEDES_A](../../aspose.email.mapi/mapipropertytag/pr_supersedes_a/) | ANSI 形式的 [`PR_SUPERSEDES`](./pr_supersedes/)。属性标签：0x103A001E (PT_STRING8)。 |
+| static readonly [PR_SUPERSEDES_W](../../aspose.email.mapi/mapipropertytag/pr_supersedes_w/) | Unicode 形式的 [`PR_SUPERSEDES`](./pr_supersedes/)。属性标签：0x103A001F (PT_UNICODE)。 |
+| static readonly [PR_SUPPLEMENTARY_INFO](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info/) | 包含关于投递状态通知的补充信息，详见 [RFC3464]。规范名称：PidTagSupplementaryInfo。属性标签：0x0C1B001E (PT_STRING8)。 |
+| static readonly [PR_SUPPLEMENTARY_INFO_A](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_a/) | ANSI 形式的 [`PR_SUPPLEMENTARY_INFO`](./pr_supplementary_info/)。属性标签：0x0C1B001E (PT_STRING8)。 |
+| static readonly [PR_SUPPLEMENTARY_INFO_W](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_w/) | Unicode 形式的 [`PR_SUPPLEMENTARY_INFO`](./pr_supplementary_info/)。属性标签：0x0C1B001F (PT_UNICODE)。 |
+| static readonly [PR_SURNAME](../../aspose.email.mapi/mapipropertytag/pr_surname/) | 包含邮件用户的姓氏。规范名称：PidTagSurname。属性标签：0x3A11001E (PT_STRING8)。 |
+| static readonly [PR_SURNAME_A](../../aspose.email.mapi/mapipropertytag/pr_surname_a/) | ANSI 形式的 [`PR_SURNAME`](./pr_surname/)。属性标签：0x3A11001E (PT_STRING8)。 |
+| static readonly [PR_SURNAME_W](../../aspose.email.mapi/mapipropertytag/pr_surname_w/) | Unicode 形式的 [`PR_SURNAME`](./pr_surname/)。属性标签：0x3A11001F (PT_UNICODE)。 |
+| static readonly [PR_SVR_GENERATING_QUOTA_MSG](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3FF7001E (PT_STRING8)。 |
+| static readonly [PR_SVR_GENERATING_QUOTA_MSG_A](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_a/) | ANSI 形式的 [`PR_SVR_GENERATING_QUOTA_MSG`](./pr_svr_generating_quota_msg/)。属性标签：0x3FF7001E (PT_STRING8)。 |
+| static readonly [PR_SVR_GENERATING_QUOTA_MSG_W](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_w/) | Unicode 形式的 [`PR_SVR_GENERATING_QUOTA_MSG`](./pr_svr_generating_quota_msg/)。属性标签: 0x3FF7001F (PT_UNICODE)。 |
+| static readonly [PR_SWAPPED_TODO_DATA](../../aspose.email.mapi/mapipropertytag/pr_swapped_todo_data/) | 维护第二组属性值，这些值不会影响 Message 对象的标记状态。 |
+| static readonly [PR_SYNCHRONIZE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_synchronize_flags/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x65E40003 (PT_LONG)。 |
+| static readonly [PR_SYS_CONFIG_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sys_config_folder_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66360102 (PT_BINARY)。 |
+| static readonly [PR_TELEX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_telex_number/) | 包含邮件用户的电传号码。此属性从 NSPI 服务器返回时为 PtypMultipleBinary。否则，数据类型为 PtypString。规范名称: PidTagTelexNumber。属性标签: 0x3A2C001E (PT_STRING8)。 |
+| static readonly [PR_TELEX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_telex_number_a/) | ANSI 形式的 [`PR_TELEX_NUMBER`](./pr_telex_number/)。属性标签: 0x3A2C001E (PT_STRING8)。 |
+| static readonly [PR_TELEX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_telex_number_w/) | Unicode 形式的 [`PR_TELEX_NUMBER`](./pr_telex_number/)。属性标签: 0x3A2C001F (PT_UNICODE)。 |
+| static readonly [PR_TEMPLATEID](../../aspose.email.mapi/mapipropertytag/pr_templateid/) | 包含 PidTagEntryId 属性（第 2.674 节）的值，以永久条目 ID 格式表示。规范名称: PidTagTemplateid。属性标签: 0x39020102 (PT_BINARY)。 |
+| static readonly [PR_TEST_LINE_SPEED](../../aspose.email.mapi/mapipropertytag/pr_test_line_speed/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x662B0102 (PT_BINARY)。 |
+| static readonly [PR_TITLE](../../aspose.email.mapi/mapipropertytag/pr_title/) | 包含邮件用户的职务。规范名称: PidTagTitle。属性标签: 0x3A17001E (PT_STRING8)。 |
+| static readonly [PR_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_title_a/) | ANSI 形式的 [`PR_TITLE`](./pr_title/)。属性标签: 0x3A17001E (PT_STRING8)。 |
+| static readonly [PR_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_title_w/) | Unicode 形式的 [`PR_TITLE`](./pr_title/)。属性标签: 0x3A17001F (PT_UNICODE)。 |
+| static readonly [PR_TNEF_CORRELATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_tnef_correlation_key/) | 包含一个值，用于将传输中立封装格式 (TNEF) 附件与消息关联。规范名称: PidTagTnefCorrelationKey。属性标签: 0x007F0102 (PT_BINARY)。 |
+| static readonly [PR_TODO_ITEM_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_todo_item_flags/) | 表示待办事项的标记状态。 |
+| static readonly [PR_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_trace_info/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x66600102 (PT_BINARY)。 |
+| static readonly [PR_TRANSFER_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_transfer_enabled/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x662A000B (PT_BOOLEAN)。 |
+| static readonly [PR_TRANSMITABLE_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name/) | 包含随消息传输的地址簿对象的显示名称。规范名称: PidTagTransmittableDisplayName。属性标签: 0x3A20001E (PT_STRING8)。 |
+| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_a/) | ANSI 形式的 [`PR_TRANSMITABLE_DISPLAY_NAME`](./pr_transmitable_display_name/)。属性标签: 0x3A20001E (PT_STRING8)。 |
+| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_w/) | Unicode 形式的 [`PR_TRANSMITABLE_DISPLAY_NAME`](./pr_transmitable_display_name/)。属性标签: 0x3A20001F (PT_UNICODE)。 |
+| static readonly [PR_TRANSPORT_KEY](../../aspose.email.mapi/mapipropertytag/pr_transport_key/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0E160003 (PT_LONG)。 |
+| static readonly [PR_TRANSPORT_MESSAGE_HEADERS](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers/) | 包含电子邮件的传输特定消息信封信息。规范名称: PidTagTransportMessageHeaders。属性标签: 0x007D001E (PT_STRING8)。 |
+| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_A](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_a/) | ANSI 形式的 [`PR_TRANSPORT_MESSAGE_HEADERS`](./pr_transport_message_headers/)。属性标签: 0x007D001E (PT_STRING8)。 |
+| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_W](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_w/) | Unicode 形式的 [`PR_TRANSPORT_MESSAGE_HEADERS`](./pr_transport_message_headers/)。属性标签: 0x007D001F (PT_UNICODE)。 |
+| static readonly [PR_TRANSPORT_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_transport_providers/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x3D020102 (PT_BINARY)。 |
+| static readonly [PR_TRANSPORT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_transport_status/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签: 0x0E110003 (PT_LONG)。 |
+| static readonly [PR_TTYTDD_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number/) | 包含邮件用户的聋人电信设备（TTY/TDD）电话号码。规范名称：PidTagTelecommunicationsDeviceForDeafTelephoneNumber。属性标签：0x3A4B001E (PT_STRING8)。 |
+| static readonly [PR_TTYTDD_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_a/) | [`PR_TTYTDD_PHONE_NUMBER`](./pr_ttytdd_phone_number/) 的 ANSI 形式。属性标签：0x3A4B001E (PT_STRING8)。 |
+| static readonly [PR_TTYTDD_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_w/) | [`PR_TTYTDD_PHONE_NUMBER`](./pr_ttytdd_phone_number/) 的 Unicode 形式。属性标签：0x3A4B001F (PT_UNICODE)。 |
+| static readonly [PR_TYPE_OF_MTS_USER](../../aspose.email.mapi/mapipropertytag/pr_type_of_mts_user/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x0C1C0003 (PT_LONG)。 |
+| static readonly [PR_USER_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_certificate/) | 包含用于消息用户的 ASN.1 身份验证证书。规范名称：PidTagUserCertificate。属性标签：0x3A220102 (PT_BINARY)。 |
+| static readonly [PR_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_user_entryid/) | 已登录公共文件夹的用户的地址簿 EntryID。规范名称：PidTagUserEntryId。属性标签：0x66190102 (PT_BINARY)。 |
+| static readonly [PR_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_user_name/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x661A001E (PT_STRING8)。 |
+| static readonly [PR_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_user_name_a/) | [`PR_USER_NAME`](./pr_user_name/) 的 ANSI 形式。属性标签：0x661A001E (PT_STRING8)。 |
+| static readonly [PR_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_user_name_w/) | [`PR_USER_NAME`](./pr_user_name/) 的 Unicode 形式。属性标签：0x661A001F (PT_UNICODE)。 |
+| static readonly [PR_USER_X509_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_x509_certificate/) | 包含邮件用户的证书列表。规范名称：PidTagUserX509Certificate。属性标签：0x3A701102 (PT_MV_BINARY)。 |
+| static readonly [PR_VALID_FOLDER_MASK](../../aspose.email.mapi/mapipropertytag/pr_valid_folder_mask/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35DF0003 (PT_LONG)。 |
+| static readonly [PR_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_views_entryid/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x35E50102 (PT_BINARY)。 |
+| static readonly [PR_WEDDING_ANNIVERSARY](../../aspose.email.mapi/mapipropertytag/pr_wedding_anniversary/) | 包含邮件用户的结婚纪念日日期。规范名称：PidTagWeddingAnniversary。属性标签：0x3A410040 (PT_SYSTIME)。 |
+| static readonly [PR_X400_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_content_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x003C0102 (PT_BINARY)。 |
+| static readonly [PR_X400_DEFERRED_DELIVERY_CANCEL](../../aspose.email.mapi/mapipropertytag/pr_x400_deferred_delivery_cancel/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3E09000B (PT_BOOLEAN)。 |
+| static readonly [PR_X400_ENVELOPE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_envelope_type/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x66530003 (PT_LONG)。 |
+| static readonly [PR_XPOS](../../aspose.email.mapi/mapipropertytag/pr_xpos/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F050003 (PT_LONG)。 |
+| static readonly [PR_YPOS](../../aspose.email.mapi/mapipropertytag/pr_ypos/) | Microsoft Exchange 属性，由 Exchange Server 和 Exchange 客户端使用，在 [MS-OXPROPS] 中没有规范名称。属性标签：0x3F060003 (PT_LONG)。 |
 
-### 也可以看看
+### 另请参见
 
-* 命名空间 [Aspose.Email.Mapi](../../aspose.email.mapi)
-* 部件 [Aspose.Email](../../)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

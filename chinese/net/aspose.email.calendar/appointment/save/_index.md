@@ -1,179 +1,179 @@
 ---
-title: Save
-second_title: Aspose.Email for .NET API 参考
-description: 使用指定的保存选项将约会保存到流
+title: "Appointment.Save"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Appointment 方法。将预约保存为 iCalendar ICS 文件。"
 type: docs
-weight: 350
+weight: 380
 url: /zh/net/aspose.email.calendar/appointment/save/
 ---
-## Save(Stream, AppointmentSaveOptions) {#save_2}
-
-使用指定的保存选项将约会保存到流
-
-```csharp
-public void Save(Stream stream, AppointmentSaveOptions saveOptions)
-```
-
-| 范围 | 类型 | 描述 |
-| --- | --- | --- |
-| stream | Stream | 要保存到的流 |
-| saveOptions | AppointmentSaveOptions | 保存选项 |
-
-### 例外
-
-| 例外 | （健康）状况 |
-| --- | --- |
-| ArgumentNullException | *saveOptions*或者*stream*是`无效的` |
-| NotSupportedException | 不支持指定的保存选项 |
-| NotSupportedException | 流不支持写入 |
-
-### 也可以看看
-
-* class [AppointmentSaveOptions](../../appointmentsaveoptions)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
-
----
-
 ## Save(string) {#save_3}
 
-使用默认保存选项将约会保存到 iCalendar 格式的文件
+将预约保存为 iCalendar (ICS) 文件。
 
 ```csharp
 public void Save(string filePath)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filePath | String | 一个文件路径 |
+| filePath | 字符串 | 要创建的文件路径。若文件已存在，将被覆盖。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | *filePath*是`无效的`或者`空的` |
+| ArgumentException | *filePath* 为 `null` 或为空。 |
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, AppointmentSaveFormat) {#save_4}
 
-使用默认保存选项将约会保存到指定格式的文件
+以指定格式（使用默认选项）将预约保存到文件中。
 
 ```csharp
 public void Save(string filePath, AppointmentSaveFormat saveFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filePath | String | 一个文件路径 |
-| saveFormat | AppointmentSaveFormat | 一种保存格式 |
+| filePath | 字符串 | 要创建的文件路径。若文件已存在，将被覆盖。 |
+| saveFormat | AppointmentSaveFormat | 保存时使用的格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | *filePath*是`无效的`或者`空的` |
-| NotSupportedException | 不支持指定的保存选项 |
+| ArgumentException | *filePath* 为 `null` 或为空。 |
+| NotSupportedException | *saveFormat* 不是受支持的格式。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [AppointmentSaveFormat](../../appointmentsaveformat)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* enum [AppointmentSaveFormat](../../appointmentsaveformat/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, AppointmentSaveOptions) {#save_5}
 
-使用指定的保存选项将约会保存到文件
+使用指定选项将预约保存到文件中。
 
 ```csharp
 public void Save(string filePath, AppointmentSaveOptions saveOptions)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| filePath | String | 一个文件路径 |
-| saveOptions | AppointmentSaveOptions | 保存选项 |
+| filePath | 字符串 | 要创建的文件路径。若文件已存在，将被覆盖。 |
+| saveOptions | AppointmentSaveOptions | 保存选项。它们的类型，[`AppointmentIcsSaveOptions`](../../appointmenticssaveoptions/) 或 [`AppointmentMsgSaveOptions`](../../appointmentmsgsaveoptions/)，决定格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentOutOfRangeException | *filePath*是`无效的`或者`空的` |
-| ArgumentNullException | *saveOptions*是`无效的` |
-| NotSupportedException | 不支持指定的保存选项 |
+| ArgumentException | *filePath* 为 `null` 或为空。 |
+| ArgumentNullException | *saveOptions* 为 `null`。 |
+| NotSupportedException | 不支持 *saveOptions* 的类型。 |
 
-### 也可以看看
+### 另请参见
 
-* class [AppointmentSaveOptions](../../appointmentsaveoptions)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [AppointmentSaveOptions](../../appointmentsaveoptions/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream) {#save}
 
-使用默认保存选项将约会保存到 iCalendar 格式的文件
+以 iCalendar (ICS) 格式将预约保存到流中。
 
 ```csharp
 public void Save(Stream stream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 要保存到的流 |
+| stream | Stream | 要写入的流。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | *stream*是`无效的` |
-| NotSupportedException | 流不支持写入 |
+| ArgumentNullException | *stream* 为 `null`。 |
+| NotSupportedException | *stream* 不支持写入。 |
 
-### 也可以看看
+### 另请参见
 
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, AppointmentSaveFormat) {#save_1}
 
-使用默认保存选项以指定格式将约会保存到流中
+以指定格式（使用默认选项）将预约保存到流中。
 
 ```csharp
 public void Save(Stream stream, AppointmentSaveFormat saveFormat)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| stream | Stream | 要保存到的流 |
-| saveFormat | AppointmentSaveFormat | 一种保存格式 |
+| stream | Stream | 要写入的流。 |
+| saveFormat | AppointmentSaveFormat | 保存时使用的格式。 |
 
-### 例外
+### 异常
 
-| 例外 | （健康）状况 |
+| 异常 | 条件 |
 | --- | --- |
-| ArgumentNullException | *stream*是`无效的` |
-| NotSupportedException | 不支持指定的保存选项 |
-| NotSupportedException | 流不支持写入 |
+| ArgumentNullException | *stream* 为 `null`。 |
+| NotSupportedException | *saveFormat* 不是受支持的格式。 |
+| NotSupportedException | *stream* 不支持写入。 |
 
-### 也可以看看
+### 另请参见
 
-* enum [AppointmentSaveFormat](../../appointmentsaveformat)
-* class [Appointment](../../appointment)
-* 命名空间 [Aspose.Email.Calendar](../../appointment)
-* 部件 [Aspose.Email](../../../)
+* enum [AppointmentSaveFormat](../../appointmentsaveformat/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## Save(Stream, AppointmentSaveOptions) {#save_2}
+
+使用指定选项将预约保存到流中。
+
+```csharp
+public void Save(Stream stream, AppointmentSaveOptions saveOptions)
+```
+
+| 参数 | 类型 | 描述 |
+| --- | --- | --- |
+| stream | Stream | 要写入的流。 |
+| saveOptions | AppointmentSaveOptions | 保存选项。它们的类型，[`AppointmentIcsSaveOptions`](../../appointmenticssaveoptions/) 或 [`AppointmentMsgSaveOptions`](../../appointmentmsgsaveoptions/)，决定格式。 |
+
+### 异常
+
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentNullException | *stream* 或 *saveOptions* 为 `null`。 |
+| NotSupportedException | 不支持 *saveOptions* 的类型。 |
+| NotSupportedException | *stream* 不支持写入。 |
+
+### 另请参见
+
+* class [AppointmentSaveOptions](../../appointmentsaveoptions/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
+
+

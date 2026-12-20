@@ -1,1623 +1,1647 @@
 ---
-title: RemoveMessageFlagsAsync
-second_title: Aspose.Email for .NET API 参考
-description: 删除消息的标志
+title: "ImapClient.RemoveMessageFlagsAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。移除邮件的标志"
 type: docs
-weight: 1000
+weight: 1010
 url: /zh/net/aspose.email.clients.imap/imapclient/removemessageflagsasync/
 ---
 ## RemoveMessageFlagsAsync(IConnection, int, ImapMessageFlags) {#removemessageflagsasync}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int sequenceNumber, 
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, ImapMessageFlags) {#removemessageflagsasync_20}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string uniqueId, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, ImapMessageFlags) {#removemessageflagsasync_28}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int sequenceNumber, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, ImapMessageFlags) {#removemessageflagsasync_48}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string uniqueId, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, ImapMessageFlags, long) {#removemessageflagsasync_1}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int sequenceNumber, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, ImapMessageFlags, long) {#removemessageflagsasync_21}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string uniqueId, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, ImapMessageFlags, long) {#removemessageflagsasync_29}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int sequenceNumber, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, ImapMessageFlags, long) {#removemessageflagsasync_49}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string uniqueId, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, string, ImapMessageFlags) {#removemessageflagsasync_52}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string startUid, string endUid, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, int, ImapMessageFlags) {#removemessageflagsasync_32}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int startSequence, int endSequence, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, string, ImapMessageFlags) {#removemessageflagsasync_24}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string startUid, string endUid, 
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, int, ImapMessageFlags) {#removemessageflagsasync_4}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int startSequence, int endSequence, 
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, string, ImapMessageFlags, long) {#removemessageflagsasync_53}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string startUid, string endUid, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, int, ImapMessageFlags, long) {#removemessageflagsasync_33}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int startSequence, int endSequence, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, string, ImapMessageFlags, long) {#removemessageflagsasync_25}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string startUid, string endUid, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, int, ImapMessageFlags, long) {#removemessageflagsasync_5}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int startSequence, int endSequence, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;string&gt;, ImapMessageFlags) {#removemessageflagsasync_44}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<string> uidSet, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;int&gt;, ImapMessageFlags) {#removemessageflagsasync_40}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<int> sequenceSet, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;string&gt;, ImapMessageFlags) {#removemessageflagsasync_16}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<string> uidSet, 
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;int&gt;, ImapMessageFlags) {#removemessageflagsasync_12}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<int> sequenceSet, 
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;string&gt;, ImapMessageFlags, long) {#removemessageflagsasync_45}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<string> uidSet, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 异常
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentException | UidSet 不应为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;int&gt;, ImapMessageFlags, long) {#removemessageflagsasync_41}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<int> sequenceSet, ImapMessageFlags flags, 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 异常
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentException | SequenceSet 不应为 null 或为空。 |
+
+### 另请参见
+
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;string&gt;, ImapMessageFlags, long) {#removemessageflagsasync_17}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<string> uidSet, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | uidSet | IEnumerable`1 | 消息的 UID 集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentException | UidSet 不应为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;int&gt;, ImapMessageFlags, long) {#removemessageflagsasync_13}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<int> sequenceSet, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 异常
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+| 异常 | 条件 |
+| --- | --- |
+| ArgumentException | SequenceSet 不应为 null 或为空。 |
+
+### 另请参见
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags) {#removemessageflagsasync_36}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<ImapMessageInfo> messageInfoSet, 
     ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags) {#removemessageflagsasync_8}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, 
     IEnumerable<ImapMessageInfo> messageInfoSet, ImapMessageFlags flags)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags, long) {#removemessageflagsasync_37}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<ImapMessageInfo> messageInfoSet, 
     ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags, long) {#removemessageflagsasync_9}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, 
     IEnumerable<ImapMessageInfo> messageInfoSet, ImapMessageFlags flags, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_3}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int sequenceNumber, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_23}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string uniqueId, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_31}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int sequenceNumber, ImapMessageFlags flags, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_51}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string uniqueId, ImapMessageFlags flags, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_2}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int sequenceNumber, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_22}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string uniqueId, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_30}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int sequenceNumber, ImapMessageFlags flags, 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_50}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string uniqueId, ImapMessageFlags flags, 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识符 |
-| flags | ImapMessageFlags | 要添加的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 标志 | ImapMessageFlags | 要添加的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, string, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_55}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string startUid, string endUid, ImapMessageFlags flags, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, int, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_35}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int startSequence, int endSequence, ImapMessageFlags flags, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, string, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_27}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string startUid, string endUid, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, int, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_7}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int startSequence, int endSequence, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(string, string, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_54}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(string startUid, string endUid, ImapMessageFlags flags, 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(int, int, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_34}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(int startSequence, int endSequence, ImapMessageFlags flags, 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, string, string, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_26}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, string startUid, string endUid, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, int, int, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_6}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, int startSequence, int endSequence, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;string&gt;, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_47}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<string> uidSet, ImapMessageFlags flags, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;int&gt;, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_43}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<int> sequenceSet, ImapMessageFlags flags, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;string&gt;, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_19}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<string> uidSet, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;int&gt;, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_15}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<int> sequenceSet, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;string&gt;, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_46}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<string> uidSet, ImapMessageFlags flags, 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;int&gt;, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_42}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<int> sequenceSet, ImapMessageFlags flags, 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;string&gt;, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_18}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<string> uidSet, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | uidSet | IEnumerable`1 | 消息的 UID 集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;int&gt;, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_14}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, IEnumerable<int> sequenceSet, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| flags | ImapMessageFlags | 要删除的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 标志 | ImapMessageFlags | 要删除的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_39}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<ImapMessageInfo> messageInfoSet, 
     ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags, CancellationToken) {#removemessageflagsasync_11}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, 
     IEnumerable<ImapMessageInfo> messageInfoSet, ImapMessageFlags flags, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_38}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IEnumerable<ImapMessageInfo> messageInfoSet, 
     ImapMessageFlags flags, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## RemoveMessageFlagsAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, ImapMessageFlags, long, CancellationToken) {#removemessageflagsasync_10}
 
-删除消息的标志
+移除消息的标记
 
 ```csharp
 public Task RemoveMessageFlagsAsync(IConnection connection, 
@@ -1625,25 +1649,25 @@ public Task RemoveMessageFlagsAsync(IConnection connection,
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
+| 连接 | IConnection | 与服务器的连接 |
 | messageInfoSet | IEnumerable`1 | ImapMessageInfo 的集合 |
-| flags | ImapMessageFlags | 要更改的标志 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 标志 | ImapMessageFlags | 要更改的标志 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapMessageFlags](../../imapmessageflags)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapMessageFlags](../../imapmessageflags/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

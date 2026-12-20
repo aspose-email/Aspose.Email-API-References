@@ -1,183 +1,183 @@
 ---
-title: SaveMessage
-second_title: Aspose.Email for .NET API 参考
-description: 获取消息并将其保存为流
+title: "Pop3Client.SaveMessage"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Pop3Client 方法。获取并将消息保存为流"
 type: docs
 weight: 350
 url: /zh/net/aspose.email.clients.pop3/pop3client/savemessage/
 ---
 ## SaveMessage(IConnection, string, Stream) {#savemessage_2}
 
-获取消息并将其保存为流
+获取并将消息保存为流
 
 ```csharp
 public void SaveMessage(IConnection connection, string uniqueId, Stream outputStream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一 ID |
-| outputStream | Stream | 将保存消息的流 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一 Id |
+| outputStream | Stream | 消息将被保存的流 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(IConnection, string, string) {#savemessage_3}
 
-获取消息并将其保存到文件中
+获取并将消息保存到文件中
 
 ```csharp
 public void SaveMessage(IConnection connection, string uniqueId, string fileName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一 ID |
-| fileName | String | 消息的文件名 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一 Id |
+| fileName | 字符串 | 消息的文件名 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(IConnection, int, Stream) {#savemessage}
 
-获取消息并将其保存为流
+获取并将消息保存为流
 
 ```csharp
 public void SaveMessage(IConnection connection, int sequenceNumber, Stream outputStream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| outputStream | Stream | 将保存消息的流 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| outputStream | Stream | 消息将被保存的流 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(IConnection, int, string) {#savemessage_1}
 
-获取消息并将其保存到文件中
+获取并将消息保存到文件中
 
 ```csharp
 public void SaveMessage(IConnection connection, int sequenceNumber, string fileName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| fileName | String | 消息的文件名 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| fileName | 字符串 | 消息的文件名 |
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(string, Stream) {#savemessage_6}
 
-获取消息并将其保存为流
+获取并将消息保存为流
 
 ```csharp
 public void SaveMessage(string uniqueId, Stream outputStream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一 ID |
-| outputStream | Stream | 将保存消息的流 |
+| uniqueId | 字符串 | 消息的唯一 Id |
+| outputStream | Stream | 消息将被保存的流 |
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(string, string) {#savemessage_7}
 
-获取消息并将其保存到文件中
+获取并将消息保存到文件中
 
 ```csharp
 public void SaveMessage(string uniqueId, string fileName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一 ID |
-| fileName | String | 消息的文件名 |
+| uniqueId | 字符串 | 消息的唯一 Id |
+| fileName | 字符串 | 消息的文件名 |
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(int, Stream) {#savemessage_4}
 
-获取消息并将其保存为流
+获取并将消息保存为流
 
 ```csharp
 public void SaveMessage(int sequenceNumber, Stream outputStream)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| outputStream | Stream | 将保存消息的流 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| outputStream | Stream | 消息将被保存的流 |
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(int, string) {#savemessage_5}
 
-获取消息并将其保存到文件中
+获取并将消息保存到文件中
 
 ```csharp
 public void SaveMessage(int sequenceNumber, string fileName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| fileName | String | 消息的文件名 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| fileName | 字符串 | 消息的文件名 |
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

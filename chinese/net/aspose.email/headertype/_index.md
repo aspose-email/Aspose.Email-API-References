@@ -1,63 +1,67 @@
 ---
-title: HeaderType
-second_title: Aspose.Email for .NET API 参考
-description: 代表 Internet 标准和 RFC 定义可能出现在 Internet 邮件消息中的标头字段
+title: "类 HeaderType"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.HeaderType 类。标识互联网邮件的标准头部，如 From、Subject 或 ContentType。"
 type: docs
-weight: 17510
+weight: 16380
 url: /zh/net/aspose.email/headertype/
 ---
 ## HeaderType class
 
-代表 Internet 标准和 RFC 定义可能出现在 Internet 邮件消息中的标头字段。
+标识互联网消息的标准标题，例如 `From`、`Subject` 或 `Content-Type`。
 
 ```csharp
 public sealed class HeaderType
 ```
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| static [ApparentlyTo](../../aspose.email/headertype/apparentlyto) { get; } | 在原始邮件中没有“收件人：”收件人时通过发送电子邮件插入。这会导致从信封派生的收件人列在邮件标题中。 这种行为不太恰当，MTA 不应修改标头（插入 Received 行除外），并且在某些情况下会导致密件抄送收件人被错误地泄露给非密件抄送收件人。 示例： 显然收件人：someone@somedomain.com 不鼓励使用的非标准标头，在 RFC1211 中提到。 |
-| static [ApprovedBy](../../aspose.email/headertype/approvedby) { get; } | 邮件发送到的邮件列表的版主名称；必须在发送到主持邮件列表的帖子中才能将其分发给列表成员。 示例： 批准人：someone@somedomain.com 非标准用于电子邮件。在 RFC1036 中定义。 |
-| static [Bcc](../../aspose.email/headertype/bcc) { get; } | 在主要收件人不知情的情况下发送给一个或多个收件人的电子邮件副本。 主要收件人列在 To: 和 Cc: 行中。如果您想将消息复制给许多人，而每个人都看不到其他收件人是谁，这很有用。 如果您在收到的邮件中看到此标头，则说明有问题，因为它没有出现在标头中。 |
-| static [CC](../../aspose.email/headertype/cc) { get; } | 此标头可以被认为是“收件人：”字段的扩展，因为它用于指定其他收件人。 在这种情况下，发送给收件人的电子邮件的副本会在邮件中显示收件人的地址。 如果您想将一条消息复制给许多人，每个人都可以看到其他收件人是谁，这很有用；与上面的密件抄送形成对比。 此标题确实出现在收到的电子邮件中。 示例： 抄送：gboyd@netcom.com |
-| static [Comments](../../aspose.email/headertype/comments) { get; } | 这是 RFC2822 中定义的自由格式头字段。 标头用于将说明性文本放入电子邮件的标头部分。 该字段可能包含任意文本。 示例： 评论：经过身份验证的发件人是someone@somedonmain.com。 |
-| static [ContentTransferEncoding](../../aspose.email/headertype/contenttransferencoding) { get; } | 第三个与 MIME 相关的标头。指示 MIME 消息正文中使用的编码方法。 它与电子邮件的传递没有直接关系，但它会影响符合 MIME 的邮件程序如何解释邮件的内容。 在 RFC2045 中定义。 内容传输编码：8bit 内容传输编码：7BIT 内容传输编码：7bit 内容传输编码：base64 内容传输编码：quoted-printable |
-| static [ContentType](../../aspose.email/headertype/contenttype) { get; } | “Content-Type”定义内容的格式（字符集等）。请注意，此标头的值在 RFC1049 和 MIME (RFC2045) 中以不同的方式定义。查找 MIME-version: 标头以了解 Content-Type 是根据 RFC1049 还是根据 MIME (RFC2045) 进行解释。 MIME 定义应用于生成邮件。 历史上，内容类型字段是在 RFC1049 中提出的。其中，Content-Type 没有像 RFC2045 那样区分类型和子类型。 示例： 内容类型：文本/纯文本； charset="us-ascii" 内容类型：文本/纯文本； charset=US-ASCII 内容类型：文本/纯文本； charset="iso-8859-1" Content-Type: text/plain; charset=koi8-r 内容类型：文本/纯文本；字符集=未知-8bit |
-| static [Date](../../aspose.email/headertype/date) { get; } | 此标头指定日期（和时间），通常是撰写和发送消息的日期。在 X.400 邮件系统中，提交邮件的时间。一些 Internet 邮件系统也使用提交邮件的日期。如果发件人的计算机省略了此标头，则可以想象它可能是由邮件服务器添加的，甚至可能是由沿途的其他机器添加的。 您可能不知道的是，“日期：”行中的信息是由发件人计算机上的时间提供的，可能设置正确，也可能设置不正确。此外，“日期：”标头通常不会指示消息的发送时间，而只会指示消息的撰写时间。 日期格式为 3 个字符的星期几（Sun - Sat）、日期编号 (1-31) dd、3 个字符的月份名称、4 位的年份 yyyy，后跟时间（24 小时制）hh :mm:ss 和 zone zzz 格式。时区 (zzz) 可以是 3 个字符的时区，也可以是与 UTC（协调世界时 - 旧格林威治标准时间）的当地时差和分时差。 “-”表示西，“+”表示UTC以东。 似乎不存在标准时区定义。许多 UNIX 版本可以理解很多缩写，但我找到的最详尽的列表是 GNU tar 手册 Timezone 项和 Perl 日期操作模块 TIMEZONES 的文档。 示例： 日期：2001 年 1 月 9 日星期二 23:40:00 -0800 日期：2001 年 4 月 1 日星期日 22:52:04 EDT 日期：2001 年 4 月 2 日星期一 16:02:19 +0200 日期：星期五2001 年 3 月 30 日 10:47:15 -0800 |
-| static [DispositionNotificationTo](../../aspose.email/headertype/dispositionnotificationto) { get; } | 设置 DispositionNotificationTo 字段时，将请求 MDN（消息传递通知）。 收件人的电子邮件软件（Outlook、Eudora 等）可能会默默地忽略该请求，也可能会提示用户允许发送 MDN。 不保证“退货收据”。 DispositionNotificationTo 字段是请求回执（即 MDN，或消息传递通知）的事实标准。 |
-| static [FollowupTo](../../aspose.email/headertype/followupto) { get; } | 在 Usenet 新闻中使用，表示未来对一篇文章的讨论（=跟进）应该转到与回复文章不同的一组新闻组。 最常见的用法是将一篇文章发布到多个新闻组，而进一步的讨论只在其中一个新闻组中进行。 在 RFC 1036: 2.2.3 中定义，未标准化用于电子邮件。 |
-| static [From](../../aspose.email/headertype/from) { get; } | 此字段包含希望发送此消息的人的身份。 消息创建过程应默认此字段为单个经过身份验证的机器地址，指示组成消息的代理（人、系统或进程）。 如果不这样做，“发件人：”字段必须存在。如果“发件人：”字段默认采用这种方式，则“发件人：”字段是可选的，并且与“发件人：”字段是多余的。 示例： 来自：“某人先生”someone@somedomain.com |
-| static [Importance](../../aspose.email/headertype/importance) { get; } | 获取重要性。 |
-| static [InReplyTo](../../aspose.email/headertype/inreplyto) { get; } | 对该消息作为回复的消息的引用。 |
-| static [MessageID](../../aspose.email/headertype/messageid) { get; } | 此消息的唯一 ID。 在 RFC 822: 4.6.1 ,RFC 1036: 2.1.5 中定义。 |
-| static [MIMEVersion](../../aspose.email/headertype/mimeversion) { get; } | 该消息根据 MIME 标准格式化的指示符，以及使用哪个版本的 MIME 的指示符。 在 RFC 2045 中定义 |
-| static [Newsgroups](../../aspose.email/headertype/newsgroups) { get; } | 在 Usenet 新闻中：本文发布到的组。 一些系统也在电子邮件中提供了这个标题字段，尽管它在那里没有标准化。 不幸的是，标题字段可以在电子邮件中出现，具有三种不同且相互矛盾的含义： (a) 指示发送给电子邮件和 Usenet 新闻收件人的文章/消息的新闻组收件人。 (b) 在发往新闻网关的某些邮件的消息中，指明该消息要发布到的新闻组。 (c) 在对新闻组中一篇文章的个人回复中，指出该讨论起源于哪个新闻组。 在 RFC 1036: 2.1.3 中定义，未标准化且在电子邮件中使用存在争议。 |
-| static [Received](../../aspose.email/headertype/received) { get; } | 消息已通过的 MTA 的跟踪。 在 RFC 822 中定义 |
-| static [References](../../aspose.email/headertype/references) { get; } | 参考其他相关消息。 |
-| static [ReplyTo](../../aspose.email/headertype/replyto) { get; } | 此标头字段用于指示发件人希望回复的位置。 不幸的是，这是模棱两可的，因为有不同类型的回复，发件人可能希望发送到不同的地址。 特别是，有个人回复只针对一个人，而群组回复针对阅读回复消息的整个群体（通常是邮件列表，由于语法不同，此处不能出现新闻组名称，请参阅“跟进”。）。 |
-| static [ReturnPath](../../aspose.email/headertype/returnpath) { get; } | 当邮件离开使用“MAIL FROM”的 SMTP 环境时，用于在最终传递中传送来自 MAIL FROM 信封属性的信息。 /// |
-| static [ReturnReceiptTo](../../aspose.email/headertype/returnreceiptto) { get; } | 发件人可以通过包含此标头字段来请求回执。 回执被发送到电子邮件的 Return-Path 地址，而不是 Return-Receipt-To 标头字段中指定的地址。 此标头是非标准的，大多数情况下不受支持。 改用处置-通知-至。 即使支持，也不能保证发送收据。 |
-| static [Sender](../../aspose.email/headertype/sender) { get; } | 向网络提交消息的人或代理，如果不是由 From: 标头字段显示的。应该是认证的，根据RFC 822，但是什么样的认证还不清楚。 |
-| static [Sensitivity](../../aspose.email/headertype/sensitivity) { get; } | 获取灵敏度。 |
-| static [Subject](../../aspose.email/headertype/subject) { get; } | 标题、标题、主题。通常用作回复或评论其他消息的消息的线程指示器。 |
-| static [To](../../aspose.email/headertype/to) { get; } | 主要收件人。 示例： 收件人：someone@somedomain.com |
-| static [XConfirmReadingTo](../../aspose.email/headertype/xconfirmreadingto) { get; } | 当收到或阅读消息时，此标头请求自动确认通知。它通常被忽略；大概是某些软件对其起作用。 |
-| static [XMailer](../../aspose.email/headertype/xmailer) { get; } | 发起者的客户端软件信息。 示例： X-Mailer：Aspose.Email |
+| static [ApparentlyTo](../../aspose.email/headertype/apparentlyto/) { get; } | 获取 `Apparently-To` 头部：收件人，由某些服务器在邮件没有 `To` 头部时添加。非标准；可能泄露 BCC 收件人。 |
+| static [ApprovedBy](../../aspose.email/headertype/approvedby/) { get; } | 获取 `Approved-By` 头部：批准在受监管邮件列表中发布的消息的版主（RFC 1036）。在电子邮件中非标准。 |
+| static [Bcc](../../aspose.email/headertype/bcc/) { get; } | 获取 `Bcc` 头部：盲目抄送收件人，其他收件人看不到。该头部在邮件投递前会被移除。 |
+| static [CC](../../aspose.email/headertype/cc/) { get; } | 获取 `Cc` 头部：抄送收件人，所有收件人都能看到。 |
+| static [Comments](../../aspose.email/headertype/comments/) { get; } | 获取 `Comments` 头部：关于邮件的自由文本（RFC 2822）。 |
+| static [ContentTransferEncoding](../../aspose.email/headertype/contenttransferencoding/) { get; } | 获取 `Content-Transfer-Encoding` 头部：正文在传输时的编码方式，例如 `7bit`、`8bit`、`base64` 或 `quoted-printable`（RFC 2045）。 |
+| static [ContentType](../../aspose.email/headertype/contenttype/) { get; } | 获取 `Content-Type` 头部：内容的媒体类型及其参数，例如 `text/plain; charset=\"utf-8\"`（RFC 2045）。 |
+| static [Date](../../aspose.email/headertype/date/) { get; } | 获取 `Date` 头部：邮件撰写的日期和时间，格式为 `Tue, 9 Jan 2001 23:40:00 -0800`。该时间来源于发送者计算机的时钟。 |
+| static [DispositionNotificationTo](../../aspose.email/headertype/dispositionnotificationto/) { get; } | 获取 `Disposition-Notification-To` 头部：发送已读回执（消息处置通知）的地址。收件人的客户端可能会忽略此请求。 |
+| static [FollowupTo](../../aspose.email/headertype/followupto/) { get; } | 获取 `Followup-To` 头部：后续讨论应发送到的新闻组（RFC 1036）。在电子邮件中非标准。 |
+| static [From](../../aspose.email/headertype/from/) { get; } | 获取 `From` 标头：消息的作者。 |
+| static [Importance](../../aspose.email/headertype/importance/) { get; } | 获取 `Importance` 标头：消息的重要性：低、普通或高。 |
+| static [InReplyTo](../../aspose.email/headertype/inreplyto/) { get; } | 获取 `In-Reply-To` 标头：此消息回复的消息的 `Message-ID`。 |
+| static [MessageID](../../aspose.email/headertype/messageid/) { get; } | 获取 `Message-ID` 标头：消息的唯一标识符（RFC 822，RFC 1036）。 |
+| static [MIMEVersion](../../aspose.email/headertype/mimeversion/) { get; } | 获取 `MIME-Version` 标头：消息所使用的 MIME 版本（RFC 2045）。 |
+| static [Newsgroups](../../aspose.email/headertype/newsgroups/) { get; } | 获取 `Newsgroups` 标头：Usenet 文章发布到的新闻组（RFC 1036）。在电子邮件中不是标准字段，且含义不同。 |
+| static [Received](../../aspose.email/headertype/received/) { get; } | 获取 `Received` 标头：每个邮件服务器在消息传递过程中添加的记录（RFC 822）。 |
+| static [References](../../aspose.email/headertype/references/) { get; } | 获取 `References` 标头：对话中早期消息的 `Message-ID` 值。 |
+| static [ReplyTo](../../aspose.email/headertype/replyto/) { get; } | 获取 `Reply-To` 标头：回复应发送到的地址（当其与作者不同）。 |
+| static [ReturnPath](../../aspose.email/headertype/returnpath/) { get; } | 获取 `Return-Path` 标头：退回邮件的地址，即信封发件人（`MAIL FROM`），在最终投递时添加。 |
+| static [ReturnReceiptTo](../../aspose.email/headertype/returnreceiptto/) { get; } | 获取 `Return-Receipt-To` 标头：请求送达回执。非标准且很少被支持；请改用 `Disposition-Notification-To`。 |
+| static [Sender](../../aspose.email/headertype/sender/) { get; } | 获取 `Sender` 标头：提交消息的个人或代理（当其与 `From` 中的作者不同）。 |
+| static [Sensitivity](../../aspose.email/headertype/sensitivity/) { get; } | 获取 `Sensitivity` 标头：消息的敏感度：个人、私密或公司机密。 |
+| static [Subject](../../aspose.email/headertype/subject/) { get; } | 获取 `Subject` 标头：消息的主题。 |
+| static [To](../../aspose.email/headertype/to/) { get; } | 获取 `To` 标头：主要收件人。 |
+| static [XConfirmReadingTo](../../aspose.email/headertype/xconfirmreadingto/) { get; } | 获取 `X-Confirm-Reading-To` 标头：请求阅读确认。非标准且通常被忽略。 |
+| static [XMailer](../../aspose.email/headertype/xmailer/) { get; } | 获取 `X-Mailer` 标头：创建消息的软件。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| override [Equals](../../aspose.email/headertype/equals)(object) | 返回一个布尔值，指示传入的对象 obj 是否等于 this。 |
-| override [GetHashCode](../../aspose.email/headertype/gethashcode)() | 用作特定类型的哈希函数。 |
-| override [ToString](../../aspose.email/headertype/tostring)() | 返回一个String代表当前Object. |
-| [implicit operator](../../aspose.email/headertype/op_implicit) | 从[`HeaderType`](../headertype)至String. |
+| override [Equals](../../aspose.email/headertype/equals/)(object) | 确定指定的对象是否为相同的标头类型。 |
+| override [GetHashCode](../../aspose.email/headertype/gethashcode/)() | 返回标头类型的哈希码。 |
+| override [ToString](../../aspose.email/headertype/tostring/)() | 返回标头的名称，例如 `Return-Path`。 |
+| [implicit operator](../../aspose.email/headertype/op_implicit/) | 执行从 `HeaderType` 到字符串的隐式转换。 |
 
-### 也可以看看
+## 备注
 
-* 命名空间 [Aspose.Email](../../aspose.email)
-* 部件 [Aspose.Email](../../)
+[`ToString`](./tostring/) returns the name of the header as it appears in a message, such as `Return-Path`.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### 另请参见
+
+* namespace [Aspose.Email](../../aspose.email/)
+* assembly [Aspose.Email](../../)
+
+

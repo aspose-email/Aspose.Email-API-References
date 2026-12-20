@@ -1,9 +1,9 @@
 ---
-title: DeleteMessagesAsync
-second_title: Aspose.Email for .NET API 参考
-description: 将具有指定唯一标识符的消息标记为已删除
+title: "ImapClient.DeleteMessagesAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。将具有指定唯一标识符的邮件标记为已删除"
 type: docs
-weight: 590
+weight: 600
 url: /zh/net/aspose.email.clients.imap/imapclient/deletemessagesasync/
 ---
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;string&gt;, long) {#deletemessagesasync_19}
@@ -15,22 +15,22 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -42,20 +42,20 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
 public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -67,128 +67,128 @@ public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet, long modificationS
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;string&gt;, bool) {#deletemessagesasync_49}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;string&gt;, bool) {#deletemessagesasync_17}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;string&gt;, long, bool) {#deletemessagesasync_52}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet, long modificationSequence, 
     bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;string&gt;, long, bool) {#deletemessagesasync_20}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidSet, 
     long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -200,22 +200,22 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
 public Task DeleteMessagesAsync(IConnection connection, int startSequence, int endSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -227,22 +227,22 @@ public Task DeleteMessagesAsync(IConnection connection, int startSequence, int e
 public Task DeleteMessagesAsync(IConnection connection, string startUid, string endUid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -254,20 +254,20 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
 public Task DeleteMessagesAsync(int startSequence, int endSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -279,20 +279,20 @@ public Task DeleteMessagesAsync(int startSequence, int endSequence)
 public Task DeleteMessagesAsync(string startUid, string endUid)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -305,23 +305,23 @@ public Task DeleteMessagesAsync(IConnection connection, int startSequence, int e
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -334,23 +334,23 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -362,21 +362,21 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
 public Task DeleteMessagesAsync(int startSequence, int endSequence, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -388,134 +388,134 @@ public Task DeleteMessagesAsync(int startSequence, int endSequence, long modific
 public Task DeleteMessagesAsync(string startUid, string endUid, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(string, string, bool) {#deletemessagesasync_57}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(string startUid, string endUid, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, string, string, bool) {#deletemessagesasync_25}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, string startUid, string endUid, 
     bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(string, string, long, bool) {#deletemessagesasync_60}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(string startUid, string endUid, long modificationSequence, 
     bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, string, string, long, bool) {#deletemessagesasync_28}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, string startUid, string endUid, 
     long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -527,22 +527,22 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -554,20 +554,20 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<ImapMessageI
 public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -580,23 +580,23 @@ public Task DeleteMessagesAsync(IConnection connection,
     IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -609,134 +609,134 @@ public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet,
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;ImapMessageInfo&gt;, bool) {#deletemessagesasync_37}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, bool) {#deletemessagesasync_5}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, 
     IEnumerable<ImapMessageInfo> messageInfoSet, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;ImapMessageInfo&gt;, long, bool) {#deletemessagesasync_40}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, 
     long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, long, bool) {#deletemessagesasync_8}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, 
     IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence, bool commitNow)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -749,22 +749,22 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<int> sequenc
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -777,22 +777,22 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -804,20 +804,20 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
 public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -829,20 +829,20 @@ public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet, CancellationToken 
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -855,23 +855,23 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<int> sequenc
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -884,23 +884,23 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -913,21 +913,21 @@ public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet, long modificationS
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -940,134 +940,134 @@ public Task DeleteMessagesAsync(IEnumerable<string> uidSet, long modificationSeq
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;string&gt;, bool, CancellationToken) {#deletemessagesasync_50}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet, bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;string&gt;, bool, CancellationToken) {#deletemessagesasync_18}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidSet, bool commitNow, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;string&gt;, long, bool, CancellationToken) {#deletemessagesasync_53}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet, long modificationSequence, 
     bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;string&gt;, long, bool, CancellationToken) {#deletemessagesasync_21}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidSet, 
     long modificationSequence, bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1080,23 +1080,23 @@ public Task DeleteMessagesAsync(IConnection connection, int startSequence, int e
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1109,23 +1109,23 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1137,21 +1137,21 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
 public Task DeleteMessagesAsync(int startSequence, int endSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1163,21 +1163,21 @@ public Task DeleteMessagesAsync(int startSequence, int endSequence, Cancellation
 public Task DeleteMessagesAsync(string startUid, string endUid, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1190,24 +1190,24 @@ public Task DeleteMessagesAsync(IConnection connection, int startSequence, int e
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1220,24 +1220,24 @@ public Task DeleteMessagesAsync(IConnection connection, string startUid, string 
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1250,22 +1250,22 @@ public Task DeleteMessagesAsync(int startSequence, int endSequence, long modific
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startSequence | Int32 | 消息列表的起始序号 |
-| endSequence | Int32 | 消息列表的结束序号 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startSequence | Int32 | 邮件列表的起始序列号 |
+| endSequence | Int32 | 邮件列表的结束序列号 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1278,140 +1278,140 @@ public Task DeleteMessagesAsync(string startUid, string endUid, long modificatio
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(string, string, bool, CancellationToken) {#deletemessagesasync_58}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(string startUid, string endUid, bool commitNow, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, string, string, bool, CancellationToken) {#deletemessagesasync_26}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, string startUid, string endUid, 
     bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(string, string, long, bool, CancellationToken) {#deletemessagesasync_61}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(string startUid, string endUid, long modificationSequence, 
     bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, string, string, long, bool, CancellationToken) {#deletemessagesasync_29}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, string startUid, string endUid, 
     long modificationSequence, bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| startUid | String | 消息列表的起始 UID |
-| endUid | String | 消息列表的结束 UID |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| startUid | 字符串 | 邮件列表的起始 UID |
+| endUid | 字符串 | 邮件列表的结束 UID |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1424,23 +1424,23 @@ public Task DeleteMessagesAsync(IConnection connection,
     IEnumerable<ImapMessageInfo> messageInfoSet, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1453,21 +1453,21 @@ public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet,
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1480,24 +1480,24 @@ public Task DeleteMessagesAsync(IConnection connection,
     IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1510,115 +1510,115 @@ public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet,
     long modificationSequence, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;ImapMessageInfo&gt;, bool, CancellationToken) {#deletemessagesasync_38}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, bool commitNow, 
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, bool, CancellationToken) {#deletemessagesasync_6}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, 
     IEnumerable<ImapMessageInfo> messageInfoSet, bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IEnumerable&lt;ImapMessageInfo&gt;, long, bool, CancellationToken) {#deletemessagesasync_41}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, 
     long modificationSequence, bool commitNow, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessagesAsync(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, long, bool, CancellationToken) {#deletemessagesasync_9}
 
-将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。 此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
+将具有指定唯一标识符的消息标记为已删除，并在用户指定时提交删除。此方法仅在服务器支持 UIDPLUS 扩展时有效。请阅读更多 https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public Task DeleteMessagesAsync(IConnection connection, 
@@ -1626,25 +1626,25 @@ public Task DeleteMessagesAsync(IConnection connection,
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| messageInfoSet | IEnumerable`1 | 删除的 ImapMessageInfo 集合 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| messageInfoSet | IEnumerable`1 | 用于删除的 ImapMessageInfo 集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| commitNow | 布尔 | 定义是否必须立即提交消息。请阅读更多 https://tools.ietf.org/html/rfc4315 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1656,21 +1656,21 @@ public Task DeleteMessagesAsync(IConnection connection,
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<int> sequenceSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1682,21 +1682,21 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<int> sequenc
 public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
+| 连接 | IConnection | 与服务器的连接 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1708,19 +1708,19 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<string> uidS
 public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1732,19 +1732,19 @@ public Task DeleteMessagesAsync(IEnumerable<int> sequenceSet)
 public Task DeleteMessagesAsync(IEnumerable<string> uidSet)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uidSet | IEnumerable`1 | 消息的 UID 集 |
+| uidSet | IEnumerable`1 | 邮件的 UID 集合 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1757,21 +1757,21 @@ public Task DeleteMessagesAsync(IConnection connection, IEnumerable<int> sequenc
     long modificationSequence)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceSet | IEnumerable`1 | 消息的序列号集 |
-| modificationSequence | Int64 | 修改顺序。请阅读更多 https://tools.ietf.org/html/rfc7162 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceSet | IEnumerable`1 | 邮件的序列号集合 |
+| modificationSequence | Int64 | 修改序列。请阅读更多 https://tools.ietf.org/html/rfc7162 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

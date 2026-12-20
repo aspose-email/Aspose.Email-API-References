@@ -1,9 +1,9 @@
 ---
-title: CopyMessageAsync
-second_title: Aspose.Email for .NET API 参考
-description: 复制消息
+title: "ImapClient.CopyMessageAsync"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。复制该消息"
 type: docs
-weight: 490
+weight: 500
 url: /zh/net/aspose.email.clients.imap/imapclient/copymessageasync/
 ---
 ## CopyMessageAsync(IConnection, int, string) {#copymessageasync}
@@ -14,22 +14,22 @@ url: /zh/net/aspose.email.clients.imap/imapclient/copymessageasync/
 public Task<string> CopyMessageAsync(IConnection connection, int sequenceNumber, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要复制消息的文件夹名称 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -41,22 +41,22 @@ public Task<string> CopyMessageAsync(IConnection connection, int sequenceNumber,
 public Task<string> CopyMessageAsync(IConnection connection, string uniqueId, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要复制消息的文件夹名称 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -68,20 +68,20 @@ public Task<string> CopyMessageAsync(IConnection connection, string uniqueId, st
 public Task<string> CopyMessageAsync(int sequenceNumber, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要复制消息的文件夹名称 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -93,20 +93,20 @@ public Task<string> CopyMessageAsync(int sequenceNumber, string folderName)
 public Task<string> CopyMessageAsync(string uniqueId, string folderName)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要复制消息的文件夹名称 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -119,23 +119,23 @@ public Task<string> CopyMessageAsync(IConnection connection, int sequenceNumber,
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要复制消息的文件夹名称 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -148,23 +148,23 @@ public Task<string> CopyMessageAsync(IConnection connection, string uniqueId, st
     CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要复制消息的文件夹名称 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -176,21 +176,21 @@ public Task<string> CopyMessageAsync(IConnection connection, string uniqueId, st
 public Task<string> CopyMessageAsync(int sequenceNumber, string folderName, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| folderName | String | 要复制消息的文件夹名称 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -202,20 +202,20 @@ public Task<string> CopyMessageAsync(int sequenceNumber, string folderName, Canc
 public Task<string> CopyMessageAsync(string uniqueId, string folderName, CancellationToken token)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的uid |
-| folderName | String | 要复制消息的文件夹名称 |
-| token | CancellationToken | 传播应取消操作的通知。 |
+| uniqueId | 字符串 | 消息的 uid |
+| folderName | 字符串 | 要复制消息的文件夹名称 |
+| 令牌 | CancellationToken | 传播应取消操作的通知。 |
 
 ### 返回值
 
-任务对象，具有此操作的委托
+任务对象，带有此操作的委托
 
-### 也可以看看
+### 另请参见
 
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

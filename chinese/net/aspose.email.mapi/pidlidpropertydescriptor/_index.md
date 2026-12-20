@@ -1,14 +1,14 @@
 ---
-title: PidLidPropertyDescriptor
-second_title: Aspose.Email for .NET API 参考
-description: 类包含属性描述信息
+title: "类 PidLidPropertyDescriptor"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Mapi.PidLidPropertyDescriptor 类。描述在属性集中由数值 ID LID 标识的命名属性"
 type: docs
-weight: 18970
+weight: 17940
 url: /zh/net/aspose.email.mapi/pidlidpropertydescriptor/
 ---
 ## PidLidPropertyDescriptor class
 
-类包含属性描述信息。
+描述在属性集内由数值 ID（LID）标识的命名属性。
 
 ```csharp
 public class PidLidPropertyDescriptor : PropertyDescriptor
@@ -16,38 +16,42 @@ public class PidLidPropertyDescriptor : PropertyDescriptor
 
 ## 构造函数
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [PidLidPropertyDescriptor](pidlidpropertydescriptor#constructor)(long, PropertyDataType, Guid) | 初始化[`PidLidPropertyDescriptor`](../pidlidpropertydescriptor) class 由无符号 32 位数量以及属性集标识的属性。 |
-| [PidLidPropertyDescriptor](pidlidpropertydescriptor#constructor_1)(string, long, PropertyDataType, Guid) | 初始化[`PidLidPropertyDescriptor`](../pidlidpropertydescriptor) class 由无符号 32 位数量以及属性集标识的属性。 |
-| [PidLidPropertyDescriptor](pidlidpropertydescriptor#constructor_2)(string, string, long, PropertyDataType, Guid) | 初始化[`PidLidPropertyDescriptor`](../pidlidpropertydescriptor) class 由无符号 32 位数量以及属性集标识的属性。 |
+| [PidLidPropertyDescriptor](pidlidpropertydescriptor/#constructor)(long, PropertyDataType, Guid) | 初始化 `PidLidPropertyDescriptor` 类的新实例。 |
+| [PidLidPropertyDescriptor](pidlidpropertydescriptor/#constructor_1)(string, long, PropertyDataType, Guid) | 初始化 `PidLidPropertyDescriptor` 类的新实例。 |
+| [PidLidPropertyDescriptor](pidlidpropertydescriptor/#constructor_2)(string, string, long, PropertyDataType, Guid) | 初始化 `PidLidPropertyDescriptor` 类的新实例。 |
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname) { get; } | 用于在文档中引用属性的名称。 规范名称的前缀向实现者标识属性的基本特征。 规范命名结构使用三个类别，由规范属性名称的以下前缀表示： * PidLid 前缀：由无符号 32 位数量和属性集标识的属性。 * PidName 前缀：由字符串名称和属性集标识的属性。 * PidTag 前缀：由无符号 16 位数量标识的属性。 |
-| [DataType](../../aspose.email.mapi/propertydescriptor/datatype) { get; } | 属性值类型，如 [MS-OXCDATA] 中所述，指定属性允许的值类型。 |
-| [LongId](../../aspose.email.mapi/pidlidpropertydescriptor/longid) { get; } | 获取一个无符号的 32 位量，它与属性集一起标识一个命名属性。 |
-| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype) { get; } | 指示数据类型是否包含多个值 |
-| [Name](../../aspose.email.mapi/propertydescriptor/name) { get; } | 获取标识属性的字符串。 |
-| [PropertySet](../../aspose.email.mapi/pidlidpropertydescriptor/propertyset) { get; } | 标识一组具有相似用途的属性的 GUID。 |
+| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname/) { get; } | 获取属性的规范名称，如 [MS-OXPROPS] 所示。前缀指示属性的标识方式：`PidLid` 通过属性集内的数值 ID，`PidName` 通过属性集内的字符串名称，`PidTag` 通过固定的 16 位 ID。 |
+| [DataType](../../aspose.email.mapi/propertydescriptor/datatype/) { get; } | 获取属性值的数据类型。 |
+| [LongId](../../aspose.email.mapi/pidlidpropertydescriptor/longid/) { get; } | 获取属性在其属性集内的数值 ID（LID）。 |
+| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype/) { get; } | 获取指示属性是否为多值的值。 |
+| [Name](../../aspose.email.mapi/propertydescriptor/name/) { get; } | 获取属性的别名，例如 `PR_SUBJECT`，或已命名属性的名称。 |
+| [PropertySet](../../aspose.email.mapi/pidlidpropertydescriptor/propertyset/) { get; } | 获取属性所属属性集的 GUID。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| override [Equals](../../aspose.email.mapi/pidlidpropertydescriptor/equals#equals_1)(object) | 判断指定的 System.Object 是否等于当前的 System.Object. |
-| override [Equals](../../aspose.email.mapi/pidlidpropertydescriptor/equals#equals)(PropertyDescriptor) | 表示当前对象是否等于另一个同类型的对象。 |
-| override [GetHashCode](../../aspose.email.mapi/pidlidpropertydescriptor/gethashcode)() | 用作类型的哈希函数。 |
-| override [ToString](../../aspose.email.mapi/pidlidpropertydescriptor/tostring)() | 返回一个表示属性描述的字符串。 |
-| [operator ==](../../aspose.email.mapi/pidlidpropertydescriptor/op_equality) | 判断指定的对象是否相等。 |
-| [operator !=](../../aspose.email.mapi/pidlidpropertydescriptor/op_inequality) | 判断指定的对象是否不相等。 |
+| override [Equals](../../aspose.email.mapi/pidlidpropertydescriptor/equals/#equals_1)(object) | 确定指定的对象是否等于此描述符。 |
+| override [Equals](../../aspose.email.mapi/pidlidpropertydescriptor/equals/#equals)(PropertyDescriptor) | 确定指定的描述符是否描述相同的属性。 |
+| override [GetHashCode](../../aspose.email.mapi/pidlidpropertydescriptor/gethashcode/)() | 返回描述符的哈希码。 |
+| override [ToString](../../aspose.email.mapi/pidlidpropertydescriptor/tostring/)() | 返回描述属性的字符串，采用 [`Parse`](../propertydescriptor/parse/) 可接受的形式。 |
+| [operator ==](../../aspose.email.mapi/pidlidpropertydescriptor/op_equality/) | 确定指定的对象是否相互相等。 |
+| [operator !=](../../aspose.email.mapi/pidlidpropertydescriptor/op_inequality/) | 确定指定的对象是否相互不相等。 |
 
-### 也可以看看
+## 备注
 
-* class [PropertyDescriptor](../propertydescriptor)
-* 命名空间 [Aspose.Email.Mapi](../../aspose.email.mapi)
-* 部件 [Aspose.Email](../../)
+命名属性没有固定的标签：它通过属性集的 GUID（例如 `PSETID_Appointment`）以及其中的 ID 来标识。将描述符传递给 [`SetProperty`](../mapipropertycontainer/setproperty/) 或 [`GetProperty`](../mapipropertycontainer/getproperty/)，标签会为您解析。对于通过字符串名称标识的属性，请使用 [`PidNamePropertyDescriptor`](../pidnamepropertydescriptor/)，对于已标记的属性，请使用 [`PidTagPropertyDescriptor`](../pidtagpropertydescriptor/)。已知属性的描述符在 [`KnownPropertyList`](../knownpropertylist/) 中定义。
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### 另请参见
+
+* class [PropertyDescriptor](../propertydescriptor/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

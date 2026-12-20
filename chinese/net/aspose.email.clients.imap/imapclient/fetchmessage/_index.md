@@ -1,9 +1,9 @@
 ---
-title: FetchMessage
-second_title: Aspose.Email for .NET API 参考
-description: 获取消息
+title: "ImapClient.FetchMessage"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "ImapClient 方法。获取消息"
 type: docs
-weight: 650
+weight: 660
 url: /zh/net/aspose.email.clients.imap/imapclient/fetchmessage/
 ---
 ## FetchMessage(IConnection, int) {#fetchmessage}
@@ -14,22 +14,22 @@ url: /zh/net/aspose.email.clients.imap/imapclient/fetchmessage/
 public MailMessage FetchMessage(IConnection connection, int sequenceNumber)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
 
 ### 返回值
 
-[`MailMessage`](../../../aspose.email/mailmessage)表示电子邮件 message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -41,23 +41,23 @@ public MailMessage FetchMessage(IConnection connection, int sequenceNumber)
 public MailMessage FetchMessage(IConnection connection, int sequenceNumber, bool ignoreAttachment)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| ignoreAttachment | Boolean | 定义是否不应加载附件的值。 如果设置为`真的`，则只获取邮件标题、邮件正文和附件信息。 未加载附件内容 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| ignoreAttachment | 布尔 | 一个定义是否不加载附件的值。如果设置为 `true`，则仅获取消息头、消息体和附件信息。附件内容不被加载 |
 
 ### 返回值
 
-[`MailMessage`](../../../aspose.email/mailmessage)表示电子邮件 message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -69,20 +69,20 @@ public MailMessage FetchMessage(IConnection connection, int sequenceNumber, bool
 public MailMessage FetchMessage(int sequenceNumber)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
+| sequenceNumber | Int32 | 消息的序列号 |
 
 ### 返回值
 
-[`MailMessage`](../../../aspose.email/mailmessage)表示电子邮件 message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -94,21 +94,21 @@ public MailMessage FetchMessage(int sequenceNumber)
 public MailMessage FetchMessage(int sequenceNumber, bool ignoreAttachment)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| ignoreAttachment | Boolean | 定义是否不应加载附件的值。 如果设置为`真的`，则只获取邮件标题、邮件正文和附件信息。 未加载附件内容 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| ignoreAttachment | 布尔 | 一个定义是否不加载附件的值。如果设置为 `true`，则仅获取消息头、消息体和附件信息。附件内容不被加载 |
 
 ### 返回值
 
-[`MailMessage`](../../../aspose.email/mailmessage)表示电子邮件 message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -120,22 +120,22 @@ public MailMessage FetchMessage(int sequenceNumber, bool ignoreAttachment)
 public MailMessage FetchMessage(IConnection connection, string uniqueId)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一id |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
 
 ### 返回值
 
-[`MailMessage`](../../../aspose.email/mailmessage)表示电子邮件 message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -147,19 +147,19 @@ public MailMessage FetchMessage(IConnection connection, string uniqueId)
 public MailMessage FetchMessage(string uniqueId)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一id |
+| uniqueId | 字符串 | 消息的唯一标识符 |
 
 ### 返回值
 
-[`MailMessage`](../../../aspose.email/mailmessage)表示电子邮件 message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### 也可以看看
+### 另请参见
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* 命名空间 [Aspose.Email.Clients.Imap](../../imapclient)
-* 部件 [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,9 +1,9 @@
 ---
-title: ImapMessageInfo
-second_title: Aspose.Email for .NET API 参考
-description: 表示一个 Imap 消息对象
+title: "类 ImapMessageInfo"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Aspose.Email.Clients.Imap.ImapMessageInfo 类。表示一个 Imap 消息对象"
 type: docs
-weight: 16370
+weight: 15180
 url: /zh/net/aspose.email.clients.imap/imapmessageinfo/
 ---
 ## ImapMessageInfo class
@@ -14,50 +14,50 @@ url: /zh/net/aspose.email.clients.imap/imapmessageinfo/
 public sealed class ImapMessageInfo : MessageInfoBase
 ```
 
-## 特性
+## 属性
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [Answered](../../aspose.email.clients.imap/imapmessageinfo/answered) { get; } | 获取一个值，该值指示 Flags 属性是否包含 Answered 标志。 |
-| virtual [Bcc](../../aspose.email.clients/messageinfobase/bcc) { get; } | 获取电子邮件的密件抄送。 |
-| virtual [CC](../../aspose.email.clients/messageinfobase/cc) { get; } | 获取电子邮件的抄送。 |
-| [ConversationId](../../aspose.email.clients.imap/imapmessageinfo/conversationid) { get; } | 获取一个表示对话 id 的值。 |
-| virtual [Date](../../aspose.email.clients/messageinfobase/date) { get; } | 始发日期指定邮件创建者指示 邮件已完成并准备好进入邮件传递系统的日期和时间。 例如，这可能是用户在应用程序中按下“发送”或“提交”按钮的时间。 在任何情况下，它都不是专门用于传达消息实际传输的时间， 但而是消息的人或其他创建者将消息放入最终形式的时间， 准备好传输。 （例如，未连接到网络的便携式计算机用户可能会排队等待传递的消息。 发起日期旨在包含用户排队消息的日期和时间， 不是用户连接到网络发送消息的时间。） |
-| [Deleted](../../aspose.email.clients.imap/imapmessageinfo/deleted) { get; } | 获取一个值，该值指示 Flags 属性是否包含 Deleted 标志。 |
-| [Draft](../../aspose.email.clients.imap/imapmessageinfo/draft) { get; } | 获取一个值，该值指示 Flags 属性是否包含 Draft 标志。 |
-| [ExtraParameters](../../aspose.email.clients.imap/imapmessageinfo/extraparameters) { get; } | 获取消息的额外参数。 |
-| [Flagged](../../aspose.email.clients.imap/imapmessageinfo/flagged) { get; } | 获取一个值，该值指示 Flags 属性是否包含Flagged 标志。 |
-| [Flags](../../aspose.email.clients.imap/imapmessageinfo/flags) { get; } | 获取消息标志。 |
-| [From](../../aspose.email.clients/messageinfobase/from) { get; } | 获取此消息的作者列表。 |
-| [Headers](../../aspose.email.clients/messageinfobase/headers) { get; } | 获取电子邮件的标题。 |
-| [InternalDate](../../aspose.email.clients.imap/imapmessageinfo/internaldate) { get; } | 服务器上消息的内部日期和时间。 这不是 [RFC-2822] 标头中的日期和时间，而是反映收到消息的日期和时间。 - 对于通过 [SMTP] 传递的消息，这应该是由 [SMTP] 定义的消息最终传递的日期和时间。 - 对于由 IMAP4rev1 COPY 命令传递的消息，这应该是源消息的内部日期和时间。 - 对于由 IMAP4rev1 APPEND 命令传递的消息，这应该是指定的日期和时间在 APPEND 命令描述中。 - 所有其他情况均由实现定义。 |
-| [IsRead](../../aspose.email.clients.imap/imapmessageinfo/isread) { get; } | 获取一个值，该值指示 Flags 属性是否包含读取标志。 |
-| [ListUnsubscribe](../../aspose.email.clients/messageinfobase/listunsubscribe) { get; } | List-Unsubscribe 字段描述了直接取消订阅用户（从列表中删除他们）的命令（最好使用邮件）。 有关更多详细信息，请参阅 https://tools.ietf.org/html/rfc2369 |
-| [MessageId](../../aspose.email.clients/messageinfobase/messageid) { get; } | 获取消息 ID。 |
-| [ModificationSequence](../../aspose.email.clients.imap/imapmessageinfo/modificationsequence) { get; } | 获取此消息的修改顺序。 查看更多：https://tools.ietf.org/html/rfc7162 |
-| [ParentFolder](../../aspose.email.clients.imap/imapmessageinfo/parentfolder) { get; } | 获取 message 的父文件夹 |
-| virtual [Properties](../../aspose.email.clients/messageinfobase/properties) { get; } | 获取 mapi 属性。 |
-| [Recent](../../aspose.email.clients.imap/imapmessageinfo/recent) { get; } | 获取一个值，该值指示 Flags 属性是否包含Recent 标志。 |
-| [ReplyTo](../../aspose.email.clients/messageinfobase/replyto) { get; } | 获取应接收对此消息的回复的地址列表。 |
-| [Sender](../../aspose.email.clients/messageinfobase/sender) { get; } | 获取此消息的发件人。 |
-| [SequenceNumber](../../aspose.email.clients.imap/imapmessageinfo/sequencenumber) { get; } | 获取消息序列号。 |
-| [Size](../../aspose.email.clients/messageinfobase/size) { get; } | 获取电子邮件的大小。 |
-| [Subject](../../aspose.email.clients/messageinfobase/subject) { get; } | 获取电子邮件的主题。 |
-| virtual [To](../../aspose.email.clients/messageinfobase/to) { get; } | 获取电子邮件的接收者。 |
-| [UniqueId](../../aspose.email.clients.imap/imapmessageinfo/uniqueid) { get; } | 获取消息的唯一 ID。 |
+| [Answered](../../aspose.email.clients.imap/imapmessageinfo/answered/) { get; } | 获取一个值，指示 Flags 属性是否包含 Answered 标志。 |
+| virtual [Bcc](../../aspose.email.clients/messageinfobase/bcc/) { get; } | 获取 E-Mail 消息的密送（Blind Carbon Copy）。 |
+| virtual [CC](../../aspose.email.clients/messageinfobase/cc/) { get; } | 获取 E-Mail 消息的抄送（CC）。 |
+| [ConversationId](../../aspose.email.clients.imap/imapmessageinfo/conversationid/) { get; } | 获取一个值，指示会话 ID。 |
+| virtual [Date](../../aspose.email.clients/messageinfobase/date/) { get; } | 原始日期指定了消息创建者标记消息已完成并准备进入邮件投递系统的日期和时间。例如，这可能是用户在应用程序中点击 "send" 或 "submit" 按钮的时间。无论如何，它并不旨在表示消息实际传输的时间，而是表示人类或其他创建者将消息置于最终形式、准备传输的时间。（例如，未连接网络的便携电脑用户可能会将消息排队等待发送。原始日期应包含用户排队发送消息的日期和时间，而不是用户连接网络发送消息的时间。） |
+| [Deleted](../../aspose.email.clients.imap/imapmessageinfo/deleted/) { get; } | 获取一个值，指示 Flags 属性是否包含 Deleted 标志。 |
+| [Draft](../../aspose.email.clients.imap/imapmessageinfo/draft/) { get; } | 获取一个值，指示 Flags 属性是否包含 Draft 标志。 |
+| [ExtraParameters](../../aspose.email.clients.imap/imapmessageinfo/extraparameters/) { get; } | 获取消息的额外参数。 |
+| [Flagged](../../aspose.email.clients.imap/imapmessageinfo/flagged/) { get; } | 获取一个值，指示 Flags 属性是否包含 Flagged 标志。 |
+| [Flags](../../aspose.email.clients.imap/imapmessageinfo/flags/) { get; } | 获取消息标志。 |
+| [From](../../aspose.email.clients/messageinfobase/from/) { get; } | 获取此消息的作者列表。 |
+| [Headers](../../aspose.email.clients/messageinfobase/headers/) { get; } | 获取 E-Mail 消息的标题（Headers）。 |
+| [InternalDate](../../aspose.email.clients.imap/imapmessageinfo/internaldate/) { get; } | 服务器上消息的内部日期和时间。这不是 [RFC-2822] 头部中的日期和时间，而是反映消息何时被接收的日期和时间。- 对于通过 [SMTP] 递送的消息，这应该是根据 [SMTP] 定义的消息最终递送的日期和时间。- 对于通过 IMAP4rev1 COPY 命令递送的消息，这应该是源消息的内部日期和时间。- 对于通过 IMAP4rev1 APPEND 命令递送的消息，这应该是 APPEND 命令描述中指定的日期和时间。- 其他所有情况均由实现定义。 |
+| [IsRead](../../aspose.email.clients.imap/imapmessageinfo/isread/) { get; } | 获取一个值，指示 Flags 属性是否包含 Read 标志。 |
+| [ListUnsubscribe](../../aspose.email.clients/messageinfobase/listunsubscribe/) { get; } | List-Unsubscribe 字段描述了用于直接退订用户（将其从列表中移除）的命令（最好使用邮件）。更多详情请参见 https://tools.ietf.org/html/rfc2369 |
+| [MessageId](../../aspose.email.clients/messageinfobase/messageid/) { get; } | 获取消息 ID。 |
+| [ModificationSequence](../../aspose.email.clients.imap/imapmessageinfo/modificationsequence/) { get; } | 获取此消息的修改序列。更多信息请参见：https://tools.ietf.org/html/rfc7162 |
+| [ParentFolder](../../aspose.email.clients.imap/imapmessageinfo/parentfolder/) { get; } | 获取消息的父文件夹。 |
+| virtual [Properties](../../aspose.email.clients/messageinfobase/properties/) { get; } | 获取 MAPI 属性。 |
+| [Recent](../../aspose.email.clients.imap/imapmessageinfo/recent/) { get; } | 获取一个值，指示 Flags 属性是否包含 Recent 标志。 |
+| [ReplyTo](../../aspose.email.clients/messageinfobase/replyto/) { get; } | 获取应对该消息进行回复的地址列表。 |
+| [Sender](../../aspose.email.clients/messageinfobase/sender/) { get; } | 获取此消息的发件人。 |
+| [SequenceNumber](../../aspose.email.clients.imap/imapmessageinfo/sequencenumber/) { get; } | 获取消息的序列号。 |
+| [Size](../../aspose.email.clients/messageinfobase/size/) { get; } | 获取电子邮件消息的大小。 |
+| [Subject](../../aspose.email.clients/messageinfobase/subject/) { get; } | 获取电子邮件消息的主题。 |
+| virtual [To](../../aspose.email.clients/messageinfobase/to/) { get; } | 获取电子邮件消息的收件人。 |
+| [UniqueId](../../aspose.email.clients.imap/imapmessageinfo/uniqueid/) { get; } | 获取消息的唯一 ID。 |
 
 ## 方法
 
-| 姓名 | 描述 |
+| 名称 | 描述 |
 | --- | --- |
-| [ContainsKeyword](../../aspose.email.clients.imap/imapmessageinfo/containskeyword)(string) | 获取一个值，该值指示 Flags 属性是否包含关键字标志。 |
-| virtual [Dispose](../../aspose.email.clients/messageinfobase/dispose)() | 执行与释放、释放或重置非托管资源相关的任务。 |
-| override [ToString](../../aspose.email.clients.imap/imapmessageinfo/tostring)() | 返回代表当前对象的字符串。 |
+| [ContainsKeyword](../../aspose.email.clients.imap/imapmessageinfo/containskeyword/)(string) | 获取一个值，指示 Flags 属性是否包含 Keyword 标志。 |
+| virtual [Dispose](../../aspose.email.clients/messageinfobase/dispose/)() | 执行与释放、解除或重置非托管资源相关的任务。 |
+| override [ToString](../../aspose.email.clients.imap/imapmessageinfo/tostring/)() | 返回表示当前对象的字符串。 |
 
-### 也可以看看
+### 另请参见
 
-* class [MessageInfoBase](../../aspose.email.clients/messageinfobase)
-* 命名空间 [Aspose.Email.Clients.Imap](../../aspose.email.clients.imap)
-* 部件 [Aspose.Email](../../)
+* class [MessageInfoBase](../../aspose.email.clients/messageinfobase/)
+* namespace [Aspose.Email.Clients.Imap](../../aspose.email.clients.imap/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

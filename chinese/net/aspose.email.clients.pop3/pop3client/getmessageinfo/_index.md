@@ -1,7 +1,7 @@
 ---
-title: GetMessageInfo
-second_title: Aspose.Email for .NET API 参考
-description: 获取该消息的信息
+title: "Pop3Client.GetMessageInfo"
+second_title: "Aspose.Email 的 .NET API 参考"
+description: "Pop3Client 方法。获取该消息的信息。"
 type: docs
 weight: 230
 url: /zh/net/aspose.email.clients.pop3/pop3client/getmessageinfo/
@@ -15,24 +15,24 @@ public Pop3MessageInfo GetMessageInfo(IConnection connection, string uniqueId,
     Pop3ListFields fields)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识 |
-| fields | Pop3ListFields | 我们想要得到的字段 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 字段 | Pop3ListFields | 我们想获取的字段 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -44,22 +44,22 @@ Pop3MessageInfo
 public Pop3MessageInfo GetMessageInfo(IConnection connection, string uniqueId)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| uniqueId | String | 消息的唯一标识 |
+| 连接 | IConnection | 与服务器的连接 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -71,20 +71,20 @@ Pop3MessageInfo
 public Pop3MessageInfo GetMessageInfo(string uniqueId)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,22 +96,22 @@ Pop3MessageInfo
 public Pop3MessageInfo GetMessageInfo(string uniqueId, Pop3ListFields fields)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| uniqueId | String | 消息的唯一标识 |
-| fields | Pop3ListFields | 我们想要得到的字段 |
+| uniqueId | 字符串 | 消息的唯一标识符 |
+| 字段 | Pop3ListFields | 我们想获取的字段 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -124,24 +124,24 @@ public Pop3MessageInfo GetMessageInfo(IConnection connection, int sequenceNumber
     Pop3ListFields fields)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
-| fields | Pop3ListFields | 我们想要得到的字段 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 字段 | Pop3ListFields | 我们想获取的字段 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -153,22 +153,22 @@ Pop3MessageInfo
 public Pop3MessageInfo GetMessageInfo(IConnection connection, int sequenceNumber)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| connection | IConnection | 连接到服务器 |
-| sequenceNumber | Int32 | 消息的序号 |
+| 连接 | IConnection | 与服务器的连接 |
+| sequenceNumber | Int32 | 消息的序列号 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -180,20 +180,20 @@ Pop3MessageInfo
 public Pop3MessageInfo GetMessageInfo(int sequenceNumber)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
+| sequenceNumber | Int32 | 消息的序列号 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -205,21 +205,21 @@ Pop3MessageInfo
 public Pop3MessageInfo GetMessageInfo(int sequenceNumber, Pop3ListFields fields)
 ```
 
-| 范围 | 类型 | 描述 |
+| 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sequenceNumber | Int32 | 消息的序号 |
-| fields | Pop3ListFields | 我们想要得到的字段 |
+| sequenceNumber | Int32 | 消息的序列号 |
+| 字段 | Pop3ListFields | 我们想获取的字段 |
 
 ### 返回值
 
 Pop3MessageInfo
 
-### 也可以看看
+### 另请参见
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* 命名空间 [Aspose.Email.Clients.Pop3](../../pop3client)
-* 部件 [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+
