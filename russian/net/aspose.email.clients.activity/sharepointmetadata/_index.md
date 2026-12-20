@@ -1,14 +1,14 @@
 ---
-title: SharePointMetadata
-second_title: Справочник по Aspose.Email для .NET API
-description: Описывает метаданные о документе в SharePoint или OneDrive для бизнеса содержащем конфиденциальную информацию.
+title: "Класс SharePointMetadata"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Clients.Activity.SharePointMetadata. Описывает метаданные документа в SharePoint или OneDrive for Business, содержащего конфиденциальную информацию"
 type: docs
-weight: 2770
+weight: 1360
 url: /ru/net/aspose.email.clients.activity/sharepointmetadata/
 ---
 ## SharePointMetadata class
 
-Описывает метаданные о документе в SharePoint или OneDrive для бизнеса, содержащем конфиденциальную информацию.
+Описывает метаданные документа в SharePoint или OneDrive for Business, содержащего конфиденциальную информацию.
 
 ```csharp
 public class SharePointMetadata
@@ -18,27 +18,27 @@ public class SharePointMetadata
 
 | Имя | Описание |
 | --- | --- |
-| [SharePointMetadata](sharepointmetadata)() | Конструктор по умолчанию. |
+| [SharePointMetadata](sharepointmetadata/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [DocumentLastModifier](../../aspose.email.clients.activity/sharepointmetadata/documentlastmodifier) { get; set; } | Пользователь, который последним изменил документ. Обязательно: Yes |
-| [DocumentSharer](../../aspose.email.clients.activity/sharepointmetadata/documentsharer) { get; set; } | Пользователь, который последним изменил общий доступ к документу. Обязательно: Да |
-| [FileName](../../aspose.email.clients.activity/sharepointmetadata/filename) { get; set; } | Имя пути. Обязательно: Да |
-| [FileOwner](../../aspose.email.clients.activity/sharepointmetadata/fileowner) { get; set; } | Владелец документа. Обязательно: Да |
-| [FilePathUrl](../../aspose.email.clients.activity/sharepointmetadata/filepathurl) { get; set; } | URL-адрес документа Обязательно: Да |
-| [From](../../aspose.email.clients.activity/sharepointmetadata/from) { get; set; } | Пользователь, инициировавший событие. Это будет либо FileOwner, LastModifier, либо LastSharer. Обязательно: Yes |
-| [itemCreationTime](../../aspose.email.clients.activity/sharepointmetadata/itemcreationtime) { get; set; } | Отметка даты и времени в формате UTC, когда событие было зарегистрировано. Обязательно: Yes |
-| [LastModifiedTime](../../aspose.email.clients.activity/sharepointmetadata/lastmodifiedtime) { get; set; } | Временная метка в формате UTC для даты последнего изменения документа. Обязательно: Yes |
-| [SiteCollectionGuid](../../aspose.email.clients.activity/sharepointmetadata/sitecollectionguid) { get; set; } | GUID семейства веб-сайтов. Обязательно: Yes |
-| [SiteCollectionUrl](../../aspose.email.clients.activity/sharepointmetadata/sitecollectionurl) { get; set; } | Имя сайта SharePoint. Обязательно: Да |
-| [UniqueId](../../aspose.email.clients.activity/sharepointmetadata/uniqueid) { get; set; } | GUID, идентифицирующий файл. Обязательно: Да |
+| [DocumentLastModifier](../../aspose.email.clients.activity/sharepointmetadata/documentlastmodifier/) { get; set; } | Пользователь, последний изменивший документ. Обязательно: Да |
+| [DocumentSharer](../../aspose.email.clients.activity/sharepointmetadata/documentsharer/) { get; set; } | Пользователь, последний изменивший настройки совместного доступа к документу. Обязательно: Да |
+| [FileName](../../aspose.email.clients.activity/sharepointmetadata/filename/) { get; set; } | Имя пути. Обязательно: Да |
+| [FileOwner](../../aspose.email.clients.activity/sharepointmetadata/fileowner/) { get; set; } | Владелец документа. Обязательно: Да |
+| [FilePathUrl](../../aspose.email.clients.activity/sharepointmetadata/filepathurl/) { get; set; } | URL документа. Обязательно: Да |
+| [From](../../aspose.email.clients.activity/sharepointmetadata/from/) { get; set; } | Пользователь, инициировавший событие. Это может быть FileOwner, LastModifier или LastSharer. Обязательно: Да |
+| [itemCreationTime](../../aspose.email.clients.activity/sharepointmetadata/itemcreationtime/) { get; set; } | Дата и время в UTC, когда событие было зафиксировано. Обязательно: Да |
+| [LastModifiedTime](../../aspose.email.clients.activity/sharepointmetadata/lastmodifiedtime/) { get; set; } | Метка времени в UTC, когда документ был последним изменён. Обязательно: Да |
+| [SiteCollectionGuid](../../aspose.email.clients.activity/sharepointmetadata/sitecollectionguid/) { get; set; } | GUID коллекции сайтов. Обязательно: Да |
+| [SiteCollectionUrl](../../aspose.email.clients.activity/sharepointmetadata/sitecollectionurl/) { get; set; } | Имя сайта SharePoint. Обязательно: Да |
+| [UniqueId](../../aspose.email.clients.activity/sharepointmetadata/uniqueid/) { get; set; } | GUID, идентифицирующий файл. Обязательно: Да |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Activity](../../aspose.email.clients.activity)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Activity](../../aspose.email.clients.activity/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

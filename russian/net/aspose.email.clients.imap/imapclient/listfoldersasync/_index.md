@@ -1,9 +1,9 @@
 ---
-title: ListFoldersAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает список папок в почтовом ящике
+title: "ImapClient.ListFoldersAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает список папок в почтовом ящике"
 type: docs
-weight: 840
+weight: 850
 url: /ru/net/aspose.email.clients.imap/imapclient/listfoldersasync/
 ---
 ## ListFoldersAsync(IConnection) {#listfoldersasync_1}
@@ -20,15 +20,15 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -47,15 +47,15 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -70,19 +70,19 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, b
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,14 +96,14 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync()
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -121,14 +121,14 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -142,18 +142,18 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(bool loadFullInfo)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -168,18 +168,18 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -196,19 +196,19 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -224,22 +224,22 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папке должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| options | ListFoldersOptions | Варианты работы |
-| returnOptions | ListFoldersReturnOptions | Варианты возврата для операции |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| options | ListFoldersOptions | Параметры операции |
+| returnOptions | ListFoldersReturnOptions | Параметры возврата для операции |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -256,23 +256,23 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папке должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| options | ListFoldersOptions | Варианты работы |
-| returnOptions | ListFoldersReturnOptions | Варианты возврата для операции |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| options | ListFoldersOptions | Параметры операции |
+| returnOptions | ListFoldersReturnOptions | Параметры возврата для операции |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -288,19 +288,19 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -317,19 +317,19 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -345,20 +345,20 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, b
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -372,18 +372,18 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(CancellationToken token)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -398,18 +398,18 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, Canc
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -423,19 +423,19 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(bool loadFullInfo, Cancel
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -451,19 +451,19 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -480,20 +480,20 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -509,23 +509,23 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(string parentFolder, bool
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папке должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| options | ListFoldersOptions | Варианты работы |
-| returnOptions | ListFoldersReturnOptions | Варианты возврата для операции |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| options | ListFoldersOptions | Параметры операции |
+| returnOptions | ListFoldersReturnOptions | Параметры возврата для операции |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -543,23 +543,23 @@ public Task<ImapFolderInfoCollection> ListFoldersAsync(IConnection connection, s
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папке должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| options | ListFoldersOptions | Варианты работы |
-| returnOptions | ListFoldersReturnOptions | Варианты возврата для операции |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| options | ListFoldersOptions | Параметры операции |
+| returnOptions | ListFoldersReturnOptions | Параметры возврата для операции |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

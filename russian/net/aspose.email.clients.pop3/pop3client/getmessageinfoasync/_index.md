@@ -1,14 +1,14 @@
 ---
-title: GetMessageInfoAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает информацию для этого сообщения
+title: "Pop3Client.GetMessageInfoAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Pop3Client. Получает информацию об этом сообщении"
 type: docs
 weight: 240
 url: /ru/net/aspose.email.clients.pop3/pop3client/getmessageinfoasync/
 ---
 ## GetMessageInfoAsync(IConnection, string, Pop3ListFields) {#getmessageinfoasync_5}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string uniqueId, 
@@ -19,26 +19,26 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, string) {#getmessageinfoasync_4}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string uniqueId)
@@ -51,21 +51,21 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string 
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(string) {#getmessageinfoasync_12}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId)
@@ -77,20 +77,20 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(string, Pop3ListFields) {#getmessageinfoasync_13}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId, Pop3ListFields fields)
@@ -99,25 +99,25 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId, Pop3ListFields
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, int, Pop3ListFields) {#getmessageinfoasync_1}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int sequenceNumber, 
@@ -127,27 +127,27 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int seq
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, int) {#getmessageinfoasync}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int sequenceNumber)
@@ -156,25 +156,25 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int seq
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(int) {#getmessageinfoasync_8}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber)
@@ -182,24 +182,24 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(int, Pop3ListFields) {#getmessageinfoasync_9}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber, Pop3ListFields fields)
@@ -207,26 +207,26 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber, Pop3ListFie
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, string, Pop3ListFields, CancellationToken) {#getmessageinfoasync_6}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string uniqueId, 
@@ -237,27 +237,27 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, string, CancellationToken) {#getmessageinfoasync_7}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string uniqueId, 
@@ -268,25 +268,25 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, string 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(string, CancellationToken) {#getmessageinfoasync_15}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId, CancellationToken token)
@@ -295,24 +295,24 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId, CancellationTo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(string, Pop3ListFields, CancellationToken) {#getmessageinfoasync_14}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId, Pop3ListFields fields, 
@@ -322,26 +322,26 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(string uniqueId, Pop3ListFields
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, int, Pop3ListFields, CancellationToken) {#getmessageinfoasync_2}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int sequenceNumber, 
@@ -351,28 +351,28 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int seq
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(IConnection, int, CancellationToken) {#getmessageinfoasync_3}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int sequenceNumber, 
@@ -382,26 +382,26 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(IConnection connection, int seq
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(int, CancellationToken) {#getmessageinfoasync_11}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber, CancellationToken token)
@@ -409,25 +409,25 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber, Cancellatio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageInfoAsync(int, Pop3ListFields, CancellationToken) {#getmessageinfoasync_10}
 
-Получает информацию для этого сообщения
+Получает информацию об этом сообщении
 
 ```csharp
 public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber, Pop3ListFields fields, 
@@ -436,20 +436,20 @@ public Task<Pop3MessageInfo> GetMessageInfoAsync(int sequenceNumber, Pop3ListFie
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fields | Pop3ListFields | Поля, которые мы хотим получить |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| поля | Pop3ListFields | Поля, которые мы хотим получить |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MessageInfo](../../pop3messageinfo)
-* enum [Pop3ListFields](../../pop3listfields)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MessageInfo](../../pop3messageinfo/)
+* enum [Pop3ListFields](../../pop3listfields/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

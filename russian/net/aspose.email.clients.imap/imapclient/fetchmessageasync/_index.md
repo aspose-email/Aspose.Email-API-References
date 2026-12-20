@@ -1,9 +1,9 @@
 ---
-title: FetchMessageAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает сообщение
+title: "ImapClient.FetchMessageAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает сообщение"
 type: docs
-weight: 660
+weight: 670
 url: /ru/net/aspose.email.clients.imap/imapclient/fetchmessageasync/
 ---
 ## FetchMessageAsync(IConnection, int) {#fetchmessageasync}
@@ -17,19 +17,19 @@ public Task<MailMessage> FetchMessageAsync(IConnection connection, int sequenceN
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -45,20 +45,20 @@ public Task<MailMessage> FetchMessageAsync(IConnection connection, int sequenceN
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| ignoreAttachment | Boolean | Значение, определяющее, следует ли загружать вложения. Если установлено значение`истинный` , то извлекаются только заголовки сообщений, тело сообщения и информация о вложениях. Содержимое вложения не загружено |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| ignoreAttachment | Boolean | Значение, определяющее, следует ли не загружать вложения. Если оно установлено в `true`, то загружаются только заголовки сообщения, тело сообщения и информация о вложениях. Содержимое вложения не загружается |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -72,18 +72,18 @@ public Task<MailMessage> FetchMessageAsync(int sequenceNumber)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -97,19 +97,19 @@ public Task<MailMessage> FetchMessageAsync(int sequenceNumber, bool ignoreAttach
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| ignoreAttachment | Boolean | Значение, определяющее, следует ли загружать вложения. Если установлено значение`истинный` , то извлекаются только заголовки сообщений, тело сообщения и информация о вложениях. Содержимое вложения не загружено |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| ignoreAttachment | Boolean | Значение, определяющее, следует ли не загружать вложения. Если оно установлено в `true`, то загружаются только заголовки сообщения, тело сообщения и информация о вложениях. Содержимое вложения не загружается |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -128,15 +128,15 @@ public Task<MailMessage> FetchMessageAsync(IConnection connection, string unique
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -154,14 +154,14 @@ public Task<MailMessage> FetchMessageAsync(string uniqueId)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -177,20 +177,20 @@ public Task<MailMessage> FetchMessageAsync(IConnection connection, int sequenceN
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -206,21 +206,21 @@ public Task<MailMessage> FetchMessageAsync(IConnection connection, int sequenceN
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| ignoreAttachment | Boolean | Значение, определяющее, следует ли загружать вложения. Если установлено значение`истинный` , то извлекаются только заголовки сообщений, тело сообщения и информация о вложениях. Содержимое вложения не загружено |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| ignoreAttachment | Boolean | Значение, определяющее, следует ли не загружать вложения. Если оно установлено в `true`, то загружаются только заголовки сообщения, тело сообщения и информация о вложениях. Содержимое вложения не загружается |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -234,19 +234,19 @@ public Task<MailMessage> FetchMessageAsync(int sequenceNumber, CancellationToken
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -261,20 +261,20 @@ public Task<MailMessage> FetchMessageAsync(int sequenceNumber, bool ignoreAttach
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| ignoreAttachment | Boolean | Значение, определяющее, следует ли загружать вложения. Если установлено значение`истинный` , то извлекаются только заголовки сообщений, тело сообщения и информация о вложениях. Содержимое вложения не загружено |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| ignoreAttachment | Boolean | Значение, определяющее, следует ли не загружать вложения. Если оно установлено в `true`, то загружаются только заголовки сообщения, тело сообщения и информация о вложениях. Содержимое вложения не загружается |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -291,19 +291,19 @@ public Task<MailMessage> FetchMessageAsync(IConnection connection, string unique
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -318,17 +318,17 @@ public Task<MailMessage> FetchMessageAsync(string uniqueId, CancellationToken to
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

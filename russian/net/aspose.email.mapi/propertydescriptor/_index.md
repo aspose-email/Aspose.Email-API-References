@@ -1,46 +1,50 @@
 ---
-title: PropertyDescriptor
-second_title: Справочник по Aspose.Email для .NET API
-description: Класс содержит информацию об описании свойства.
+title: "Класс PropertyDescriptor"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.PropertyDescriptor. Базовый класс дескрипторов свойств, определяющий идентичность и тип данных свойства MAPI."
 type: docs
-weight: 19010
+weight: 17980
 url: /ru/net/aspose.email.mapi/propertydescriptor/
 ---
 ## PropertyDescriptor class
 
-Класс содержит информацию об описании свойства.
+Базовый класс дескрипторов свойств: идентичность и тип данных свойства MAPI.
 
 ```csharp
 public abstract class PropertyDescriptor : IEquatable<PropertyDescriptor>
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname) { get; } | Имя, используемое для ссылки на свойство в документации. Префикс канонического имени идентифицирует основные характеристики свойства для разработчика. Каноническая структура именования использует три категории, которые обозначаются следующими префиксами к имени канонического свойства: * Префикс PidLid: свойства, определяемые беззнаковым 32-битным числом вместе с набором свойств. * Префикс PidName: Свойства, определяемые строковым именем вместе с набором свойств. * Префикс PidTag: Свойства, определяемые 16-битной величиной без знака. |
-| [DataType](../../aspose.email.mapi/propertydescriptor/datatype) { get; } | Тип значения свойства, как описано в [MS-OXCDATA], указывающий тип значений, разрешенных для свойства. |
-| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype) { get; } | Указывает, содержит ли тип данных несколько значений |
-| [Name](../../aspose.email.mapi/propertydescriptor/name) { get; } | Получает строку, идентифицирующую свойство. |
-| static [Use8BitStringAsUnicode](../../aspose.email.mapi/propertydescriptor/use8bitstringasunicode) { get; set; } | Указывает, следует ли интерпретировать PropertyDataType.String8 как PropertyDataType.String |
+| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname/) { get; } | Получает каноническое имя свойства, как в [MS-OXPROPS]. Префикс указывает, как свойство идентифицируется: `PidLid` — по числовому идентификатору внутри набора свойств, `PidName` — по строковому имени внутри набора свойств, `PidTag` — по фиксированному 16‑битному идентификатору. |
+| [DataType](../../aspose.email.mapi/propertydescriptor/datatype/) { get; } | Получает тип данных значения свойства. |
+| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype/) { get; } | Получает значение, указывающее, является ли свойство многозначным. |
+| [Name](../../aspose.email.mapi/propertydescriptor/name/) { get; } | Получает альтернативное имя свойства, например `PR_SUBJECT`, или имя именованного свойства. |
+| static [Use8BitStringAsUnicode](../../aspose.email.mapi/propertydescriptor/use8bitstringasunicode/) { get; set; } | Получает или задает значение, указывающее, читаются ли значения `String8` (ANSI) как `String` (Unicode). По умолчанию `true`. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance#getinstance_4)(MapiProperty) | извлекает[`PropertyDescriptor`](../propertydescriptor) объект из MAPI property |
-| static [Parse](../../aspose.email.mapi/propertydescriptor/parse)(string) | Инициализирует новый экземпляр[`PropertyDescriptor`](../propertydescriptor) класс |
-| abstract [Equals](../../aspose.email.mapi/propertydescriptor/equals#equals)(PropertyDescriptor) | Указывает, равен ли текущий объект другому объекту того же типа. |
-| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance#getinstance_3)(long) | извлекает[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) объект |
-| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance#getinstance_2)(int, PropertyDataType) | извлекает[`PidTagPropertyDescriptor`](../pidtagpropertydescriptor) объект |
-| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance#getinstance)(long, PropertyDataType, Guid) | извлекает[`PidLidPropertyDescriptor`](../pidlidpropertydescriptor) объект |
-| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance#getinstance_1)(string, PropertyDataType, Guid) | извлекает[`PidNamePropertyDescriptor`](../pidnamepropertydescriptor) объект |
-| [operator ==](../../aspose.email.mapi/propertydescriptor/op_equality) | Определяет, равны ли указанные объекты друг другу. |
-| [operator !=](../../aspose.email.mapi/propertydescriptor/op_inequality) | Определяет, не равны ли указанные объекты друг другу. |
+| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance/#getinstance_4)(MapiProperty) | Получает дескриптор свойства MAPI. |
+| static [Parse](../../aspose.email.mapi/propertydescriptor/parse/)(string) | Создаёт дескриптор из его строковой формы, возвращаемой `ToString`, например `Tag:'PidTagSubject':0x37:String`. |
+| abstract [Equals](../../aspose.email.mapi/propertydescriptor/equals/#equals)(PropertyDescriptor) | Определяет, описывает ли указанный дескриптор то же свойство. |
+| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance/#getinstance_3)(long) | Получает дескриптор помеченного свойства по его тегу. |
+| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance/#getinstance_2)(int, PropertyDataType) | Получает дескриптор помеченного свойства по его идентификатору и типу данных. |
+| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance/#getinstance)(long, PropertyDataType, Guid) | Получает дескриптор именованного свойства по его числовому идентификатору (LID). |
+| static [GetInstance](../../aspose.email.mapi/propertydescriptor/getinstance/#getinstance_1)(string, PropertyDataType, Guid) | Получает дескриптор именованного свойства по его имени. |
+| [operator ==](../../aspose.email.mapi/propertydescriptor/op_equality/) | Определяет, равны ли указанные объекты друг другу. |
+| [operator !=](../../aspose.email.mapi/propertydescriptor/op_inequality/) | Определяет, не равны ли указанные объекты друг другу. |
 
-### Смотрите также
+## Замечания
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Используйте [`PidTagPropertyDescriptor`](../pidtagpropertydescriptor/) для помеченных свойств, а [`PidLidPropertyDescriptor`](../pidlidpropertydescriptor/) или [`PidNamePropertyDescriptor`](../pidnamepropertydescriptor/) — для именованных свойств. Описатели известных свойств определены в [`KnownPropertyList`](../knownpropertylist/).
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

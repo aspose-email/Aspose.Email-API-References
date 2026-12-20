@@ -1,14 +1,14 @@
 ---
-title: ListMessages
-second_title: Справочник по Aspose.Email для .NET API
-description: Список сообщений. Получает информацию для поиска message
+title: "ImapClient.ListMessages"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Список сообщений. Получает информацию для каждого сообщения"
 type: docs
-weight: 870
+weight: 880
 url: /ru/net/aspose.email.clients.imap/imapclient/listmessages/
 ---
 ## ListMessages(string, ImapListFields, int) {#listmessages_21}
 
-Список сообщений. Получает информацию для поиска message
+Список сообщений. Получает информацию для каждого сообщения
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(string folderName, ImapListFields fieldsList, 
@@ -23,25 +23,25 @@ public ImapMessageInfoCollection ListMessages(string folderName, ImapListFields 
 
 ### Возвращаемое значение
 
-Имапмессажеинфоколлекшн
+ImapMessageInfoCollection
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сообщения, помеченные как удаленные, не отображаются в списке.
+Обратите внимание, что сообщения, помеченные как удалённые, не отображаются в списке
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* enum [ImapListFields](../../imaplistfields)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* enum [ImapListFields](../../imaplistfields/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(IConnection, string, ImapListFields, int) {#listmessages_8}
 
-Список сообщений. Получает информацию для поиска message
+Список сообщений. Получает информацию для каждого сообщения
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(IConnection connection, string folderName, 
@@ -57,26 +57,26 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 
 ### Возвращаемое значение
 
-Имапмессажеинфоколлекшн
+ImapMessageInfoCollection
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сообщения, помеченные как удаленные, не отображаются в списке.
+Обратите внимание, что сообщения, помеченные как удалённые, не отображаются в списке
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [ImapListFields](../../imaplistfields)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [ImapListFields](../../imaplistfields/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(string, IEnumerable&lt;string&gt;) {#listmessages_26}
 
-Список сообщений. Получает информацию для поиска message
+Список сообщений. Получает информацию для каждого сообщения
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(string folderName, IEnumerable<string> uniqueIdLst)
@@ -85,28 +85,28 @@ public ImapMessageInfoCollection ListMessages(string folderName, IEnumerable<str
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| uniqueIdLst | IEnumerable`1 | Список уникальных идентификаторов для[`ImapMessageInfo`](../../imapmessageinfo) для получения с сервера. |
+| uniqueIdLst | IEnumerable`1 | Список UniqueId для [`ImapMessageInfo`](../../imapmessageinfo/) для получения с сервера. |
 
 ### Возвращаемое значение
 
-Имапмессажеинфоколлекшн
+ImapMessageInfoCollection
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сообщения, помеченные как удаленные, не отображаются в списке.
+Обратите внимание, что сообщения, помеченные как удалённые, не отображаются в списке
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(string, IEnumerable&lt;int&gt;) {#listmessages_25}
 
-Список сообщений. Получает информацию для поиска message
+Список сообщений. Получает информацию для каждого сообщения
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(string folderName, IEnumerable<int> sequenceNumberLst)
@@ -115,28 +115,28 @@ public ImapMessageInfoCollection ListMessages(string folderName, IEnumerable<int
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| sequenceNumberLst | IEnumerable`1 | список sequenceNumber для[`ImapMessageInfo`](../../imapmessageinfo) для получения с сервера. |
+| sequenceNumberLst | IEnumerable`1 | Список sequenceNumber для [`ImapMessageInfo`](../../imapmessageinfo/) для получения с сервера. |
 
 ### Возвращаемое значение
 
-Имапмессажеинфоколлекшн
+ImapMessageInfoCollection
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сообщения, помеченные как удаленные, не отображаются в списке.
+Обратите внимание, что сообщения, помеченные как удалённые, не отображаются в списке
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(IConnection, string, IEnumerable&lt;string&gt;) {#listmessages_13}
 
-Список сообщений. Получает информацию для поиска message
+Список сообщений. Получает информацию для каждого сообщения
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(IConnection connection, string folderName, 
@@ -147,29 +147,29 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| uniqueIdLst | IEnumerable`1 | Список уникальных идентификаторов для[`ImapMessageInfo`](../../imapmessageinfo) для получения с сервера. |
+| uniqueIdLst | IEnumerable`1 | Список UniqueId для [`ImapMessageInfo`](../../imapmessageinfo/) для получения с сервера. |
 
 ### Возвращаемое значение
 
-Имапмессажеинфоколлекшн
+ImapMessageInfoCollection
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сообщения, помеченные как удаленные, не отображаются в списке.
+Обратите внимание, что сообщения, помеченные как удалённые, не отображаются в списке
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(IConnection, string, IEnumerable&lt;int&gt;) {#listmessages_12}
 
-Список сообщений. Получает информацию для поиска message
+Список сообщений. Получает информацию для каждого сообщения
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(IConnection connection, string folderName, 
@@ -180,23 +180,23 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| sequenceNumberLst | IEnumerable`1 | список sequenceNumber для[`ImapMessageInfo`](../../imapmessageinfo) для получения с сервера. |
+| sequenceNumberLst | IEnumerable`1 | Список sequenceNumber для [`ImapMessageInfo`](../../imapmessageinfo/) для получения с сервера. |
 
 ### Возвращаемое значение
 
-Имапмессажеинфоколлекшн
+ImapMessageInfoCollection
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сообщения, помеченные как удаленные, не отображаются в списке.
+Обратите внимание, что сообщения, помеченные как удалённые, не отображаются в списке
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -213,21 +213,21 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| modificationSequence | Int64 | Последовательность модификации |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| modificationSequence | Int64 | Последовательность модификаций |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -247,13 +247,13 @@ public ImapMessageInfoCollection ListMessages(IConnection connection)
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -274,13 +274,13 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -295,25 +295,25 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, bool retri
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(IConnection, long) {#listmessages_6}
 
-Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Подробнее см. https://tools.ietf.org/html/rfc7162
+Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Пожалуйста, см. подробнее https://tools.ietf.org/html/rfc7162
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(IConnection connection, long modificationSequence)
@@ -322,19 +322,19 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, long modif
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| modificationSequence | Int64 | Последовательность модификации |
+| modificationSequence | Int64 | Последовательность модификаций |
 
 ### Возвращаемое значение
 
-Коллекция[`ImapMessageInfo`](../../imapmessageinfo) представление информации о сообщениях.
+Коллекция [`ImapMessageInfo`](../../imapmessageinfo/), представляющая информацию о сообщениях.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -351,19 +351,19 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -379,12 +379,12 @@ public ImapMessageInfoCollection ListMessages()
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -398,18 +398,18 @@ public ImapMessageInfoCollection ListMessages(IEnumerable<string> messageExtraFi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -423,18 +423,18 @@ public ImapMessageInfoCollection ListMessages(bool retrieveRecursively)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -454,12 +454,12 @@ public ImapMessageInfoCollection ListMessages(string folderName)
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -474,18 +474,18 @@ public ImapMessageInfoCollection ListMessages(string folderName, bool retrieveRe
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -501,25 +501,25 @@ public ImapMessageInfoCollection ListMessages(string folderName, bool retrieveRe
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessages(long) {#listmessages_18}
 
-Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Подробнее см. https://tools.ietf.org/html/rfc7162
+Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Пожалуйста, см. подробнее https://tools.ietf.org/html/rfc7162
 
 ```csharp
 public ImapMessageInfoCollection ListMessages(long modificationSequence)
@@ -527,18 +527,18 @@ public ImapMessageInfoCollection ListMessages(long modificationSequence)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| modificationSequence | Int64 | Последовательность модификации |
+| modificationSequence | Int64 | Последовательность модификаций |
 
 ### Возвращаемое значение
 
-Коллекция[`ImapMessageInfo`](../../imapmessageinfo) представление информации о сообщениях.
+Коллекция [`ImapMessageInfo`](../../imapmessageinfo/), представляющая информацию о сообщениях.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -555,21 +555,21 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, string fol
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Расположение сообщений |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -584,20 +584,20 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, MailQuery 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -613,21 +613,21 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, MailQuery 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -641,19 +641,19 @@ public ImapMessageInfoCollection ListMessages(MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -669,20 +669,20 @@ public ImapMessageInfoCollection ListMessages(string folderName, MailQuery query
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Расположение сообщений |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -696,20 +696,20 @@ public ImapMessageInfoCollection ListMessages(MailQuery query, int maxNumberOfMe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -728,21 +728,21 @@ public ImapMessageInfoCollection ListMessages(IConnection connection, int maxNum
 
 ### Возвращаемое значение
 
-Коллекция[`ImapMessageInfo`](../../imapmessageinfo) представление информации о сообщениях.
+Коллекция [`ImapMessageInfo`](../../imapmessageinfo/), представляющая информацию о сообщениях.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *maxNumberOfMessages* отрицательно. |
+| ArgumentOutOfRangeException | *maxNumberOfMessages* является отрицательным. |
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -760,19 +760,19 @@ public ImapMessageInfoCollection ListMessages(int maxNumberOfMessages)
 
 ### Возвращаемое значение
 
-Коллекция[`ImapMessageInfo`](../../imapmessageinfo) представление информации о сообщениях.
+Коллекция [`ImapMessageInfo`](../../imapmessageinfo/), представляющая информацию о сообщениях.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *maxNumberOfMessages* отрицательно. |
+| ArgumentOutOfRangeException | *maxNumberOfMessages* является отрицательным. |
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,9 +1,9 @@
 ---
-title: SelectFolderAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Выбирает указанную папку
+title: "ImapClient.SelectFolderAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Выбирает указанную папку"
 type: docs
-weight: 1120
+weight: 1130
 url: /ru/net/aspose.email.clients.imap/imapclient/selectfolderasync/
 ---
 ## SelectFolderAsync(IConnection, string) {#selectfolderasync}
@@ -21,14 +21,14 @@ public Task SelectFolderAsync(IConnection connection, string folderName)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -44,18 +44,18 @@ public Task SelectFolderAsync(IConnection connection, string folderName, bool? r
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для выбора |
-| readOnly | Nullable`1 | Указывает, должна ли папка быть выбрана только для чтения |
+| readOnly | Nullable`1 | Указывает, следует ли выбирать папку только для чтения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -73,13 +73,13 @@ public Task SelectFolderAsync(string folderName)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -94,17 +94,17 @@ public Task SelectFolderAsync(string folderName, bool? readOnly)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для выбора |
-| readOnly | Nullable`1 | Указывает, должна ли папка быть выбрана только для чтения |
+| readOnly | Nullable`1 | Указывает, следует ли выбирать папку только для чтения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -120,18 +120,18 @@ public Task SelectFolderAsync(IConnection connection, string folderName, Cancell
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для выбора |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -148,19 +148,19 @@ public Task SelectFolderAsync(IConnection connection, string folderName, bool? r
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для выбора |
-| readOnly | Nullable`1 | Указывает, должна ли папка быть выбрана только для чтения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| readOnly | Nullable`1 | Указывает, следует ли выбирать папку только для чтения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -175,17 +175,17 @@ public Task SelectFolderAsync(string folderName, CancellationToken token)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для выбора |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -200,17 +200,17 @@ public Task SelectFolderAsync(string folderName, bool? readOnly, CancellationTok
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для выбора |
-| readOnly | Nullable`1 | Указывает, должна ли папка быть выбрана только для чтения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| readOnly | Nullable`1 | Указывает, следует ли выбирать папку только для чтения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

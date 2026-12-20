@@ -1,14 +1,14 @@
 ---
-title: MoveMessagesAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Перемещает сообщениеeg
+title: "ImapClient.MoveMessagesAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Перемещает сообщение"
 type: docs
-weight: 960
+weight: 970
 url: /ru/net/aspose.email.clients.imap/imapclient/movemessagesasync/
 ---
 ## MoveMessagesAsync(IConnection, int, int, string, bool) {#movemessagesasync_1}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, int startSequence, int endSequence, 
@@ -18,21 +18,21 @@ public Task MoveMessagesAsync(IConnection connection, int startSequence, int end
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -47,26 +47,26 @@ public Task MoveMessagesAsync(int startSequence, int endSequence, string folderN
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, int, int, string) {#movemessagesasync}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, int startSequence, int endSequence, 
@@ -76,20 +76,20 @@ public Task MoveMessagesAsync(IConnection connection, int startSequence, int end
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -103,25 +103,25 @@ public Task MoveMessagesAsync(int startSequence, int endSequence, string folderN
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, IEnumerable&lt;int&gt;, string, bool) {#movemessagesasync_9}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceSet, 
@@ -131,20 +131,20 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceS
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -158,25 +158,25 @@ public Task MoveMessagesAsync(IEnumerable<int> sequenceSet, string folderName, b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, IEnumerable&lt;int&gt;, string) {#movemessagesasync_8}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceSet, 
@@ -186,19 +186,19 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceS
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -212,18 +212,18 @@ public Task MoveMessagesAsync(IEnumerable<int> sequenceSet, string folderName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -241,19 +241,19 @@ public Task MoveMessagesAsync(IConnection connection, string startUid, string en
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -270,18 +270,18 @@ public Task MoveMessagesAsync(string startUid, string endUid, string folderName,
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -299,18 +299,18 @@ public Task MoveMessagesAsync(IConnection connection, string startUid, string en
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -326,17 +326,17 @@ public Task MoveMessagesAsync(string startUid, string endUid, string folderName)
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -353,19 +353,19 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<string> uidSet
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -380,18 +380,18 @@ public Task MoveMessagesAsync(IEnumerable<string> uidSet, string folderName, boo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -407,18 +407,18 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<string> uidSet
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -433,17 +433,17 @@ public Task MoveMessagesAsync(IEnumerable<string> uidSet, string folderName)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -460,20 +460,20 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<ImapMessageInf
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -489,19 +489,19 @@ public Task MoveMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, strin
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -518,19 +518,19 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<ImapMessageInf
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -545,24 +545,24 @@ public Task MoveMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, strin
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, int, int, string, bool, CancellationToken) {#movemessagesasync_2}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, int startSequence, int endSequence, 
@@ -572,22 +572,22 @@ public Task MoveMessagesAsync(IConnection connection, int startSequence, int end
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -602,27 +602,27 @@ public Task MoveMessagesAsync(int startSequence, int endSequence, string folderN
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, int, int, string, CancellationToken) {#movemessagesasync_3}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, int startSequence, int endSequence, 
@@ -632,21 +632,21 @@ public Task MoveMessagesAsync(IConnection connection, int startSequence, int end
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -661,26 +661,26 @@ public Task MoveMessagesAsync(int startSequence, int endSequence, string folderN
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, IEnumerable&lt;int&gt;, string, bool, CancellationToken) {#movemessagesasync_10}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceSet, 
@@ -690,21 +690,21 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceS
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -719,26 +719,26 @@ public Task MoveMessagesAsync(IEnumerable<int> sequenceSet, string folderName,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveMessagesAsync(IConnection, IEnumerable&lt;int&gt;, string, CancellationToken) {#movemessagesasync_11}
 
-Перемещает сообщениеeg
+Перемещает сообщение
 
 ```csharp
 public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceSet, 
@@ -748,20 +748,20 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<int> sequenceS
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -776,19 +776,19 @@ public Task MoveMessagesAsync(IEnumerable<int> sequenceSet, string folderName,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -806,20 +806,20 @@ public Task MoveMessagesAsync(IConnection connection, string startUid, string en
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -836,19 +836,19 @@ public Task MoveMessagesAsync(string startUid, string endUid, string folderName,
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -866,19 +866,19 @@ public Task MoveMessagesAsync(IConnection connection, string startUid, string en
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -895,18 +895,18 @@ public Task MoveMessagesAsync(string startUid, string endUid, string folderName,
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -923,20 +923,20 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<string> uidSet
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -952,19 +952,19 @@ public Task MoveMessagesAsync(IEnumerable<string> uidSet, string folderName, boo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -981,19 +981,19 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<string> uidSet
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1009,18 +1009,18 @@ public Task MoveMessagesAsync(IEnumerable<string> uidSet, string folderName,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1037,21 +1037,21 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<ImapMessageInf
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1067,20 +1067,20 @@ public Task MoveMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, strin
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1097,20 +1097,20 @@ public Task MoveMessagesAsync(IConnection connection, IEnumerable<ImapMessageInf
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1126,18 +1126,18 @@ public Task MoveMessagesAsync(IEnumerable<ImapMessageInfo> messageInfoSet, strin
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

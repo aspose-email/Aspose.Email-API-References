@@ -1,9 +1,9 @@
 ---
-title: MailQueryBuilder
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет построитель поискового выражения.
+title: "Класс MailQueryBuilder"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Tools.Search.MailQueryBuilder. Представляет построитель поискового выражения."
 type: docs
-weight: 20750
+weight: 19910
 url: /ru/net/aspose.email.tools.search/mailquerybuilder/
 ---
 ## MailQueryBuilder class
@@ -18,38 +18,38 @@ public class MailQueryBuilder
 
 | Имя | Описание |
 | --- | --- |
-| [MailQueryBuilder](mailquerybuilder#constructor)() | Инициализирует новый экземпляр[`MailQueryBuilder`](../mailquerybuilder) класс. |
-| [MailQueryBuilder](mailquerybuilder#constructor_1)(Encoding) | Инициализирует новый экземпляр[`MailQueryBuilder`](../mailquerybuilder) класс. |
+| [MailQueryBuilder](mailquerybuilder/#constructor)() | Инициализирует новый экземпляр класса `MailQueryBuilder`. |
+| [MailQueryBuilder](mailquerybuilder/#constructor_1)(Encoding) | Инициализирует новый экземпляр класса `MailQueryBuilder`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Bcc](../../aspose.email.tools.search/mailquerybuilder/bcc) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в поле BCC структуры конверта. |
-| [Body](../../aspose.email.tools.search/mailquerybuilder/body) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в теле сообщения. |
-| [Cc](../../aspose.email.tools.search/mailquerybuilder/cc) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в поле CC структуры конверта. |
-| [DefaultEncoding](../../aspose.email.tools.search/mailquerybuilder/defaultencoding) { get; } | Получает кодировку (набор символов) по умолчанию для построителя запросов |
-| [From](../../aspose.email.tools.search/mailquerybuilder/from) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в поле FROM структуры конверта. |
-| [InternalDate](../../aspose.email.tools.search/mailquerybuilder/internaldate) { get; } | Получает поле, позволяющее находить сообщения по внутренней дате. |
-| [SentDate](../../aspose.email.tools.search/mailquerybuilder/sentdate) { get; } | Получает поле, позволяющее находить сообщения по дате отправки. |
-| [Subject](../../aspose.email.tools.search/mailquerybuilder/subject) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в поле SUBJECT структуры конверта. |
-| [Text](../../aspose.email.tools.search/mailquerybuilder/text) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в заголовках (тема, от, кому, копия) и теле сообщения. |
-| [To](../../aspose.email.tools.search/mailquerybuilder/to) { get; } | Получает поле, позволяющее найти сообщения, содержащие указанную строку в поле TO структуры конверта. |
+| [Bcc](../../aspose.email.tools.search/mailquerybuilder/bcc/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в поле BCC структуры конверта. |
+| [Body](../../aspose.email.tools.search/mailquerybuilder/body/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в теле сообщения. |
+| [Cc](../../aspose.email.tools.search/mailquerybuilder/cc/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в поле CC структуры конверта. |
+| [DefaultEncoding](../../aspose.email.tools.search/mailquerybuilder/defaultencoding/) { get; } | Получает кодировку по умолчанию (charset) для построителя запросов |
+| [From](../../aspose.email.tools.search/mailquerybuilder/from/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в поле FROM структуры конверта. |
+| [InternalDate](../../aspose.email.tools.search/mailquerybuilder/internaldate/) { get; } | Получает поле, позволяющее находить сообщения по внутренней дате. |
+| [SentDate](../../aspose.email.tools.search/mailquerybuilder/sentdate/) { get; } | Получает поле, позволяющее находить сообщения по дате отправки. |
+| [Subject](../../aspose.email.tools.search/mailquerybuilder/subject/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в поле SUBJECT структуры конверта. |
+| [Text](../../aspose.email.tools.search/mailquerybuilder/text/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в заголовках (subject, from, to, cc) и теле сообщения. |
+| [To](../../aspose.email.tools.search/mailquerybuilder/to/) { get; } | Получает поле, позволяющее находить сообщения, содержащие указанную строку в поле TO структуры конверта. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [GetQuery](../../aspose.email.tools.search/mailquerybuilder/getquery)() | Получает запрос. |
-| [Or](../../aspose.email.tools.search/mailquerybuilder/or)(MailQuery, MailQuery) | Поиск сообщений, соответствующих любому ключу поиска. Обеспечивает дизъюнкт между двумя выражениями (ИЛИ). |
+| [GetQuery](../../aspose.email.tools.search/mailquerybuilder/getquery/)() | Получает запрос. |
+| [Or](../../aspose.email.tools.search/mailquerybuilder/or/)(MailQuery, MailQuery) | Ищет сообщения, соответствующие любому из поисковых ключей. Обеспечивает дизъюнкцию между двумя выражениями (OR). |
 
-### Примечания
+## Замечания
 
-Примечание. По умолчанию результатом является пересечение (функция И) всех сообщений, соответствующих этим ключам. Для соединения ключей по ИЛИ используйте метод Or() этого класса
+Примечание: По умолчанию результат — пересечение (функция AND) всех сообщений, соответствующих этим ключам. Чтобы объединить ключи функцией OR, пожалуйста, используйте метод Or() этого класса.
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Tools.Search](../../aspose.email.tools.search)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Tools.Search](../../aspose.email.tools.search/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

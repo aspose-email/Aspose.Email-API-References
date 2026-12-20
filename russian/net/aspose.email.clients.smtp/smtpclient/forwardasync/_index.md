@@ -1,7 +1,7 @@
 ---
-title: ForwardAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Пересылает указанное сообщение получателю
+title: "SmtpClient.ForwardAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод SmtpClient. Пересылает указанное сообщение получателю"
 type: docs
 weight: 140
 url: /ru/net/aspose.email.clients.smtp/smtpclient/forwardasync/
@@ -19,20 +19,20 @@ public Task ForwardAsync(IConnection connection, string sender, string recipient
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipient | String | Получатель пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipient | String | Получатель пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -49,21 +49,21 @@ public Task ForwardAsync(IConnection connection, string sender, MailAddressColle
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -78,19 +78,19 @@ public Task ForwardAsync(string sender, string recipient, MailMessage message)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipient | String | Получатель пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipient | String | Получатель пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -105,20 +105,20 @@ public Task ForwardAsync(string sender, MailAddressCollection recipients, MailMe
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -135,20 +135,20 @@ public Task ForwardAsync(IConnection connection, string sender, MailAddressColle
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
 | messageStream | Stream | Поток, представляющий сообщение в формате eml. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -163,19 +163,19 @@ public Task ForwardAsync(string sender, MailAddressCollection recipients, Stream
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
 | messageStream | Stream | Поток, представляющий сообщение в формате eml. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -192,21 +192,21 @@ public Task ForwardAsync(IConnection connection, string sender, string recipient
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipient | String | Получатель пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| recipient | String | Получатель пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -223,22 +223,22 @@ public Task ForwardAsync(IConnection connection, string sender, MailAddressColle
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -254,20 +254,20 @@ public Task ForwardAsync(string sender, string recipient, MailMessage message,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipient | String | Получатель пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| recipient | String | Получатель пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -283,21 +283,21 @@ public Task ForwardAsync(string sender, MailAddressCollection recipients, MailMe
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -314,21 +314,21 @@ public Task ForwardAsync(IConnection connection, string sender, MailAddressColle
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
 | messageStream | Stream | Поток, представляющий сообщение в формате eml. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -344,19 +344,19 @@ public Task ForwardAsync(string sender, MailAddressCollection recipients, Stream
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
 | messageStream | Stream | Поток, представляющий сообщение в формате eml. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

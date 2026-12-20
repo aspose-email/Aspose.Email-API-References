@@ -1,7 +1,7 @@
 ---
-title: Send
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает и отправляет указанное сообщение.
+title: "SmtpClient.Send"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод SmtpClient. Создаёт и отправляет указанное сообщение"
 type: docs
 weight: 170
 url: /ru/net/aspose.email.clients.smtp/smtpclient/send/
@@ -17,21 +17,21 @@ public void Send(string from, string recipients, string subject, string body)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | from | String | Строка, содержащая адрес отправителя сообщения. |
-| recipients | String | Строка, содержащая адреса получателей. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
+| recipients | String | Строка, содержащая адрес получателей. |
+| тема | String | Тема сообщения. |
+| тело | String | Тело сообщения. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Send(MailMessage) {#send_5}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public void Send(MailMessage message)
@@ -39,20 +39,20 @@ public void Send(MailMessage message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | MailMessage | Объект MailMessage, представляющий сообщение электронной почты. |
+| message | MailMessage | Объект MailMessage, представляющий электронное письмо. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Send(params MailMessage[]) {#send_7}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public void Send(params MailMessage[] messages)
@@ -60,20 +60,20 @@ public void Send(params MailMessage[] messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | MailMessage[] | Массив MailMessage, который представляет сообщения электронной почты для отправки. |
+| сообщения | MailMessage[] | Массив MailMessage, представляющий электронные сообщения для отправки. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Send(MailMessageCollection) {#send_6}
 
-Отправить указанную коллекцию сообщений.
+Отправьте указанную коллекцию сообщений.
 
 ```csharp
 public void Send(MailMessageCollection messages)
@@ -81,14 +81,14 @@ public void Send(MailMessageCollection messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | MailMessageCollection | Сбор сообщений. |
+| сообщения | MailMessageCollection | Коллекция сообщений. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -102,14 +102,14 @@ public void Send(IEnumerable<MailMessage> messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | IEnumerable`1 | IEnumerator, поддерживающий итерацию сообщения. |
+| сообщения | IEnumerable`1 | Объект IEnumerator, поддерживающий итерацию по сообщениям. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -126,22 +126,22 @@ public void Send(IConnection connection, string from, string recipients, string 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | from | String | Строка, содержащая адрес отправителя сообщения. |
-| recipients | String | Строка, содержащая адреса получателей. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
+| recipients | String | Строка, содержащая адрес получателей. |
+| тема | String | Тема сообщения. |
+| тело | String | Тело сообщения. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Send(IConnection, MailMessage) {#send}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public void Send(IConnection connection, MailMessage message)
@@ -150,21 +150,21 @@ public void Send(IConnection connection, MailMessage message)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| message | MailMessage | Объект MailMessage, представляющий сообщение электронной почты. |
+| message | MailMessage | Объект MailMessage, представляющий электронное письмо. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Send(IConnection, params MailMessage[]) {#send_2}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public void Send(IConnection connection, params MailMessage[] messages)
@@ -173,21 +173,21 @@ public void Send(IConnection connection, params MailMessage[] messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | MailMessage[] | Массив MailMessage, который представляет сообщения электронной почты для отправки. |
+| сообщения | MailMessage[] | Массив MailMessage, представляющий электронные сообщения для отправки. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Send(IConnection, MailMessageCollection) {#send_1}
 
-Отправить указанную коллекцию сообщений.
+Отправьте указанную коллекцию сообщений.
 
 ```csharp
 public void Send(IConnection connection, MailMessageCollection messages)
@@ -196,15 +196,15 @@ public void Send(IConnection connection, MailMessageCollection messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | MailMessageCollection | Сбор сообщений. |
+| сообщения | MailMessageCollection | Коллекция сообщений. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -219,14 +219,14 @@ public void Send(IConnection connection, IEnumerable<MailMessage> messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | IEnumerable`1 | IEnumerator, поддерживающий итерацию сообщения. |
+| сообщения | IEnumerable`1 | Объект IEnumerator, поддерживающий итерацию по сообщениям. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

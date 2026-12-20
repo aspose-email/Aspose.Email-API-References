@@ -1,14 +1,14 @@
 ---
-title: MapiPropertyCollection
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет коллекцию элементов MapiProperty.
+title: "Класс MapiPropertyCollection"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiPropertyCollection. MAPI-свойства вложения сообщения или получателя, индексированные по тегу"
 type: docs
-weight: 18570
+weight: 17530
 url: /ru/net/aspose.email.mapi/mapipropertycollection/
 ---
 ## MapiPropertyCollection class
 
-Представляет коллекцию элементов MapiProperty.
+Свойства MAPI сообщения, вложения или получателя, индексированные по тегу.
 
 ```csharp
 public class MapiPropertyCollection : IDictionary<long, MapiProperty>, INamedPropertyTagProvider
@@ -18,41 +18,45 @@ public class MapiPropertyCollection : IDictionary<long, MapiProperty>, INamedPro
 
 | Имя | Описание |
 | --- | --- |
-| [MapiPropertyCollection](mapipropertycollection)() | Создает новый экземпляр класса MapiProperty. |
+| [MapiPropertyCollection](mapipropertycollection/)() | Инициализирует новый экземпляр класса `MapiPropertyCollection`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Count](../../aspose.email.mapi/mapipropertycollection/count) { get; } | Получает количество элементов, содержащихся в коллекции. |
-| [IsReadOnly](../../aspose.email.mapi/mapipropertycollection/isreadonly) { get; } | Получает значение, указывающее, доступна ли коллекция только для чтения. |
-| [Item](../../aspose.email.mapi/mapipropertycollection/item) { get; set; } | Получает или задает значение, связанное с указанным ключом. (2 indexers) |
-| [Keys](../../aspose.email.mapi/mapipropertycollection/keys) { get; } | Получает System.Collections.Generic.ICollection&lt;long&gt;, содержащую ключи в коллекции. |
-| [Values](../../aspose.email.mapi/mapipropertycollection/values) { get; } | Получает System.Collections.Generic.ICollection&lt;MapiProperty&gt;, содержащий значения в коллекции. |
+| [Count](../../aspose.email.mapi/mapipropertycollection/count/) { get; } | Возвращает количество свойств в коллекции. |
+| [IsReadOnly](../../aspose.email.mapi/mapipropertycollection/isreadonly/) { get; } | Возвращает значение, указывающее, является ли коллекция только для чтения. |
+| [Item](../../aspose.email.mapi/mapipropertycollection/item/) { get; set; } | Получает или задает значение, связанное с указанным ключом. (2 индексатора) |
+| [Keys](../../aspose.email.mapi/mapipropertycollection/keys/) { get; } | Возвращает теги свойств в коллекции. |
+| [Values](../../aspose.email.mapi/mapipropertycollection/values/) { get; } | Возвращает свойства в коллекции. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Add](../../aspose.email.mapi/mapipropertycollection/add#add_2)(KeyValuePair&lt;long, MapiProperty&gt;) |  |
-| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add#add)(MapiProperty) | Добавляет элемент MapiProperty с указанным тегом. |
-| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add#add_1)(long, MapiProperty) | Добавляет элемент MapiProperty с указанным тегом. |
-| [Clear](../../aspose.email.mapi/mapipropertycollection/clear)() | Удаляет все элементы из коллекции. |
-| [Contains](../../aspose.email.mapi/mapipropertycollection/contains)(KeyValuePair&lt;long, MapiProperty&gt;) |  |
-| [ContainsKey](../../aspose.email.mapi/mapipropertycollection/containskey)(long) | Определяет, содержит ли коллекция свойство с указанным тегом. |
-| [CopyTo](../../aspose.email.mapi/mapipropertycollection/copyto)(KeyValuePair&lt;long, MapiProperty&gt;[], int) |  |
-| [GetEnumerator](../../aspose.email.mapi/mapipropertycollection/getenumerator)() |  |
-| virtual [GetProperty](../../aspose.email.mapi/mapipropertycollection/getproperty)(PropertyDescriptor) | Получает свойство MAPI по дескриптору свойства. |
-| [Remove](../../aspose.email.mapi/mapipropertycollection/remove#remove_2)(KeyValuePair&lt;long, MapiProperty&gt;) |  |
-| [Remove](../../aspose.email.mapi/mapipropertycollection/remove#remove_1)(long) | Удаляет свойство с указанным тегом из коллекции. |
-| [Remove](../../aspose.email.mapi/mapipropertycollection/remove#remove)(PropertyDescriptor) | Удаляет свойство с указанным дескриптором свойства из коллекции. |
-| [TryGetValue](../../aspose.email.mapi/mapipropertycollection/trygetvalue)(long, out MapiProperty) | Получает свойство, связанное с указанным тегом. |
+| [Add](../../aspose.email.mapi/mapipropertycollection/add/#add_2)(KeyValuePair&lt;long, MapiProperty&gt;) | Добавляет свойство под тегом. |
+| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add/#add)(MapiProperty) | Добавляет свойство под собственным тегом. |
+| virtual [Add](../../aspose.email.mapi/mapipropertycollection/add/#add_1)(long, MapiProperty) | Добавляет свойство под указанным тегом. |
+| [Clear](../../aspose.email.mapi/mapipropertycollection/clear/)() | Удаляет все свойства из коллекции. |
+| [Contains](../../aspose.email.mapi/mapipropertycollection/contains/)(KeyValuePair&lt;long, MapiProperty&gt;) | Определяет, содержит ли коллекция пару тег-свойство. |
+| [ContainsKey](../../aspose.email.mapi/mapipropertycollection/containskey/)(long) | Определяет, содержит ли коллекция свойство с указанным тегом. |
+| [CopyTo](../../aspose.email.mapi/mapipropertycollection/copyto/)(KeyValuePair&lt;long, MapiProperty&gt;[], int) | Копирует пары тегов и свойств в массив. |
+| [GetEnumerator](../../aspose.email.mapi/mapipropertycollection/getenumerator/)() | Возвращает перечислитель по парам тегов и свойств. |
+| virtual [GetProperty](../../aspose.email.mapi/mapipropertycollection/getproperty/)(PropertyDescriptor) | Получает свойство по его дескриптору. |
+| [Remove](../../aspose.email.mapi/mapipropertycollection/remove/#remove_2)(KeyValuePair&lt;long, MapiProperty&gt;) | Удаляет пару тега и свойства. |
+| [Remove](../../aspose.email.mapi/mapipropertycollection/remove/#remove_1)(long) | Удаляет свойство с указанным тегом. |
+| [Remove](../../aspose.email.mapi/mapipropertycollection/remove/#remove)(PropertyDescriptor) | Удаляет свойство с указанным дескриптором. |
+| [TryGetValue](../../aspose.email.mapi/mapipropertycollection/trygetvalue/)(long, out MapiProperty) | Получает свойство с указанным тегом, если оно существует. |
 
-### Смотрите также
+## Замечания
 
-* class [MapiProperty](../mapiproperty)
-* interface [INamedPropertyTagProvider](../inamedpropertytagprovider)
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Возвращается методом [`Properties`](../mapipropertycontainer/properties/). Для типизированного доступа методы [`MapiPropertyContainer`](../mapipropertycontainer/), такие как [`GetPropertyString`](../mapipropertycontainer/getpropertystring/), обычно более удобны.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [MapiProperty](../mapiproperty/)
+* interface [INamedPropertyTagProvider](../inamedpropertytagprovider/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

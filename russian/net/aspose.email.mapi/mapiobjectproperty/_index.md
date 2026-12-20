@@ -1,62 +1,66 @@
 ---
-title: MapiObjectProperty
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет настраиваемый объект включенный в документы сообщений Outlook.
+title: "Класс MapiObjectProperty"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiObjectProperty. Объект, встроенный во вложение, например вложенное сообщение Outlook или OLE‑документ."
 type: docs
-weight: 18540
+weight: 17500
 url: /ru/net/aspose.email.mapi/mapiobjectproperty/
 ---
 ## MapiObjectProperty class
 
-Представляет настраиваемый объект, включенный в документы сообщений Outlook.
+Объект, встроенный во вложение, например вложенное сообщение Outlook или документ OLE.
 
 ```csharp
 public class MapiObjectProperty : MapiProperty
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| virtual [Data](../../aspose.email.mapi/mapiproperty/data) { get; } | Получает двоичные данные. |
-| virtual [DataType](../../aspose.email.mapi/mapiproperty/datatype) { get; } | Получает тип данных. |
-| [Descriptor](../../aspose.email.mapi/mapiproperty/descriptor) { get; } | Получает дескриптор свойства MAPI |
-| [DocumentName](../../aspose.email.mapi/mapiobjectproperty/documentname) { get; } | Получает имя документа. |
-| virtual [Identifier](../../aspose.email.mapi/mapiproperty/identifier) { get; } | Получает индикатор. |
-| [IsNamed](../../aspose.email.mapi/mapiproperty/isnamed) { get; } | Указывает, является ли свойство именованным свойством. |
-| [IsOutlookMessage](../../aspose.email.mapi/mapiobjectproperty/isoutlookmessage) { get; } | Указывает, является ли свойство объекта встроенным сообщением Outlook. |
-| virtual [IsSigned](../../aspose.email.mapi/mapiproperty/issigned) { get; set; } | Указывает, подписаны ли двоичные данные. |
-| [MVEntries](../../aspose.email.mapi/mapiproperty/mventries) { get; } | Получает список записей MV. |
-| virtual [Name](../../aspose.email.mapi/mapiproperty/name) { get; } | Получает имя. |
-| [OleDocumentFormat](../../aspose.email.mapi/mapiobjectproperty/oledocumentformat) { get; } | Получает тип формата Ole. |
-| [Properties](../../aspose.email.mapi/mapiobjectproperty/properties) { get; } | Получает коллекцию свойств MAPI. |
-| virtual [PropertyTagName](../../aspose.email.mapi/mapiproperty/propertytagname) { get; } | Получает имя свойства. |
-| virtual [Tag](../../aspose.email.mapi/mapiproperty/tag) { get; } | Получает тег. |
+| virtual [Data](../../aspose.email.mapi/mapiproperty/data/) { get; } | Получает значение свойства в виде байтов. |
+| virtual [DataType](../../aspose.email.mapi/mapiproperty/datatype/) { get; } | Получает тип данных свойства: младшие 16 бит [`Tag`](../mapiproperty/tag/). |
+| [Descriptor](../../aspose.email.mapi/mapiproperty/descriptor/) { get; } | Получает дескриптор свойства. |
+| [DocumentName](../../aspose.email.mapi/mapiobjectproperty/documentname/) { get; } | Получает имя встроенного документа. |
+| virtual [Identifier](../../aspose.email.mapi/mapiproperty/identifier/) { get; } | Получает ID свойства: старшие 16 бит [`Tag`](../mapiproperty/tag/). |
+| [IsNamed](../../aspose.email.mapi/mapiproperty/isnamed/) { get; } | Получает значение, указывающее, является ли свойство именованным. |
+| [IsOutlookMessage](../../aspose.email.mapi/mapiobjectproperty/isoutlookmessage/) { get; } | Получает значение, указывающее, является ли объект сообщением Outlook. |
+| virtual [IsSigned](../../aspose.email.mapi/mapiproperty/issigned/) { get; set; } | Получает или задаёт значение, указывающее, является ли значение знаковым числом. |
+| [MVEntries](../../aspose.email.mapi/mapiproperty/mventries/) { get; } | Получает значения многозначного свойства. |
+| virtual [Name](../../aspose.email.mapi/mapiproperty/name/) { get; } | Получает имя свойства. |
+| [OleDocumentFormat](../../aspose.email.mapi/mapiobjectproperty/oledocumentformat/) { get; } | Получает формат встроенного OLE‑документа, например документа Word или листа Excel. |
+| [Properties](../../aspose.email.mapi/mapiobjectproperty/properties/) { get; } | Получает свойства MAPI встроенного объекта. |
+| virtual [PropertyTagName](../../aspose.email.mapi/mapiproperty/propertytagname/) { get; } | Получает имя тега свойства, например `PR_SUBJECT`, если оно известно. |
+| virtual [Tag](../../aspose.email.mapi/mapiproperty/tag/) { get; } | Получает тег свойства: ID свойства в старших 16 битах и тип данных в младших 16 битах. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| virtual [GetBoolean](../../aspose.email.mapi/mapiproperty/getboolean)() | Получает первые байты двоичных данных как логическое значение. |
-| virtual [GetCurrency](../../aspose.email.mapi/mapiproperty/getcurrency)() | Получает валюту в виде строки с использованием указанной кодовой страницы. |
-| virtual [GetDateTime](../../aspose.email.mapi/mapiproperty/getdatetime)() | Получает первые байты двоичных данных в виде даты и времени. |
-| virtual [GetDouble](../../aspose.email.mapi/mapiproperty/getdouble)() | Получает байты двоичных данных как double. |
-| virtual [GetFloat](../../aspose.email.mapi/mapiproperty/getfloat)() | Получает байты двоичных данных в виде числа с плавающей запятой. |
-| virtual [GetFloatingDate](../../aspose.email.mapi/mapiproperty/getfloatingdate)() | Получает байты двоичных данных как DateTime. |
-| virtual [GetGuid](../../aspose.email.mapi/mapiproperty/getguid)() | Получает байты двоичных данных в виде Guid. |
-| virtual [GetInt32](../../aspose.email.mapi/mapiproperty/getint32)() | Получает первые 4 байта двоичных данных как int32. |
-| virtual [GetLong](../../aspose.email.mapi/mapiproperty/getlong)() | Получает первые 8 байтов двоичных данных такой длины. |
-| virtual [GetShort](../../aspose.email.mapi/mapiproperty/getshort)() | Получает первые 2 байта двоичных данных как короткие. |
-| virtual [GetString](../../aspose.email.mapi/mapiproperty/getstring)() | Получает двоичные данные в виде строки. |
-| virtual [GetString](../../aspose.email.mapi/mapiproperty/getstring)(int) | Получает двоичные данные в виде строки с использованием указанной кодовой страницы. |
-| [GetValue](../../aspose.email.mapi/mapiproperty/getvalue)() | Получает значение как object |
-| [ToMapiMessage](../../aspose.email.mapi/mapiobjectproperty/tomapimessage)() | Создает MapiMessage из данных объекта. |
-| override [ToString](../../aspose.email.mapi/mapiproperty/tostring)() | ВозвращаетString который представляет текущийObject . |
+| virtual [GetBoolean](../../aspose.email.mapi/mapiproperty/getboolean/)() | Получает значение как Boolean. |
+| virtual [GetCurrency](../../aspose.email.mapi/mapiproperty/getcurrency/)() | Получает значение свойства валюты. |
+| virtual [GetDateTime](../../aspose.email.mapi/mapiproperty/getdatetime/)() | Получает значение свойства даты и времени (PT_SYSTIME). |
+| virtual [GetDouble](../../aspose.email.mapi/mapiproperty/getdouble/)() | Получает значение как 64‑битное число с плавающей запятой. |
+| virtual [GetFloat](../../aspose.email.mapi/mapiproperty/getfloat/)() | Получает значение как 32‑битное число с плавающей запятой. |
+| virtual [GetFloatingDate](../../aspose.email.mapi/mapiproperty/getfloatingdate/)() | Получает значение свойства плавающей даты (PT_APPTIME): количество дней, прошедших с 30 декабря 1899 года. |
+| virtual [GetGuid](../../aspose.email.mapi/mapiproperty/getguid/)() | Получает значение как GUID. |
+| virtual [GetInt32](../../aspose.email.mapi/mapiproperty/getint32/)() | Получает значение как 32‑битное целое число. |
+| virtual [GetLong](../../aspose.email.mapi/mapiproperty/getlong/)() | Получает значение как 64‑битное целое число. |
+| virtual [GetShort](../../aspose.email.mapi/mapiproperty/getshort/)() | Получает значение как 16‑битное целое число. |
+| virtual [GetString](../../aspose.email.mapi/mapiproperty/getstring/)() | Получает значение как строку. |
+| virtual [GetString](../../aspose.email.mapi/mapiproperty/getstring/)(int) | Получает значение как строку, декодируя ANSI‑строку с указанной кодовой страницей. |
+| [GetValue](../../aspose.email.mapi/mapiproperty/getvalue/)() | Получает значение как объект .NET‑типа, соответствующего типу данных. |
+| [ToMapiMessage](../../aspose.email.mapi/mapiobjectproperty/tomapimessage/)() | Получает встроенное сообщение Outlook. |
+| override [ToString](../../aspose.email.mapi/mapiproperty/tostring/)() | Возвращает строку, представляющую свойство. |
 
-### Смотрите также
+## Замечания
 
-* class [MapiProperty](../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Возвращается методом [`ObjectData`](../mapiattachment/objectdata/). Для вложенного сообщения [`IsOutlookMessage`](./isoutlookmessage/) равно `true`, и [`ToMapiMessage`](./tomapimessage/) возвращает его.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [MapiProperty](../mapiproperty/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

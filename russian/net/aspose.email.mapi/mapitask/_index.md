@@ -1,14 +1,14 @@
 ---
-title: MapiTask
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет объект задачи Outlook.
+title: "Класс MapiTask"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiTask. Представляет элемент задачи MAPI"
 type: docs
-weight: 18670
+weight: 17630
 url: /ru/net/aspose.email.mapi/mapitask/
 ---
 ## MapiTask class
 
-Представляет объект задачи Outlook.
+Представляет элемент задачи MAPI.
 
 ```csharp
 public class MapiTask : MapiMessageItemBase
@@ -18,94 +18,152 @@ public class MapiTask : MapiMessageItemBase
 
 | Имя | Описание |
 | --- | --- |
-| [MapiTask](mapitask#constructor)() | Инициализирует новый экземпляр[`MapiTask`](../mapitask) класс. |
-| [MapiTask](mapitask#constructor_1)(string, string, DateTime, DateTime) | Инициализирует новый экземпляр[`MapiTask`](../mapitask) класс. |
+| [MapiTask](mapitask/#constructor)() | Инициализирует новый экземпляр класса `MapiTask`. |
+| [MapiTask](mapitask/#constructor_1)(string, string, DateTime, DateTime) | Инициализирует новый экземпляр класса `MapiTask` с темой, телом и датами. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AcceptanceState](../../aspose.email.mapi/mapitask/acceptancestate) { get; set; } | Получает или задает состояние принятия задачи. |
-| [ActualEffort](../../aspose.email.mapi/mapitask/actualeffort) { get; set; } | Получает или задает количество минут, которые пользователь действительно потратил на работу над задачей. |
-| [Attachments](../../aspose.email.mapi/mapitask/attachments) { get; } | Получает коллекцию вложений. |
-| [Billing](../../aspose.email.mapi/mapimessageitembase/billing) { get; set; } | Содержит платежную информацию, связанную с элементом. |
-| [Body](../../aspose.email.mapi/mapimessageitembase/body) { get; set; } | Получает текст сообщения. |
-| [BodyHtml](../../aspose.email.mapi/mapimessageitembase/bodyhtml) { get; } | Получает[`BodyRtf`](../mapimessageitembase/bodyrtf) сообщения, преобразованного в HTML, если он присутствует, иначе пустая строка. |
-| [BodyRtf](../../aspose.email.mapi/mapimessageitembase/bodyrtf) { get; set; } | Получает или задает текст сообщения в формате RTF. |
-| [BodyType](../../aspose.email.mapi/mapimessageitembase/bodytype) { get; } | Получает тип тела. |
-| [Categories](../../aspose.email.mapi/mapimessageitembase/categories) { get; set; } | Содержит ключевые слова или категории для объекта сообщения. |
-| virtual [CodePage](../../aspose.email.mapi/mapipropertycontainer/codepage) { get; } | Получает кодовую страницу. |
-| [Companies](../../aspose.email.mapi/mapimessageitembase/companies) { get; set; } | Содержит названия компаний, связанных с элементом. |
-| [DateCompleted](../../aspose.email.mapi/mapitask/datecompleted) { get; set; } | Получает или задает дату, когда пользователь завершил работу над задачей. |
-| [DueDate](../../aspose.email.mapi/mapitask/duedate) { get; set; } | Получает или задает дату, к которой пользователь ожидает завершения работы над задачей. |
-| [EstimatedEffort](../../aspose.email.mapi/mapitask/estimatedeffort) { get; set; } | Получает или задает количество минут , которое пользователь ожидает отработать над задачей. |
-| [Flags](../../aspose.email.mapi/mapitask/flags) { get; } | Получает флаги индикации объекта Task. |
-| [History](../../aspose.email.mapi/mapitask/history) { get; set; } | Получает или задает тип изменения , которое в последний раз было внесено в объект Task. |
-| virtual [ItemId](../../aspose.email.mapi/mapimessageitembase/itemid) { get; } | Идентификатор элемента, используется с server |
-| [LastUpdate](../../aspose.email.mapi/mapitask/lastupdate) { get; set; } | Получает или задает дату и время самого последнего изменения , внесенного в объект Task. |
-| [MessageClass](../../aspose.email.mapi/mapimessageitembase/messageclass) { get; set; } | Получает строку с учетом регистра, которая идентифицирует определенный отправителем класс сообщения, например IPM.Note. Класс сообщения определяет тип, цель или содержимое сообщения. |
-| [Mileage](../../aspose.email.mapi/mapimessageitembase/mileage) { get; set; } | Содержит информацию о пробеге, связанном с элементом. |
-| [Mode](../../aspose.email.mapi/mapitask/mode) { get; set; } | Получает или задает статус назначения объекта Task. |
-| [NamedProperties](../../aspose.email.mapi/mapimessageitembase/namedproperties) { get; } | Получает именованные свойства сообщения. |
-| [NamedPropertyMapping](../../aspose.email.mapi/mapimessageitembase/namedpropertymapping) { get; } | Получает сопоставление именованного свойства. |
-| [PercentComplete](../../aspose.email.mapi/mapitask/percentcomplete) { get; set; } | Получает или задает ход выполнения пользователем задачи. |
-| virtual [Properties](../../aspose.email.mapi/mapipropertycontainer/properties) { get; } | Получает набор свойств. |
-| [PropertyStream](../../aspose.email.mapi/mapimessageitembase/propertystream) { get; } | Получает поток свойств. |
-| [Recipients](../../aspose.email.mapi/mapimessageitembase/recipients) { get; set; } | Получает получателей сообщения. |
-| [Recurrence](../../aspose.email.mapi/mapitask/recurrence) { get; set; } | Получает или задает свойства повторения. |
-| [ReminderFileParameter](../../aspose.email.mapi/mapitask/reminderfileparameter) { get; set; } | Указывает полный путь к звуку, который клиент ДОЛЖЕН воспроизводить, когда напоминание просрочено. |
-| [ReminderSet](../../aspose.email.mapi/mapitask/reminderset) { get; set; } | Получает или задает значение, указывающее, установлено ли напоминание для object |
-| [ReminderTime](../../aspose.email.mapi/mapitask/remindertime) { get; set; } | Получает или задает начальное время сигнала для напоминания |
-| [Sensitivity](../../aspose.email.mapi/mapimessageitembase/sensitivity) { get; set; } | Получает чувствительность. |
-| [StartDate](../../aspose.email.mapi/mapitask/startdate) { get; set; } | Получает или задает дату, когда пользователь ожидает начала работы над задачей. |
-| [State](../../aspose.email.mapi/mapitask/state) { get; set; } | Получает или задает текущее состояние назначения объекта Task. |
-| [Status](../../aspose.email.mapi/mapitask/status) { get; set; } | Получает или задает состояние выполнения пользователем задачи. |
-| [Subject](../../aspose.email.mapi/mapimessageitembase/subject) { get; set; } | Получает или задает тему сообщения. |
-| [SubjectPrefix](../../aspose.email.mapi/mapimessageitembase/subjectprefix) { get; } | Получает префикс темы, который обычно указывает на какое-либо действие над сообщением, например "FW: " для пересылки. |
-| [SubStorages](../../aspose.email.mapi/mapimessageitembase/substorages) { get; } | Получает вспомогательные хранилища. |
-| [Users](../../aspose.email.mapi/mapitask/users) { get; set; } | Получает или задает информацию о пользователях задачи. |
+| [AcceptanceState](../../aspose.email.mapi/mapitask/acceptancestate/) { get; set; } | Получает или задает, принял ли назначенный задачу или отклонил её. |
+| [ActualEffort](../../aspose.email.mapi/mapitask/actualeffort/) { get; set; } | Получает или задает фактическое время, затраченное на задачу, в минутах. |
+| [Attachments](../../aspose.email.mapi/mapitask/attachments/) { get; } | Получает вложения задачи. |
+| [Billing](../../aspose.email.mapi/mapimessageitembase/billing/) { get; set; } | Получает или задает информацию о выставлении счета для элемента. |
+| [Body](../../aspose.email.mapi/mapimessageitembase/body/) { get; set; } | Получает или задает тело элемента в виде простого текста. |
+| [BodyHtml](../../aspose.email.mapi/mapimessageitembase/bodyhtml/) { get; } | Получает тело элемента в виде HTML, преобразованное из [`BodyRtf`](../mapimessageitembase/bodyrtf/); пустая строка, если нет RTF‑тела. |
+| [BodyRtf](../../aspose.email.mapi/mapimessageitembase/bodyrtf/) { get; set; } | Получает или задает тело элемента в формате RTF. |
+| [BodyType](../../aspose.email.mapi/mapimessageitembase/bodytype/) { get; } | Получает формат тела: обычный текст, HTML или RTF. |
+| [Categories](../../aspose.email.mapi/mapimessageitembase/categories/) { get; set; } | Получает или задает категории элемента. |
+| virtual [CodePage](../../aspose.email.mapi/mapipropertycontainer/codepage/) { get; } | Получает кодовую страницу ANSI‑строк объекта. |
+| [Companies](../../aspose.email.mapi/mapimessageitembase/companies/) { get; set; } | Получает или задает названия компаний, связанных с элементом. |
+| [DateCompleted](../../aspose.email.mapi/mapitask/datecompleted/) { get; set; } | Получает или задает дату завершения работы над задачей. |
+| [DueDate](../../aspose.email.mapi/mapitask/duedate/) { get; set; } | Получает или задает дату выполнения задачи. |
+| [EstimatedEffort](../../aspose.email.mapi/mapitask/estimatedeffort/) { get; set; } | Получает или задает ожидаемое время работы над задачей в минутах. |
+| [Flags](../../aspose.email.mapi/mapitask/flags/) { get; } | Получает флаги задачи, такие как завершена или повторяющаяся. |
+| [History](../../aspose.email.mapi/mapitask/history/) { get; set; } | Получает или задает последнее изменение задачи. |
+| virtual [ItemId](../../aspose.email.mapi/mapimessageitembase/itemid/) { get; } | Получает идентификатор элемента на почтовом сервере для элементов, полученных с сервера; `null` в остальных случаях. |
+| [LastUpdate](../../aspose.email.mapi/mapitask/lastupdate/) { get; set; } | Получает или задает дату и время последнего изменения задачи. |
+| [MessageClass](../../aspose.email.mapi/mapimessageitembase/messageclass/) { get; set; } | Получает или задает класс сообщения элемента, например `IPM.Note` для электронного письма. Класс определяет тип элемента. |
+| [Mileage](../../aspose.email.mapi/mapimessageitembase/mileage/) { get; set; } | Получает или задает информацию о пробеге элемента. |
+| [Mode](../../aspose.email.mapi/mapitask/mode/) { get; set; } | Получает или задает статус назначения задачи. |
+| [NamedProperties](../../aspose.email.mapi/mapimessageitembase/namedproperties/) { get; } | Получает именованные свойства элемента. |
+| [NamedPropertyMapping](../../aspose.email.mapi/mapimessageitembase/namedpropertymapping/) { get; } | Получает сопоставление между именованными свойствами и тегами, под которыми они хранятся. |
+| [PercentComplete](../../aspose.email.mapi/mapitask/percentcomplete/) { get; set; } | Получает или задает прогресс задачи от 0 до 100 процентов. |
+| [Priority](../../aspose.email.mapi/mapitask/priority/) { get; set; } | Получает или задает приоритет задачи. |
+| virtual [Properties](../../aspose.email.mapi/mapipropertycontainer/properties/) { get; } | Получает все свойства объекта. |
+| [PropertyStream](../../aspose.email.mapi/mapimessageitembase/propertystream/) { get; } | Получает поток свойств элемента. |
+| [Recipients](../../aspose.email.mapi/mapimessageitembase/recipients/) { get; set; } | Получает или задает получателей элемента. |
+| [Recurrence](../../aspose.email.mapi/mapitask/recurrence/) { get; set; } | Получает или задает повторяемость задачи; `null` для одиночной задачи. |
+| [ReminderFileParameter](../../aspose.email.mapi/mapitask/reminderfileparameter/) { get; set; } | Получает или задает полный путь к звуковому файлу, который воспроизводится, когда наступает напоминание. |
+| [ReminderSet](../../aspose.email.mapi/mapitask/reminderset/) { get; set; } | Получает или задает значение, указывающее, установлено ли напоминание. |
+| [ReminderTime](../../aspose.email.mapi/mapitask/remindertime/) { get; set; } | Получает или задает дату и время напоминания. |
+| [Sensitivity](../../aspose.email.mapi/mapimessageitembase/sensitivity/) { get; set; } | Получает или задает чувствительность элемента: normal, personal, private или confidential. |
+| [StartDate](../../aspose.email.mapi/mapitask/startdate/) { get; set; } | Получает или задает дату начала работы над задачей. |
+| [State](../../aspose.email.mapi/mapitask/state/) { get; set; } | Получает или задает состояние назначения задачи. |
+| [Status](../../aspose.email.mapi/mapitask/status/) { get; set; } | Получает или задает статус прогресса задачи: not started, in progress, complete и т.д. |
+| [Subject](../../aspose.email.mapi/mapimessageitembase/subject/) { get; set; } | Получает или задает тему сообщения. |
+| [SubjectPrefix](../../aspose.email.mapi/mapimessageitembase/subjectprefix/) { get; } | Получает префикс темы, например `RE: ` или `FW: `. |
+| [SubStorages](../../aspose.email.mapi/mapimessageitembase/substorages/) { get; } | Получает подхранилища элемента. |
+| [SupportedType](../../aspose.email.mapi/mapimessageitembase/supportedtype/) { get; } | Получает тип элемента, определяемый его классом сообщения. |
+| [Users](../../aspose.email.mapi/mapitask/users/) { get; set; } | Получает или задает участников задачи: owner, assigner, delegator и т.д. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo#fromvtodo)(Stream) | Создает экземпляр MapiTask из указанного потока. |
-| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo#fromvtodo_2)(string) | Создает экземпляр MapiTask из указанного файла .ics. |
-| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo#fromvtodo_1)(Stream, bool) | Создает экземпляр MapiTask из указанного потока. |
-| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo#fromvtodo_3)(string, bool) | Создает экземпляр MapiTask из указанного файла .ics. |
-| virtual [Dispose](../../aspose.email.mapi/mapimessageitembase/dispose)() | Выполняет определяемые приложением задачи, связанные с освобождением, высвобождением или сбросом неуправляемых ресурсов. |
-| override [GetProperty](../../aspose.email.mapi/mapimessageitembase/getproperty)(PropertyDescriptor) | Получает свойство MAPI по дескриптору свойства. |
-| [GetPropertyBoolean](../../aspose.email.mapi/mapipropertycontainer/getpropertyboolean)(long) | Получает значение свойства, указанного тегом, в виде логического типа. |
-| [GetPropertyBytes](../../aspose.email.mapi/mapipropertycontainer/getpropertybytes)(long) | Получает строковое значение свойства, указанного тегом. |
-| [GetPropertyDateTime](../../aspose.email.mapi/mapipropertycontainer/getpropertydatetime)(long) | Получает значение свойства, указанного тегом как тип DateTime. |
-| [GetPropertyInt32](../../aspose.email.mapi/mapipropertycontainer/getpropertyint32)(long) | Получает значение int32 свойства, указанного тегом. |
-| [GetPropertyLong](../../aspose.email.mapi/mapipropertycontainer/getpropertylong)(long) | Получает значение свойства, указанного тегом, типа Long (int64). |
-| [GetPropertyShort](../../aspose.email.mapi/mapipropertycontainer/getpropertyshort)(long) | Получает значение свойства, указанного тегом, как тип Short. |
-| [GetPropertyString](../../aspose.email.mapi/mapipropertycontainer/getpropertystring)(long) | Получает строковое значение свойства, указанного тегом. |
-| [GetPropertyString](../../aspose.email.mapi/mapipropertycontainer/getpropertystring)(long, int) | Получает строковое значение свойства, указанного тегом. |
-| [IsStoreUnicodeOk](../../aspose.email.mapi/mapipropertycontainer/isstoreunicodeok)() | Определяет, закодированы ли строковые свойства в Unicode или нет. |
-| [RemoveProperty](../../aspose.email.mapi/mapimessageitembase/removeproperty)(long) | Обеспечивает корректное удаление свойства из всех коллекций. |
-| [Save](../../aspose.email.mapi/mapitask/save#save)(Stream, TaskSaveFormat) | Сохраняет это[`MapiTask`](../mapitask) в данный поток, используя указанный формат. |
-| [Save](../../aspose.email.mapi/mapitask/save#save_1)(string, TaskSaveFormat) | Сохраняет это[`MapiTask`](../mapitask) в файл, используя указанный формат. |
-| virtual [SetBodyContent](../../aspose.email.mapi/mapimessageitembase/setbodycontent)(string, BodyContentType) | Задает содержимое тела. |
-| virtual [SetBodyContent](../../aspose.email.mapi/mapimessageitembase/setbodycontent)(string, BodyContentType, bool) | Задает содержимое тела. |
-| [SetBodyRtf](../../aspose.email.mapi/mapimessageitembase/setbodyrtf)(string, bool) | Получает или задает текст сообщения в формате RTF. |
-| [SetMessageFlags](../../aspose.email.mapi/mapimessageitembase/setmessageflags)(MapiMessageFlags) | Устанавливает флаги сообщения. |
-| virtual [SetProperty](../../aspose.email.mapi/mapipropertycontainer/setproperty)(MapiProperty) | Задает свойство. |
-| override [SetProperty](../../aspose.email.mapi/mapimessageitembase/setproperty)(PropertyDescriptor, object) | Задает свойство MAPI. |
-| [TryGetPropertyData](../../aspose.email.mapi/mapipropertycontainer/trygetpropertydata)(long) | Попытаться получить данные свойства с указанным ключом тега. |
-| [TryGetPropertyDateTime](../../aspose.email.mapi/mapipropertycontainer/trygetpropertydatetime)(long, ref DateTime) | Получает значение указанного свойства как тип DateTime. Возвращаемое значение указывает, успешно ли выполнена операция. |
-| [TryGetPropertyInt32](../../aspose.email.mapi/mapipropertycontainer/trygetpropertyint32)(long, ref int) | Получает значение указанного свойства как тип Int32. Возвращаемое значение указывает, успешно ли выполнена операция. |
-| [TryGetPropertyLong](../../aspose.email.mapi/mapipropertycontainer/trygetpropertylong)(long, ref long) | Получает значение указанного свойства как тип Long. Возвращаемое значение указывает, успешно ли выполнена операция. |
-| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring)(long) | Попытаться получить данные свойства в виде строки с указанным тегом. |
-| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring)(long, int) | Попытаться получить данные свойства в виде строки с указанным тегом и кодовой страницей. |
-| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring)(long, ref string) | Получает значение указанного свойства как тип String. Возвращаемое значение указывает, успешно ли выполнена операция. |
-| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring)(long, ref string, int) | Получает значение указанного свойства как тип String. Возвращаемое значение указывает, успешно ли выполнена операция. |
+| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo/#fromvtodo)(Stream) | Загружает задачу из потока, содержащего iCalendar VTODO. |
+| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo/#fromvtodo_2)(string) | Загружает задачу из файла iCalendar (.ics) с VTODO. |
+| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo/#fromvtodo_1)(Stream, bool) | Загружает задачу из потока, содержащего iCalendar VTODO, при необходимости определяя кодировку. |
+| static [FromVTodo](../../aspose.email.mapi/mapitask/fromvtodo/#fromvtodo_3)(string, bool) | Загружает задачу из файла iCalendar (.ics) с VTODO, при необходимости определяя кодировку. |
+| static [Load](../../aspose.email.mapi/mapitask/load/#load)(Stream) | Загружает `MapiTask` из указанного потока. |
+| static [Load](../../aspose.email.mapi/mapitask/load/#load_1)(string) | Загружает `MapiTask` из указанного файла. |
+| virtual [Dispose](../../aspose.email.mapi/mapimessageitembase/dispose/)() | Освобождает ресурсы, используемые элементом. |
+| override [GetProperty](../../aspose.email.mapi/mapimessageitembase/getproperty/)(PropertyDescriptor) | Получает MAPI‑свойство элемента по его дескриптору. |
+| [GetPropertyBoolean](../../aspose.email.mapi/mapipropertycontainer/getpropertyboolean/)(long) | Получает значение свойства как Boolean. |
+| [GetPropertyBytes](../../aspose.email.mapi/mapipropertycontainer/getpropertybytes/)(long) | Получает значение свойства как массив байтов. |
+| [GetPropertyDateTime](../../aspose.email.mapi/mapipropertycontainer/getpropertydatetime/)(long) | Получает значение свойства как дату и время. |
+| [GetPropertyInt32](../../aspose.email.mapi/mapipropertycontainer/getpropertyint32/)(long) | Получает значение свойства как 32‑битное целое число. |
+| [GetPropertyLong](../../aspose.email.mapi/mapipropertycontainer/getpropertylong/)(long) | Получает значение свойства как 64‑битное целое число. |
+| [GetPropertyShort](../../aspose.email.mapi/mapipropertycontainer/getpropertyshort/)(long) | Получает значение свойства как 16‑битное целое число. |
+| [GetPropertyString](../../aspose.email.mapi/mapipropertycontainer/getpropertystring/)(long) | Получает значение свойства как строку. |
+| [GetPropertyString](../../aspose.email.mapi/mapipropertycontainer/getpropertystring/)(long, int) | Получает значение свойства как строку, декодируя ANSI‑строку с указанной кодовой страницей. |
+| [GetUnderlyingMessage](../../aspose.email.mapi/mapitask/getunderlyingmessage/)() | Получает базовый объект MapiMessage. |
+| [IsStoreUnicodeOk](../../aspose.email.mapi/mapipropertycontainer/isstoreunicodeok/)() | Определяет, хранятся ли строковые свойства объекта в Unicode. |
+| [RemoveProperty](../../aspose.email.mapi/mapimessageitembase/removeproperty/)(long) | Удаляет свойство из элемента, включая его сопоставление именованных свойств. |
+| [Save](../../aspose.email.mapi/mapitask/save/#save)(Stream) | Сохраняет этот `MapiTask` в указанный поток. |
+| [Save](../../aspose.email.mapi/mapitask/save/#save_2)(string) | Сохраняет этот `MapiTask` в указанный файл. |
+| [Save](../../aspose.email.mapi/mapitask/save/#save_1)(Stream, TaskSaveFormat) | Сохраняет задачу в поток в указанном формате. Поддерживается только MSG. |
+| [Save](../../aspose.email.mapi/mapitask/save/#save_3)(string, TaskSaveFormat) | Сохраняет задачу в файл в указанном формате. Поддерживается только MSG. |
+| [SaveAsync](../../aspose.email.mapi/mapitask/saveasync/#saveasync_1)(Stream, CancellationToken) | Асинхронно сохраняет этот `MapiTask` в указанный поток. Поддерживаемый формат сохранения — MSG. |
+| [SaveAsync](../../aspose.email.mapi/mapitask/saveasync/#saveasync_3)(string, CancellationToken) | Асинхронно сохраняет этот `MapiTask` в файл. Поддерживаемый формат сохранения — MSG. |
+| [SaveAsync](../../aspose.email.mapi/mapitask/saveasync/#saveasync)(Stream, TaskSaveFormat, CancellationToken) | Асинхронно сохраняет этот `MapiTask` в указанный поток, используя указанный формат. Поддерживаемый формат сохранения — MSG. |
+| [SaveAsync](../../aspose.email.mapi/mapitask/saveasync/#saveasync_2)(string, TaskSaveFormat, CancellationToken) | Асинхронно сохраняет этот `MapiTask` в файл, используя указанный формат. Поддерживаемый формат сохранения — MSG. |
+| virtual [SetBodyContent](../../aspose.email.mapi/mapimessageitembase/setbodycontent/)(string, BodyContentType) | Устанавливает тело элемента в указанном формате. |
+| virtual [SetBodyContent](../../aspose.email.mapi/mapimessageitembase/setbodycontent/)(string, BodyContentType, bool) | Устанавливает тело элемента в указанном формате, при необходимости сжимая его. |
+| [SetBodyRtf](../../aspose.email.mapi/mapimessageitembase/setbodyrtf/)(string, bool) | Устанавливает тело элемента в формате RTF, при необходимости сжимая его. |
+| [SetMessageFlags](../../aspose.email.mapi/mapimessageitembase/setmessageflags/)(MapiMessageFlags) | Устанавливает флаги сообщения, такие как прочитано или неотправлено. |
+| virtual [SetProperty](../../aspose.email.mapi/mapipropertycontainer/setproperty/)(MapiProperty) | Добавляет свойство или заменяет свойство с тем же тегом. |
+| override [SetProperty](../../aspose.email.mapi/mapimessageitembase/setproperty/)(PropertyDescriptor, object) | Устанавливает значение свойства MAPI элемента. |
+| [TryGetPropertyData](../../aspose.email.mapi/mapipropertycontainer/trygetpropertydata/)(long) | Получает значение свойства как массив байтов. |
+| [TryGetPropertyDateTime](../../aspose.email.mapi/mapipropertycontainer/trygetpropertydatetime/)(long, ref DateTime) | Получает значение свойства как дату и время, если свойство существует. |
+| [TryGetPropertyInt32](../../aspose.email.mapi/mapipropertycontainer/trygetpropertyint32/)(long, ref int) | Получает значение свойства как 32‑битное целое число, если свойство существует. |
+| [TryGetPropertyLong](../../aspose.email.mapi/mapipropertycontainer/trygetpropertylong/)(long, ref long) | Получает значение свойства как 64‑битное целое число, если свойство существует. |
+| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring/)(long) | Получает значение свойства как строку. |
+| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring/)(long, int) | Получает значение свойства как строку, декодируя ANSI‑строку с указанной кодовой страницей. |
+| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring/)(long, ref string) | Получает значение свойства как строку, если свойство существует. |
+| [TryGetPropertyString](../../aspose.email.mapi/mapipropertycontainer/trygetpropertystring/)(long, ref string, int) | Получает значение свойства как строку, если свойство существует, декодируя ANSI‑строку с указанной кодовой страницей. |
+| static [FromVTodoAsync](../../aspose.email.mapi/mapitask/fromvtodoasync/#fromvtodoasync_1)(Stream, CancellationToken) | Асинхронно создает экземпляр MapiTask из указанного потока. |
+| static [FromVTodoAsync](../../aspose.email.mapi/mapitask/fromvtodoasync/#fromvtodoasync_3)(string, CancellationToken) | Асинхронно создает экземпляр MapiTask из указанного файла .ics. |
+| static [FromVTodoAsync](../../aspose.email.mapi/mapitask/fromvtodoasync/#fromvtodoasync)(Stream, bool, CancellationToken) | Асинхронно создает экземпляр MapiTask из указанного потока. |
+| static [FromVTodoAsync](../../aspose.email.mapi/mapitask/fromvtodoasync/#fromvtodoasync_2)(string, bool, CancellationToken) | Асинхронно создает экземпляр MapiTask из указанного файла .ics. |
+| static [LoadAsync](../../aspose.email.mapi/mapitask/loadasync/#loadasync)(Stream, CancellationToken) | Асинхронно загружает `MapiTask` из указанного потока. |
+| static [LoadAsync](../../aspose.email.mapi/mapitask/loadasync/#loadasync_1)(string, CancellationToken) | Асинхронно загружает `MapiTask` из указанного файла. |
 
-### Смотрите также
+## Замечания
 
-* class [MapiMessageItemBase](../mapimessageitembase)
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Этот класс служит оболочкой для [`MapiMessage`](../mapimessage/), упрощая процесс обработки информации о задачах из свойств MAPI. Он предоставляет более интуитивный интерфейс для доступа и манипулирования данными задачи внутри сообщения MAPI.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+## Примеры
+
+В следующем примере показано, как получить объект `MapiTask` из [`MapiMessage`](../mapimessage/).
+
+[C#]
+
+```csharp
+var msg = MapiMessage.Load("task.msg");
+
+// Проверьте, является ли загруженное сообщение поддерживаемым типом задачи
+if (msg.SupportedType == MapiItemType.Task)
+{
+    // Преобразуйте сообщение MAPI в объект MapiTask
+    var mapiTask = (MapiTask)msg.ToMapiMessageItem();
+    
+    // Отобразите некоторую информацию о задаче
+    Console.WriteLine(mapiTask.Subject);
+    Console.WriteLine(mapiTask.DueDate);
+}
+```
+
+[Visual Basic]
+
+```csharp
+Dim msg = MapiMessage.Load("task.msg")
+
+' Check if the loaded message is a supported task type
+If msg.SupportedType = MapiItemType.Task Then
+    ' Convert the MAPI message to a MapiTask object
+    Dim mapiTask = DirectCast(msg.ToMapiMessageItem(), MapiTask)
+    
+    ' Display some task info
+    Console.WriteLine(mapiTask.Subject)
+    Console.WriteLine(mapiTask.DueDate)
+End If
+```
+
+### См. также
+
+* class [MapiMessageItemBase](../mapimessageitembase/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

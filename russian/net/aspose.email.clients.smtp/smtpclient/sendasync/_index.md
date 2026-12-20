@@ -1,7 +1,7 @@
 ---
-title: SendAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает и отправляет указанное сообщение.
+title: "SmtpClient.SendAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод SmtpClient. Создаёт и отправляет указанное сообщение"
 type: docs
 weight: 180
 url: /ru/net/aspose.email.clients.smtp/smtpclient/sendasync/
@@ -17,25 +17,25 @@ public Task SendAsync(string from, string recipients, string subject, string bod
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | from | String | Строка, содержащая адрес отправителя сообщения. |
-| recipients | String | Строка, содержащая адреса получателей. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
+| recipients | String | Строка, содержащая адрес получателей. |
+| тема | String | Тема сообщения. |
+| тело | String | Тело сообщения. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(MailMessage) {#sendasync_11}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(MailMessage message)
@@ -43,24 +43,24 @@ public Task SendAsync(MailMessage message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | MailMessage | Объект MailMessage, представляющий сообщение электронной почты. |
+| message | MailMessage | Объект MailMessage, представляющий электронное письмо. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(params MailMessage[]) {#sendasync_15}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(params MailMessage[] messages)
@@ -68,24 +68,24 @@ public Task SendAsync(params MailMessage[] messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | MailMessage[] | Массив MailMessage, который представляет сообщения электронной почты для отправки. |
+| сообщения | MailMessage[] | Массив MailMessage, представляющий электронные сообщения для отправки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(MailMessageCollection) {#sendasync_13}
 
-Отправить указанную коллекцию сообщений.
+Отправьте указанную коллекцию сообщений.
 
 ```csharp
 public Task SendAsync(MailMessageCollection messages)
@@ -93,18 +93,18 @@ public Task SendAsync(MailMessageCollection messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | MailMessageCollection | Сбор сообщений. |
+| сообщения | MailMessageCollection | Коллекция сообщений. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -118,18 +118,18 @@ public Task SendAsync(IEnumerable<MailMessage> messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | IEnumerable`1 | IEnumerator, поддерживающий итерацию сообщения. |
+| сообщения | IEnumerable`1 | Объект IEnumerator, поддерживающий итерацию по сообщениям. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -146,26 +146,26 @@ public Task SendAsync(IConnection connection, string from, string recipients, st
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | from | String | Строка, содержащая адрес отправителя сообщения. |
-| recipients | String | Строка, содержащая адреса получателей. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
+| recipients | String | Строка, содержащая адрес получателей. |
+| тема | String | Тема сообщения. |
+| тело | String | Тело сообщения. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(IConnection, MailMessage) {#sendasync}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(IConnection connection, MailMessage message)
@@ -174,25 +174,25 @@ public Task SendAsync(IConnection connection, MailMessage message)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| message | MailMessage | Объект MailMessage, представляющий сообщение электронной почты. |
+| message | MailMessage | Объект MailMessage, представляющий электронное письмо. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(IConnection, params MailMessage[]) {#sendasync_4}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(IConnection connection, params MailMessage[] messages)
@@ -201,25 +201,25 @@ public Task SendAsync(IConnection connection, params MailMessage[] messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | MailMessage[] | Массив MailMessage, который представляет сообщения электронной почты для отправки. |
+| сообщения | MailMessage[] | Массив MailMessage, представляющий электронные сообщения для отправки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(IConnection, MailMessageCollection) {#sendasync_2}
 
-Отправить указанную коллекцию сообщений.
+Отправьте указанную коллекцию сообщений.
 
 ```csharp
 public Task SendAsync(IConnection connection, MailMessageCollection messages)
@@ -228,19 +228,19 @@ public Task SendAsync(IConnection connection, MailMessageCollection messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | MailMessageCollection | Сбор сообщений. |
+| сообщения | MailMessageCollection | Коллекция сообщений. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -255,19 +255,19 @@ public Task SendAsync(IConnection connection, IEnumerable<MailMessage> messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | IEnumerable`1 | IEnumerator, поддерживающий итерацию сообщения. |
+| сообщения | IEnumerable`1 | Объект IEnumerator, поддерживающий итерацию по сообщениям. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -283,26 +283,26 @@ public Task SendAsync(string from, string recipients, string subject, string bod
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | from | String | Строка, содержащая адрес отправителя сообщения. |
-| recipients | String | Строка, содержащая адреса получателей. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| recipients | String | Строка, содержащая адрес получателей. |
+| тема | String | Тема сообщения. |
+| тело | String | Тело сообщения. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(MailMessage, CancellationToken) {#sendasync_12}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(MailMessage message, CancellationToken token)
@@ -310,25 +310,25 @@ public Task SendAsync(MailMessage message, CancellationToken token)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | MailMessage | Объект MailMessage, представляющий сообщение электронной почты. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| message | MailMessage | Объект MailMessage, представляющий электронное письмо. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(CancellationToken, params MailMessage[]) {#sendasync_20}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(CancellationToken token, params MailMessage[] messages)
@@ -336,25 +336,25 @@ public Task SendAsync(CancellationToken token, params MailMessage[] messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-| messages | MailMessage[] | Массив MailMessage, который представляет сообщения электронной почты для отправки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
+| сообщения | MailMessage[] | Массив MailMessage, представляющий электронные сообщения для отправки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(MailMessageCollection, CancellationToken) {#sendasync_14}
 
-Отправить указанную коллекцию сообщений.
+Отправьте указанную коллекцию сообщений.
 
 ```csharp
 public Task SendAsync(MailMessageCollection messages, CancellationToken token)
@@ -362,19 +362,19 @@ public Task SendAsync(MailMessageCollection messages, CancellationToken token)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | MailMessageCollection | Сбор сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| сообщения | MailMessageCollection | Коллекция сообщений. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -388,19 +388,19 @@ public Task SendAsync(IEnumerable<MailMessage> messages, CancellationToken token
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | IEnumerable`1 | IEnumerator, поддерживающий итерацию сообщения. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| сообщения | IEnumerable`1 | Объект IEnumerator, поддерживающий итерацию по сообщениям. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -417,27 +417,27 @@ public Task SendAsync(IConnection connection, string from, string recipients, st
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | from | String | Строка, содержащая адрес отправителя сообщения. |
-| recipients | String | Строка, содержащая адреса получателей. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| recipients | String | Строка, содержащая адрес получателей. |
+| тема | String | Тема сообщения. |
+| тело | String | Тело сообщения. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(IConnection, MailMessage, CancellationToken) {#sendasync_1}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(IConnection connection, MailMessage message, CancellationToken token)
@@ -446,26 +446,26 @@ public Task SendAsync(IConnection connection, MailMessage message, CancellationT
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| message | MailMessage | Объект MailMessage, представляющий сообщение электронной почты. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| message | MailMessage | Объект MailMessage, представляющий электронное письмо. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(IConnection, CancellationToken, params MailMessage[]) {#sendasync_9}
 
-Отправить указанное сообщение.
+Отправьте указанное сообщение.
 
 ```csharp
 public Task SendAsync(IConnection connection, CancellationToken token, 
@@ -475,26 +475,26 @@ public Task SendAsync(IConnection connection, CancellationToken token,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-| messages | MailMessage[] | Массив MailMessage, который представляет сообщения электронной почты для отправки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
+| сообщения | MailMessage[] | Массив MailMessage, представляющий электронные сообщения для отправки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SendAsync(IConnection, MailMessageCollection, CancellationToken) {#sendasync_3}
 
-Отправить указанную коллекцию сообщений.
+Отправьте указанную коллекцию сообщений.
 
 ```csharp
 public Task SendAsync(IConnection connection, MailMessageCollection messages, 
@@ -504,20 +504,20 @@ public Task SendAsync(IConnection connection, MailMessageCollection messages,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | MailMessageCollection | Сбор сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| сообщения | MailMessageCollection | Коллекция сообщений. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -533,20 +533,20 @@ public Task SendAsync(IConnection connection, IEnumerable<MailMessage> messages,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | IEnumerable`1 | IEnumerator, поддерживающий итерацию сообщения. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| сообщения | IEnumerable`1 | Объект IEnumerator, поддерживающий итерацию по сообщениям. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -556,11 +556,11 @@ public Task SendAsync(IConnection connection, IEnumerable<MailMessage> messages,
 public Task SendAsync(SmtpSend parameters)
 ```
 
-### Смотрите также
+### См. также
 
-* class [SmtpSend](../../../aspose.email.clients.smtp.models/smtpsend)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpSend](../../../aspose.email.clients.smtp.models/smtpsend/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

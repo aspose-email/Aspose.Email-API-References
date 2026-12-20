@@ -1,9 +1,9 @@
 ---
-title: ListMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает информацию о сообщении.
+title: "ImapClient.ListMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает информацию о сообщении"
 type: docs
-weight: 850
+weight: 860
 url: /ru/net/aspose.email.clients.imap/imapclient/listmessage/
 ---
 ## ListMessage(IConnection, int, IEnumerable&lt;string&gt;) {#listmessage_1}
@@ -18,20 +18,20 @@ public ImapMessageInfo ListMessage(IConnection connection, int sequenceNumber,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -46,19 +46,19 @@ public ImapMessageInfo ListMessage(IConnection connection, int sequenceNumber)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -72,19 +72,19 @@ public ImapMessageInfo ListMessage(int sequenceNumber, IEnumerable<string> messa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -98,18 +98,18 @@ public ImapMessageInfo ListMessage(int sequenceNumber)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -125,20 +125,20 @@ public ImapMessageInfo ListMessage(IConnection connection, string uniqueId,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -153,19 +153,19 @@ public ImapMessageInfo ListMessage(IConnection connection, string uniqueId)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
+| uniqueId | String | Уникальный идентификатор сообщения. |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -179,18 +179,18 @@ public ImapMessageInfo ListMessage(string uniqueId)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
+| uniqueId | String | Уникальный идентификатор сообщения. |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -204,18 +204,18 @@ public ImapMessageInfo ListMessage(string uniqueId, IEnumerable<string> messageE
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Возвращает объекты ImapMessageInfo.
+Возвращает объекты ImapMessageInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

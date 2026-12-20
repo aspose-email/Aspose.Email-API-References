@@ -1,14 +1,14 @@
 ---
-title: SubscribeFolderAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Отправлена команда SUBSCRIBE которая добавляет указанное имя почтового ящика в набор активных почтовых ящиков сервера.
+title: "ImapClient.SubscribeFolderAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Отправляет команду SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор активных ящиков сервера."
 type: docs
-weight: 1220
+weight: 1230
 url: /ru/net/aspose.email.clients.imap/imapclient/subscribefolderasync/
 ---
 ## SubscribeFolderAsync(IConnection, string) {#subscribefolderasync}
 
-Отправлена команда SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор «активных» почтовых ящиков сервера.
+Отправил команду SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор "активных" почтовых ящиков сервера.
 
 ```csharp
 public Task SubscribeFolderAsync(IConnection connection, string folderName)
@@ -21,20 +21,20 @@ public Task SubscribeFolderAsync(IConnection connection, string folderName)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SubscribeFolderAsync(string) {#subscribefolderasync_2}
 
-Отправлена команда SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор «активных» почтовых ящиков сервера.
+Отправил команду SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор "активных" почтовых ящиков сервера.
 
 ```csharp
 public Task SubscribeFolderAsync(string folderName)
@@ -46,19 +46,19 @@ public Task SubscribeFolderAsync(string folderName)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SubscribeFolderAsync(IConnection, string, CancellationToken) {#subscribefolderasync_1}
 
-Отправлена команда SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор «активных» почтовых ящиков сервера.
+Отправил команду SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор "активных" почтовых ящиков сервера.
 
 ```csharp
 public Task SubscribeFolderAsync(IConnection connection, string folderName, CancellationToken token)
@@ -68,24 +68,24 @@ public Task SubscribeFolderAsync(IConnection connection, string folderName, Canc
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Имя папки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SubscribeFolderAsync(string, CancellationToken) {#subscribefolderasync_3}
 
-Отправлена команда SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор «активных» почтовых ящиков сервера.
+Отправил команду SUBSCRIBE, которая добавляет указанное имя почтового ящика в набор "активных" почтовых ящиков сервера.
 
 ```csharp
 public Task SubscribeFolderAsync(string folderName, CancellationToken token)
@@ -94,16 +94,16 @@ public Task SubscribeFolderAsync(string folderName, CancellationToken token)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Имя папки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

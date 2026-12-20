@@ -1,9 +1,9 @@
 ---
-title: ImapMailboxInfo
-second_title: Справочник по Aspose.Email для .NET API
-description: Содержит набор почтовых ящиков специального назначения
+title: "Класс ImapMailboxInfo"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Aspose.Email.Clients.Imap.ImapMailboxInfo класс. Содержит набор специальных почтовых ящиков"
 type: docs
-weight: 16350
+weight: 15160
 url: /ru/net/aspose.email.clients.imap/imapmailboxinfo/
 ---
 ## ImapMailboxInfo class
@@ -14,29 +14,29 @@ url: /ru/net/aspose.email.clients.imap/imapmailboxinfo/
 public class ImapMailboxInfo
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AllMessages](../../aspose.email.clients.imap/imapmailboxinfo/allmessages) { get; } | Почтовый ящик Gets представляет все сообщения в хранилище сообщений пользователя. Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
-| [ArchivedMessages](../../aspose.email.clients.imap/imapmailboxinfo/archivedmessages) { get; } | Почтовый ящик Gets используется для архивирования сообщений. Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
-| [DraftMessages](../../aspose.email.clients.imap/imapmailboxinfo/draftmessages) { get; } | Почтовый ящик Gets обычно используется для хранения черновиков сообщений, которые составляются, но еще не были отправлены. Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
-| [FlaggedMessages](../../aspose.email.clients.imap/imapmailboxinfo/flaggedmessages) { get; } | Почтовый ящик Gets представляет все сообщения, помеченные тем или иным образом как "важные". Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
-| [Important](../../aspose.email.clients.imap/imapmailboxinfo/important) { get; } | Почтовый ящик Gets используется для хранения сообщений, помеченных как важные. Обратите внимание, что это значение может быть нулевым, если сервер не поддерживает rfc8457 или папка не создана. |
-| [Inbox](../../aspose.email.clients.imap/imapmailboxinfo/inbox) { get; } | Почтовый ящик Gets используется для хранения входящих сообщений. |
-| [JunkMessages](../../aspose.email.clients.imap/imapmailboxinfo/junkmessages) { get; } | Почтовый ящик Gets — это место, где хранятся сообщения, которые считаются нежелательной почтой. Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
-| [SentMessages](../../aspose.email.clients.imap/imapmailboxinfo/sentmessages) { get; } | Почтовый ящик Gets используется для хранения копий отправленных сообщений. Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
-| [Trash](../../aspose.email.clients.imap/imapmailboxinfo/trash) { get; } | Почтовый ящик Gets используется для хранения сообщений, которые были удалены или помечены для удаления. Обратите внимание, это значение может быть нулевым, если сервер не поддерживает rfc6154 или папка не создана. |
+| [AllMessages](../../aspose.email.clients.imap/imapmailboxinfo/allmessages/) { get; } | Возвращает почтовый ящик, содержащий все сообщения в хранилище сообщений пользователя. Обратите внимание, что это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
+| [ArchivedMessages](../../aspose.email.clients.imap/imapmailboxinfo/archivedmessages/) { get; } | Получаем почтовый ящик, используемый для архивирования сообщений. Обратите внимание, это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
+| [DraftMessages](../../aspose.email.clients.imap/imapmailboxinfo/draftmessages/) { get; } | Получаем почтовый ящик, используемый для хранения черновиков сообщений, обычно сообщений, которые находятся в процессе составления, но еще не отправлены. Обратите внимание, это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
+| [FlaggedMessages](../../aspose.email.clients.imap/imapmailboxinfo/flaggedmessages/) { get; } | Получаем почтовый ящик, содержащий все сообщения, помеченные каким-либо образом как \"важные\". Обратите внимание, это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
+| [Important](../../aspose.email.clients.imap/imapmailboxinfo/important/) { get; } | Получаем почтовый ящик, используемый для хранения сообщений, помеченных как важные. Обратите внимание, это значение может быть null, если сервер не поддерживает rfc8457 или папка не была создана. |
+| [Inbox](../../aspose.email.clients.imap/imapmailboxinfo/inbox/) { get; } | Получаем почтовый ящик, используемый для хранения входящих сообщений. |
+| [JunkMessages](../../aspose.email.clients.imap/imapmailboxinfo/junkmessages/) { get; } | Получаем почтовый ящик, где хранятся сообщения, считающиеся спамом. Обратите внимание, это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
+| [SentMessages](../../aspose.email.clients.imap/imapmailboxinfo/sentmessages/) { get; } | Получаем почтовый ящик, используемый для хранения копий отправленных сообщений. Обратите внимание, это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
+| [Trash](../../aspose.email.clients.imap/imapmailboxinfo/trash/) { get; } | Получаем почтовый ящик, используемый для хранения сообщений, которые были удалены или помечены для удаления. Обратите внимание, это значение может быть null, если сервер не поддерживает rfc6154 или папка не была создана. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [ToArray](../../aspose.email.clients.imap/imapmailboxinfo/toarray)() | Получает массив существующих известных папок. Если известная папка пуста, она не будет включена в массив. |
+| [ToArray](../../aspose.email.clients.imap/imapmailboxinfo/toarray/)() | Получаем массив существующих известных папок. Если известная папка имеет значение null, она не будет включена в массив. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Imap](../../aspose.email.clients.imap)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Imap](../../aspose.email.clients.imap/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

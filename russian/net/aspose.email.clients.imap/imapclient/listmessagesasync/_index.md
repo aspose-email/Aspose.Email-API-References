@@ -1,44 +1,11 @@
 ---
-title: ListMessagesAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает список сообщений в текущей папке.
+title: "ImapClient.ListMessagesAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает список сообщений в указанной папке"
 type: docs
-weight: 880
+weight: 890
 url: /ru/net/aspose.email.clients.imap/imapclient/listmessagesasync/
 ---
-## ListMessagesAsync(int, CancellationToken) {#listmessagesasync_28}
-
-Получает список сообщений в текущей папке.
-
-```csharp
-public Task<ImapMessageInfoCollection> ListMessagesAsync(int maxNumberOfMessages, 
-    CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект задачи с делегатом для этой операции
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| ArgumentOutOfRangeException | *maxNumberOfMessages* отрицательно. |
-
-### Смотрите также
-
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
-
----
-
 ## ListMessagesAsync(IConnection, string, long, bool, IEnumerable&lt;string&gt;) {#listmessagesasync_17}
 
 Получает список сообщений в указанной папке
@@ -52,21 +19,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| modificationSequence | Int64 | Последовательность модификации |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| modificationSequence | Int64 | Последовательность модификаций |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -84,15 +51,15 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -111,15 +78,15 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -135,25 +102,25 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessagesAsync(IConnection, long) {#listmessagesasync_10}
 
-Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Подробнее см. https://tools.ietf.org/html/rfc7162
+Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Пожалуйста, см. подробнее https://tools.ietf.org/html/rfc7162
 
 ```csharp
 public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection, 
@@ -163,19 +130,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| modificationSequence | Int64 | Последовательность модификации |
+| modificationSequence | Int64 | Последовательность модификаций |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -192,19 +159,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -218,14 +185,14 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync()
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -239,18 +206,18 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IEnumerable<string> mes
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -264,18 +231,18 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(bool retrieveRecursivel
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -293,14 +260,14 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -316,18 +283,18 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -343,25 +310,25 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessagesAsync(long) {#listmessagesasync_29}
 
-Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Подробнее см. https://tools.ietf.org/html/rfc7162
+Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Пожалуйста, см. подробнее https://tools.ietf.org/html/rfc7162
 
 ```csharp
 public Task<ImapMessageInfoCollection> ListMessagesAsync(long modificationSequence)
@@ -369,18 +336,18 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(long modificationSequen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| modificationSequence | Int64 | Последовательность модификации |
+| modificationSequence | Int64 | Последовательность модификаций |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -397,21 +364,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Расположение сообщений |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -426,20 +393,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -455,21 +422,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -483,19 +450,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -511,20 +478,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName, Mail
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Расположение сообщений |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -538,20 +505,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(MailQuery query, int ma
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -571,21 +538,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *maxNumberOfMessages* отрицательно. |
+| ArgumentOutOfRangeException | *maxNumberOfMessages* является отрицательным. |
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -603,20 +570,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(int maxNumberOfMessages
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *maxNumberOfMessages* отрицательно. |
+| ArgumentOutOfRangeException | *maxNumberOfMessages* является отрицательным. |
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -634,22 +601,22 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| modificationSequence | Int64 | Последовательность модификации |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| modificationSequence | Int64 | Последовательность модификаций |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -665,19 +632,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -694,19 +661,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -722,26 +689,26 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessagesAsync(IConnection, long, CancellationToken) {#listmessagesasync_11}
 
-Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Подробнее см. https://tools.ietf.org/html/rfc7162
+Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Пожалуйста, см. подробнее https://tools.ietf.org/html/rfc7162
 
 ```csharp
 public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection, 
@@ -751,20 +718,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| modificationSequence | Int64 | Последовательность модификации |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| modificationSequence | Int64 | Последовательность модификаций |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -781,20 +748,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -808,18 +775,18 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(CancellationToken token
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -834,19 +801,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IEnumerable<string> mes
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -861,19 +828,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(bool retrieveRecursivel
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -888,18 +855,18 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName, Canc
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -915,19 +882,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -943,26 +910,26 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Папка для получения сообщений. |
-| retrieveRecursively | Boolean | Указывает, должны ли сообщения извлекаться рекурсивно. |
-| messageExtraFields | IEnumerable`1 | Список дополнительных параметров для сообщения, которое будет запрошено. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| retrieveRecursively | Boolean | Указывает, нужно ли получать сообщения рекурсивно. |
+| messageExtraFields | IEnumerable`1 | Список дополнительных параметров сообщения, которые будут запрошены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListMessagesAsync(long, CancellationToken) {#listmessagesasync_30}
 
-Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Подробнее см. https://tools.ietf.org/html/rfc7162
+Получает список сообщений в текущей папке, у которых последовательность модификации больше указанного значения. Пожалуйста, см. подробнее https://tools.ietf.org/html/rfc7162
 
 ```csharp
 public Task<ImapMessageInfoCollection> ListMessagesAsync(long modificationSequence, 
@@ -971,19 +938,19 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(long modificationSequen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| modificationSequence | Int64 | Последовательность модификации |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| modificationSequence | Int64 | Последовательность модификаций |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1000,22 +967,22 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | folderName | String | Расположение сообщений |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1031,21 +998,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1061,22 +1028,22 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1090,20 +1057,20 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(MailQuery query, Cancel
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1119,21 +1086,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(string folderName, Mail
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderName | String | Расположение сообщений |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1148,21 +1115,21 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(MailQuery query, int ma
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapMessageInfo.
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -1179,24 +1146,57 @@ public Task<ImapMessageInfoCollection> ListMessagesAsync(IConnection connection,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *maxNumberOfMessages* отрицательно. |
+| ArgumentOutOfRangeException | *maxNumberOfMessages* является отрицательным. |
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfoCollection](../../imapmessageinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## ListMessagesAsync(int, CancellationToken) {#listmessagesasync_28}
+
+Получает список сообщений в текущей папке.
+
+```csharp
+public Task<ImapMessageInfoCollection> ListMessagesAsync(int maxNumberOfMessages, 
+    CancellationToken token)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| maxNumberOfMessages | Int32 | Максимальное количество сообщений. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
+
+### Возвращаемое значение
+
+Объект Task с делегатом для этой операции
+
+### Исключения
+
+| исключение | условие |
+| --- | --- |
+| ArgumentOutOfRangeException | *maxNumberOfMessages* является отрицательным. |
+
+### См. также
+
+* class [ImapMessageInfoCollection](../../imapmessageinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+

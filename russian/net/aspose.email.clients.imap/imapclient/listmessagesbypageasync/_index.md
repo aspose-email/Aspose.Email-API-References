@@ -1,9 +1,9 @@
 ---
-title: ListMessagesByPageAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает список сообщений
+title: "ImapClient.ListMessagesByPageAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает список сообщений"
 type: docs
-weight: 900
+weight: 910
 url: /ru/net/aspose.email.clients.imap/imapclient/listmessagesbypageasync/
 ---
 ## ListMessagesByPageAsync(int, int, PageSettings) {#listmessagesbypageasync_2}
@@ -17,21 +17,21 @@ public Task<ImapPageInfo> ListMessagesByPageAsync(int itemsPerPage, int pageOffs
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| pageOffset | Int32 | Смещение следующей страницы в поле зрения |
-| settings | PageSettings | Настройки. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| pageOffset | Int32 | Смещение следующей страницы в представлении |
+| настройки | PageSettings | Настройки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -46,23 +46,23 @@ public Task<ImapPageInfo> ListMessagesByPageAsync(MailQuery query, PageInfo page
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
-| pageInfo | PageInfo | Следующая страница для извлечения. |
-| settings | PageSettings | Настройки. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
+| pageInfo | PageInfo | Следующая страница для получения. |
+| настройки | PageSettings | Настройки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -77,22 +77,22 @@ public Task<ImapPageInfo> ListMessagesByPageAsync(int itemsPerPage, int pageOffs
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| pageOffset | Int32 | Смещение следующей страницы в поле зрения |
-| settings | PageSettings | Настройки. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| pageOffset | Int32 | Смещение следующей страницы в представлении |
+| настройки | PageSettings | Настройки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -107,23 +107,23 @@ public Task<ImapPageInfo> ListMessagesByPageAsync(MailQuery query, PageInfo page
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
-| pageInfo | PageInfo | Следующая страница для извлечения. |
-| settings | PageSettings | Настройки. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
+| pageInfo | PageInfo | Следующая страница для получения. |
+| настройки | PageSettings | Настройки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

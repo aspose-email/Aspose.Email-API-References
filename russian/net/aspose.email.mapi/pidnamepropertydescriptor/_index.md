@@ -1,14 +1,14 @@
 ---
-title: PidNamePropertyDescriptor
-second_title: Справочник по Aspose.Email для .NET API
-description: Класс содержит информацию об описании свойства.
+title: "Класс PidNamePropertyDescriptor"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.PidNamePropertyDescriptor. Описывает именованное свойство, идентифицируемое строковым именем внутри набора свойств"
 type: docs
-weight: 18980
+weight: 17950
 url: /ru/net/aspose.email.mapi/pidnamepropertydescriptor/
 ---
 ## PidNamePropertyDescriptor class
 
-Класс содержит информацию об описании свойства.
+Описывает именованное свойство, идентифицируемое строковым именем в наборе свойств.
 
 ```csharp
 public class PidNamePropertyDescriptor : PropertyDescriptor
@@ -18,34 +18,38 @@ public class PidNamePropertyDescriptor : PropertyDescriptor
 
 | Имя | Описание |
 | --- | --- |
-| [PidNamePropertyDescriptor](pidnamepropertydescriptor#constructor)(string, PropertyDataType, Guid) | Инициализирует новый экземпляр[`PidNamePropertyDescriptor`](../pidnamepropertydescriptor) class Свойства, определяемые строковым именем вместе с набором свойств. |
-| [PidNamePropertyDescriptor](pidnamepropertydescriptor#constructor_1)(string, string, PropertyDataType, Guid) | Инициализирует новый экземпляр[`PidNamePropertyDescriptor`](../pidnamepropertydescriptor) class Свойства, определяемые строковым именем вместе с набором свойств. |
+| [PidNamePropertyDescriptor](pidnamepropertydescriptor/#constructor)(string, PropertyDataType, Guid) | Инициализирует новый экземпляр класса `PidNamePropertyDescriptor`. |
+| [PidNamePropertyDescriptor](pidnamepropertydescriptor/#constructor_1)(string, string, PropertyDataType, Guid) | Инициализирует новый экземпляр класса `PidNamePropertyDescriptor`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname) { get; } | Имя, используемое для ссылки на свойство в документации. Префикс канонического имени идентифицирует основные характеристики свойства для разработчика. Каноническая структура именования использует три категории, которые обозначаются следующими префиксами к имени канонического свойства: * Префикс PidLid: свойства, определяемые беззнаковым 32-битным числом вместе с набором свойств. * Префикс PidName: Свойства, определяемые строковым именем вместе с набором свойств. * Префикс PidTag: Свойства, определяемые 16-битной величиной без знака. |
-| [DataType](../../aspose.email.mapi/propertydescriptor/datatype) { get; } | Тип значения свойства, как описано в [MS-OXCDATA], указывающий тип значений, разрешенных для свойства. |
-| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype) { get; } | Указывает, содержит ли тип данных несколько значений |
-| [Name](../../aspose.email.mapi/propertydescriptor/name) { get; } | Получает строку, идентифицирующую свойство. |
-| [PropertySet](../../aspose.email.mapi/pidnamepropertydescriptor/propertyset) { get; } | GUID, идентифицирующий группу свойств с аналогичной целью. |
+| [CanonicalName](../../aspose.email.mapi/propertydescriptor/canonicalname/) { get; } | Получает каноническое имя свойства, как в [MS-OXPROPS]. Префикс указывает, как свойство идентифицируется: `PidLid` — по числовому идентификатору внутри набора свойств, `PidName` — по строковому имени внутри набора свойств, `PidTag` — по фиксированному 16‑битному идентификатору. |
+| [DataType](../../aspose.email.mapi/propertydescriptor/datatype/) { get; } | Получает тип данных значения свойства. |
+| [MultipleValuesDataType](../../aspose.email.mapi/propertydescriptor/multiplevaluesdatatype/) { get; } | Получает значение, указывающее, является ли свойство многозначным. |
+| [Name](../../aspose.email.mapi/propertydescriptor/name/) { get; } | Получает альтернативное имя свойства, например `PR_SUBJECT`, или имя именованного свойства. |
+| [PropertySet](../../aspose.email.mapi/pidnamepropertydescriptor/propertyset/) { get; } | Получает GUID набора свойств, к которому принадлежит свойство. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [Equals](../../aspose.email.mapi/pidnamepropertydescriptor/equals#equals_1)(object) | Определяет, равен ли указанный System.Object текущему System.Object. |
-| override [Equals](../../aspose.email.mapi/pidnamepropertydescriptor/equals#equals)(PropertyDescriptor) | Указывает, равен ли текущий объект другому объекту того же типа. |
-| override [GetHashCode](../../aspose.email.mapi/pidnamepropertydescriptor/gethashcode)() | Служит хеш-функцией для типа. |
-| override [ToString](../../aspose.email.mapi/pidnamepropertydescriptor/tostring)() | Возвращает строку, представляющую описание свойства. |
-| [operator ==](../../aspose.email.mapi/pidnamepropertydescriptor/op_equality) | Определяет, равны ли указанные объекты друг другу. |
-| [operator !=](../../aspose.email.mapi/pidnamepropertydescriptor/op_inequality) | Определяет, не равны ли указанные объекты друг другу. |
+| override [Equals](../../aspose.email.mapi/pidnamepropertydescriptor/equals/#equals_1)(object) | Определяет, равен ли указанный объект этому дескриптору. |
+| override [Equals](../../aspose.email.mapi/pidnamepropertydescriptor/equals/#equals)(PropertyDescriptor) | Определяет, описывает ли указанный дескриптор то же свойство. |
+| override [GetHashCode](../../aspose.email.mapi/pidnamepropertydescriptor/gethashcode/)() | Возвращает хеш‑код дескриптора. |
+| override [ToString](../../aspose.email.mapi/pidnamepropertydescriptor/tostring/)() | Возвращает строку, описывающую свойство, в формате, принимаемом функцией [`Parse`](../propertydescriptor/parse/). |
+| [operator ==](../../aspose.email.mapi/pidnamepropertydescriptor/op_equality/) | Определяет, равны ли указанные объекты друг другу. |
+| [operator !=](../../aspose.email.mapi/pidnamepropertydescriptor/op_inequality/) | Определяет, не равны ли указанные объекты друг другу. |
 
-### Смотрите также
+## Замечания
 
-* class [PropertyDescriptor](../propertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+У именованного свойства нет фиксированного тега: оно идентифицируется GUID его набора свойств, например `PS_PUBLIC_STRINGS`, и его именем. Пользовательские свойства обычно имеют такой вид. Передайте дескриптор в [`SetProperty`](../mapipropertycontainer/setproperty/) или [`GetProperty`](../mapipropertycontainer/getproperty/), и тег будет определён автоматически; см. пример в [`MapiPropertyContainer`](../mapipropertycontainer/). Дескрипторы известных свойств определены в [`KnownPropertyList`](../knownpropertylist/).
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [PropertyDescriptor](../propertydescriptor/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

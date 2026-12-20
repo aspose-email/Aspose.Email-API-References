@@ -1,14 +1,14 @@
 ---
-title: SortMessageThreadsAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Сортировать цепочки сообщений.
+title: "ImapClient.SortMessageThreadsAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Сортирует ветки сообщений"
 type: docs
-weight: 1160
+weight: 1170
 url: /ru/net/aspose.email.clients.imap/imapclient/sortmessagethreadsasync/
 ---
 ## SortMessageThreadsAsync(IConnection, SortConditions) {#sortmessagethreadsasync}
 
-Сортировать цепочки сообщений.
+Сортирует ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> SortMessageThreadsAsync(IConnection connection, 
@@ -18,26 +18,26 @@ public Task<List<MessageThreadResult>> SortMessageThreadsAsync(IConnection conne
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| conditions | SortConditions | Условия потока. |
+| условия | SortConditions | Условия ветки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [SortConditions](../../sortconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [SortConditions](../../sortconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SortMessageThreadsAsync(SortConditions) {#sortmessagethreadsasync_2}
 
-Сортировать цепочки сообщений.
+Сортирует ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> SortMessageThreadsAsync(SortConditions conditions)
@@ -45,25 +45,25 @@ public Task<List<MessageThreadResult>> SortMessageThreadsAsync(SortConditions co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| conditions | SortConditions | Условия потока. |
+| условия | SortConditions | Условия ветки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* class [SortConditions](../../sortconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* class [SortConditions](../../sortconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SortMessageThreadsAsync(IConnection, SortConditions, CancellationToken) {#sortmessagethreadsasync_1}
 
-Сортировать цепочки сообщений.
+Сортирует ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> SortMessageThreadsAsync(IConnection connection, 
@@ -73,27 +73,27 @@ public Task<List<MessageThreadResult>> SortMessageThreadsAsync(IConnection conne
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| conditions | SortConditions | Условия потока. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| условия | SortConditions | Условия ветки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [SortConditions](../../sortconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [SortConditions](../../sortconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SortMessageThreadsAsync(SortConditions, CancellationToken) {#sortmessagethreadsasync_3}
 
-Сортировать цепочки сообщений.
+Сортирует ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> SortMessageThreadsAsync(SortConditions conditions, 
@@ -102,19 +102,19 @@ public Task<List<MessageThreadResult>> SortMessageThreadsAsync(SortConditions co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| conditions | SortConditions | Условия потока. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| условия | SortConditions | Условия ветки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* class [SortConditions](../../sortconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* class [SortConditions](../../sortconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: InboxRule
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет правило папки Входящие
+title: "Класс InboxRule"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Clients.Exchange.InboxRule. Представляет правило входящей почты"
 type: docs
-weight: 3510
+weight: 2110
 url: /ru/net/aspose.email.clients.exchange/inboxrule/
 ---
 ## InboxRule class
 
-Представляет правило папки "Входящие"
+Представляет правило входящей почты.
 
 ```csharp
 public sealed class InboxRule
@@ -18,35 +18,35 @@ public sealed class InboxRule
 
 | Имя | Описание |
 | --- | --- |
-| [InboxRule](inboxrule)() | Инициализирует новый экземпляр[`InboxRule`](../inboxrule) класс |
+| [InboxRule](inboxrule/)() | Инициализирует новый экземпляр класса `InboxRule` |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Actions](../../aspose.email.clients.exchange/inboxrule/actions) { get; set; } | Получает или задает действия, которые необходимо выполнить над сообщением при выполнении условий. |
-| [Conditions](../../aspose.email.clients.exchange/inboxrule/conditions) { get; set; } | Получает или задает условия, выполнение которых инициирует действия правила для этого правила. |
-| [DisplayName](../../aspose.email.clients.exchange/inboxrule/displayname) { get; set; } | Получает или задает отображаемое имя правила. |
-| [Exceptions](../../aspose.email.clients.exchange/inboxrule/exceptions) { get; set; } | Получает или задает исключения, представляющие все доступные условия исключения правила для правила папки "Входящие". |
-| [IsEnabled](../../aspose.email.clients.exchange/inboxrule/isenabled) { get; set; } | Получает или задает значение, указывающее, включено ли правило. |
-| [IsInError](../../aspose.email.clients.exchange/inboxrule/isinerror) { get; } | Получает значение, указывающее, находится ли правило в состоянии ошибки. |
-| [IsNotSupported](../../aspose.email.clients.exchange/inboxrule/isnotsupported) { get; } | Получает значение, указывающее, нельзя ли изменить правило с помощью API управляемого кода. |
-| [IsReadOnly](../../aspose.email.clients.exchange/inboxrule/isreadonly) { get; set; } | Получает или задает значение, указывающее, доступно ли правило только для чтения. |
-| [Priority](../../aspose.email.clients.exchange/inboxrule/priority) { get; set; } | Получает или задает значение, указывающее порядок выполнения правила. |
-| [RuleId](../../aspose.email.clients.exchange/inboxrule/ruleid) { get; set; } | Получает или задает идентификатор правила. |
+| [Actions](../../aspose.email.clients.exchange/inboxrule/actions/) { get; set; } | Получает или задаёт действия, которые будут выполнены над сообщением, когда условия выполнены. |
+| [Conditions](../../aspose.email.clients.exchange/inboxrule/conditions/) { get; set; } | Получает или задаёт условия, которые при выполнении активируют действия правила для данного правила. |
+| [DisplayName](../../aspose.email.clients.exchange/inboxrule/displayname/) { get; set; } | Получает или задаёт отображаемое имя правила. |
+| [Exceptions](../../aspose.email.clients.exchange/inboxrule/exceptions/) { get; set; } | Получает или задаёт исключения, представляющие все доступные условия исключений правила для правила входящей почты. |
+| [IsEnabled](../../aspose.email.clients.exchange/inboxrule/isenabled/) { get; set; } | Получает или задаёт значение, указывающее, включено ли правило. |
+| [IsInError](../../aspose.email.clients.exchange/inboxrule/isinerror/) { get; } | Получает значение, указывающее, находится ли правило в состоянии ошибки. |
+| [IsNotSupported](../../aspose.email.clients.exchange/inboxrule/isnotsupported/) { get; } | Получает значение, указывающее, нельзя ли изменить правило с помощью управляемых API кода. |
+| [IsReadOnly](../../aspose.email.clients.exchange/inboxrule/isreadonly/) { get; set; } | Получает или задаёт значение, указывающее, является ли правило только для чтения. |
+| [Priority](../../aspose.email.clients.exchange/inboxrule/priority/) { get; set; } | Получает или задаёт значение, указывающее порядок выполнения правила. |
+| [RuleId](../../aspose.email.clients.exchange/inboxrule/ruleid/) { get; set; } | Получает или задаёт идентификатор правила. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| static [CreateRuleDeleteContaining](../../aspose.email.clients.exchange/inboxrule/createruledeletecontaining)(string[]) | Создает правило для папки "Входящие", которое удаляет сообщения, содержащие указанные строки либо в теле, либо в теме |
-| static [CreateRuleDeleteFrom](../../aspose.email.clients.exchange/inboxrule/createruledeletefrom)(MailAddress) | Создает правило для папки "Входящие", которое удаляет сообщения от указанных отправителей |
-| static [CreateRuleMoveContaining](../../aspose.email.clients.exchange/inboxrule/createrulemovecontaining)(string[], string) | Создает правило для папки "Входящие", которое перемещает сообщения, содержащие указанные строки в теле или теме, в указанную папку |
-| static [CreateRuleMoveFrom](../../aspose.email.clients.exchange/inboxrule/createrulemovefrom)(MailAddress, string) | Создает правило для папки "Входящие", которое перемещает сообщения от указанных отправителей в указанную папку |
+| static [CreateRuleDeleteContaining](../../aspose.email.clients.exchange/inboxrule/createruledeletecontaining/)(string[]) | Создаёт правило входящей почты, которое удаляет сообщения, содержащие указанные строки в теле или в теме. |
+| static [CreateRuleDeleteFrom](../../aspose.email.clients.exchange/inboxrule/createruledeletefrom/)(MailAddress) | Создаёт правило входящей почты, которое удаляет сообщения от указанных отправителей. |
+| static [CreateRuleMoveContaining](../../aspose.email.clients.exchange/inboxrule/createrulemovecontaining/)(string[], string) | Создаёт правило входящей почты, которое перемещает сообщения, содержащие указанные строки в теле или в теме, в указанный каталог. |
+| static [CreateRuleMoveFrom](../../aspose.email.clients.exchange/inboxrule/createrulemovefrom/)(MailAddress, string) | Создаёт правило входящей почты, которое перемещает сообщения от указанных отправителей в указанный каталог. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

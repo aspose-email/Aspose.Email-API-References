@@ -1,14 +1,14 @@
 ---
-title: TemplateEngine
-second_title: Справочник по Aspose.Email для .NET API
-description: Этот класс использует указанный шаблон для создания сообщений электронной почты.
+title: "Класс TemplateEngine"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Tools.Merging.TemplateEngine. Этот класс использует указанный шаблон для создания сообщений EMail"
 type: docs
-weight: 20600
+weight: 19760
 url: /ru/net/aspose.email.tools.merging/templateengine/
 ---
 ## TemplateEngine class
 
-Этот класс использует указанный шаблон для создания сообщений электронной почты.
+Этот класс использует указанный шаблон для создания электронных сообщений.
 
 ```csharp
 public sealed class TemplateEngine
@@ -18,28 +18,29 @@ public sealed class TemplateEngine
 
 | Имя | Описание |
 | --- | --- |
-| [TemplateEngine](templateengine#constructor)(MailMessage) | Инициализирует новый экземпляр[`TemplateEngine`](../templateengine) класс. |
-| [TemplateEngine](templateengine#constructor_1)(string) | Инициализирует новый экземпляр[`TemplateEngine`](../templateengine) класс. |
+| [TemplateEngine](templateengine/#constructor)(MailMessage) | Инициализирует новый экземпляр класса `TemplateEngine`. |
+| [TemplateEngine](templateengine/#constructor_1)(string) | Инициализирует новый экземпляр класса `TemplateEngine`. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate#instantiate)(DataRowCollection) | Создает экземпляр шаблона с DataRowCollection в качестве источника данных. |
-| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate#instantiate_2)(DataTable) | Создает экземпляр шаблона с DataTable в качестве источника данных. |
-| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate#instantiate_4)(IDataReader) | Создает экземпляр шаблона с IDataReader в качестве источника данных. |
-| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate#instantiate_1)(DataRowCollection, IColumnMappingCollection) | Создает экземпляр шаблона с DataRowCollection в качестве источника данных. |
-| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate#instantiate_3)(DataTable, IColumnMappingCollection) | Создает экземпляр шаблона с DataTable в качестве источника данных. |
-| [IsRoutineRegistered](../../aspose.email.tools.merging/templateengine/isroutineregistered)(string) | Определяет, зарегистрировано ли имя подпрограммы шаблона в механизме шаблонов. |
-| [Merge](../../aspose.email.tools.merging/templateengine/merge#merge_1)(DataRow) | Объединить исходную строку данных с шаблоном. |
-| [Merge](../../aspose.email.tools.merging/templateengine/merge#merge)(MailMessage) | Объединить исходное MailMessage с template |
-| [RegisterRoutine](../../aspose.email.tools.merging/templateengine/registerroutine)(string, TemplateRoutine) | Регистрирует подпрограмму шаблона в механизме шаблонов. |
-| [Reset](../../aspose.email.tools.merging/templateengine/reset)() | Сбрасывает этот экземпляр. |
-| [UnregisterRoutine](../../aspose.email.tools.merging/templateengine/unregisterroutine)(string) | Отменить регистрацию процедуры шаблона в механизме шаблонов по имени. |
+| [GetTemplateFields](../../aspose.email.tools.merging/templateengine/gettemplatefields/)() | Получить список имён полей шаблона. |
+| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate/#instantiate)(DataRowCollection) | Создаёт экземпляр шаблона с DataRowCollection в качестве источника данных. |
+| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate/#instantiate_2)(DataTable) | Создаёт экземпляр шаблона с DataTable в качестве источника данных. |
+| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate/#instantiate_4)(IDataReader) | Создаёт экземпляр шаблона с IDataReader в качестве источника данных. |
+| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate/#instantiate_1)(DataRowCollection, IColumnMappingCollection) | Создаёт экземпляр шаблона с DataRowCollection в качестве источника данных. |
+| [Instantiate](../../aspose.email.tools.merging/templateengine/instantiate/#instantiate_3)(DataTable, IColumnMappingCollection) | Создаёт экземпляр шаблона с DataTable в качестве источника данных. |
+| [IsRoutineRegistered](../../aspose.email.tools.merging/templateengine/isroutineregistered/)(string) | Определяет, зарегистрировано ли имя процедуры шаблона в движке шаблонов. |
+| [Merge](../../aspose.email.tools.merging/templateengine/merge/#merge_1)(DataRow) | Объединить исходный DataRow с шаблоном. |
+| [Merge](../../aspose.email.tools.merging/templateengine/merge/#merge)(MailMessage) | Объединить исходный MailMessage с шаблоном |
+| [RegisterRoutine](../../aspose.email.tools.merging/templateengine/registerroutine/)(string, TemplateRoutine) | Регистрирует процедуру шаблона в движке шаблонов. |
+| [Reset](../../aspose.email.tools.merging/templateengine/reset/)() | Сбрасывает этот экземпляр. |
+| [UnregisterRoutine](../../aspose.email.tools.merging/templateengine/unregisterroutine/)(string) | Отменяет регистрацию шаблонной процедуры в шаблонном движке по имени. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Tools.Merging](../../aspose.email.tools.merging)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Tools.Merging](../../aspose.email.tools.merging/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

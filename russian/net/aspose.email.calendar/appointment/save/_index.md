@@ -1,44 +1,14 @@
 ---
-title: Save
-second_title: Справочник по Aspose.Email для .NET API
-description: Сохраняет встречу в поток с указанными параметрами сохранения
+title: "Appointment.Save"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод назначения. Сохраняет запись в файл iCalendar ICS."
 type: docs
-weight: 350
+weight: 380
 url: /ru/net/aspose.email.calendar/appointment/save/
 ---
-## Save(Stream, AppointmentSaveOptions) {#save_2}
-
-Сохраняет встречу в поток с указанными параметрами сохранения
-
-```csharp
-public void Save(Stream stream, AppointmentSaveOptions saveOptions)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | Поток для сохранения |
-| saveOptions | AppointmentSaveOptions | Параметры сохранения |
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| ArgumentNullException | *saveOptions*или же*stream* является`нулевой` |
-| NotSupportedException | указанные параметры сохранения не поддерживаются |
-| NotSupportedException | поток не поддерживает запись |
-
-### Смотрите также
-
-* class [AppointmentSaveOptions](../../appointmentsaveoptions)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
-
----
-
 ## Save(string) {#save_3}
 
-Сохраняет встречу в файл формата iCalendar, используя параметры сохранения по умолчанию
+Сохраняет встречу в файл iCalendar (ICS).
 
 ```csharp
 public void Save(string filePath)
@@ -46,25 +16,25 @@ public void Save(string filePath)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Путь к файлу |
+| filePath | String | Путь к создаваемому файлу. Существующий файл будет перезаписан. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, AppointmentSaveFormat) {#save_4}
 
-Сохраняет встречу в файл в указанном формате, используя параметры сохранения по умолчанию
+Сохраняет встречу в файл в указанном формате с параметрами по умолчанию.
 
 ```csharp
 public void Save(string filePath, AppointmentSaveFormat saveFormat)
@@ -72,28 +42,28 @@ public void Save(string filePath, AppointmentSaveFormat saveFormat)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Путь к файлу |
-| saveFormat | AppointmentSaveFormat | Формат сохранения |
+| filePath | String | Путь к создаваемому файлу. Существующий файл будет перезаписан. |
+| saveFormat | AppointmentSaveFormat | Формат, в котором сохранять. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *filePath* является`нулевой`или же`пустой` |
-| NotSupportedException | Указанные параметры сохранения не поддерживаются |
+| ArgumentException | *filePath* равен `null` или пуст. |
+| NotSupportedException | *saveFormat* не поддерживается. |
 
-### Смотрите также
+### См. также
 
-* enum [AppointmentSaveFormat](../../appointmentsaveformat)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* enum [AppointmentSaveFormat](../../appointmentsaveformat/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, AppointmentSaveOptions) {#save_5}
 
-Сохраняет встречу в файл с указанными параметрами сохранения
+Сохраняет встречу в файл с указанными параметрами.
 
 ```csharp
 public void Save(string filePath, AppointmentSaveOptions saveOptions)
@@ -101,29 +71,29 @@ public void Save(string filePath, AppointmentSaveOptions saveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Путь к файлу |
-| saveOptions | AppointmentSaveOptions | Параметры сохранения |
+| filePath | String | Путь к создаваемому файлу. Существующий файл будет перезаписан. |
+| saveOptions | AppointmentSaveOptions | Параметры сохранения. Их тип, [`AppointmentIcsSaveOptions`](../../appointmenticssaveoptions/) или [`AppointmentMsgSaveOptions`](../../appointmentmsgsaveoptions/), определяет формат. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | *filePath* является`нулевой`или же`пустой` |
-| ArgumentNullException | *saveOptions* является`нулевой` |
-| NotSupportedException | Указанные параметры сохранения не поддерживаются |
+| ArgumentException | *filePath* равен `null` или пуст. |
+| ArgumentNullException | *saveOptions* равно `null`. |
+| NotSupportedException | Тип *saveOptions* не поддерживается. |
 
-### Смотрите также
+### См. также
 
-* class [AppointmentSaveOptions](../../appointmentsaveoptions)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentSaveOptions](../../appointmentsaveoptions/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream) {#save}
 
-Сохраняет встречу в файл формата iCalendar, используя параметры сохранения по умолчанию
+Сохраняет встречу в поток в формате iCalendar (ICS).
 
 ```csharp
 public void Save(Stream stream)
@@ -131,26 +101,26 @@ public void Save(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
+| поток | Stream | Поток для записи. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | поток не поддерживает запись |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает запись. |
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, AppointmentSaveFormat) {#save_1}
 
-Сохраняет встречу в потоке в указанном формате, используя параметры сохранения по умолчанию
+Сохраняет встречу в поток в указанном формате с параметрами по умолчанию.
 
 ```csharp
 public void Save(Stream stream, AppointmentSaveFormat saveFormat)
@@ -158,22 +128,52 @@ public void Save(Stream stream, AppointmentSaveFormat saveFormat)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
-| saveFormat | AppointmentSaveFormat | Формат сохранения |
+| поток | Stream | Поток для записи. |
+| saveFormat | AppointmentSaveFormat | Формат, в котором сохранять. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | Указанные параметры сохранения не поддерживаются |
-| NotSupportedException | поток не поддерживает запись |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *saveFormat* не поддерживается. |
+| NotSupportedException | *stream* не поддерживает запись. |
 
-### Смотрите также
+### См. также
 
-* enum [AppointmentSaveFormat](../../appointmentsaveformat)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* enum [AppointmentSaveFormat](../../appointmentsaveformat/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## Save(Stream, AppointmentSaveOptions) {#save_2}
+
+Сохраняет встречу в поток с указанными параметрами.
+
+```csharp
+public void Save(Stream stream, AppointmentSaveOptions saveOptions)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| поток | Stream | Поток для записи. |
+| saveOptions | AppointmentSaveOptions | Параметры сохранения. Их тип, [`AppointmentIcsSaveOptions`](../../appointmenticssaveoptions/) или [`AppointmentMsgSaveOptions`](../../appointmentmsgsaveoptions/), определяет формат. |
+
+### Исключения
+
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *stream* или *saveOptions* равно `null`. |
+| NotSupportedException | Тип *saveOptions* не поддерживается. |
+| NotSupportedException | *stream* не поддерживает запись. |
+
+### См. также
+
+* class [AppointmentSaveOptions](../../appointmentsaveoptions/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
+
+

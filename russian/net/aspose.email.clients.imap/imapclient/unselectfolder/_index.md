@@ -1,14 +1,14 @@
 ---
-title: UnselectFolder
-second_title: Справочник по Aspose.Email для .NET API
-description: Безвозвратно удаляет все сообщения помеченные как удаленные для текущей выбранной папки и удаляет выбранное состояние для этой папки.
+title: "ImapClient.UnselectFolder"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Окончательно удаляет все сообщения, помеченные как удалённые, из текущей выбранной папки и снимает состояние selectedstate для этой папки"
 type: docs
-weight: 1250
+weight: 1260
 url: /ru/net/aspose.email.clients.imap/imapclient/unselectfolder/
 ---
 ## UnselectFolder(IConnection) {#unselectfolder_1}
 
-Безвозвратно удаляет все сообщения, помеченные как удаленные, для текущей выбранной папки и удаляет выбранное состояние для этой папки.
+Окончательно удаляет все сообщения, помеченные как удалённые, из текущей выбранной папки и снимает состояние выбранности с этой папки.
 
 ```csharp
 public void UnselectFolder(IConnection connection)
@@ -18,34 +18,34 @@ public void UnselectFolder(IConnection connection)
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## UnselectFolder() {#unselectfolder}
 
-Безвозвратно удаляет все сообщения, помеченные как удаленные, для текущей выбранной папки и удаляет выбранное состояние для этой папки.
+Окончательно удаляет все сообщения, помеченные как удалённые, из текущей выбранной папки и снимает состояние выбранности с этой папки.
 
 ```csharp
 public void UnselectFolder()
 ```
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## UnselectFolder(IConnection, bool) {#unselectfolder_2}
 
-Отменяет выбор папки, которая выбрана в данный момент. если свойство doNotExpunge равно true, все сообщения помечаются как удаленные, удаляются, в противном случае удаление отменяется. ietf.org/html/rfc3691
+Снимает выделение с папок, которые в данный момент выбраны. Если свойство doNotExpunge установлено в true, все сообщения, помеченные как удалённые, удаляются, иначе удаление отменяется. Обратите внимание, эта операция работает только в случае, если сервер поддерживает RFC3691. Подробнее https://tools.ietf.org/html/rfc3691
 
 ```csharp
 public void UnselectFolder(IConnection connection, bool doNotExpunge)
@@ -54,20 +54,20 @@ public void UnselectFolder(IConnection connection, bool doNotExpunge)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| doNotExpunge | Boolean | Указывает, следует ли удалять сообщения, помеченные как удаленные. |
+| doNotExpunge | Boolean | Указывает, следует ли удалять сообщения, помеченные как удалённые. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## UnselectFolder(bool) {#unselectfolder_3}
 
-Отменяет выбор папки, которая выбрана в данный момент. если свойство doNotExpunge равно true, все сообщения помечаются как удаленные, удаляются, в противном случае удаление отменяется. ietf.org/html/rfc3691
+Снимает выделение с папок, которые в данный момент выбраны. Если свойство doNotExpunge установлено в true, все сообщения, помеченные как удалённые, удаляются, иначе удаление отменяется. Обратите внимание, эта операция работает только в случае, если сервер поддерживает RFC3691. Подробнее https://tools.ietf.org/html/rfc3691
 
 ```csharp
 public void UnselectFolder(bool doNotExpunge)
@@ -75,12 +75,12 @@ public void UnselectFolder(bool doNotExpunge)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| doNotExpunge | Boolean | Указывает, следует ли удалять сообщения, помеченные как удаленные. |
+| doNotExpunge | Boolean | Указывает, следует ли удалять сообщения, помеченные как удалённые. |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

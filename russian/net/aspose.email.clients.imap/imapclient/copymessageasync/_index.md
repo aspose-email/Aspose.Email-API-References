@@ -1,9 +1,9 @@
 ---
-title: CopyMessageAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Копирует сообщение
+title: "ImapClient.CopyMessageAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Копирует сообщение"
 type: docs
-weight: 490
+weight: 500
 url: /ru/net/aspose.email.clients.imap/imapclient/copymessageasync/
 ---
 ## CopyMessageAsync(IConnection, int, string) {#copymessageasync}
@@ -17,19 +17,19 @@ public Task<string> CopyMessageAsync(IConnection connection, int sequenceNumber,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -45,18 +45,18 @@ public Task<string> CopyMessageAsync(IConnection connection, string uniqueId, st
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | UID сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -70,18 +70,18 @@ public Task<string> CopyMessageAsync(int sequenceNumber, string folderName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,17 +96,17 @@ public Task<string> CopyMessageAsync(string uniqueId, string folderName)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | UID сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -122,20 +122,20 @@ public Task<string> CopyMessageAsync(IConnection connection, int sequenceNumber,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -152,19 +152,19 @@ public Task<string> CopyMessageAsync(IConnection connection, string uniqueId, st
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | UID сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -178,19 +178,19 @@ public Task<string> CopyMessageAsync(int sequenceNumber, string folderName, Canc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -205,17 +205,17 @@ public Task<string> CopyMessageAsync(string uniqueId, string folderName, Cancell
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | UID сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

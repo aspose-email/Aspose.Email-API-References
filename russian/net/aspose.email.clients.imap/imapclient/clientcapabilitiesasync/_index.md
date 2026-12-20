@@ -1,14 +1,14 @@
 ---
-title: ClientCapabilitiesAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Уведомляет сервер какие расширения поддерживаются клиентом. Обратите внимание эта операция работает только в том случае если сервер поддерживает RFC5161 Подробнее https//tools.ietf.org/html/rfc5161
+title: "ImapClient.ClientCapabilitiesAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Уведомляет сервер о поддерживаемых клиентом расширениях. Обратите внимание, что эта операция работает только если сервер поддерживает RFC5161. Подробнее https//tools.ietf.org/html/rfc5161"
 type: docs
-weight: 450
+weight: 460
 url: /ru/net/aspose.email.clients.imap/imapclient/clientcapabilitiesasync/
 ---
 ## ClientCapabilitiesAsync(params string[]) {#clientcapabilitiesasync_2}
 
-Уведомляет сервер, какие расширения поддерживаются клиентом. Обратите внимание, эта операция работает только в том случае, если сервер поддерживает RFC5161 Подробнее https://tools.ietf.org/html/rfc5161
+Уведомляет сервер о том, какие расширения поддерживает клиент. Обратите внимание, эта операция работает только в случае, если сервер поддерживает RFC5161. Подробнее https://tools.ietf.org/html/rfc5161
 
 ```csharp
 public Task<string[]> ClientCapabilitiesAsync(params string[] capabilityNames)
@@ -20,19 +20,19 @@ public Task<string[]> ClientCapabilitiesAsync(params string[] capabilityNames)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ClientCapabilitiesAsync(IConnection, params string[]) {#clientcapabilitiesasync}
 
-Уведомляет сервер, какие расширения поддерживаются клиентом. Обратите внимание, эта операция работает только в том случае, если сервер поддерживает RFC5161 Подробнее https://tools.ietf.org/html/rfc5161
+Уведомляет сервер о том, какие расширения поддерживает клиент. Обратите внимание, эта операция работает только в случае, если сервер поддерживает RFC5161. Подробнее https://tools.ietf.org/html/rfc5161
 
 ```csharp
 public Task<string[]> ClientCapabilitiesAsync(IConnection connection, 
@@ -46,20 +46,20 @@ public Task<string[]> ClientCapabilitiesAsync(IConnection connection,
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ClientCapabilitiesAsync(CancellationToken, params string[]) {#clientcapabilitiesasync_3}
 
-Уведомляет сервер, какие расширения поддерживаются клиентом. Обратите внимание, эта операция работает только в том случае, если сервер поддерживает RFC5161 Подробнее https://tools.ietf.org/html/rfc5161
+Уведомляет сервер о том, какие расширения поддерживает клиент. Обратите внимание, эта операция работает только в случае, если сервер поддерживает RFC5161. Подробнее https://tools.ietf.org/html/rfc5161
 
 ```csharp
 public Task<string[]> ClientCapabilitiesAsync(CancellationToken token, 
@@ -68,24 +68,24 @@ public Task<string[]> ClientCapabilitiesAsync(CancellationToken token,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 | capabilityNames | String[] | Массив возможностей, поддерживаемых клиентом |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ClientCapabilitiesAsync(IConnection, CancellationToken, params string[]) {#clientcapabilitiesasync_1}
 
-Уведомляет сервер, какие расширения поддерживаются клиентом. Обратите внимание, эта операция работает только в том случае, если сервер поддерживает RFC5161 Подробнее https://tools.ietf.org/html/rfc5161
+Уведомляет сервер о том, какие расширения поддерживает клиент. Обратите внимание, эта операция работает только в случае, если сервер поддерживает RFC5161. Подробнее https://tools.ietf.org/html/rfc5161
 
 ```csharp
 public Task<string[]> ClientCapabilitiesAsync(IConnection connection, CancellationToken token, 
@@ -95,18 +95,18 @@ public Task<string[]> ClientCapabilitiesAsync(IConnection connection, Cancellati
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 | capabilityNames | String[] | Массив возможностей, поддерживаемых клиентом |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,30 +1,30 @@
 ---
-title: MapiCalendar
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярMapiCalendaraspose.email.mapi/mapicalendar класс
+title: "MapiCalendar.MapiCalendar"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор MapiCalendar. Инициализирует новый экземпляр класса MapiCalendar"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.mapi/mapicalendar/mapicalendar/
 ---
 ## MapiCalendar() {#constructor}
 
-Инициализирует новый экземпляр[`MapiCalendar`](../../mapicalendar) класс
+Инициализирует новый экземпляр класса [`MapiCalendar`](../).
 
 ```csharp
 public MapiCalendar()
 ```
 
-### Смотрите также
+### См. также
 
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiCalendar(string, string, string, DateTime, DateTime) {#constructor_1}
 
-Инициализирует новый экземпляр[`MapiCalendar`](../../mapicalendar) класс.
+Инициализирует новый экземпляр класса [`MapiCalendar`](../), представляющего встречу.
 
 ```csharp
 public MapiCalendar(string location, string summary, string description, DateTime startDate, 
@@ -33,23 +33,23 @@ public MapiCalendar(string location, string summary, string description, DateTim
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место встречи. |
-| summary | String | Итог встречи. |
-| description | String | Описание встречи. |
-| startDate | DateTime | Дата начала. |
-| endDate | DateTime | Дата окончания. |
+| location | String | Местоположение встречи. |
+| summary | String | Тема встречи. |
+| description | String | Текст встречи. |
+| startDate | DateTime | Дата и время начала. |
+| endDate | DateTime | Дата и время окончания. |
 
-### Смотрите также
+### См. также
 
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiCalendar(string, string, string, DateTime, DateTime, string, MapiRecipientCollection) {#constructor_3}
 
-Инициализирует новый экземпляр[`MapiCalendar`](../../mapicalendar) класс.
+Инициализирует новый экземпляр класса [`MapiCalendar`](../), представляющего собрание.
 
 ```csharp
 public MapiCalendar(string location, string summary, string description, DateTime startDate, 
@@ -58,26 +58,26 @@ public MapiCalendar(string location, string summary, string description, DateTim
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место встречи. |
-| summary | String | Итог встречи. |
-| description | String | Описание встречи. |
-| startDate | DateTime | Дата начала. |
-| endDate | DateTime | Дата окончания. |
-| organizer | String | Адрес организатора встречи. |
-| attendees | MapiRecipientCollection | Участники встречи. |
+| location | String | Местоположение собрания. |
+| summary | String | Тема собрания. |
+| description | String | Текст собрания. |
+| startDate | DateTime | Дата и время начала. |
+| endDate | DateTime | Дата и время окончания. |
+| organizer | String | Электронный адрес организатора. |
+| attendees | MapiRecipientCollection | Участники. |
 
-### Смотрите также
+### См. также
 
-* class [MapiRecipientCollection](../../mapirecipientcollection)
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiRecipientCollection](../../mapirecipientcollection/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiCalendar(string, string, string, DateTime, DateTime, MapiElectronicAddress, MapiRecipientCollection) {#constructor_2}
 
-Инициализирует новый экземпляр[`MapiCalendar`](../../mapicalendar) класс.
+Инициализирует новый экземпляр класса [`MapiCalendar`](../), представляющего собрание.
 
 ```csharp
 public MapiCalendar(string location, string summary, string description, DateTime startDate, 
@@ -86,20 +86,20 @@ public MapiCalendar(string location, string summary, string description, DateTim
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место встречи. |
-| summary | String | Итог встречи. |
-| description | String | Описание встречи. |
-| startDate | DateTime | Дата начала. |
-| endDate | DateTime | Дата окончания. |
-| organizer | MapiElectronicAddress | Организатор встречи. |
-| attendees | MapiRecipientCollection | Участники встречи. |
+| location | String | Местоположение собрания. |
+| summary | String | Тема собрания. |
+| description | String | Текст собрания. |
+| startDate | DateTime | Дата и время начала. |
+| endDate | DateTime | Дата и время окончания. |
+| organizer | MapiElectronicAddress | Организатор. |
+| attendees | MapiRecipientCollection | Участники. |
 
-### Смотрите также
+### См. также
 
-* class [MapiElectronicAddress](../../mapielectronicaddress)
-* class [MapiRecipientCollection](../../mapirecipientcollection)
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiElectronicAddress](../../mapielectronicaddress/)
+* class [MapiRecipientCollection](../../mapirecipientcollection/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

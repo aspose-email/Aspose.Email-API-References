@@ -1,14 +1,14 @@
 ---
-title: Appointment
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализировать новый экземплярAppointmentaspose.email.calendar/appointment класс.
+title: "Appointment.Appointment"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор Appointment. Инициализирует новый экземпляр класса Appointment с местом, временем, организатором и участниками события."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.calendar/appointment/appointment/
 ---
 ## Appointment(string, DateTime, DateTime, MailAddress, MailAddressCollection) {#constructor}
 
-Инициализировать новый экземпляр[`Appointment`](../../appointment) класс.
+Инициализирует новый экземпляр класса [`Appointment`](../) с местоположением, временем, организатором и участниками события.
 
 ```csharp
 public Appointment(string location, DateTime startDate, DateTime endDate, MailAddress organizer, 
@@ -17,25 +17,25 @@ public Appointment(string location, DateTime startDate, DateTime endDate, MailAd
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место события календаря. |
-| startDate | DateTime | Время начала события календаря. |
-| endDate | DateTime | Время окончания события календаря. |
-| organizer | MailAddress | Организатор календарного события. |
-| attendees | MailAddressCollection | Участники календарного события. |
+| location | String | Местоположение события. |
+| startDate | DateTime | Дата и время начала события. |
+| endDate | DateTime | Дата и время окончания события. |
+| organizer | MailAddress | Организатор события. |
+| attendees | MailAddressCollection | Участники события. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection) {#constructor_1}
 
-Инициализировать новый экземпляр[`Appointment`](../../appointment) класс.
+Инициализирует новый экземпляр класса [`Appointment`](../) с местоположением, резюме, описанием, временем, организатором и участниками события.
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
@@ -44,27 +44,27 @@ public Appointment(string location, string summary, string description, DateTime
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место события календаря. |
-| summary | String | Итог календарного события. |
-| description | String | Описание события календаря. |
-| startDate | DateTime | Время начала события календаря. |
-| endDate | DateTime | Время окончания события календаря. |
-| organizer | MailAddress | Организатор календарного события. |
-| attendees | MailAddressCollection | Участники календарного события. |
+| location | String | Местоположение события. |
+| summary | String | Резюме (тема) события. |
+| description | String | Простое текстовое описание события. |
+| startDate | DateTime | Дата и время начала события. |
+| endDate | DateTime | Дата и время окончания события. |
+| organizer | MailAddress | Организатор события. |
+| attendees | MailAddressCollection | Участники события. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection, string) {#constructor_3}
 
-Инициализировать новый экземпляр[`Appointment`](../../appointment) класс.
+Инициализирует новый экземпляр класса [`Appointment`](../) с явно указанным уникальным идентификатором.
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
@@ -73,28 +73,28 @@ public Appointment(string location, string summary, string description, DateTime
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место события календаря. |
-| summary | String | Итог календарного события. |
-| description | String | Описание события календаря. |
-| startDate | DateTime | Время начала события календаря. |
-| endDate | DateTime | Время окончания события календаря. |
-| organizer | MailAddress | Организатор календарного события. |
-| attendees | MailAddressCollection | Участники календарного события. |
-| uid | String | Уникальный идентификатор события календаря. |
+| location | String | Местоположение события. |
+| summary | String | Резюме (тема) события. |
+| description | String | Простое текстовое описание события. |
+| startDate | DateTime | Дата и время начала события. |
+| endDate | DateTime | Дата и время окончания события. |
+| organizer | MailAddress | Организатор события. |
+| attendees | MailAddressCollection | Участники события. |
+| uid | String | Уникальный идентификатор события (свойство iCalendar UID). |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection, RecurrencePattern) {#constructor_2}
 
-Инициализировать новый экземпляр[`Appointment`](../../appointment) класс.
+Инициализирует новый экземпляр класса [`Appointment`](../) для повторяющегося события.
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
@@ -104,29 +104,29 @@ public Appointment(string location, string summary, string description, DateTime
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место события календаря. |
-| summary | String | Итог календарного события. |
-| description | String | Описание события календаря. |
-| startDate | DateTime | Время начала события календаря. |
-| endDate | DateTime | Время окончания события календаря. |
-| organizer | MailAddress | Организатор календарного события. |
-| attendees | MailAddressCollection | Участники календарного события. |
-| recurrencePattern | RecurrencePattern | Схема рецидива. |
+| location | String | Местоположение события. |
+| summary | String | Резюме (тема) события. |
+| description | String | Простое текстовое описание события. |
+| startDate | DateTime | Дата и время начала события. |
+| endDate | DateTime | Дата и время окончания события. |
+| organizer | MailAddress | Организатор события. |
+| attendees | MailAddressCollection | Участники события. |
+| recurrencePattern | RecurrencePattern | Шаблон повторения события, или `null` для одиночного появления. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Appointment(string, string, string, DateTime, DateTime, MailAddress, MailAddressCollection, string, RecurrencePattern) {#constructor_4}
 
-Инициализировать новый экземпляр[`Appointment`](../../appointment) класс.
+Инициализирует новый экземпляр класса [`Appointment`](../) для повторяющегося события с явно указанным уникальным идентификатором.
 
 ```csharp
 public Appointment(string location, string summary, string description, DateTime startDate, 
@@ -136,23 +136,23 @@ public Appointment(string location, string summary, string description, DateTime
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | String | Место события календаря. |
-| summary | String | Итог календарного события. |
-| description | String | Описание события календаря. |
-| startDate | DateTime | Время начала события календаря. |
-| endDate | DateTime | Время окончания события календаря. |
-| organizer | MailAddress | Организатор календарного события. |
-| attendees | MailAddressCollection | Участники календарного события. |
-| uid | String | Уникальный идентификатор события календаря. |
-| recurrencePattern | RecurrencePattern | Схема рецидива. |
+| location | String | Местоположение события. |
+| summary | String | Резюме (тема) события. |
+| description | String | Простое текстовое описание события. |
+| startDate | DateTime | Дата и время начала события. |
+| endDate | DateTime | Дата и время окончания события. |
+| organizer | MailAddress | Организатор события. |
+| attendees | MailAddressCollection | Участники события. |
+| uid | String | Уникальный идентификатор события (свойство iCalendar UID). |
+| recurrencePattern | RecurrencePattern | Шаблон повторения события, или `null` для одиночного появления. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../../aspose.email/mailaddress)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern)
-* class [Appointment](../../appointment)
-* пространство имен [Aspose.Email.Calendar](../../appointment)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../../../aspose.email/mailaddress/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [RecurrencePattern](../../../aspose.email.calendar.recurrences/recurrencepattern/)
+* class [Appointment](../)
+* namespace [Aspose.Email.Calendar](../../appointment/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

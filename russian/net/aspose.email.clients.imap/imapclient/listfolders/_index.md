@@ -1,9 +1,9 @@
 ---
-title: ListFolders
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает список папок в почтовом ящике
+title: "ImapClient.ListFolders"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает список папок в почтовом ящике"
 type: docs
-weight: 830
+weight: 840
 url: /ru/net/aspose.email.clients.imap/imapclient/listfolders/
 ---
 ## ListFolders(IConnection) {#listfolders_1}
@@ -22,13 +22,13 @@ public ImapFolderInfoCollection ListFolders(IConnection connection)
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -49,13 +49,13 @@ public ImapFolderInfoCollection ListFolders(IConnection connection, string paren
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -70,19 +70,19 @@ public ImapFolderInfoCollection ListFolders(IConnection connection, bool loadFul
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -98,12 +98,12 @@ public ImapFolderInfoCollection ListFolders()
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -123,12 +123,12 @@ public ImapFolderInfoCollection ListFolders(string parentFolder)
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -142,18 +142,18 @@ public ImapFolderInfoCollection ListFolders(bool loadFullInfo)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -168,18 +168,18 @@ public ImapFolderInfoCollection ListFolders(string parentFolder, bool loadFullIn
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -196,19 +196,19 @@ public ImapFolderInfoCollection ListFolders(IConnection connection, string paren
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папках должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -224,22 +224,22 @@ public ImapFolderInfoCollection ListFolders(string parentFolder, bool loadFullIn
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папке должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| options | ListFoldersOptions | Варианты работы |
-| returnOptions | ListFoldersReturnOptions | Варианты возврата для операции |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| options | ListFoldersOptions | Параметры операции |
+| returnOptions | ListFoldersReturnOptions | Параметры возврата для операции |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -256,22 +256,22 @@ public ImapFolderInfoCollection ListFolders(IConnection connection, string paren
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | parentFolder | String | Имя папки |
-| loadFullInfo | Boolean | Значение true указывает, что информация о папке должна быть получена с сервера полностью, в противном случае извлекаются только имена папок. |
-| options | ListFoldersOptions | Варианты работы |
-| returnOptions | ListFoldersReturnOptions | Варианты возврата для операции |
+| loadFullInfo | Boolean | Если true, указывает, что информация о папке должна быть полностью получена с сервера, иначе получаются только имена папок. |
+| options | ListFoldersOptions | Параметры операции |
+| returnOptions | ListFoldersReturnOptions | Параметры возврата для операции |
 
 ### Возвращаемое значение
 
 Коллекция объектов ImapFolderInfo
 
-### Смотрите также
+### См. также
 
-* class [ImapFolderInfoCollection](../../imapfolderinfocollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* enum [ListFoldersOptions](../../listfoldersoptions)
-* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapFolderInfoCollection](../../imapfolderinfocollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* enum [ListFoldersOptions](../../listfoldersoptions/)
+* enum [ListFoldersReturnOptions](../../listfoldersreturnoptions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

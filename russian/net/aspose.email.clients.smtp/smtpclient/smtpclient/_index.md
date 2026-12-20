@@ -1,54 +1,30 @@
 ---
-title: SmtpClient
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярSmtpClientaspose.email.clients.smtp/smtpclient класс.
+title: "SmtpClient.SmtpClient"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор SmtpClient. Инициализирует новый экземпляр класса SmtpClient."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients.smtp/smtpclient/smtpclient/
 ---
 ## SmtpClient() {#constructor}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient()
 ```
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
-
----
-
-## SmtpClient(Configuration) {#constructor_1}
-
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс с помощью настроек файла конфигурации.
-
-```csharp
-public SmtpClient(Configuration configuration)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| configuration | Configuration | Конфигурация. |
-
-### Примечания
-
-Инициализирует свойства Host, Port, Username, Password для нового SmtpClient.
-
-### Смотрите также
-
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string) {#constructor_2}
+## SmtpClient(string) {#constructor_1}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host)
@@ -58,17 +34,17 @@ public SmtpClient(string host)
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, SecurityOptions) {#constructor_3}
+## SmtpClient(string, SecurityOptions) {#constructor_2}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, SecurityOptions securityOptions)
@@ -79,18 +55,18 @@ public SmtpClient(string host, SecurityOptions securityOptions)
 | host | String | Имя хоста, используемого для SMTP. |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int) {#constructor_4}
+## SmtpClient(string, int) {#constructor_3}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port)
@@ -101,17 +77,17 @@ public SmtpClient(string host, int port)
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, SecurityOptions) {#constructor_5}
+## SmtpClient(string, int, SecurityOptions) {#constructor_4}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, SecurityOptions securityOptions)
@@ -123,18 +99,18 @@ public SmtpClient(string host, int port, SecurityOptions securityOptions)
 | port | Int32 | Порт, используемый для SMTP. |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpClient(string, string, string) {#constructor_14}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, string username, string password)
@@ -144,19 +120,19 @@ public SmtpClient(string host, string username, string password)
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 | username | String | Имя пользователя. |
-| password | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
+| пароль | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpClient(string, string, string, SecurityOptions) {#constructor_15}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, string username, string password, SecurityOptions securityOptions)
@@ -166,21 +142,21 @@ public SmtpClient(string host, string username, string password, SecurityOptions
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 | username | String | Имя пользователя. |
-| password | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
+| пароль | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, string, string) {#constructor_8}
+## SmtpClient(string, int, string, string) {#constructor_7}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, string username, string password)
@@ -191,19 +167,19 @@ public SmtpClient(string host, int port, string username, string password)
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 | username | String | Имя пользователя. |
-| password | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
+| пароль | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, string, string, SecurityOptions) {#constructor_9}
+## SmtpClient(string, int, string, string, SecurityOptions) {#constructor_8}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, string username, string password, 
@@ -215,21 +191,21 @@ public SmtpClient(string host, int port, string username, string password,
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 | username | String | Имя пользователя. |
-| password | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
+| пароль | String | Пароль. Ограничения пароля определяются реализацией сервера, к которому подключается клиент. |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpClient(string, string, string, bool) {#constructor_16}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, string username, string authInfo, bool useOAuth)
@@ -239,20 +215,20 @@ public SmtpClient(string host, string username, string authInfo, bool useOAuth)
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 | username | String | Имя пользователя. |
-| authInfo | String | Пароль пользователя или токен доступа XOAUTH2 |
-| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер. |
+| authInfo | String | Пароль пользователя или токен доступа XOAUTH2. |
+| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpClient(string, string, string, bool, SecurityOptions) {#constructor_17}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, string username, string authInfo, bool useOAuth, 
@@ -263,22 +239,22 @@ public SmtpClient(string host, string username, string authInfo, bool useOAuth,
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 | username | String | Имя пользователя. |
-| authInfo | String | Пароль пользователя или токен доступа XOAUTH2 |
-| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер. |
+| authInfo | String | Пароль пользователя или токен доступа XOAUTH2. |
+| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, string, string, bool) {#constructor_10}
+## SmtpClient(string, int, string, string, bool) {#constructor_9}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, string username, string authInfo, bool useOAuth)
@@ -289,20 +265,20 @@ public SmtpClient(string host, int port, string username, string authInfo, bool 
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 | username | String | Имя пользователя. |
-| authInfo | String | Пароль пользователя или токен доступа XOAUTH2 |
-| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер. |
+| authInfo | String | Пароль пользователя или токен доступа XOAUTH2. |
+| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер |
 
-### Смотрите также
+### См. также
 
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, string, string, bool, SecurityOptions) {#constructor_11}
+## SmtpClient(string, int, string, string, bool, SecurityOptions) {#constructor_10}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, string username, string authInfo, bool useOAuth, 
@@ -314,22 +290,22 @@ public SmtpClient(string host, int port, string username, string authInfo, bool 
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 | username | String | Имя пользователя. |
-| authInfo | String | Пароль пользователя или токен доступа XOAUTH2 |
-| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер. |
+| authInfo | String | Пароль пользователя или токен доступа XOAUTH2. |
+| useOAuth | Boolean | Определяет, используется ли механизм SASL XOAUTH2 для входа на сервер |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpClient(string, string, ITokenProvider) {#constructor_12}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, string username, ITokenProvider tokenProvider)
@@ -339,20 +315,20 @@ public SmtpClient(string host, string username, ITokenProvider tokenProvider)
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 | username | String | Имя пользователя. |
-| tokenProvider | ITokenProvider | TokenProvider, позволяющий получить токен доступа. |
+| tokenProvider | ITokenProvider | TokenProvider, позволяющий получать токен доступа. |
 
-### Смотрите также
+### См. также
 
-* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpClient(string, string, ITokenProvider, SecurityOptions) {#constructor_13}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, string username, ITokenProvider tokenProvider, 
@@ -363,22 +339,22 @@ public SmtpClient(string host, string username, ITokenProvider tokenProvider,
 | --- | --- | --- |
 | host | String | Имя хоста, используемого для SMTP. |
 | username | String | Имя пользователя. |
-| tokenProvider | ITokenProvider | TokenProvider, позволяющий получить токен доступа. |
+| tokenProvider | ITokenProvider | TokenProvider, позволяющий получать токен доступа. |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider)
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider/)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, string, ITokenProvider) {#constructor_6}
+## SmtpClient(string, int, string, ITokenProvider) {#constructor_5}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, string username, ITokenProvider tokenProvider)
@@ -389,20 +365,20 @@ public SmtpClient(string host, int port, string username, ITokenProvider tokenPr
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 | username | String | Имя пользователя. |
-| tokenProvider | ITokenProvider | TokenProvider, позволяющий получить токен доступа. |
+| tokenProvider | ITokenProvider | TokenProvider, позволяющий получать токен доступа. |
 
-### Смотрите также
+### См. также
 
-* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## SmtpClient(string, int, string, ITokenProvider, SecurityOptions) {#constructor_7}
+## SmtpClient(string, int, string, ITokenProvider, SecurityOptions) {#constructor_6}
 
-Инициализирует новый экземпляр[`SmtpClient`](../../smtpclient) класс.
+Инициализирует новый экземпляр класса [`SmtpClient`](../).
 
 ```csharp
 public SmtpClient(string host, int port, string username, ITokenProvider tokenProvider, 
@@ -414,15 +390,40 @@ public SmtpClient(string host, int port, string username, ITokenProvider tokenPr
 | host | String | Имя хоста, используемого для SMTP. |
 | port | Int32 | Порт, используемый для SMTP. |
 | username | String | Имя пользователя. |
-| tokenProvider | ITokenProvider | TokenProvider, позволяющий получить токен доступа. |
+| tokenProvider | ITokenProvider | TokenProvider, позволяющий получать токен доступа. |
 | securityOptions | SecurityOptions | Режим безопасности для почтового клиента |
 
-### Смотрите также
+### См. также
 
-* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider)
-* enum [SecurityOptions](../../../aspose.email.clients/securityoptions)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [ITokenProvider](../../../aspose.email.clients/itokenprovider/)
+* enum [SecurityOptions](../../../aspose.email.clients/securityoptions/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## SmtpClient(string, int, string, string, RemoteCertificateValidationCallback) {#constructor_11}
+
+Инициализирует новый экземпляр класса [`SmtpClient`](../)
+
+```csharp
+public SmtpClient(string host, int port, string username, string password, 
+    RemoteCertificateValidationCallback userCertificateValidationCallback)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| host | String | Имя хоста |
+| port | Int32 | Номер порта |
+| username | String | Имя пользователя |
+| пароль | String | Пароль |
+| userCertificateValidationCallback | RemoteCertificateValidationCallback | System.Net.Security.RemoteCertificateValidationCallback |
+
+### См. также
+
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
+
+

@@ -1,14 +1,14 @@
 ---
-title: KnownPropertySets
-second_title: Справочник по Aspose.Email для .NET API
-description: MS-OXCDATA часто используемые наборы свойств
+title: "Класс KnownPropertySets"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.KnownPropertySets. GUID часто используемых наборов свойств, перечисленных в MSOXCDATA. GUID набора свойств вместе с именем или числовым идентификатором определяет именованное свойство."
 type: docs
-weight: 17860
+weight: 16770
 url: /ru/net/aspose.email.mapi/knownpropertysets/
 ---
 ## KnownPropertySets class
 
-[MS-OXCDATA]: часто используемые наборы свойств
+GUID‑ы часто используемых наборов свойств, перечисленные в [MS-OXCDATA]. GUID набора свойств вместе с именем или числовым идентификатором определяет именованное свойство.
 
 ```csharp
 public static class KnownPropertySets
@@ -18,28 +18,32 @@ public static class KnownPropertySets
 
 | Имя | Описание |
 | --- | --- |
-| static readonly [Address](../../aspose.email.mapi/knownpropertysets/address) | Имя области: Контакт Имя набора свойств: PSETID_Address |
-| static readonly [AirSync](../../aspose.email.mapi/knownpropertysets/airsync) | Имя области: Sync Имя набора свойств: PSETID_AirSync |
-| static readonly [Appointment](../../aspose.email.mapi/knownpropertysets/appointment) | Имя области: Календарь Имя набора свойств: PSETID_Appointment |
-| static readonly [Attachment](../../aspose.email.mapi/knownpropertysets/attachment) | Имя области: Приложение сообщения Имя набора свойств: PSETID_Attachment |
-| static readonly [CalendarAssistant](../../aspose.email.mapi/knownpropertysets/calendarassistant) | Имя области: Calendar Имя набора свойств: PSETID_CalendarAssistant |
-| static readonly [Common](../../aspose.email.mapi/knownpropertysets/common) | Имя области: Common Имя набора свойств: PSETID_Common |
-| static readonly [Entities](../../aspose.email.mapi/knownpropertysets/entities) | Имя области: Извлеченные объекты Имя набора свойств: PSETID_XmlExtractedEntities |
-| static readonly [InternetHeaders](../../aspose.email.mapi/knownpropertysets/internetheaders) | Имя области: Электронная почта Имя набора свойств: PS_INTERNET_HEADERS |
-| static readonly [Log](../../aspose.email.mapi/knownpropertysets/log) | Имя области: Журнал Имя набора свойств: PSETID_Log |
-| static readonly [Mapi](../../aspose.email.mapi/knownpropertysets/mapi) | Имя области: Общее Имя набора свойств: PS_MAPI |
-| static readonly [Meeting](../../aspose.email.mapi/knownpropertysets/meeting) | Имя области: Календарь Имя набора свойств: PSETID_Meeting |
-| static readonly [Messaging](../../aspose.email.mapi/knownpropertysets/messaging) | Имя области: Обмен сообщениями Имя набора свойств: PSETID_Обмен сообщениями |
-| static readonly [Note](../../aspose.email.mapi/knownpropertysets/note) | Имя области: заметка Имя набора свойств: PSETID_Note |
-| static readonly [PostRss](../../aspose.email.mapi/knownpropertysets/postrss) | Имя области: RSS-канал Имя набора свойств: PSETID_PostRss |
-| static readonly [PublicStrings](../../aspose.email.mapi/knownpropertysets/publicstrings) | Имя области: Common Имя набора свойств: PS_PUBLIC_STRINGS |
-| static readonly [Sharing](../../aspose.email.mapi/knownpropertysets/sharing) | Имя области: Общий доступ Имя набора свойств: PSETID_Sharing |
-| static readonly [Task](../../aspose.email.mapi/knownpropertysets/task) | Имя области: Задача Имя набора свойств: PSETID_Task |
-| static readonly [UnifiedMessaging](../../aspose.email.mapi/knownpropertysets/unifiedmessaging) | Имя области: Единая система обмена сообщениями Имя набора свойств: PSETID_UnifiedMessaging |
+| static readonly [Address](../../aspose.email.mapi/knownpropertysets/address/) | Набор свойств `PSETID_Address`: свойства контактов. |
+| static readonly [AirSync](../../aspose.email.mapi/knownpropertysets/airsync/) | Набор свойств `PSETID_AirSync`: свойства синхронизации Exchange ActiveSync. |
+| static readonly [Appointment](../../aspose.email.mapi/knownpropertysets/appointment/) | Набор свойств `PSETID_Appointment`: свойства календаря (встречи). |
+| static readonly [Attachment](../../aspose.email.mapi/knownpropertysets/attachment/) | Набор свойств `PSETID_Attachment`: свойства вложений. |
+| static readonly [CalendarAssistant](../../aspose.email.mapi/knownpropertysets/calendarassistant/) | Набор свойств `PSETID_CalendarAssistant`: свойства помощника календаря. |
+| static readonly [Common](../../aspose.email.mapi/knownpropertysets/common/) | Набор свойств `PSETID_Common`: свойства, общие для всех типов элементов, такие как напоминания и флаги. |
+| static readonly [Entities](../../aspose.email.mapi/knownpropertysets/entities/) | Набор свойств `PSETID_XmlExtractedEntities`: сущности, извлечённые из текста сообщения. |
+| static readonly [InternetHeaders](../../aspose.email.mapi/knownpropertysets/internetheaders/) | Набор свойств `PS_INTERNET_HEADERS`: заголовки интернет‑сообщений, хранящиеся как именованные свойства. |
+| static readonly [Log](../../aspose.email.mapi/knownpropertysets/log/) | Набор свойств `PSETID_Log`: свойства журнала. |
+| static readonly [Mapi](../../aspose.email.mapi/knownpropertysets/mapi/) | Набор свойств `PS_MAPI`: помеченные свойства, представленные как именованные свойства. |
+| static readonly [Meeting](../../aspose.email.mapi/knownpropertysets/meeting/) | Набор свойств `PSETID_Meeting`: свойства запросов и ответов на встречи. |
+| static readonly [Messaging](../../aspose.email.mapi/knownpropertysets/messaging/) | Набор свойств `PSETID_Messaging`: свойства обмена сообщениями. |
+| static readonly [Note](../../aspose.email.mapi/knownpropertysets/note/) | Набор свойств `PSETID_Note`: свойства стикеров. |
+| static readonly [PostRss](../../aspose.email.mapi/knownpropertysets/postrss/) | Набор свойств `PSETID_PostRss`: свойства элементов RSS‑ленты. |
+| static readonly [PublicStrings](../../aspose.email.mapi/knownpropertysets/publicstrings/) | Набор свойств `PS_PUBLIC_STRINGS`: общие именованные свойства, такие как Ключевые слова (категории). |
+| static readonly [Sharing](../../aspose.email.mapi/knownpropertysets/sharing/) | Набор свойств `PSETID_Sharing`: свойства совместного доступа. |
+| static readonly [Task](../../aspose.email.mapi/knownpropertysets/task/) | Набор свойств `PSETID_Task`: свойства задач. |
+| static readonly [UnifiedMessaging](../../aspose.email.mapi/knownpropertysets/unifiedmessaging/) | Набор свойств `PSETID_UnifiedMessaging`: свойства унифицированных сообщений (голосовая почта и факс). |
 
-### Смотрите также
+## Замечания
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Используйте эти GUID вместе с [`PidLidPropertyDescriptor`](../pidlidpropertydescriptor/) и [`PidNamePropertyDescriptor`](../pidnamepropertydescriptor/) для описания именованного свойства. Описатели известных именованных свойств уже определены в [`KnownPropertyList`](../knownpropertylist/).
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

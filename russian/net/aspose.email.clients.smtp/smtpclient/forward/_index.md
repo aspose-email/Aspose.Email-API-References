@@ -1,7 +1,7 @@
 ---
-title: Forward
-second_title: Справочник по Aspose.Email для .NET API
-description: Пересылает указанное сообщение получателю
+title: "SmtpClient.Forward"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод SmtpClient. Пересылает указанное сообщение получателю"
 type: docs
 weight: 130
 url: /ru/net/aspose.email.clients.smtp/smtpclient/forward/
@@ -18,16 +18,16 @@ public void Forward(IConnection connection, string sender, string recipient, Mai
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipient | String | Получатель пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipient | String | Получатель пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -44,17 +44,17 @@ public void Forward(IConnection connection, string sender, MailAddressCollection
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -69,15 +69,15 @@ public void Forward(string sender, string recipient, MailMessage message)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipient | String | Получатель пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipient | String | Получатель пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -92,16 +92,16 @@ public void Forward(string sender, MailAddressCollection recipients, MailMessage
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
-| message | MailMessage | Сообщение для переадресации. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
+| message | MailMessage | Сообщение для пересылки. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -118,16 +118,16 @@ public void Forward(IConnection connection, string sender, MailAddressCollection
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
 | messageStream | Stream | Поток, представляющий сообщение в формате eml. |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -142,14 +142,14 @@ public void Forward(string sender, MailAddressCollection recipients, Stream mess
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | sender | String | Отправитель пересылаемого сообщения. |
-| recipients | MailAddressCollection | Получатели пересылаемого сообщения. |
+| recipients | MailAddressCollection | Получатели пересланного сообщения. |
 | messageStream | Stream | Поток, представляющий сообщение в формате eml. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddressCollection](../../../aspose.email/mailaddresscollection)
-* class [SmtpClient](../../smtpclient)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpclient)
-* сборка [Aspose.Email](../../../)
+* class [MailAddressCollection](../../../aspose.email/mailaddresscollection/)
+* class [SmtpClient](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

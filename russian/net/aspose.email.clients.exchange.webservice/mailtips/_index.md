@@ -1,42 +1,42 @@
 ---
-title: MailTips
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет значения для почтовых советов
+title: "Класс MailTips"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Aspose.Email.Clients.Exchange.WebService.MailTips класс. Представляет значения для подсказок почты"
 type: docs
-weight: 3990
+weight: 2590
 url: /ru/net/aspose.email.clients.exchange.webservice/mailtips/
 ---
 ## MailTips class
 
-Представляет значения для почтовых советов
+Представляет значения для Mail Tips
 
 ```csharp
 public sealed class MailTips
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [CustomMailTip](../../aspose.email.clients.exchange.webservice/mailtips/custommailtip) { get; } | Получает пользовательскую подсказку по почте. |
-| [DeliveryRestricted](../../aspose.email.clients.exchange.webservice/mailtips/deliveryrestricted) { get; } | Получает значение, указывающее, будут ли ограничения доставки препятствовать тому, чтобы сообщение отправителя достигло получателя. |
-| [ExternalMemberCnt](../../aspose.email.clients.exchange.webservice/mailtips/externalmembercnt) { get; } | Получает количество внешних участников в группе. |
-| [InvalidRecipient](../../aspose.email.clients.exchange.webservice/mailtips/invalidrecipient) { get; } | Получает значение, указывающее, является ли получатель недействительным. |
-| [IsDeliveryRestrictedSpecified](../../aspose.email.clients.exchange.webservice/mailtips/isdeliveryrestrictedspecified) { get; } | Получает значение, указывающее,[`DeliveryRestricted`](./deliveryrestricted) указан |
-| [IsInvalidRecipientSpecified](../../aspose.email.clients.exchange.webservice/mailtips/isinvalidrecipientspecified) { get; } | Получает значение, указывающее,[`InvalidRecipient`](./invalidrecipient) указан |
-| [IsMailboxFullSpecified](../../aspose.email.clients.exchange.webservice/mailtips/ismailboxfullspecified) { get; } | Получает значение, указывающее,[`MailboxFull`](./mailboxfull) указан |
-| [IsModerated](../../aspose.email.clients.exchange.webservice/mailtips/ismoderated) { get; } | Получает значение, указывающее, находится ли почтовый ящик получателя на модерации. |
-| [IsModeratedSpecified](../../aspose.email.clients.exchange.webservice/mailtips/ismoderatedspecified) { get; } | Получает значение, указывающее,[`IsModerated`](./ismoderated) указан |
-| [MailboxFull](../../aspose.email.clients.exchange.webservice/mailtips/mailboxfull) { get; } | Получает значение, указывающее, заполнен ли почтовый ящик получателя. |
-| [MaxMsgSize](../../aspose.email.clients.exchange.webservice/mailtips/maxmsgsize) { get; } | Получает максимальный размер сообщения, который может принять получатель |
-| [OutOfOffice](../../aspose.email.clients.exchange.webservice/mailtips/outofoffice) { get; } | Получает ответное сообщение для OOF и длительность отправки этого сообщения. |
-| [PendingMailTips](../../aspose.email.clients.exchange.webservice/mailtips/pendingmailtips) { get; } | Получает значение, указывающее, не удалось ли оценить почтовые подсказки в этом элементе до истечения времени ожидания обработки сервера. |
-| [RecipientAddress](../../aspose.email.clients.exchange.webservice/mailtips/recipientaddress) { get; } | Получает почтовый ящик получателя. |
-| [TotalMemberCnt](../../aspose.email.clients.exchange.webservice/mailtips/totalmembercnt) { get; } | Получает общее количество участников в группе. |
+| [CustomMailTip](../../aspose.email.clients.exchange.webservice/mailtips/custommailtip/) { get; } | Получает пользовательскую подсказку почты. |
+| [DeliveryRestricted](../../aspose.email.clients.exchange.webservice/mailtips/deliveryrestricted/) { get; } | Получает значение, указывающее, будут ли ограничения доставки препятствовать доставке сообщения отправителя получателю. |
+| [ExternalMemberCnt](../../aspose.email.clients.exchange.webservice/mailtips/externalmembercnt/) { get; } | Получает количество внешних участников в группе. |
+| [InvalidRecipient](../../aspose.email.clients.exchange.webservice/mailtips/invalidrecipient/) { get; } | Получает значение, указывающее, является ли получатель недействительным. |
+| [IsDeliveryRestrictedSpecified](../../aspose.email.clients.exchange.webservice/mailtips/isdeliveryrestrictedspecified/) { get; } | Получает значение, указывающее, указано ли [`DeliveryRestricted`](./deliveryrestricted/) |
+| [IsInvalidRecipientSpecified](../../aspose.email.clients.exchange.webservice/mailtips/isinvalidrecipientspecified/) { get; } | Получает значение, указывающее, указано ли [`InvalidRecipient`](./invalidrecipient/) |
+| [IsMailboxFullSpecified](../../aspose.email.clients.exchange.webservice/mailtips/ismailboxfullspecified/) { get; } | Получает значение, указывающее, указано ли [`MailboxFull`](./mailboxfull/) |
+| [IsModerated](../../aspose.email.clients.exchange.webservice/mailtips/ismoderated/) { get; } | Получает значение, указывающее, модерируется ли почтовый ящик получателя. |
+| [IsModeratedSpecified](../../aspose.email.clients.exchange.webservice/mailtips/ismoderatedspecified/) { get; } | Получает значение, указывающее, указано ли [`IsModerated`](./ismoderated/) |
+| [MailboxFull](../../aspose.email.clients.exchange.webservice/mailtips/mailboxfull/) { get; } | Получает значение, указывающее, заполнен ли почтовый ящик получателя. |
+| [MaxMsgSize](../../aspose.email.clients.exchange.webservice/mailtips/maxmsgsize/) { get; } | Получает максимальный размер сообщения, который получатель может принять |
+| [OutOfOffice](../../aspose.email.clients.exchange.webservice/mailtips/outofoffice/) { get; } | Получает сообщение-ответ для OOF и длительность отправки этого сообщения. |
+| [PendingMailTips](../../aspose.email.clients.exchange.webservice/mailtips/pendingmailtips/) { get; } | Возвращает значение, указывающее, могли ли подсказки почты в этом элементе не быть оценены до истечения тайм‑аута обработки сервером. |
+| [RecipientAddress](../../aspose.email.clients.exchange.webservice/mailtips/recipientaddress/) { get; } | Возвращает почтовый ящик получателя. |
+| [TotalMemberCnt](../../aspose.email.clients.exchange.webservice/mailtips/totalmembercnt/) { get; } | Возвращает общее количество участников в группе. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../aspose.email.clients.exchange.webservice)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../aspose.email.clients.exchange.webservice/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

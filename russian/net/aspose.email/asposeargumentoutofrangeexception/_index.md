@@ -1,14 +1,14 @@
 ---
-title: AsposeArgumentOutOfRangeException
-second_title: Справочник по Aspose.Email для .NET API
-description: Исключение которое возникает когда один из аргументов предоставленных методу выходит за допустимые пределы.
+title: "Класс AsposeArgumentOutOfRangeException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.AsposeArgumentOutOfRangeException. Исключение, которое выбрасывается, когда аргумент находится за пределами допустимых значений."
 type: docs
-weight: 280
+weight: 260
 url: /ru/net/aspose.email/asposeargumentoutofrangeexception/
 ---
 ## AsposeArgumentOutOfRangeException class
 
-Исключение, которое возникает, когда один из аргументов, предоставленных методу, выходит за допустимые пределы.
+Исключение, которое выбрасывается, когда аргумент находится за пределами допустимого диапазона значений.
 
 ```csharp
 public class AsposeArgumentOutOfRangeException : AsposeException
@@ -18,32 +18,32 @@ public class AsposeArgumentOutOfRangeException : AsposeException
 
 | Имя | Описание |
 | --- | --- |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor)() | Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../asposeargumentoutofrangeexception) класс. |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor_1)(Exception) | Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../asposeargumentoutofrangeexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения. |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor_2)(string) | Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке. |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor_4)(string, Exception) | Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения. |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor_3)(string, int) |  |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor_5)(string, params object[]) | Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке. |
-| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception#constructor_6)(string, string) |  |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor)() | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException`. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_1)(Exception) | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException` со ссылкой на исключение, которое его вызвало. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_2)(string) | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException` с указанным сообщением об ошибке. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_4)(string, Exception) | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException` с указанным сообщением об ошибке и ссылкой на исключение, которое его вызвало. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_3)(string, int) | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException` с сообщением об ошибке, сформированным из форматной строки с одним аргументом. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_5)(string, params object[]) | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException` с сообщением об ошибке, сформированным из составной форматной строки. |
+| [AsposeArgumentOutOfRangeException](asposeargumentoutofrangeexception/#constructor_6)(string, string) | Инициализирует новый экземпляр класса `AsposeArgumentOutOfRangeException` с сообщением об ошибке, сформированным из форматной строки с одним аргументом. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [ErrorDetails](../../aspose.email/asposeexception/errordetails) { get; } | Получает дополнительную информацию об ошибке |
-| override [Message](../../aspose.email/asposeargumentoutofrangeexception/message) { get; } | Получает сообщение, описывающее текущее исключение. |
-| virtual [ParamName](../../aspose.email/asposeargumentoutofrangeexception/paramname) { get; } | Имя параметра |
+| [ErrorDetails](../../aspose.email/asposeexception/errordetails/) { get; } | Получает дополнительную информацию об ошибке, если операция её предоставляет. |
+| override [Message](../../aspose.email/asposeargumentoutofrangeexception/message/) { get; } | Получает сообщение, описывающее ошибку. |
+| virtual [ParamName](../../aspose.email/asposeargumentoutofrangeexception/paramname/) { get; } | Возвращает имя параметра, вызвавшего ошибку. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [ToString](../../aspose.email/asposeexception/tostring)() | Возвращает строку, представляющую текущий объект. |
+| override [ToString](../../aspose.email/asposeexception/tostring/)() | Возвращает тип, сообщение и трассировку стека исключения. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeException](../asposeexception)
-* пространство имен [Aspose.Email](../../aspose.email)
-* сборка [Aspose.Email](../../)
+* class [AsposeException](../asposeexception/)
+* namespace [Aspose.Email](../../aspose.email/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

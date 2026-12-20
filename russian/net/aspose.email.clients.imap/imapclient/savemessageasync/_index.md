@@ -1,14 +1,14 @@
 ---
-title: SaveMessageAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+title: "ImapClient.SaveMessageAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Загружает сообщение с указанным номером последовательности и записывает его данные в предоставленный поток"
 type: docs
-weight: 1100
+weight: 1110
 url: /ru/net/aspose.email.clients.imap/imapclient/savemessageasync/
 ---
 ## SaveMessageAsync(IConnection, int, Stream) {#savemessageasync}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, int sequenceNumber, Stream resultStream)
@@ -17,25 +17,25 @@ public Task SaveMessageAsync(IConnection connection, int sequenceNumber, Stream 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| resultStream | Stream | Поток, который получит сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, string, Stream) {#savemessageasync_4}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, string uniqueId, Stream resultStream)
@@ -44,25 +44,25 @@ public Task SaveMessageAsync(IConnection connection, string uniqueId, Stream res
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| resultStream | Stream | Поток, который получит сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, string, string) {#savemessageasync_6}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, string uniqueId, string fileName)
@@ -71,25 +71,25 @@ public Task SaveMessageAsync(IConnection connection, string uniqueId, string fil
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, int, string) {#savemessageasync_2}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, int sequenceNumber, string fileName)
@@ -98,25 +98,25 @@ public Task SaveMessageAsync(IConnection connection, int sequenceNumber, string 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(int, Stream) {#savemessageasync_8}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(int sequenceNumber, Stream resultStream)
@@ -124,24 +124,24 @@ public Task SaveMessageAsync(int sequenceNumber, Stream resultStream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| resultStream | Stream | Поток, который получит сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(string, Stream) {#savemessageasync_12}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(string uniqueId, Stream resultStream)
@@ -149,24 +149,24 @@ public Task SaveMessageAsync(string uniqueId, Stream resultStream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| resultStream | Stream | Поток, который получит сообщение |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(string, string) {#savemessageasync_14}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(string uniqueId, string fileName)
@@ -174,24 +174,24 @@ public Task SaveMessageAsync(string uniqueId, string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(int, string) {#savemessageasync_10}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(int sequenceNumber, string fileName)
@@ -199,24 +199,24 @@ public Task SaveMessageAsync(int sequenceNumber, string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, int, Stream, CancellationToken) {#savemessageasync_1}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, int sequenceNumber, Stream resultStream, 
@@ -226,26 +226,26 @@ public Task SaveMessageAsync(IConnection connection, int sequenceNumber, Stream 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| resultStream | Stream | Поток, который получит сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, string, Stream, CancellationToken) {#savemessageasync_5}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, string uniqueId, Stream resultStream, 
@@ -255,26 +255,26 @@ public Task SaveMessageAsync(IConnection connection, string uniqueId, Stream res
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| resultStream | Stream | Поток, который получит сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, string, string, CancellationToken) {#savemessageasync_7}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, string uniqueId, string fileName, 
@@ -284,26 +284,26 @@ public Task SaveMessageAsync(IConnection connection, string uniqueId, string fil
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(IConnection, int, string, CancellationToken) {#savemessageasync_3}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(IConnection connection, int sequenceNumber, string fileName, 
@@ -313,26 +313,26 @@ public Task SaveMessageAsync(IConnection connection, int sequenceNumber, string 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(int, Stream, CancellationToken) {#savemessageasync_9}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(int sequenceNumber, Stream resultStream, CancellationToken token)
@@ -340,25 +340,25 @@ public Task SaveMessageAsync(int sequenceNumber, Stream resultStream, Cancellati
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| resultStream | Stream | Поток, который получит сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(string, Stream, CancellationToken) {#savemessageasync_13}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public Task SaveMessageAsync(string uniqueId, Stream resultStream, CancellationToken token)
@@ -366,25 +366,25 @@ public Task SaveMessageAsync(string uniqueId, Stream resultStream, CancellationT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| resultStream | Stream | Поток, который получит сообщение |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(string, string, CancellationToken) {#savemessageasync_15}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(string uniqueId, string fileName, CancellationToken token)
@@ -392,25 +392,25 @@ public Task SaveMessageAsync(string uniqueId, string fileName, CancellationToken
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessageAsync(int, string, CancellationToken) {#savemessageasync_11}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public Task SaveMessageAsync(int sequenceNumber, string fileName, CancellationToken token)
@@ -418,18 +418,18 @@ public Task SaveMessageAsync(int sequenceNumber, string fileName, CancellationTo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

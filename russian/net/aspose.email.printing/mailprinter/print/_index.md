@@ -1,14 +1,14 @@
 ---
-title: Print
-second_title: Справочник по Aspose.Email для .NET API
-description: Печатает указанный объект MSG в нужном формате.
+title: "MailPrinter.Print"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MailPrinter. Печатает указанный объект MSG, используя желаемый формат"
 type: docs
 weight: 130
 url: /ru/net/aspose.email.printing/mailprinter/print/
 ---
 ## Print(MapiMessage, string, PrintFormat) {#print_3}
 
-Печатает указанный объект MSG в нужном формате.
+Печатает указанный объект MSG, используя требуемый формат.
 
 ```csharp
 public void Print(MapiMessage message, string outputFile, PrintFormat printingFormat)
@@ -24,23 +24,23 @@ public void Print(MapiMessage message, string outputFile, PrintFormat printingFo
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Если*printingFormat* не поддерживается. |
-| ArgumentNullException | Если один из аргументов равен нулю. |
-| InvalidOperationException | Если объект не может быть обработан. |
+| ArgumentOutOfRangeException | Если *printingFormat* не поддерживается. |
+| ArgumentNullException | Если один из аргументов равен null. |
+| InvalidOperationException | Если объект нельзя обработать. |
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* пространство имен [Aspose.Email.Printing](../../mailprinter)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Print(MapiMessage, Stream, PrintFormat) {#print_2}
 
-Печатает указанный объект MSG в нужном формате.
+Печатает указанный объект MSG, используя требуемый формат.
 
 ```csharp
 public void Print(MapiMessage message, Stream outputStream, PrintFormat printingFormat)
@@ -56,23 +56,23 @@ public void Print(MapiMessage message, Stream outputStream, PrintFormat printing
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Если*printingFormat* не поддерживается. |
-| ArgumentNullException | Если один из аргументов равен нулю. |
-| InvalidOperationException | Если объект не может быть обработан. |
+| ArgumentOutOfRangeException | Если *printingFormat* не поддерживается. |
+| ArgumentNullException | Если один из аргументов равен null. |
+| InvalidOperationException | Если объект нельзя обработать. |
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* пространство имен [Aspose.Email.Printing](../../mailprinter)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Print(MailMessage, string, PrintFormat) {#print_1}
 
-Печатает указанный объект сообщения в нужном формате.
+Печатает указанный объект сообщения, используя требуемый формат.
 
 ```csharp
 public void Print(MailMessage message, string outputFile, PrintFormat printingFormat)
@@ -88,23 +88,23 @@ public void Print(MailMessage message, string outputFile, PrintFormat printingFo
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Если*printingFormat* не поддерживается. |
-| ArgumentNullException | Если один из аргументов равен нулю. |
-| InvalidOperationException | Если объект не может быть обработан. |
+| ArgumentOutOfRangeException | Если *printingFormat* не поддерживается. |
+| ArgumentNullException | Если один из аргументов равен null. |
+| InvalidOperationException | Если объект нельзя обработать. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* пространство имен [Aspose.Email.Printing](../../mailprinter)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Print(MailMessage, Stream, PrintFormat) {#print}
 
-Печатает указанный объект сообщения в нужном формате.
+Печатает указанный объект сообщения, используя требуемый формат.
 
 ```csharp
 public void Print(MailMessage message, Stream outputStream, PrintFormat printingFormat)
@@ -120,16 +120,16 @@ public void Print(MailMessage message, Stream outputStream, PrintFormat printing
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | Если*printingFormat* не поддерживается. |
-| ArgumentNullException | Если один из аргументов равен нулю. |
-| InvalidOperationException | Если объект не может быть обработан. |
+| ArgumentOutOfRangeException | Если *printingFormat* не поддерживается. |
+| ArgumentNullException | Если один из аргументов равен null. |
+| InvalidOperationException | Если объект нельзя обработать. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* enum [PrintFormat](../../printformat)
-* class [MailPrinter](../../mailprinter)
-* пространство имен [Aspose.Email.Printing](../../mailprinter)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* enum [PrintFormat](../../printformat/)
+* class [MailPrinter](../)
+* namespace [Aspose.Email.Printing](../../mailprinter/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: SaveMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+title: "ImapClient.SaveMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Загружает сообщение с указанным номером последовательности и записывает его данные в предоставленный поток"
 type: docs
-weight: 1090
+weight: 1100
 url: /ru/net/aspose.email.clients.imap/imapclient/savemessage/
 ---
 ## SaveMessage(IConnection, int, Stream) {#savemessage}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public void SaveMessage(IConnection connection, int sequenceNumber, Stream resultStream)
@@ -17,21 +17,21 @@ public void SaveMessage(IConnection connection, int sequenceNumber, Stream resul
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| resultStream | Stream | Поток, который получит сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(IConnection, string, Stream) {#savemessage_2}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public void SaveMessage(IConnection connection, string uniqueId, Stream resultStream)
@@ -40,21 +40,21 @@ public void SaveMessage(IConnection connection, string uniqueId, Stream resultSt
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| resultStream | Stream | Поток, который получит сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(IConnection, string, string) {#savemessage_3}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public void SaveMessage(IConnection connection, string uniqueId, string fileName)
@@ -63,21 +63,21 @@ public void SaveMessage(IConnection connection, string uniqueId, string fileName
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(IConnection, int, string) {#savemessage_1}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public void SaveMessage(IConnection connection, int sequenceNumber, string fileName)
@@ -86,21 +86,21 @@ public void SaveMessage(IConnection connection, int sequenceNumber, string fileN
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(int, Stream) {#savemessage_4}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public void SaveMessage(int sequenceNumber, Stream resultStream)
@@ -108,20 +108,20 @@ public void SaveMessage(int sequenceNumber, Stream resultStream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| resultStream | Stream | Поток, который получит сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(string, Stream) {#savemessage_6}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
+Скачивает сообщение с указанным порядковым номером и записывает его данные в предоставленный поток
 
 ```csharp
 public void SaveMessage(string uniqueId, Stream resultStream)
@@ -129,20 +129,20 @@ public void SaveMessage(string uniqueId, Stream resultStream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| resultStream | Stream | Поток, который будет получать сообщение |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| resultStream | Stream | Поток, который получит сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(string, string) {#savemessage_7}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public void SaveMessage(string uniqueId, string fileName)
@@ -150,20 +150,20 @@ public void SaveMessage(string uniqueId, string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uniqueId | String | Уникальный идентификатор сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| uniqueId | String | Уникальный идентификатор сообщения. |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SaveMessage(int, string) {#savemessage_5}
 
-Загружает сообщение с указанным порядковым номером и записывает его данные в локальный файл
+Скачивает сообщение с указанным порядковым номером и записывает его данные в локальный файл
 
 ```csharp
 public void SaveMessage(int sequenceNumber, string fileName)
@@ -171,13 +171,13 @@ public void SaveMessage(int sequenceNumber, string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| fileName | String | Путь к локальному файлу. Это не может быть каталог |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| fileName | String | Путь к локальному файлу. Это не может быть каталогом |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+
