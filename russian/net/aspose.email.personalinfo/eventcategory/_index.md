@@ -1,14 +1,14 @@
 ---
-title: EventCategory
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет категорию для события
+title: "Класс EventCategory"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.PersonalInfo.EventCategory. Представляет категорию личного события контакта, например День рождения, Юбилей или Custom."
 type: docs
-weight: 19390
+weight: 18380
 url: /ru/net/aspose.email.personalinfo/eventcategory/
 ---
 ## EventCategory class
 
-Представляет категорию для события
+Представляет категорию для личного события контакта, например Birthday, Anniversary или Custom.
 
 ```csharp
 public class EventCategory : IEquatable<EventCategory>
@@ -18,40 +18,68 @@ public class EventCategory : IEquatable<EventCategory>
 
 | Имя | Описание |
 | --- | --- |
-| [EventCategory](eventcategory)(string) | Инициализирует новый экземпляр Custom[`EventCategory`](../eventcategory) . |
+| [EventCategory](eventcategory/)(string) | Инициализирует новый экземпляр класса `EventCategory` с категорией 'Custom' и указанным описанием. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| static [Anniversary](../../aspose.email.personalinfo/eventcategory/anniversary) { get; } | Годовщина |
-| static [Birthday](../../aspose.email.personalinfo/eventcategory/birthday) { get; } | День рождения |
-| static [Custom](../../aspose.email.personalinfo/eventcategory/custom) { get; } | Пользовательское описание |
-| [Description](../../aspose.email.personalinfo/eventcategory/description) { get; } | Получает описание для категории «Пользовательская» события |
-| [Value](../../aspose.email.personalinfo/eventcategory/value) { get; } | Получает строковое представление категории событий |
+| static [Anniversary](../../aspose.email.personalinfo/eventcategory/anniversary/) { get; } | Получает категорию свадебного юбилея контакта. |
+| static [Birthday](../../aspose.email.personalinfo/eventcategory/birthday/) { get; } | Получает категорию дня рождения контакта. |
+| static [Custom](../../aspose.email.personalinfo/eventcategory/custom/) { get; } | Получает категорию 'Custom' с пустым описанием. |
+| [Description](../../aspose.email.personalinfo/eventcategory/description/) { get; } | Получает описание для категории 'Custom' события. |
+| [Value](../../aspose.email.personalinfo/eventcategory/value/) { get; } | Получает категорию события. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| virtual [Equals](../../aspose.email.personalinfo/eventcategory/equals#equals)(EventCategory) | Определяет, равен ли указанный объект текущему объекту. |
-| override [Equals](../../aspose.email.personalinfo/eventcategory/equals#equals_1)(object) | Определяет, равен ли указанный объект текущему объекту. |
-| override [GetHashCode](../../aspose.email.personalinfo/eventcategory/gethashcode)() | GetHashCode возвращает хеш-функцию для этого объекта. |
-| override [ToString](../../aspose.email.personalinfo/eventcategory/tostring)() | Возвращает строку, представляющую текущий объект. |
-| [operator ==](../../aspose.email.personalinfo/eventcategory/op_equality) | Определяет, равны ли указанные объекты. |
-| [operator !=](../../aspose.email.personalinfo/eventcategory/op_inequality) | Определяет, не равны ли указанные объекты. |
+| virtual [Equals](../../aspose.email.personalinfo/eventcategory/equals/#equals)(EventCategory) | Определяет, равна ли указанная категория текущей. |
+| override [Equals](../../aspose.email.personalinfo/eventcategory/equals/#equals_1)(object) | Определяет, равен ли указанный объект текущему объекту. |
+| override [GetHashCode](../../aspose.email.personalinfo/eventcategory/gethashcode/)() | Возвращает хеш-код для этого объекта. |
+| override [ToString](../../aspose.email.personalinfo/eventcategory/tostring/)() | Возвращает строку, представляющую текущий объект. |
+| [operator ==](../../aspose.email.personalinfo/eventcategory/op_equality/) | Определяет, равны ли указанные категории. |
+| [operator !=](../../aspose.email.personalinfo/eventcategory/op_inequality/) | Определяет, не равны ли указанные категории. |
 
 ## Поля
 
 | Имя | Описание |
 | --- | --- |
-| const [AnniversaryValue](../../aspose.email.personalinfo/eventcategory/anniversaryvalue) | Строковое значение для категории «Годовщина» |
-| const [BirthdayValue](../../aspose.email.personalinfo/eventcategory/birthdayvalue) | Строковое значение для категории «День рождения» |
-| const [CustomValue](../../aspose.email.personalinfo/eventcategory/customvalue) | Строковое значение для категории «Пользовательская» |
+| const [AnniversaryValue](../../aspose.email.personalinfo/eventcategory/anniversaryvalue/) | Строковое значение для категории 'Anniversary'. |
+| const [BirthdayValue](../../aspose.email.personalinfo/eventcategory/birthdayvalue/) | Строковое значение для категории 'Birthday'. |
+| const [CustomValue](../../aspose.email.personalinfo/eventcategory/customvalue/) | Строковое значение категории 'Custom'. |
 
-### Смотрите также
+## Замечания
 
-* пространство имен [Aspose.Email.PersonalInfo](../../aspose.email.personalinfo)
-* сборка [Aspose.Email](../../)
+Этот класс предоставляет предопределённые значения категорий (Birthday, Anniversary) и поддерживает пользовательские категории через конструктор. Используйте свойство [`Category`](../customerevent/category/), чтобы указать категорию события в контакте.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+События контакта хранятся в [`Events`](../contact/events/), который также напрямую предоставляет доступ к дню рождения и свадебному юбилею.
+
+## Примеры
+
+[C#]
+
+```csharp
+var contact = new Contact();
+
+// Добавить день рождения контакта
+contact.Events.Add(new CustomerEvent
+{
+    Category = EventCategory.Birthday,
+    Date = new DateTime(1980, 5, 17)
+});
+
+// Добавить событие пользовательского типа
+contact.Events.Add(new CustomerEvent
+{
+    Category = new EventCategory("First working day"),
+    Date = new DateTime(2015, 9, 1)
+});
+```
+
+### См. также
+
+* namespace [Aspose.Email.PersonalInfo](../../aspose.email.personalinfo/)
+* assembly [Aspose.Email](../../)
+
+

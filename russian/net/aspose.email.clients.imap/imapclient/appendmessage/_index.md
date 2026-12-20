@@ -1,14 +1,14 @@
 ---
-title: AppendMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Загружает почтовое сообщение в текущую папку Если текущая папка не указана используется папка по умолчанию.
+title: "ImapClient.AppendMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию"
 type: docs
-weight: 360
+weight: 370
 url: /ru/net/aspose.email.clients.imap/imapclient/appendmessage/
 ---
 ## AppendMessage(IConnection, MailMessage) {#appendmessage}
 
-Загружает почтовое сообщение в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public string AppendMessage(IConnection connection, MailMessage message)
@@ -23,13 +23,13 @@ public string AppendMessage(IConnection connection, MailMessage message)
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -44,26 +44,26 @@ public string AppendMessage(IConnection connection, string folderName, MailMessa
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
+| folderName | String | Папка, которая получит почтовое сообщение |
 | message | MailMessage | Почтовое сообщение для загрузки |
 
 ### Возвращаемое значение
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessage(IConnection, string) {#appendmessage_1}
 
-Загружает почтовое сообщение в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public string AppendMessage(IConnection connection, string fileName)
@@ -78,12 +78,12 @@ public string AppendMessage(IConnection connection, string fileName)
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -98,25 +98,25 @@ public string AppendMessage(IConnection connection, string folderName, string fi
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
+| folderName | String | Папка, которая получит почтовое сообщение |
 | fileName | String | Имя файла (*.eml) почтового сообщения, которое будет загружено |
 
 ### Возвращаемое значение
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessage(MailMessage) {#appendmessage_4}
 
-Загружает почтовое сообщение в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public string AppendMessage(MailMessage message)
@@ -130,12 +130,12 @@ public string AppendMessage(MailMessage message)
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -149,25 +149,25 @@ public string AppendMessage(string folderName, MailMessage message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
+| folderName | String | Папка, которая получит почтовое сообщение |
 | message | MailMessage | Почтовое сообщение для загрузки |
 
 ### Возвращаемое значение
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessage(string) {#appendmessage_5}
 
-Загружает почтовое сообщение в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public string AppendMessage(string fileName)
@@ -181,11 +181,11 @@ public string AppendMessage(string fileName)
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -199,17 +199,17 @@ public string AppendMessage(string folderName, string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
+| folderName | String | Папка, которая получит почтовое сообщение |
 | fileName | String | Имя файла (*.eml) почтового сообщения, которое будет загружено |
 
 ### Возвращаемое значение
 
 Уникальный идентификатор добавленного сообщения
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

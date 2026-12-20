@@ -1,51 +1,56 @@
 ---
-title: MapiContactElectronicAddress
-second_title: Справочник по Aspose.Email для .NET API
-description: Относится к группе свойств которые определяют адрес электронной почты или адрес факса для контакта.
+title: "Класс MapiContactElectronicAddress"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiContactElectronicAddress. Электронный адрес или номер факса контакта"
 type: docs
-weight: 18210
+weight: 17140
 url: /ru/net/aspose.email.mapi/mapicontactelectronicaddress/
 ---
 ## MapiContactElectronicAddress class
 
-Относится к группе свойств, которые определяют адрес электронной почты или адрес факса для контакта.
+Электронный адрес или номер факса контакта.
 
 ```csharp
-public sealed class MapiContactElectronicAddress
+public sealed class MapiContactElectronicAddress : MapiContactAddress
 ```
 
 ## Конструкторы
 
 | Имя | Описание |
 | --- | --- |
-| [MapiContactElectronicAddress](mapicontactelectronicaddress#constructor)() | Инициализирует новый экземпляр[`MapiContactElectronicAddress`](../mapicontactelectronicaddress) класс. |
-| [MapiContactElectronicAddress](mapicontactelectronicaddress#constructor_1)(string) | Инициализирует новый экземпляр[`MapiContactElectronicAddress`](../mapicontactelectronicaddress) класс. |
-| [MapiContactElectronicAddress](mapicontactelectronicaddress#constructor_2)(string, string) | Инициализирует новый экземпляр[`MapiContactElectronicAddress`](../mapicontactelectronicaddress) класс. |
-| [MapiContactElectronicAddress](mapicontactelectronicaddress#constructor_3)(string, string, string) | Инициализирует новый экземпляр[`MapiContactElectronicAddress`](../mapicontactelectronicaddress) класс. |
+| [MapiContactElectronicAddress](mapicontactelectronicaddress/#constructor)() | Инициализирует новый экземпляр класса `MapiContactElectronicAddress`. |
+| [MapiContactElectronicAddress](mapicontactelectronicaddress/#constructor_1)(string) | Инициализирует новый экземпляр класса `MapiContactElectronicAddress` с адресом электронной почты. |
+| [MapiContactElectronicAddress](mapicontactelectronicaddress/#constructor_2)(string, string) | Инициализирует новый экземпляр класса `MapiContactElectronicAddress` с номером факса и адресом электронной почты. |
+| [MapiContactElectronicAddress](mapicontactelectronicaddress/#constructor_3)(string, string, string) | Инициализирует новый экземпляр класса `MapiContactElectronicAddress`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AddressType](../../aspose.email.mapi/mapicontactelectronicaddress/addresstype) { get; set; } | Получает или задает тип адреса электронного адреса |
-| [DisplayName](../../aspose.email.mapi/mapicontactelectronicaddress/displayname) { get; set; } | Получает или задает удобочитаемое отображаемое имя для адреса электронной почты |
-| [EmailAddress](../../aspose.email.mapi/mapicontactelectronicaddress/emailaddress) { get; set; } | Получает или задает адрес электронной почты контакта |
-| [FaxNumber](../../aspose.email.mapi/mapicontactelectronicaddress/faxnumber) { get; set; } | Получает или задает номер телефона основного факсимильного аппарата пользователя почты |
-| [IsEmpty](../../aspose.email.mapi/mapicontactelectronicaddress/isempty) { get; } | Показывает, является ли MapiContactElectronicAddress пустым |
-| [OriginalDisplayName](../../aspose.email.mapi/mapicontactelectronicaddress/originaldisplayname) { get; set; } | Получает или задает адрес электронной почты SMTP, который соответствует адресу электронной почты для объекта Contact. |
+| [AddressType](../../aspose.email.mapi/mapicontactelectronicaddress/addresstype/) { get; set; } | Получает или задает тип адреса, например `SMTP` или `EX` (Exchange). |
+| [DisplayName](../../aspose.email.mapi/mapicontactelectronicaddress/displayname/) { get; set; } | Получает или задает отображаемое имя адреса. |
+| [EmailAddress](../../aspose.email.mapi/mapicontactelectronicaddress/emailaddress/) { get; set; } | Получает или задает адрес электронной почты. |
+| [FaxNumber](../../aspose.email.mapi/mapicontactelectronicaddress/faxnumber/) { get; set; } | Получает или задает номер факса. |
+| [IsEmpty](../../aspose.email.mapi/mapicontactelectronicaddress/isempty/) { get; } | Возвращает значение, указывающее, не установлено ли ни одно поле адреса. |
+| [OriginalDisplayName](../../aspose.email.mapi/mapicontactelectronicaddress/originaldisplayname/) { get; set; } | Получает или задает форму SMTP адреса, используемую, когда сам адрес имеет другой тип. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [Equals](../../aspose.email.mapi/mapicontactelectronicaddress/equals)(object) | Определяет, равен ли указанный объект текущему объекту. |
-| override [GetHashCode](../../aspose.email.mapi/mapicontactelectronicaddress/gethashcode)() |  |
-| override [ToString](../../aspose.email.mapi/mapicontactelectronicaddress/tostring)() | Возвращает строку, представляющую текущий объект. |
-| [implicit operator](../../aspose.email.mapi/mapicontactelectronicaddress/op_implicit) | Выполняет неявное преобразование изString к[`MapiContactElectronicAddress`](../mapicontactelectronicaddress) . |
+| override [Equals](../../aspose.email.mapi/mapicontactelectronicaddress/equals/)(object) | Определяет, равен ли указанный объект текущему объекту. |
+| override [GetHashCode](../../aspose.email.mapi/mapicontactelectronicaddress/gethashcode/)() | Возвращает хеш-код адреса. |
+| override [ToString](../../aspose.email.mapi/mapicontactelectronicaddress/tostring/)() | Возвращает строку, представляющую текущий объект. |
+| [implicit operator](../../aspose.email.mapi/mapicontactelectronicaddress/op_implicit/) | Выполняет неявное преобразование из String в `MapiContactElectronicAddress`. |
 
-### Смотрите также
+## Замечания
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Строка неявно преобразуется к этому классу, поэтому адрес электронной почты можно назначить напрямую: `contact.ElectronicAddresses.Email1 = \"alice@example.com\";`.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [MapiContactAddress](../mapicontactaddress/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

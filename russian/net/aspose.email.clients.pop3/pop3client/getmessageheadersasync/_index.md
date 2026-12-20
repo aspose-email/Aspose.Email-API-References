@@ -1,7 +1,7 @@
 ---
-title: GetMessageHeadersAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает заголовки сообщения
+title: "Pop3Client.GetMessageHeadersAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Pop3Client. Получает заголовки сообщения."
 type: docs
 weight: 220
 url: /ru/net/aspose.email.clients.pop3/pop3client/getmessageheadersasync/
@@ -17,19 +17,19 @@ public Task<HeaderCollection> GetMessageHeadersAsync(IConnection connection, int
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -43,18 +43,18 @@ public Task<HeaderCollection> GetMessageHeadersAsync(int sequenceNumber)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -73,15 +73,15 @@ public Task<HeaderCollection> GetMessageHeadersAsync(IConnection connection, str
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -99,14 +99,14 @@ public Task<HeaderCollection> GetMessageHeadersAsync(string uniqueId)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -122,20 +122,20 @@ public Task<HeaderCollection> GetMessageHeadersAsync(IConnection connection, int
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -149,19 +149,19 @@ public Task<HeaderCollection> GetMessageHeadersAsync(int sequenceNumber, Cancell
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -178,19 +178,19 @@ public Task<HeaderCollection> GetMessageHeadersAsync(IConnection connection, str
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -205,17 +205,17 @@ public Task<HeaderCollection> GetMessageHeadersAsync(string uniqueId, Cancellati
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [HeaderCollection](../../../aspose.email.mime/headercollection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [HeaderCollection](../../../aspose.email.mime/headercollection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

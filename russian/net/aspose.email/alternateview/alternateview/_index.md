@@ -1,14 +1,14 @@
 ---
-title: AlternateView
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAlternateViewaspose.email/alternateview класс.
+title: "AlternateView.AlternateView"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AlternateView. Инициализирует новый экземпляр класса AlternateView с содержимым файла"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/alternateview/alternateview/
 ---
 ## AlternateView(string) {#constructor_3}
 
-Инициализирует новый экземпляр[`AlternateView`](../../alternateview) класс.
+Инициализирует новый экземпляр класса [`AlternateView`](../) с содержимым файла.
 
 ```csharp
 public AlternateView(string fileName)
@@ -16,19 +16,19 @@ public AlternateView(string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Имя файла. |
+| fileName | String | Путь к файлу, содержащему содержимое представления. |
 
-### Смотрите также
+### См. также
 
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AlternateView(string, string) {#constructor_5}
 
-Инициализирует новый экземпляр[`AlternateView`](../../alternateview) класс.
+Инициализирует новый экземпляр класса [`AlternateView`](../) с содержимым файла.
 
 ```csharp
 public AlternateView(string fileName, string mediaType)
@@ -36,20 +36,20 @@ public AlternateView(string fileName, string mediaType)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Имя файла. |
-| mediaType | String | Тип интернет-СМИ. |
+| fileName | String | Путь к файлу, содержащему содержимое представления. |
+| mediaType | String | MIME-тип содержимого, например `text/html`. |
 
-### Смотрите также
+### См. также
 
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AlternateView(string, ContentType) {#constructor_4}
 
-Инициализирует новый экземпляр[`AlternateView`](../../alternateview) класс.
+Инициализирует новый экземпляр класса [`AlternateView`](../) с содержимым файла.
 
 ```csharp
 public AlternateView(string fileName, ContentType contentType)
@@ -57,21 +57,21 @@ public AlternateView(string fileName, ContentType contentType)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Имя файла. |
-| contentType | ContentType | Тип содержимого. |
+| fileName | String | Путь к файлу, содержащему содержимое представления. |
+| contentType | ContentType | Тип содержимого представления, включая его медиа‑тип и набор символов. |
 
-### Смотрите также
+### См. также
 
-* class [ContentType](../../../aspose.email.mime/contenttype)
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [ContentType](../../../aspose.email.mime/contenttype/)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AlternateView(Stream) {#constructor}
 
-Инициализирует новый экземпляр[`AlternateView`](../../alternateview) класс.
+Инициализирует новый экземпляр класса [`AlternateView`](../) с содержимым потока.
 
 ```csharp
 public AlternateView(Stream contentStream)
@@ -79,19 +79,19 @@ public AlternateView(Stream contentStream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| contentStream | Stream | Поток контента. |
+| contentStream | Stream | Поток, содержащий содержимое представления. |
 
-### Смотрите также
+### См. также
 
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AlternateView(Stream, string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AlternateView`](../../alternateview) класс.
+Инициализирует новый экземпляр класса [`AlternateView`](../) с содержимым потока.
 
 ```csharp
 public AlternateView(Stream contentStream, string mediaType)
@@ -99,20 +99,20 @@ public AlternateView(Stream contentStream, string mediaType)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| contentStream | Stream | Поток контента. |
-| mediaType | String | Тип интернет-СМИ. |
+| contentStream | Stream | Поток, содержащий содержимое представления. |
+| mediaType | String | MIME-тип содержимого, например `text/html`. |
 
-### Смотрите также
+### См. также
 
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AlternateView(Stream, ContentType) {#constructor_1}
 
-Инициализирует новый экземпляр[`AlternateView`](../../alternateview) класс.
+Инициализирует новый экземпляр класса [`AlternateView`](../) с содержимым потока.
 
 ```csharp
 public AlternateView(Stream contentStream, ContentType contentType)
@@ -120,14 +120,14 @@ public AlternateView(Stream contentStream, ContentType contentType)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| contentStream | Stream | Поток контента. |
-| contentType | ContentType | Тип содержимого. |
+| contentStream | Stream | Поток, содержащий содержимое представления. |
+| contentType | ContentType | Тип содержимого представления, включая его медиа‑тип и набор символов. |
 
-### Смотрите также
+### См. также
 
-* class [ContentType](../../../aspose.email.mime/contenttype)
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [ContentType](../../../aspose.email.mime/contenttype/)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

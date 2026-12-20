@@ -1,9 +1,9 @@
 ---
-title: AppendMessagesAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Загружает почтовые сообщения в текущую папку
+title: "ImapClient.AppendMessagesAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Загружает почтовые сообщения в текущую папку"
 type: docs
-weight: 390
+weight: 400
 url: /ru/net/aspose.email.clients.imap/imapclient/appendmessagesasync/
 ---
 ## AppendMessagesAsync(IConnection, string, IEnumerable&lt;MailMessage&gt;) {#appendmessagesasync_2}
@@ -18,27 +18,27 @@ public Task<AppendMessagesResult> AppendMessagesAsync(IConnection connection, st
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
+| folderName | String | Папка, которая получит почтовое сообщение |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessagesAsync(IEnumerable&lt;MailMessage&gt;) {#appendmessagesasync_4}
 
-Загружает почтовое сообщение в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public Task<AppendMessagesResult> AppendMessagesAsync(IEnumerable<MailMessage> messages)
@@ -46,19 +46,19 @@ public Task<AppendMessagesResult> AppendMessagesAsync(IEnumerable<MailMessage> m
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -73,26 +73,26 @@ public Task<AppendMessagesResult> AppendMessagesAsync(string folderName,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
+| folderName | String | Папка, которая получит почтовое сообщение |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessagesAsync(IConnection, IEnumerable&lt;MailMessage&gt;, CancellationToken) {#appendmessagesasync_1}
 
-Загружает почтовые сообщения в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовые сообщения в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public Task<AppendMessagesResult> AppendMessagesAsync(IConnection connection, 
@@ -102,21 +102,21 @@ public Task<AppendMessagesResult> AppendMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -132,28 +132,28 @@ public Task<AppendMessagesResult> AppendMessagesAsync(IConnection connection, st
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Папка, которая получит почтовое сообщение |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessagesAsync(IEnumerable&lt;MailMessage&gt;, CancellationToken) {#appendmessagesasync_5}
 
-Загружает почтовое сообщение в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовое сообщение в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public Task<AppendMessagesResult> AppendMessagesAsync(IEnumerable<MailMessage> messages, 
@@ -162,20 +162,20 @@ public Task<AppendMessagesResult> AppendMessagesAsync(IEnumerable<MailMessage> m
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -190,27 +190,27 @@ public Task<AppendMessagesResult> AppendMessagesAsync(string folderName,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folderName | String | Папка, в которую будет поступать почтовое сообщение |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| folderName | String | Папка, которая получит почтовое сообщение |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessagesAsync(IConnection, IEnumerable&lt;MailMessage&gt;) {#appendmessagesasync}
 
-Загружает почтовые сообщения в текущую папку Если текущая папка не указана, используется папка по умолчанию.
+Загружает почтовые сообщения в текущую папку. Если текущая папка не указана, используется папка по умолчанию.
 
 ```csharp
 public Task<AppendMessagesResult> AppendMessagesAsync(IConnection connection, 
@@ -220,19 +220,19 @@ public Task<AppendMessagesResult> AppendMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| messages | IEnumerable`1 | Перечисление сообщений электронной почты для загрузки |
+| сообщения | IEnumerable`1 | Перечисление электронных сообщений для загрузки |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [AppendMessagesResult](../../appendmessagesresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [AppendMessagesResult](../../appendmessagesresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

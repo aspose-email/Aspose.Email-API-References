@@ -1,7 +1,7 @@
 ---
-title: FetchMessages
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает указанные сообщения
+title: "IEWSClient.FetchMessages"
+second_title: "Aspose.Email для .NET справка по API"
+description: "IEWSClient метод. Получает указанные сообщения"
 type: docs
 weight: 820
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/fetchmessages/
@@ -17,26 +17,26 @@ public MailMessageCollection FetchMessages(IEnumerable<string> uris,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uris | IEnumerable`1 | АStringCollection содержащий URI сообщения, которое нужно получить |
-| extendedProperties | IEnumerable`1 | Перечень расширенных свойств |
+| uri | IEnumerable`1 | StringCollection, содержащий URI сообщений для получения |
+| extendedProperties | IEnumerable`1 | Перечисление расширенных свойств |
 
 ### Возвращаемое значение
 
-А[`MailMessageCollection`](../../../aspose.email/mailmessagecollection)содержащие извлеченные сообщения
+Коллекция [`MailMessageCollection`](../../../aspose.email/mailmessagecollection/) содержащая полученные сообщения
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *uris* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *uris* равно `null` |
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [PropertyDescriptor](../../../aspose.email.mapi/propertydescriptor)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [PropertyDescriptor](../../../aspose.email.mapi/propertydescriptor/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -50,24 +50,24 @@ public MailMessageCollection FetchMessages(IEnumerable<string> uris)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uris | IEnumerable`1 | АStringCollection содержащий URI сообщения, которое нужно получить |
+| uri | IEnumerable`1 | StringCollection, содержащий URI сообщений для получения |
 
 ### Возвращаемое значение
 
-А[`MailMessageCollection`](../../../aspose.email/mailmessagecollection)содержащие извлеченные сообщения
+Коллекция [`MailMessageCollection`](../../../aspose.email/mailmessagecollection/) содержащая полученные сообщения
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *uris* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *uris* равно `null` |
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -81,25 +81,25 @@ public MailMessageCollection FetchMessages(IEnumerable<ExchangeMessageInfo> mess
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messageInfos | IEnumerable`1 | АIEnumerable&lt;ExchangeMessageInfo&gt;"/&gt; извлекаемых сообщений |
+| messageInfos | IEnumerable`1 | Коллекция IEnumerable&lt;ExchangeMessageInfo&gt; \"/&gt;\" сообщений для получения |
 
 ### Возвращаемое значение
 
-А[`MailMessageCollection`](../../../aspose.email/mailmessagecollection)содержащие извлеченные сообщения
+Коллекция [`MailMessageCollection`](../../../aspose.email/mailmessagecollection/) содержащая полученные сообщения
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *messageInfos* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *messageInfos* равно `null` |
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [ExchangeMessageInfo](../../../aspose.email.clients.exchange/exchangemessageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [ExchangeMessageInfo](../../../aspose.email.clients.exchange/exchangemessageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -113,23 +113,23 @@ public MailMessageCollection FetchMessages(StringCollection messageUris)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messageUris | StringCollection | АStringCollection содержащий URI сообщения, которое нужно получить |
+| messageUris | StringCollection | StringCollection, содержащий URI сообщений для получения |
 
 ### Возвращаемое значение
 
-А[`MailMessageCollection`](../../../aspose.email/mailmessagecollection)содержащие извлеченные сообщения
+Коллекция [`MailMessageCollection`](../../../aspose.email/mailmessagecollection/) содержащая полученные сообщения
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *messageUris* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *messageUris* равно `null` |
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

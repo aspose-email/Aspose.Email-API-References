@@ -1,14 +1,14 @@
 ---
-title: MarkAsJunk
-second_title: Справочник по Aspose.Email для .NET API
-description: Метод MarkAsJunk перемещает почтовые сообщения в папку нежелательной почты и блокирует отправителя сообщения.
+title: "IEWClient.MarkAsJunk"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWClient. Метод MarkAsJunk перемещает сообщения в папку нежелательной почты и блокирует отправителя сообщения."
 type: docs
 weight: 1270
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/markasjunk/
 ---
 ## MarkAsJunk(bool, params string[]) {#markasjunk_3}
 
-Метод MarkAsJunk перемещает почтовые сообщения в папку нежелательной почты и блокирует отправителя сообщения.
+Метод MarkAsJunk перемещает сообщения электронной почты в папку «Спам» и блокирует отправителя сообщения.
 
 ```csharp
 public string[] MarkAsJunk(bool isJunk, params string[] messageUriEn)
@@ -16,24 +16,24 @@ public string[] MarkAsJunk(bool isJunk, params string[] messageUriEn)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| isJunk | Boolean | Указывает, помечаются ли сообщения как нежелательная почта. При значении true добавляет отправителя сообщения в черный список. При значении false удаляет отправителя сообщения из черного списка. |
-| messageUriEn | String[] | Массив сообщений uri |
+| isJunk | Boolean | Указывает, помечено ли сообщение как нежелательная почта. Если значение true, отправитель сообщения добавляется в список блокировок. Если значение false, отправитель сообщения удаляется из списка блокировок. |
+| messageUriEn | String[] | Массив URI сообщений |
 
 ### Возвращаемое значение
 
-Возвращает массив идентификаторов сообщений, перемещенных в папку нежелательной почты.
+Возвращает массив идентификаторов сообщений, которые перемещены в папку нежелательной почты.
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MarkAsJunk(bool, bool, params string[]) {#markasjunk_1}
 
-Метод MarkAsJunk перемещает почтовые сообщения в папку нежелательной почты и блокирует отправителя сообщения.
+Метод MarkAsJunk перемещает сообщения электронной почты в папку «Спам» и блокирует отправителя сообщения.
 
 ```csharp
 public string[] MarkAsJunk(bool isJunk, bool moveItem, params string[] messageUriEn)
@@ -41,25 +41,25 @@ public string[] MarkAsJunk(bool isJunk, bool moveItem, params string[] messageUr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| isJunk | Boolean | Указывает, помечаются ли сообщения как нежелательная почта. При значении true добавляет отправителя сообщения в черный список. При значении false удаляет отправителя сообщения из черного списка. |
-| moveItem | Boolean | Указывает, перемещаются ли сообщения в папку нежелательной почты. |
-| messageUriEn | String[] | Массив сообщений uri |
+| isJunk | Boolean | Указывает, помечено ли сообщение как нежелательная почта. Если значение true, отправитель сообщения добавляется в список блокировок. Если значение false, отправитель сообщения удаляется из списка блокировок. |
+| moveItem | Boolean | Указывает, перемещено ли сообщение в папку спама. |
+| messageUriEn | String[] | Массив URI сообщений |
 
 ### Возвращаемое значение
 
-Возвращает массив идентификаторов сообщений, перемещенных в папку нежелательной почты.
+Возвращает массив идентификаторов сообщений, которые перемещены в папку нежелательной почты.
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MarkAsJunk(bool, IEnumerable&lt;string&gt;) {#markasjunk_2}
 
-Метод MarkAsJunk перемещает почтовые сообщения в папку нежелательной почты и блокирует отправителя сообщения.
+Метод MarkAsJunk перемещает сообщения электронной почты в папку «Спам» и блокирует отправителя сообщения.
 
 ```csharp
 public string[] MarkAsJunk(bool isJunk, IEnumerable<string> messageUriEn)
@@ -67,24 +67,24 @@ public string[] MarkAsJunk(bool isJunk, IEnumerable<string> messageUriEn)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| isJunk | Boolean | Указывает, помечаются ли сообщения как нежелательная почта. При значении true добавляет отправителя сообщения в черный список. При значении false удаляет отправителя сообщения из черного списка. |
-| messageUriEn | IEnumerable`1 | Перечисление uri сообщения |
+| isJunk | Boolean | Указывает, помечено ли сообщение как нежелательная почта. Если значение true, отправитель сообщения добавляется в список блокировок. Если значение false, отправитель сообщения удаляется из списка блокировок. |
+| messageUriEn | IEnumerable`1 | Перечисление URI сообщения |
 
 ### Возвращаемое значение
 
-Возвращает идентификатор элемента сообщения, помеченного как нежелательная почта.
+Возвращает идентификатор элемента сообщения, помеченного как спам.
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MarkAsJunk(bool, bool, IEnumerable&lt;string&gt;) {#markasjunk}
 
-Метод MarkAsJunk перемещает почтовые сообщения в папку нежелательной почты и блокирует отправителя сообщения.
+Метод MarkAsJunk перемещает сообщения электронной почты в папку «Спам» и блокирует отправителя сообщения.
 
 ```csharp
 public string[] MarkAsJunk(bool isJunk, bool moveItem, IEnumerable<string> messageUriEn)
@@ -92,25 +92,25 @@ public string[] MarkAsJunk(bool isJunk, bool moveItem, IEnumerable<string> messa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| isJunk | Boolean | Указывает, помечаются ли сообщения как нежелательная почта. При значении true добавляет отправителя сообщения в черный список. При значении false удаляет отправителя сообщения из черного списка. |
-| moveItem | Boolean | Указывает, перемещаются ли сообщения в папку нежелательной почты. |
-| messageUriEn | IEnumerable`1 | Перечисление uri сообщения |
+| isJunk | Boolean | Указывает, помечено ли сообщение как нежелательная почта. Если значение true, отправитель сообщения добавляется в список блокировок. Если значение false, отправитель сообщения удаляется из списка блокировок. |
+| moveItem | Boolean | Указывает, перемещено ли сообщение в папку спама. |
+| messageUriEn | IEnumerable`1 | Перечисление URI сообщения |
 
 ### Возвращаемое значение
 
-Возвращает массив идентификаторов сообщений, перемещенных в папку нежелательной почты.
+Возвращает массив идентификаторов сообщений, которые перемещены в папку нежелательной почты.
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MarkAsJunk(bool, bool, IEnumerable&lt;string&gt;, out string[], out string[], out string[]) {#markasjunk_4}
 
-Метод MarkAsJunk перемещает почтовые сообщения в папку нежелательной почты и блокирует отправителя сообщения.
+Метод MarkAsJunk перемещает сообщения электронной почты в папку «Спам» и блокирует отправителя сообщения.
 
 ```csharp
 public void MarkAsJunk(bool isJunk, bool moveItem, IEnumerable<string> messageUriEn, 
@@ -119,17 +119,17 @@ public void MarkAsJunk(bool isJunk, bool moveItem, IEnumerable<string> messageUr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| isJunk | Boolean | Указывает, помечаются ли сообщения как нежелательная почта. При значении true добавляет отправителя сообщения в черный список. При значении false удаляет отправителя сообщения из черного списка. |
-| moveItem | Boolean | Указывает, перемещаются ли сообщения в папку нежелательной почты. |
-| messageUriEn | IEnumerable`1 | Перечисление uri сообщения |
-| movedMessageIds | String[]& | Возвращает массив идентификаторов сообщений, перемещенных в папку нежелательной почты. |
-| failedMessageIds | String[]& | Возвращает массив идентификаторов сообщений, которые не были перемещены в папку нежелательной почты. |
+| isJunk | Boolean | Указывает, помечено ли сообщение как нежелательная почта. Если значение true, отправитель сообщения добавляется в список блокировок. Если значение false, отправитель сообщения удаляется из списка блокировок. |
+| moveItem | Boolean | Указывает, перемещено ли сообщение в папку спама. |
+| messageUriEn | IEnumerable`1 | Перечисление URI сообщения |
+| movedMessageIds | String[]& | Возвращает массив идентификаторов сообщений, которые перемещены в папку нежелательной почты. |
+| failedMessageIds | String[]& | Возвращает массив идентификаторов сообщений, которые не были перемещены в папку спама. |
 | errorMessages | String[]& | Сообщения об ошибках для неудачных операций |
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,40 +1,44 @@
 ---
-title: MapiCalendarRecurrencePattern
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет шаблон повторения mapi
+title: "Класс MapiCalendarRecurrencePattern"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiCalendarRecurrencePattern. Базовый класс шаблонов повторения, определяющий, как часто серия повторяется, с какого момента и до какого."
 type: docs
-weight: 18070
+weight: 16990
 url: /ru/net/aspose.email.mapi/mapicalendarrecurrencepattern/
 ---
 ## MapiCalendarRecurrencePattern class
 
-Представляет шаблон повторения mapi
+Базовый класс шаблонов повторения: как часто повторяется серия, с какого момента и до какого.
 
 ```csharp
 public abstract class MapiCalendarRecurrencePattern
 ```
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [CalendarType](../../aspose.email.mapi/mapicalendarrecurrencepattern/calendartype) { get; set; } | Получает или задает тип используемого календаря |
-| [DeletedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/deletedinstancedates) { get; } | Массив дат, каждая из которых является датой исходного экземпляра либо удаленного экземпляра, либо измененного экземпляра для этого повторения. |
-| [EndDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/enddate) { get; set; } | Получает или устанавливает дату окончания шаблона повторения элемента. |
-| [EndType](../../aspose.email.mapi/mapicalendarrecurrencepattern/endtype) { get; set; } | Получает или задает тип окончания для повторения. |
-| [Exceptions](../../aspose.email.mapi/mapicalendarrecurrencepattern/exceptions) { get; } | Исключение указывает на изменения экземпляра повторяющейся серии. |
-| virtual [Frequency](../../aspose.email.mapi/mapicalendarrecurrencepattern/frequency) { get; } | Получает или задает частоту повторяющихся серий. |
-| [ModifiedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/modifiedinstancedates) { get; } | Массив дат, каждая из которых является датой модифицированного экземпляра. |
-| [OccurrenceCount](../../aspose.email.mapi/mapicalendarrecurrencepattern/occurrencecount) { get; set; } | Получает или задает количество вхождений в повторении. |
-| [PatternType](../../aspose.email.mapi/mapicalendarrecurrencepattern/patterntype) { get; set; } | Получает или задает тип шаблона повторения |
-| abstract [Period](../../aspose.email.mapi/mapicalendarrecurrencepattern/period) { get; set; } | Получает или задает интервал, с которым шаблон встречи повторяется |
-| [SlidingFlag](../../aspose.email.mapi/mapicalendarrecurrencepattern/slidingflag) { get; set; } | Определяет, является ли шаблон скользящим или нет. |
-| [StartDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/startdate) { get; set; } | Получает или задает начальную дату шаблона повторения элемента. |
-| [WeekStartDay](../../aspose.email.mapi/mapicalendarrecurrencepattern/weekstartday) { get; set; } | Получает или задает первый день календарной недели. |
+| [CalendarType](../../aspose.email.mapi/mapicalendarrecurrencepattern/calendartype/) { get; set; } | Получает или задает систему календаря повторения. |
+| [DeletedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/deletedinstancedates/) { get; } | Получает исходные даты вхождений, которые были удалены или изменены. |
+| [EndDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/enddate/) { get; set; } | Получает или задает дату последнего появления, используемую, когда [`EndType`](./endtype/) имеет значение `EndAfterDate`. |
+| [EndType](../../aspose.email.mapi/mapicalendarrecurrencepattern/endtype/) { get; set; } | Получает или задает способ завершения серии. |
+| [Exceptions](../../aspose.email.mapi/mapicalendarrecurrencepattern/exceptions/) { get; } | Получает исключения серии: вхождения, детали которых были изменены. |
+| virtual [Frequency](../../aspose.email.mapi/mapicalendarrecurrencepattern/frequency/) { get; } | Получает частоту повторения серии. |
+| [ModifiedInstanceDates](../../aspose.email.mapi/mapicalendarrecurrencepattern/modifiedinstancedates/) { get; } | Получает даты вхождений, которые были изменены. |
+| [OccurrenceCount](../../aspose.email.mapi/mapicalendarrecurrencepattern/occurrencecount/) { get; set; } | Получает или задает количество появлений, используемое, когда [`EndType`](./endtype/) имеет значение `EndAfterNOccurrences`. |
+| [PatternType](../../aspose.email.mapi/mapicalendarrecurrencepattern/patterntype/) { get; set; } | Получает или задает тип шаблона повторения. |
+| abstract [Period](../../aspose.email.mapi/mapicalendarrecurrencepattern/period/) { get; set; } | Получает или задает интервал повторения в единицах шаблона (дни, недели или месяцы). |
+| [SlidingFlag](../../aspose.email.mapi/mapicalendarrecurrencepattern/slidingflag/) { get; set; } | Получает или задает значение, указывающее, рассчитывается ли следующее вхождение от завершения предыдущего, а не от фиксированного расписания. Используется в повторяющихся задачах. |
+| [StartDate](../../aspose.email.mapi/mapicalendarrecurrencepattern/startdate/) { get; set; } | Получает или задает дату первого вхождения. |
+| [WeekStartDay](../../aspose.email.mapi/mapicalendarrecurrencepattern/weekstartday/) { get; set; } | Получает или задает первый день недели. |
 
-### Смотрите также
+## Замечания
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+Используйте один из производных классов: [`MapiCalendarDailyRecurrencePattern`](../mapicalendardailyrecurrencepattern/), [`MapiCalendarWeeklyRecurrencePattern`](../mapicalendarweeklyrecurrencepattern/), [`MapiCalendarMonthlyRecurrencePattern`](../mapicalendarmonthlyrecurrencepattern/), [`MapiCalendarMonthlyNthRecurrencePattern`](../mapicalendarmonthlynthrecurrencepattern/) или [`MapiCalendarYearlyAndMonthlyRecurrencePattern`](../mapicalendaryearlyandmonthlyrecurrencepattern/), либо создайте шаблон из правила iCalendar с помощью [`MapiCalendarRecurrencePatternFactory`](../mapicalendarrecurrencepatternfactory/).
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
+
+

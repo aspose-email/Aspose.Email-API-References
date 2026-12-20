@@ -1,14 +1,14 @@
 ---
-title: CopyMessages
-second_title: Справочник по Aspose.Email для .NET API
-description: Скопируйте сообщениеeg
+title: "ImapClient.CopyMessages"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Копировать сообщение"
 type: docs
-weight: 500
+weight: 510
 url: /ru/net/aspose.email.clients.imap/imapclient/copymessages/
 ---
 ## CopyMessages(IConnection, int, int, string) {#copymessages}
 
-Скопируйте сообщениеeg
+Копировать сообщение
 
 ```csharp
 public void CopyMessages(IConnection connection, int startSequence, int endSequence, 
@@ -18,16 +18,16 @@ public void CopyMessages(IConnection connection, int startSequence, int endSeque
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -41,15 +41,15 @@ public void CopyMessages(int startSequence, int endSequence, string folderName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -66,14 +66,14 @@ public void CopyMessages(IConnection connection, string startUid, string endUid,
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -89,13 +89,13 @@ public void CopyMessages(string startUid, string endUid, string folderName)
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -109,21 +109,21 @@ public void CopyMessages(IEnumerable<int> sequenceSet, string folderName, bool c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
-| commitDeletions | Boolean | Указывает, должны ли быть зафиксированы удаления. |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
+| commitDeletions | Boolean | Указывает, следует ли фиксировать удаления. |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CopyMessages(IConnection, IEnumerable&lt;int&gt;, string) {#copymessages_2}
 
-Скопируйте сообщениеeg
+Копировать сообщение
 
 ```csharp
 public void CopyMessages(IConnection connection, IEnumerable<int> sequenceSet, string folderName)
@@ -132,15 +132,15 @@ public void CopyMessages(IConnection connection, IEnumerable<int> sequenceSet, s
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -154,14 +154,14 @@ public void CopyMessages(IEnumerable<int> sequenceSet, string folderName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -177,14 +177,14 @@ public void CopyMessages(IConnection connection, IEnumerable<string> uidSet, str
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -199,13 +199,13 @@ public void CopyMessages(IEnumerable<string> uidSet, string folderName)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -222,15 +222,15 @@ public void CopyMessages(IConnection connection, IEnumerable<ImapMessageInfo> me
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -245,13 +245,13 @@ public void CopyMessages(IEnumerable<ImapMessageInfo> messageInfoSet, string fol
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo |
-| folderName | String | Имя папки, куда нужно переместить сообщение |
+| folderName | String | Имя папки, в которую будет перемещено сообщение |
 
-### Смотрите также
+### См. также
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

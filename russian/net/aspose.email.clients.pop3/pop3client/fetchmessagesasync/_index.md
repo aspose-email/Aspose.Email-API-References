@@ -1,14 +1,14 @@
 ---
-title: FetchMessagesAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает сообщения асинхронно
+title: "Pop3Client.FetchMessagesAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Pop3Client. Асинхронно извлекает сообщения"
 type: docs
 weight: 140
 url: /ru/net/aspose.email.clients.pop3/pop3client/fetchmessagesasync/
 ---
 ## FetchMessagesAsync(IEnumerable&lt;int&gt;) {#fetchmessagesasync_4}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumbers)
@@ -16,24 +16,24 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumb
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumbers | IEnumerable`1 | Порядковые номера сообщений |
+| sequenceNumbers | IEnumerable`1 | Последовательные номера сообщений |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IEnumerable&lt;string&gt;) {#fetchmessagesasync_6}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<string> uids)
@@ -41,24 +41,24 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<string> uids)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uids | IEnumerable`1 | Порядковые номера сообщений |
+| uids | IEnumerable`1 | Последовательные номера сообщений |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IConnection, IEnumerable&lt;int&gt;) {#fetchmessagesasync}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection, 
@@ -68,25 +68,25 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumbers | IEnumerable`1 | Порядковые номера сообщений |
+| sequenceNumbers | IEnumerable`1 | Последовательные номера сообщений |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IConnection, IEnumerable&lt;string&gt;) {#fetchmessagesasync_2}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection, IEnumerable<string> uids)
@@ -95,25 +95,25 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection, IEnum
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uids | IEnumerable`1 | Порядковые номера сообщений |
+| uids | IEnumerable`1 | Последовательные номера сообщений |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IEnumerable&lt;int&gt;, CancellationToken) {#fetchmessagesasync_5}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumbers, 
@@ -122,25 +122,25 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<int> sequenceNumb
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumbers | IEnumerable`1 | Порядковые номера сообщений |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumbers | IEnumerable`1 | Последовательные номера сообщений |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IEnumerable&lt;string&gt;, CancellationToken) {#fetchmessagesasync_7}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<string> uids, 
@@ -149,25 +149,25 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IEnumerable<string> uids,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uids | IEnumerable`1 | Порядковые номера сообщений |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| uids | IEnumerable`1 | Последовательные номера сообщений |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IConnection, IEnumerable&lt;int&gt;, CancellationToken) {#fetchmessagesasync_1}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection, 
@@ -177,26 +177,26 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumbers | IEnumerable`1 | Порядковые номера сообщений |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumbers | IEnumerable`1 | Последовательные номера сообщений |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FetchMessagesAsync(IConnection, IEnumerable&lt;string&gt;, CancellationToken) {#fetchmessagesasync_3}
 
-Получает сообщения асинхронно
+Асинхронно получает сообщения
 
 ```csharp
 public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection, 
@@ -206,19 +206,19 @@ public Task<IList<MailMessage>> FetchMessagesAsync(IConnection connection,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| uids | IEnumerable`1 | Порядковые номера сообщений |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| uids | IEnumerable`1 | Последовательные номера сообщений |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

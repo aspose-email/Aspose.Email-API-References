@@ -1,30 +1,30 @@
 ---
-title: MapiNamedProperty
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярMapiNamedPropertyaspose.email.mapi/mapinamedproperty класс.
+title: "MapiNamedProperty.MapiNamedProperty"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор MapiNamedProperty. Инициализирует новый экземпляр класса MapiNamedProperty."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.mapi/mapinamedproperty/mapinamedproperty/
 ---
 ## MapiNamedProperty() {#constructor}
 
-Инициализирует новый экземпляр[`MapiNamedProperty`](../../mapinamedproperty) класс.
+Инициализирует новый экземпляр класса [`MapiNamedProperty`](../).
 
 ```csharp
 public MapiNamedProperty()
 ```
 
-### Смотрите также
+### См. также
 
-* class [MapiNamedProperty](../../mapinamedproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapinamedproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(long, string, Guid, byte[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`MapiNamedProperty`](../../mapinamedproperty) класс.
+Инициализирует новый экземпляр класса [`MapiNamedProperty`](../) для свойства, идентифицированного строковым именем.
 
 ```csharp
 public MapiNamedProperty(long propertyTag, string nameIdentifier, Guid propertyGuid, 
@@ -33,22 +33,22 @@ public MapiNamedProperty(long propertyTag, string nameIdentifier, Guid propertyG
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| propertyTag | Int64 | Тег свойства представлял собой 32-битное значение, содержащее тип свойства и идентификатор свойства. Младшие 16 бит представляют тип свойства. Старшие 16 бит представляют идентификатор свойства. |
-| nameIdentifier | String | Идентификатор имени, который используется для ссылки на именованное свойство. |
-| propertyGuid | Guid | Уникальный идентификатор свойства. |
-| propertyValue | Byte[] | Значение свойства. |
+| propertyTag | Int64 | Тег, под которым хранится свойство: идентификатор свойства в старших 16 битах и тип данных в младших 16 битах. |
+| nameIdentifier | String | Имя свойства. |
+| propertyGuid | Guid | GUID набора свойств. |
+| propertyValue | Byte[] | Значение в виде байтов. |
 
-### Смотрите также
+### См. также
 
-* class [MapiNamedProperty](../../mapinamedproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapinamedproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(long, long, Guid, byte[]) {#constructor_3}
 
-Инициализирует новый экземпляр[`MapiNamedProperty`](../../mapinamedproperty) класс.
+Инициализирует новый экземпляр класса [`MapiNamedProperty`](../) для свойства, идентифицированного числовым идентификатором.
 
 ```csharp
 public MapiNamedProperty(long propertyTag, long nameIdentifier, Guid propertyGuid, 
@@ -57,22 +57,22 @@ public MapiNamedProperty(long propertyTag, long nameIdentifier, Guid propertyGui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| propertyTag | Int64 | Тег свойства представлял собой 32-битное значение, содержащее тип свойства и идентификатор свойства. Младшие 16 бит представляют тип свойства. Старшие 16 бит представляют идентификатор свойства. |
-| nameIdentifier | Int64 | Идентификатор имени, который используется для ссылки на именованное свойство. |
-| propertyGuid | Guid | Уникальный идентификатор свойства. |
-| propertyValue | Byte[] | Значение свойства. |
+| propertyTag | Int64 | Тег, под которым хранится свойство: идентификатор свойства в старших 16 битах и тип данных в младших 16 битах. |
+| nameIdentifier | Int64 | Числовой идентификатор (LID) свойства. |
+| propertyGuid | Guid | GUID набора свойств. |
+| propertyValue | Byte[] | Значение в виде байтов. |
 
-### Смотрите также
+### См. также
 
-* class [MapiNamedProperty](../../mapinamedproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapinamedproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(INamedPropertyTagProvider, PidLidPropertyDescriptor, object) {#constructor_1}
 
-Инициализирует новый экземпляр[`MapiNamedProperty`](../../mapinamedproperty) класс.
+Инициализирует новый экземпляр класса [`MapiNamedProperty`](../) из дескриптора свойства с числовым идентификатором.
 
 ```csharp
 public MapiNamedProperty(INamedPropertyTagProvider tagProvider, PidLidPropertyDescriptor pd, 
@@ -81,23 +81,23 @@ public MapiNamedProperty(INamedPropertyTagProvider tagProvider, PidLidPropertyDe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tagProvider | INamedPropertyTagProvider | Хранилище свойств, которое может предоставить тег для именованного свойства |
-| pd | PidLidPropertyDescriptor | Дескриптор свойства |
-| data | Object | Значение свойства. |
+| tagProvider | INamedPropertyTagProvider | Коллекция свойств, назначающая тег, например свойства сообщения. |
+| pd | PidLidPropertyDescriptor | Дескриптор свойства. |
+| данные | Object | Значение. |
 
-### Смотрите также
+### См. также
 
-* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider)
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* class [MapiNamedProperty](../../mapinamedproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapinamedproperty)
-* сборка [Aspose.Email](../../../)
+* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider/)
+* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor/)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiNamedProperty(INamedPropertyTagProvider, PidNamePropertyDescriptor, object) {#constructor_2}
 
-Инициализирует новый экземпляр[`MapiNamedProperty`](../../mapinamedproperty) класс.
+Инициализирует новый экземпляр класса [`MapiNamedProperty`](../) из дескриптора свойства со строковым именем.
 
 ```csharp
 public MapiNamedProperty(INamedPropertyTagProvider tagProvider, PidNamePropertyDescriptor pd, 
@@ -106,16 +106,16 @@ public MapiNamedProperty(INamedPropertyTagProvider tagProvider, PidNamePropertyD
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tagProvider | INamedPropertyTagProvider | Хранилище свойств, которое может предоставить тег для именованного свойства |
-| pd | PidNamePropertyDescriptor | Дескриптор свойства |
-| data | Object | Значение свойства. |
+| tagProvider | INamedPropertyTagProvider | Коллекция свойств, назначающая тег, например свойства сообщения. |
+| pd | PidNamePropertyDescriptor | Дескриптор свойства. |
+| данные | Object | Значение. |
 
-### Смотрите также
+### См. также
 
-* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider)
-* class [PidNamePropertyDescriptor](../../pidnamepropertydescriptor)
-* class [MapiNamedProperty](../../mapinamedproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapinamedproperty)
-* сборка [Aspose.Email](../../../)
+* interface [INamedPropertyTagProvider](../../inamedpropertytagprovider/)
+* class [PidNamePropertyDescriptor](../../pidnamepropertydescriptor/)
+* class [MapiNamedProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapinamedproperty/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

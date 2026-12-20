@@ -1,132 +1,14 @@
 ---
-title: Create
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает новый файл PST с указанным именем файла.
+title: "PersonalStorage.Create"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод PersonalStorage. Создает новый файл PST"
 type: docs
 weight: 20
 url: /ru/net/aspose.email.storage.pst/personalstorage/create/
 ---
-## Create(string, FileFormatVersion, CancellationToken) {#create_5}
+## Create(string, FileFormatVersion) {#create_2}
 
-Создает новый файл PST с указанным именем файла.
-
-```csharp
-public static PersonalStorage Create(string fileName, FileFormatVersion version, 
-    CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| fileName | String | Полное имя файла. |
-| version | FileFormatVersion | Версия файла PST. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий новый PST.
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| NotImplementedException | бросает, если создается версия файла ANSI |
-| ArgumentNullException | бросает, если имя файла равно null или пусто |
-
-### Примечания
-
-Обратите внимание, что сейчас поддерживается только создание версии файла Unicode.
-
-### Смотрите также
-
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Create(Stream, FileFormatVersion, CancellationToken) {#create_3}
-
-Создает PST в потоке.
-
-```csharp
-public static PersonalStorage Create(Stream stream, FileFormatVersion version, 
-    CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | Поток, в котором создается PST. |
-| version | FileFormatVersion | Версия файла PST. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий новый PST.
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| NotImplementedException | бросает, если создается версия файла ANSI |
-| ArgumentNullException | бросает, если имя файла равно null или пусто |
-
-### Примечания
-
-Обратите внимание, что сейчас поддерживается только создание версии файла Unicode.
-
-### Смотрите также
-
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Create(Stream, FileFormatVersion, bool, CancellationToken) {#create_2}
-
-Создает PST в потоке.
-
-```csharp
-public static PersonalStorage Create(Stream stream, FileFormatVersion version, 
-    bool leaveStreamOpen, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | Поток, в котором создается PST. |
-| version | FileFormatVersion | Версия файла PST. |
-| leaveStreamOpen | Boolean | Оставьте поток открытым при удалении PersonalStorage. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий новый PST.
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| NotImplementedException | бросает, если создается версия файла ANSI |
-| ArgumentNullException | бросает, если имя файла равно null или пусто |
-
-### Примечания
-
-Обратите внимание, что сейчас поддерживается только создание версии файла Unicode.
-
-### Смотрите также
-
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Create(string, FileFormatVersion) {#create_4}
-
-Создает новый файл PST с указанным именем файла.
+Создаёт новый PST‑файл.
 
 ```csharp
 public static PersonalStorage Create(string fileName, FileFormatVersion version)
@@ -134,36 +16,74 @@ public static PersonalStorage Create(string fileName, FileFormatVersion version)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Полное имя файла. |
-| version | FileFormatVersion | Версия файла PST. |
+| fileName | String | Путь к создаваемому файлу. Файл не должен существовать. |
+| версия | FileFormatVersion | Версия PST. Поддерживается только `FileFormatVersion.Unicode`. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий новый PST.
+Новый PST, открыт для записи.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| NotImplementedException | бросает, если создается версия файла ANSI |
-| ArgumentNullException | бросает, если имя файла равно null или пусто |
+| NotImplementedException | *version* — `FileFormatVersion.ANSI`. |
+| ArgumentNullException | *fileName* равно `null` или пусто. |
+| IOException | Файл с именем *fileName* уже существует. |
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сейчас поддерживается только создание версии файла Unicode.
+Можно создавать только Unicode PST файлы.
 
-### Смотрите также
+## Примеры
 
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+В этом примере создаётся PST, добавляется стандартная папка «Входящие» и помещается в неё сообщение.
+
+[C#]
+
+```csharp
+// Создайте новый PST; файл ещё не должен существовать
+using (var pst = PersonalStorage.Create("archive.pst", FileFormatVersion.Unicode))
+{
+    // Создайте стандартную папку «Входящие»
+    var inbox = pst.CreatePredefinedFolder("Inbox", StandardIpmFolder.Inbox);
+
+    // Добавьте сообщение, загруженное из файла .msg
+    var message = MapiMessage.Load("message.msg");
+    string entryId = inbox.AddMessage(message);
+
+    Console.WriteLine($"Added message {entryId}");
+}
+```
+
+[Visual Basic]
+
+```csharp
+' Create a new PST; the file must not exist yet
+Using pst As PersonalStorage = PersonalStorage.Create("archive.pst", FileFormatVersion.Unicode)
+    ' Create the standard Inbox folder
+    Dim inbox As FolderInfo = pst.CreatePredefinedFolder("Inbox", StandardIpmFolder.Inbox)
+
+    ' Add a message loaded from an .msg file
+    Dim message As MapiMessage = MapiMessage.Load("message.msg")
+    Dim entryId As String = inbox.AddMessage(message)
+
+    Console.WriteLine($"Added message {entryId}")
+End Using
+```
+
+### См. также
+
+* enum [FileFormatVersion](../../fileformatversion/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Create(Stream, FileFormatVersion) {#create}
 
-Создает PST в потоке.
+Создаёт новый PST в потоке.
 
 ```csharp
 public static PersonalStorage Create(Stream stream, FileFormatVersion version)
@@ -171,36 +91,36 @@ public static PersonalStorage Create(Stream stream, FileFormatVersion version)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток, в котором создается PST. |
-| version | FileFormatVersion | Версия файла PST. |
+| поток | Stream | Поток, в который будет записан PST. |
+| версия | FileFormatVersion | Версия PST. Поддерживается только `FileFormatVersion.Unicode`. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий новый PST.
+Новый PST, открыт для записи.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| NotImplementedException | бросает, если создается версия файла ANSI |
-| ArgumentNullException | бросает, если поток равен нулю |
+| NotImplementedException | *version* — `FileFormatVersion.ANSI`. |
+| ArgumentNullException | *stream* равно `null`. |
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сейчас поддерживается только создание версии файла Unicode.
+Можно создавать только Unicode PST файлы. Поток закрывается при освобождении хранилища. Используйте перегрузку с параметром leaveStreamOpen, чтобы оставить его открытым.
 
-### Смотрите также
+### См. также
 
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+* enum [FileFormatVersion](../../fileformatversion/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Create(Stream, FileFormatVersion, bool) {#create_1}
 
-Создает PST в потоке.
+Создаёт новый PST в потоке.
 
 ```csharp
 public static PersonalStorage Create(Stream stream, FileFormatVersion version, bool leaveStreamOpen)
@@ -208,30 +128,30 @@ public static PersonalStorage Create(Stream stream, FileFormatVersion version, b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток, в котором создается PST. |
-| version | FileFormatVersion | Версия файла PST. |
-| leaveStreamOpen | Boolean | Оставьте поток открытым при удалении PersonalStorage. |
+| поток | Stream | Поток, в который будет записан PST. |
+| версия | FileFormatVersion | Версия PST. Поддерживается только `FileFormatVersion.Unicode`. |
+| leaveStreamOpen | Boolean | `true` — оставить *stream* открытым при освобождении хранилища. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий новый PST.
+Новый PST, открыт для записи.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| NotImplementedException | бросает, если создается версия файла ANSI |
-| ArgumentNullException | бросает, если поток равен нулю |
+| NotImplementedException | *version* — `FileFormatVersion.ANSI`. |
+| ArgumentNullException | *stream* равно `null`. |
 
-### Примечания
+## Замечания
 
-Обратите внимание, что сейчас поддерживается только создание версии файла Unicode.
+Можно создавать только Unicode PST файлы.
 
-### Смотрите также
+### См. также
 
-* enum [FileFormatVersion](../../fileformatversion)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+* enum [FileFormatVersion](../../fileformatversion/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

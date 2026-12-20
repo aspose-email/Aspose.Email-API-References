@@ -1,14 +1,14 @@
 ---
-title: MapiCalendarExceptionInfo
-second_title: Справочник по Aspose.Email для .NET API
-description: Исключение указывает на изменения экземпляра повторяющейся серии.
+title: "Класс MapiCalendarExceptionInfo"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiCalendarExceptionInfo. Исключение из повторяющейся серии — событие, время, тема или другие детали которого отличаются от серии."
 type: docs
-weight: 17980
+weight: 16900
 url: /ru/net/aspose.email.mapi/mapicalendarexceptioninfo/
 ---
 ## MapiCalendarExceptionInfo class
 
-Исключение указывает на изменения экземпляра повторяющейся серии.
+Исключение из повторяющейся серии: событие, время, тема или другие детали которого отличаются от серии.
 
 ```csharp
 public sealed class MapiCalendarExceptionInfo
@@ -18,30 +18,30 @@ public sealed class MapiCalendarExceptionInfo
 
 | Имя | Описание |
 | --- | --- |
-| [MapiCalendarExceptionInfo](mapicalendarexceptioninfo)() | Инициализирует новый экземпляр[`MapiCalendarExceptionInfo`](../mapicalendarexceptioninfo) класс. |
+| [MapiCalendarExceptionInfo](mapicalendarexceptioninfo/)() | Инициализирует новый экземпляр класса `MapiCalendarExceptionInfo`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Attachments](../../aspose.email.mapi/mapicalendarexceptioninfo/attachments) { get; set; } | Получает или задает вложения в исключении повторения. |
-| [Body](../../aspose.email.mapi/mapicalendarexceptioninfo/body) { get; set; } | Получает или задает тело. |
-| [BusyStatus](../../aspose.email.mapi/mapicalendarexceptioninfo/busystatus) { get; set; } | Получает или устанавливает статус занятости. |
-| [EndDateTime](../../aspose.email.mapi/mapicalendarexceptioninfo/enddatetime) { get; set; } | Получает или задает дату окончания. |
-| [HasAttachment](../../aspose.email.mapi/mapicalendarexceptioninfo/hasattachment) { get; } | Получает значение этого поля, указывающее, содержит ли объект встроенного сообщения об исключении вложения |
-| [Location](../../aspose.email.mapi/mapicalendarexceptioninfo/location) { get; set; } | Получает или задает местоположение. |
-| [MeetingType](../../aspose.email.mapi/mapicalendarexceptioninfo/meetingtype) { get; set; } | Получает или задает тип собрания. |
-| [OriginalStartDate](../../aspose.email.mapi/mapicalendarexceptioninfo/originalstartdate) { get; set; } | Получает или задает исходную дату начала. |
-| [OverrideFlags](../../aspose.email.mapi/mapicalendarexceptioninfo/overrideflags) { get; } | Получает флаги переопределения. |
-| [ReminderDelta](../../aspose.email.mapi/mapicalendarexceptioninfo/reminderdelta) { get; set; } | Получает или задает дельту напоминания. |
-| [ReminderSet](../../aspose.email.mapi/mapicalendarexceptioninfo/reminderset) { get; set; } | Получает или задает значение свойства PidLidReminderSet. |
-| [StartDateTime](../../aspose.email.mapi/mapicalendarexceptioninfo/startdatetime) { get; set; } | Получает или задает дату начала. |
-| [Subject](../../aspose.email.mapi/mapicalendarexceptioninfo/subject) { get; set; } | Получает или задает тему. |
-| [SubType](../../aspose.email.mapi/mapicalendarexceptioninfo/subtype) { get; set; } | Получает или задает подтип. |
+| [Attachments](../../aspose.email.mapi/mapicalendarexceptioninfo/attachments/) { get; set; } | Получает или задает вложения исключения. |
+| [Body](../../aspose.email.mapi/mapicalendarexceptioninfo/body/) { get; set; } | Получает или задает тело исключения. |
+| [BusyStatus](../../aspose.email.mapi/mapicalendarexceptioninfo/busystatus/) { get; set; } | Получает или задает статус занятости исключения. |
+| [EndDateTime](../../aspose.email.mapi/mapicalendarexceptioninfo/enddatetime/) { get; set; } | Получает или задает дату и время окончания исключения. |
+| [HasAttachment](../../aspose.email.mapi/mapicalendarexceptioninfo/hasattachment/) { get; } | Возвращает значение, указывающее, есть ли у исключения вложения. |
+| [Location](../../aspose.email.mapi/mapicalendarexceptioninfo/location/) { get; set; } | Получает или задает место проведения исключения. |
+| [MeetingType](../../aspose.email.mapi/mapicalendarexceptioninfo/meetingtype/) { get; set; } | Получает или задает состояние встречи исключения. |
+| [OriginalStartDate](../../aspose.email.mapi/mapicalendarexceptioninfo/originalstartdate/) { get; set; } | Получает или задает дату и время, на которые изначально было запланировано событие. |
+| [OverrideFlags](../../aspose.email.mapi/mapicalendarexceptioninfo/overrideflags/) { get; } | Получает, какие детали исключения отличаются от серии. |
+| [ReminderDelta](../../aspose.email.mapi/mapicalendarexceptioninfo/reminderdelta/) { get; set; } | Получает или задает, за сколько минут до начала исключения должно сработать напоминание. |
+| [ReminderSet](../../aspose.email.mapi/mapicalendarexceptioninfo/reminderset/) { get; set; } | Получает или задает значение, указывающее, установлен ли напоминание для исключения. |
+| [StartDateTime](../../aspose.email.mapi/mapicalendarexceptioninfo/startdatetime/) { get; set; } | Получает или задает дату и время начала исключения. |
+| [Subject](../../aspose.email.mapi/mapicalendarexceptioninfo/subject/) { get; set; } | Получает или задает тему исключения. |
+| [SubType](../../aspose.email.mapi/mapicalendarexceptioninfo/subtype/) { get; set; } | Получает или задает значение, указывающее, является ли исключение событием на весь день: ненулевое значение означает событие на весь день. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

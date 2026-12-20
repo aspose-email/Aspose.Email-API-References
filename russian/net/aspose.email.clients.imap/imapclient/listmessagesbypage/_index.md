@@ -1,9 +1,9 @@
 ---
-title: ListMessagesByPage
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает список сообщений
+title: "ImapClient.ListMessagesByPage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает список сообщений"
 type: docs
-weight: 890
+weight: 900
 url: /ru/net/aspose.email.clients.imap/imapclient/listmessagesbypage/
 ---
 ## ListMessagesByPage(int, PageSettings) {#listmessagesbypage_2}
@@ -16,20 +16,20 @@ public ImapPageInfo ListMessagesByPage(int itemsPerPage, PageSettings settings)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| settings | PageSettings | Настройки. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| настройки | PageSettings | Настройки. |
 
 ### Возвращаемое значение
 
-IAsyncResult который представляет состояние асинхронной операции.
+IAsyncResult, представляющий статус асинхронной операции.
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -43,21 +43,21 @@ public ImapPageInfo ListMessagesByPage(int itemsPerPage, int pageOffset, PageSet
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| pageOffset | Int32 | Смещение следующей страницы в поле зрения |
-| settings | PageSettings | Настройки. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| pageOffset | Int32 | Смещение следующей страницы в представлении |
+| настройки | PageSettings | Настройки. |
 
 ### Возвращаемое значение
 
-IAsyncResult который представляет состояние асинхронной операции.
+IAsyncResult, представляющий статус асинхронной операции.
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -71,21 +71,21 @@ public ImapPageInfo ListMessagesByPage(PageInfo pageInfo, PageSettings settings)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pageInfo | PageInfo | Следующая страница для извлечения. |
-| settings | PageSettings | Настройки. |
+| pageInfo | PageInfo | Следующая страница для получения. |
+| настройки | PageSettings | Настройки. |
 
 ### Возвращаемое значение
 
-IAsyncResult который представляет состояние асинхронной операции.
+IAsyncResult, представляющий статус асинхронной операции.
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -99,22 +99,22 @@ public ImapPageInfo ListMessagesByPage(MailQuery query, PageInfo pageInfo, PageS
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
-| pageInfo | PageInfo | Следующая страница для извлечения. |
-| settings | PageSettings | Настройки. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) которая представляет запрос поиска. |
+| pageInfo | PageInfo | Следующая страница для получения. |
+| настройки | PageSettings | Настройки. |
 
 ### Возвращаемое значение
 
-IAsyncResult который представляет состояние асинхронной операции.
+IAsyncResult, представляющий статус асинхронной операции.
 
-### Смотрите также
+### См. также
 
-* class [ImapPageInfo](../../imappageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* class [PageSettings](../../pagesettings)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapPageInfo](../../imappageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* class [PageSettings](../../pagesettings/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

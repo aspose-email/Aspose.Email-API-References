@@ -1,7 +1,7 @@
 ---
-title: CloseAccess
-second_title: Справочник по Aspose.Email для .NET API
-description: Закрывает доступ к указанному почтовому ящику для указанного пользователя.
+title: "IEWSClient.CloseAccess"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Закрывает доступ к указанному почтовому ящику для указанного пользователя"
 type: docs
 weight: 430
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/closeaccess/
@@ -16,20 +16,20 @@ public void CloseAccess(string delegateSmtpAddress, string mailbox)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| delegateSmtpAddress | String | Основной smtp-адрес делегированного пользователя. |
-| mailbox | String | Почтовый ящик. |
+| delegateSmtpAddress | String | Основной smtp‑адрес делегирующего пользователя. |
+| почтовый ящик | String | Почтовый ящик. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *delegateSmtpAddress*или же*mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *delegateSmtpAddress* или *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -44,21 +44,21 @@ public void CloseAccess(ExchangeFolderUserInfo userInfo, string mailbox)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | userInfo | ExchangeFolderUserInfo | Информация о пользователе. |
-| mailbox | String | Почтовый ящик. |
+| почтовый ящик | String | Почтовый ящик. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *userInfo* является`нулевой`. |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *userInfo* равно `null`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderUserInfo](../../../aspose.email.clients.exchange/exchangefolderuserinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderUserInfo](../../../aspose.email.clients.exchange/exchangefolderuserinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -72,22 +72,22 @@ public void CloseAccess(ExchangeDelegateUser delegateUser, string mailbox)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| delegateUser | ExchangeDelegateUser | Делегированный пользователь. |
-| mailbox | String | Почтовый ящик. |
+| delegateUser | ExchangeDelegateUser | Пользователь‑делегат. |
+| почтовый ящик | String | Почтовый ящик. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *delegateUser* является`нулевой`. |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *delegateUser* равно `null`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeDelegateUser](../../exchangedelegateuser)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeDelegateUser](../../exchangedelegateuser/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -101,21 +101,21 @@ public void CloseAccess(ExchangeDelegateUserCollection delegateUsers, string mai
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| delegateUsers | ExchangeDelegateUserCollection | Делегировать пользователей. |
-| mailbox | String | Почтовый ящик. |
+| delegateUsers | ExchangeDelegateUserCollection | Пользователи‑делегаты. |
+| почтовый ящик | String | Почтовый ящик. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *delegateUsers* является`нулевой`. |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *delegateUsers* равно `null`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeDelegateUserCollection](../../exchangedelegateusercollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeDelegateUserCollection](../../exchangedelegateusercollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

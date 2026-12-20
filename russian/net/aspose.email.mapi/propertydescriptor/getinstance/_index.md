@@ -1,14 +1,14 @@
 ---
-title: GetInstance
-second_title: Справочник по Aspose.Email для .NET API
-description: извлекаетPidTagPropertyDescriptoraspose.email.mapi/pidtagpropertydescriptor объект
+title: "PropertyDescriptor.GetInstance"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод PropertyDescriptor. Получает дескриптор помеченного свойства по его идентификатору и типу данных"
 type: docs
 weight: 80
 url: /ru/net/aspose.email.mapi/propertydescriptor/getinstance/
 ---
 ## GetInstance(int, PropertyDataType) {#getinstance_2}
 
-извлекает[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) объект
+Получает дескриптор помеченного свойства по его идентификатору и типу данных.
 
 ```csharp
 public static PidTagPropertyDescriptor GetInstance(int id, PropertyDataType dataType)
@@ -16,26 +16,26 @@ public static PidTagPropertyDescriptor GetInstance(int id, PropertyDataType data
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | Int32 | Идентификатор свойства |
-| dataType | PropertyDataType | Тип данных свойства |
+| id | Int32 | 16‑битный идентификатор свойства. |
+| dataType | PropertyDataType | Тип данных свойства. |
 
 ### Возвращаемое значение
 
-[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) объект
+Дескриптор: тот, который берётся из [`KnownPropertyList`](../../knownpropertylist/), если свойство известно; иначе новый.
 
-### Смотрите также
+### См. также
 
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* enum [PropertyDataType](../../propertydatatype)
-* class [PropertyDescriptor](../../propertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../propertydescriptor)
-* сборка [Aspose.Email](../../../)
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../propertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetInstance(long) {#getinstance_3}
 
-извлекает[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) объект
+Получает дескриптор помеченного свойства по его тегу.
 
 ```csharp
 public static PidTagPropertyDescriptor GetInstance(long tag)
@@ -43,24 +43,24 @@ public static PidTagPropertyDescriptor GetInstance(long tag)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Тег свойства |
+| тег | Int64 | Тег свойства. |
 
 ### Возвращаемое значение
 
-[`PidTagPropertyDescriptor`](../../pidtagpropertydescriptor) объект
+Дескриптор: тот, который берётся из [`KnownPropertyList`](../../knownpropertylist/), если свойство известно; иначе новый.
 
-### Смотрите также
+### См. также
 
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* class [PropertyDescriptor](../../propertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../propertydescriptor)
-* сборка [Aspose.Email](../../../)
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* class [PropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../propertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetInstance(long, PropertyDataType, Guid) {#getinstance}
 
-извлекает[`PidLidPropertyDescriptor`](../../pidlidpropertydescriptor) объект
+Получает дескриптор именованного свойства по его числовому идентификатору (LID).
 
 ```csharp
 public static PidLidPropertyDescriptor GetInstance(long lid, PropertyDataType dataType, 
@@ -69,27 +69,27 @@ public static PidLidPropertyDescriptor GetInstance(long lid, PropertyDataType da
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| lid | Int64 | Длинный идентификатор свойства |
-| dataType | PropertyDataType | Тип данных свойства |
-| propertySet | Guid | PropertySet свойства |
+| lid | Int64 | Числовой идентификатор свойства. |
+| dataType | PropertyDataType | Тип данных свойства. |
+| propertySet | Guid | GUID набора свойств. |
 
 ### Возвращаемое значение
 
-[`PidLidPropertyDescriptor`](../../pidlidpropertydescriptor) объект
+Дескриптор: тот, который берётся из [`KnownPropertyList`](../../knownpropertylist/), если свойство известно; иначе новый.
 
-### Смотрите также
+### См. также
 
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* enum [PropertyDataType](../../propertydatatype)
-* class [PropertyDescriptor](../../propertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../propertydescriptor)
-* сборка [Aspose.Email](../../../)
+* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor/)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../propertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetInstance(string, PropertyDataType, Guid) {#getinstance_1}
 
-извлекает[`PidNamePropertyDescriptor`](../../pidnamepropertydescriptor) объект
+Получает дескриптор именованного свойства по его имени.
 
 ```csharp
 public static PidNamePropertyDescriptor GetInstance(string name, PropertyDataType dataType, 
@@ -98,27 +98,27 @@ public static PidNamePropertyDescriptor GetInstance(string name, PropertyDataTyp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Название свойства |
-| dataType | PropertyDataType | Тип данных свойства |
-| propertySet | Guid | PropertySet свойства |
+| name | String | Имя свойства. |
+| dataType | PropertyDataType | Тип данных свойства. |
+| propertySet | Guid | GUID набора свойств. |
 
 ### Возвращаемое значение
 
-[`PidNamePropertyDescriptor`](../../pidnamepropertydescriptor) объект
+Дескриптор: тот, который берётся из [`KnownPropertyList`](../../knownpropertylist/), если свойство известно; иначе новый.
 
-### Смотрите также
+### См. также
 
-* class [PidNamePropertyDescriptor](../../pidnamepropertydescriptor)
-* enum [PropertyDataType](../../propertydatatype)
-* class [PropertyDescriptor](../../propertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../propertydescriptor)
-* сборка [Aspose.Email](../../../)
+* class [PidNamePropertyDescriptor](../../pidnamepropertydescriptor/)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../propertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetInstance(MapiProperty) {#getinstance_4}
 
-извлекает[`PropertyDescriptor`](../../propertydescriptor) объект из MAPI property
+Получает дескриптор свойства MAPI.
 
 ```csharp
 public static PropertyDescriptor GetInstance(MapiProperty property)
@@ -126,13 +126,17 @@ public static PropertyDescriptor GetInstance(MapiProperty property)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| property | MapiProperty | [`MapiProperty`](../../mapiproperty) объект |
+| свойство | MapiProperty | Свойство. |
 
-### Смотрите также
+### Возвращаемое значение
 
-* class [MapiProperty](../../mapiproperty)
-* class [PropertyDescriptor](../../propertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../propertydescriptor)
-* сборка [Aspose.Email](../../../)
+Дескриптор *property*.
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [MapiProperty](../../mapiproperty/)
+* class [PropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../propertydescriptor/)
+* assembly [Aspose.Email](../../../)
+
+

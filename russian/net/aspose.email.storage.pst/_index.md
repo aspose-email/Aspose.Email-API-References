@@ -1,45 +1,51 @@
 ---
-title: Aspose.Email.Storage.Pst
-second_title: Справочник по Aspose.Email для .NET API
-description: Aspose.Email.Storage.Pst namespace содержит классы для работы с файлами формата Microsoft Outlook PSTOST.
+title: "Aspose.Email.Storage.Pst"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Создавайте, читайте, ищите и изменяйте файлы Outlook PST и OST, включая их папки, сообщения и вложения, а также разделяйте, объединяйте или конвертируйте их."
 type: docs
-weight: 410
+weight: 400
 url: /ru/net/aspose.email.storage.pst/
 ---
-**Aspose.Email.Storage.Pst** namespace содержит классы для работы с файлами формата Microsoft Outlook PST\OST.
+Создавайте, читайте, ищите и изменяйте файлы Outlook PST и OST, включая их папки, сообщения и вложения, а также разделяйте, объединяйте или конвертируйте их.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [FolderInfo](./folderinfo) | Представляет информацию о личной папке в PST. |
-| [FolderInfoCollection](./folderinfocollection) | Представляет коллекцию FolderInfo. |
-| [ItemMovedEventArgs](./itemmovedeventargs) | Предоставляет данные для[`ItemMoved`](../aspose.email.storage.pst/folderinfo/itemmoved) событие |
-| [ItemMovedEventHandler](./itemmovedeventhandler) | Представляет метод, который будет обрабатывать[`ItemMoved`](../aspose.email.storage.pst/folderinfo/itemmoved) событие. |
-| [MessageAddedEventArgs](./messageaddedeventargs) | Предоставляет данные для[`MessageAdded`](../aspose.email.storage.pst/folderinfo/messageadded) событие |
-| [MessageAddedEventHandler](./messageaddedeventhandler) | Представляет метод, который будет обрабатывать[`MessageAdded`](../aspose.email.storage.pst/folderinfo/messageadded) событие. |
-| [MessageInfo](./messageinfo) | Представляет информацию о сообщении в PST. |
-| [MessageInfoCollection](./messageinfocollection) | Представляет коллекцию MessageInfo. |
-| [MessageStore](./messagestore) | Хранилище сообщений — это корень PST, который является грубым эквивалентом верхней части почтового ящика. |
-| [PersonalStorage](./personalstorage) | Представляет файл личной таблицы хранения (.pst). |
-| [PersonalStorageLoadOptions](./personalstorageloadoptions) | Указывает дополнительные параметры при загрузке хранилища PST. |
-| [PersonalStorageQueryBuilder](./personalstoragequerybuilder) | Представляет построитель поискового выражения , который используется pst. |
-| [SaveResult](./saveresult) | Представляет результат сохранения извлеченного элемента. |
-| [StorageProcessedEventArgs](./storageprocessedeventargs) | Предоставляет данные для[`StorageProcessed`](../aspose.email.storage.pst/personalstorage/storageprocessed) событие |
-| [StorageProcessedEventHandler](./storageprocessedeventhandler) | Представляет метод, который будет обрабатывать[`StorageProcessed`](../aspose.email.storage.pst/personalstorage/storageprocessed) событие. |
-## перечисление
+| [FolderCreationOptions](./foldercreationoptions/) | Параметры создания подпапки с помощью `FolderInfo.AddSubFolder`: является ли имя путём, как сравниваются имена и класс‑контейнер новой папки. |
+| [FolderInfo](./folderinfo/) | Представляет папку файла PST или OST и предоставляет доступ к её сообщениям и подпапкам. |
+| [FolderInfoCollection](./folderinfocollection/) | Список объектов [`FolderInfo`](../aspose.email.storage.pst/folderinfo/). |
+| [ItemMovedEventArgs](./itemmovedeventargs/) | Предоставляет данные для события [`ItemMoved`](../aspose.email.storage.pst/folderinfo/itemmoved/). |
+| [ItemMovedEventHandler](./itemmovedeventhandler/) | Представляет метод, который будет обрабатывать событие [`ItemMoved`](../aspose.email.storage.pst/folderinfo/itemmoved/). |
+| [MessageAddedEventArgs](./messageaddedeventargs/) | Предоставляет данные для события [`MessageAdded`](../aspose.email.storage.pst/folderinfo/messageadded/). |
+| [MessageAddedEventHandler](./messageaddedeventhandler/) | Представляет метод, который будет обрабатывать событие [`MessageAdded`](../aspose.email.storage.pst/folderinfo/messageadded/). |
+| [MessageInfo](./messageinfo/) | Сводная информация о сообщении в PST, такая как тема, получатели и класс сообщения, доступна без загрузки всего сообщения. |
+| [MessageInfoCollection](./messageinfocollection/) | Список объектов [`MessageInfo`](../aspose.email.storage.pst/messageinfo/). |
+| [MessageStore](./messagestore/) | Хранилище сообщений PST: его объект верхнего уровня, который содержит отображаемое имя, пароль и другие настройки файла. |
+| [PersonalStorage](./personalstorage/) | Предоставляет функциональность для доступа и манипулирования файлами PST (Personal Storage Table), используемыми Microsoft Outlook. |
+| [PersonalStorageLoadOptions](./personalstorageloadoptions/) | Параметры открытия файла или потока PST или OST. |
+| [PersonalStorageQueryBuilder](./personalstoragequerybuilder/) | Создаёт поисковые запросы для сообщений и папок PST. |
+| [PstItemCategory](./pstitemcategory/) | Категория, используемая в PST, с её именем и цветом. |
+| [RestoredItemEntry](./restoreditementry/) | Мягко удалённое сообщение, найденное в PST, с указанием папки, в которой оно находилось. |
+| [SaveResult](./saveresult/) | Результат сохранения сообщения с помощью [`TryToSaveMessage`](../aspose.email.storage.pst/personalstorage/trytosavemessage/). |
+| [StorageProcessedEventArgs](./storageprocessedeventargs/) | Предоставляет данные для события [`StorageProcessed`](../aspose.email.storage.pst/personalstorage/storageprocessed/). |
+| [StorageProcessedEventHandler](./storageprocessedeventhandler/) | Представляет метод, который будет обрабатывать событие [`StorageProcessed`](../aspose.email.storage.pst/personalstorage/storageprocessed/). |
+| [StorageProcessingEventArgs](./storageprocessingeventargs/) | Предоставляет данные для события [`StorageProcessing`](../aspose.email.storage.pst/personalstorage/storageprocessing/). |
+| [StorageProcessingEventHandler](./storageprocessingeventhandler/) | Представляет метод, который будет обрабатывать событие [`StorageProcessing`](../aspose.email.storage.pst/personalstorage/storageprocessing/). |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [BackupOptions](./backupoptions) | Перечисляет параметры резервного копирования |
-| [FileFormat](./fileformat) | Указывает формат файла , используемый для хранения сообщений, событий календаря и других элементов. |
-| [FileFormatVersion](./fileformatversion) | Представляет версию файла. |
-| [FolderKind](./folderkind) | Представляет различные типы папок pst. |
-| [MapiImportance](./mapiimportance) | Содержит значения, которые указывают на важность сообщения. |
-| [MapiSensitivity](./mapisensitivity) | Содержит значения, которые указывают на чувствительность сообщения. |
-| [MessageKind](./messagekind) | Представляет различные типы сообщений в pst. |
-| [RestoreOptions](./restoreoptions) | Перечисляет параметры восстановления |
-| [SaveStatus](./savestatus) | Представляет статус сохранения извлеченного сообщения. |
-| [StandardIpmFolder](./standardipmfolder) | Представляет папки стандартных межличностных сообщений (IPM). |
+| [BackupOptions](./backupoptions/) | Параметры резервного копирования почтовых папок в файл PST. |
+| [FileFormat](./fileformat/) | Определяет формат файла данных Outlook. |
+| [FileFormatVersion](./fileformatversion/) | Определяет версию файла PST: Unicode, используемый в Outlook 2003 и более поздних версиях, или ANSI, используемый в более ранних версиях. |
+| [FolderKind](./folderkind/) | Определяет типы папок PST. Значения могут комбинироваться. |
+| [MapiImportance](./mapiimportance/) | Определяет важность сообщения. |
+| [MapiSensitivity](./mapisensitivity/) | Определяет конфиденциальность сообщения. |
+| [MessageKind](./messagekind/) | Определяет типы сообщений PST. Значения могут комбинироваться. |
+| [OutlookCategoryColor](./outlookcategorycolor/) | Представляет цвета категорий, используемые в Outlook. |
+| [RestoreOptions](./restoreoptions/) | Параметры восстановления почтовых папок из файла PST. |
+| [SaveStatus](./savestatus/) | Определяет, насколько полностью может быть сохранено повреждённое сообщение. |
+| [StandardIpmFolder](./standardipmfolder/) | Определяет стандартные папки Outlook в почтовом ящике, также известные как папки межличностных сообщений (IPM). |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

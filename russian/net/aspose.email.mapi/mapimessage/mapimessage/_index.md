@@ -1,30 +1,30 @@
 ---
-title: MapiMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярMapiMessageaspose.email.mapi/mapimessage класс.
+title: "MapiMessage.MapiMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор MapiMessage. Инициализирует новый экземпляр класса MapiMessage — пустое сообщение."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.mapi/mapimessage/mapimessage/
 ---
 ## MapiMessage() {#constructor}
 
-Инициализирует новый экземпляр[`MapiMessage`](../../mapimessage) класс.
+Инициализирует новый экземпляр класса [`MapiMessage`](../): пустое сообщение.
 
 ```csharp
 public MapiMessage()
 ```
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../mapimessage)
-* пространство имен [Aspose.Email.Mapi](../../mapimessage)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../)
+* namespace [Aspose.Email.Mapi](../../mapimessage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiMessage(OutlookMessageFormat) {#constructor_1}
 
-Инициализирует новый экземпляр[`MapiMessage`](../../mapimessage) класс.
+Инициализирует новый экземпляр класса [`MapiMessage`](../): пустое сообщение в указанном формате.
 
 ```csharp
 public MapiMessage(OutlookMessageFormat format)
@@ -32,20 +32,20 @@ public MapiMessage(OutlookMessageFormat format)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | OutlookMessageFormat | Определяет, использовать ли кодировку Unicode или ASCII для этого сообщения. |
+| формат | OutlookMessageFormat | Формат сообщения: Unicode или ANSI. |
 
-### Смотрите также
+### См. также
 
-* enum [OutlookMessageFormat](../../outlookmessageformat)
-* class [MapiMessage](../../mapimessage)
-* пространство имен [Aspose.Email.Mapi](../../mapimessage)
-* сборка [Aspose.Email](../../../)
+* enum [OutlookMessageFormat](../../outlookmessageformat/)
+* class [MapiMessage](../)
+* namespace [Aspose.Email.Mapi](../../mapimessage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiMessage(string, string, string, string, OutlookMessageFormat) {#constructor_3}
 
-Инициализирует новый экземпляр[`MapiMessage`](../../mapimessage) класс.
+Инициализирует новый экземпляр класса [`MapiMessage`](../) с отправителем, получателями, темой и телом сообщения в указанном формате.
 
 ```csharp
 public MapiMessage(string from, string to, string subject, string body, OutlookMessageFormat format)
@@ -54,31 +54,31 @@ public MapiMessage(string from, string to, string subject, string body, OutlookM
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | from | String | Адрес отправителя. |
-| to | String | Адреса получателей. Обратите внимание, что адреса разделены точкой с запятой. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
-| format | OutlookMessageFormat | Определяет, использовать ли кодировку Unicode или ASCII для этого сообщения. |
+| to | String | Адреса получателей To, разделённые точками с запятой (`;`). |
+| тема | String | Тема. |
+| тело | String | Текстовое тело. |
+| формат | OutlookMessageFormat | Формат сообщения: Unicode или ANSI. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Генерируется, если адрес получателя нулевой или пустой. |
-| ArgumentException | Генерируется, если адрес отправителя или получателя не находится в распознаваемом формате. |
-| InvalidEnumArgumentException | бросают, если*format*параметр не является допустимым членом перечисления. |
+| ArgumentNullException | *to* равен `null` или пустой. |
+| ArgumentException | Адрес в *from* или *to* недействителен. |
+| InvalidEnumArgumentException | *format* не является допустимым значением. |
 
-### Смотрите также
+### См. также
 
-* enum [OutlookMessageFormat](../../outlookmessageformat)
-* class [MapiMessage](../../mapimessage)
-* пространство имен [Aspose.Email.Mapi](../../mapimessage)
-* сборка [Aspose.Email](../../../)
+* enum [OutlookMessageFormat](../../outlookmessageformat/)
+* class [MapiMessage](../)
+* namespace [Aspose.Email.Mapi](../../mapimessage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiMessage(string, string, string, string) {#constructor_2}
 
-Инициализирует новый экземпляр[`MapiMessage`](../../mapimessage) класс.
+Инициализирует новый экземпляр класса [`MapiMessage`](../) с отправителем, получателями, темой и телом сообщения в формате Unicode.
 
 ```csharp
 public MapiMessage(string from, string to, string subject, string body)
@@ -87,21 +87,21 @@ public MapiMessage(string from, string to, string subject, string body)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | from | String | Адрес отправителя. |
-| to | String | Адреса получателей. Обратите внимание, что адреса разделены точкой с запятой. |
-| subject | String | Тема сообщения. |
-| body | String | Тело сообщения. |
+| to | String | Адреса получателей To, разделённые точками с запятой (`;`). |
+| тема | String | Тема. |
+| тело | String | Текстовое тело. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | бросает, если адрес получателя нулевой или пустой. |
-| ArgumentException | бросает, если адрес отправителя или получателя не находится в распознанном формате. |
+| ArgumentNullException | *to* равен `null` или пустой. |
+| ArgumentException | Адрес в *from* или *to* недействителен. |
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../mapimessage)
-* пространство имен [Aspose.Email.Mapi](../../mapimessage)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../)
+* namespace [Aspose.Email.Mapi](../../mapimessage/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

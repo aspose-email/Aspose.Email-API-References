@@ -1,14 +1,14 @@
 ---
-title: RuleActions
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет набор действий доступных для правила.
+title: "Класс RuleActions"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Clients.Exchange.RuleActions. Представляет набор действий, доступных правилу."
 type: docs
-weight: 3530
+weight: 2130
 url: /ru/net/aspose.email.clients.exchange/ruleactions/
 ---
 ## RuleActions class
 
-Представляет набор действий, доступных для правила.
+Представляет набор действий, доступных правилу.
 
 ```csharp
 public sealed class RuleActions
@@ -18,29 +18,29 @@ public sealed class RuleActions
 
 | Имя | Описание |
 | --- | --- |
-| [RuleActions](ruleactions)() | Инициализирует новый экземпляр[`RuleActions`](../ruleactions) класс |
+| [RuleActions](ruleactions/)() | Инициализирует новый экземпляр класса `RuleActions` |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [AssignCategories](../../aspose.email.clients.exchange/ruleactions/assigncategories) { get; set; } | Получает или задает категории, которые помечаются в сообщениях электронной почты. |
-| [CopyToFolder](../../aspose.email.clients.exchange/ruleactions/copytofolder) { get; set; } | Получает или задает папку, в которую будут скопированы элементы электронной почты. |
-| [Delete](../../aspose.email.clients.exchange/ruleactions/delete) { get; set; } | Получает или задает значение, указывающее, следует ли перемещать сообщения в папку "Удаленные". |
-| [ForwardAsAttachmentToRecipients](../../aspose.email.clients.exchange/ruleactions/forwardasattachmenttorecipients) { get; set; } | Получает или задает адреса электронной почты, на которые сообщения должны пересылаться в виде вложений. |
-| [ForwardToRecipients](../../aspose.email.clients.exchange/ruleactions/forwardtorecipients) { get; set; } | Получает или задает адреса электронной почты, на которые должны пересылаться сообщения. |
-| [MarkAsRead](../../aspose.email.clients.exchange/ruleactions/markasread) { get; set; } | Получает или задает значение, указывающее, следует ли помечать сообщения как прочитанные. |
-| [MarkImportance](../../aspose.email.clients.exchange/ruleactions/markimportance) { get; set; } | Получает или задает важность, которая должна быть отмечена в сообщениях. |
-| [MoveToFolder](../../aspose.email.clients.exchange/ruleactions/movetofolder) { get; set; } | Получает или задает идентификатор папки, в которую будут перемещены элементы электронной почты. |
-| [PermanentDelete](../../aspose.email.clients.exchange/ruleactions/permanentdelete) { get; set; } | Получает или задает значение, указывающее, должны ли сообщения удаляться навсегда и не сохраняться в папке «Удаленные». |
-| [RedirectToRecipients](../../aspose.email.clients.exchange/ruleactions/redirecttorecipients) { get; set; } | Получает или задает адреса электронной почты, на которые должны перенаправляться сообщения. |
-| [SendSMSAlertToRecipients](../../aspose.email.clients.exchange/ruleactions/sendsmsalerttorecipients) { get; set; } | Получает или задает номера мобильных телефонов, на которые должно быть отправлено оповещение службы коротких сообщений (SMS). |
-| [ServerReplyWithMessage](../../aspose.email.clients.exchange/ruleactions/serverreplywithmessage) { get; set; } | Получает или задает идентификатор шаблонного сообщения, которое должно быть отправлено в качестве ответа на входящие сообщения. |
-| [StopProcessingRules](../../aspose.email.clients.exchange/ruleactions/stopprocessingrules) { get; set; } | Получает или задает значение, указывающее, должны ли оцениваться последующие правила. |
+| [AssignCategories](../../aspose.email.clients.exchange/ruleactions/assigncategories/) { get; set; } | Получает или задает категории, которые наносятся на сообщения электронной почты. |
+| [CopyToFolder](../../aspose.email.clients.exchange/ruleactions/copytofolder/) { get; set; } | Получает или задает папку, в которую будут копироваться элементы электронной почты. |
+| [Delete](../../aspose.email.clients.exchange/ruleactions/delete/) { get; set; } | Получает или задает значение, указывающее, должны ли сообщения перемещаться в папку «Удалённые элементы». |
+| [ForwardAsAttachmentToRecipients](../../aspose.email.clients.exchange/ruleactions/forwardasattachmenttorecipients/) { get; set; } | Получает или задает адреса электронной почты, на которые сообщения будут пересылаться в виде вложений. |
+| [ForwardToRecipients](../../aspose.email.clients.exchange/ruleactions/forwardtorecipients/) { get; set; } | Получает или задает адреса электронной почты, на которые сообщения будут пересылаться. |
+| [MarkAsRead](../../aspose.email.clients.exchange/ruleactions/markasread/) { get; set; } | Получает или задает значение, указывающее, должны ли сообщения помечаться как прочитанные. |
+| [MarkImportance](../../aspose.email.clients.exchange/ruleactions/markimportance/) { get; set; } | Получает или задает важность, которая будет указана в сообщениях. |
+| [MoveToFolder](../../aspose.email.clients.exchange/ruleactions/movetofolder/) { get; set; } | Получает или задает идентификатор папки, в которую будут перемещаться элементы электронной почты. |
+| [PermanentDelete](../../aspose.email.clients.exchange/ruleactions/permanentdelete/) { get; set; } | Получает или задает значение, указывающее, следует ли навсегда удалять сообщения и не сохранять их в папку Удалённые элементы. |
+| [RedirectToRecipients](../../aspose.email.clients.exchange/ruleactions/redirecttorecipients/) { get; set; } | Получает или задает адреса электронной почты, на которые должны перенаправляться сообщения. |
+| [SendSMSAlertToRecipients](../../aspose.email.clients.exchange/ruleactions/sendsmsalerttorecipients/) { get; set; } | Получает или задает номера мобильных телефонов, на которые будет отправлено SMS‑оповещение. |
+| [ServerReplyWithMessage](../../aspose.email.clients.exchange/ruleactions/serverreplywithmessage/) { get; set; } | Получает или задает идентификатор шаблона сообщения, которое будет отправлено в качестве ответа на входящие сообщения. |
+| [StopProcessingRules](../../aspose.email.clients.exchange/ruleactions/stopprocessingrules/) { get; set; } | Получает или задает значение, указывающее, следует ли оценивать последующие правила. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

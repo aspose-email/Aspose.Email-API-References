@@ -1,7 +1,7 @@
 ---
-title: CreateFolder
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает новую папку с указанным именем в указанной родительской папке.
+title: "IEWSClient.CreateFolder"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Создаёт новую папку с указанным именем в указанной родительской папке"
 type: docs
 weight: 500
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/createfolder/
@@ -17,20 +17,20 @@ public ExchangeFolderInfo CreateFolder(string parentFolderUri, string name)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolderUri | String | URI родительской папки. |
-| name | String | Имя создаваемой папки. |
+| name | String | Имя папки, которую нужно создать. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *parentFolderUri*или же*name* является`нулевой`или же`пустой`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *parentFolderUri* или *name* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -47,19 +47,19 @@ public ExchangeFolderInfo CreateFolder(string parentFolderUri, string name,
 | --- | --- | --- |
 | parentFolderUri | String | URI родительской папки |
 | name | String | Имя новой папки |
-| permissions | ExchangeFolderPermissionCollection | Разрешение на новую папку |
+| разрешения | ExchangeFolderPermissionCollection | Разрешение на новую папку |
 
 ### Возвращаемое значение
 
 Возвращает информацию о папке
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* class [ExchangeFolderPermissionCollection](../../../aspose.email.clients.exchange/exchangefolderpermissioncollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* class [ExchangeFolderPermissionCollection](../../../aspose.email.clients.exchange/exchangefolderpermissioncollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -76,20 +76,20 @@ public ExchangeFolderInfo CreateFolder(string parentFolderUri, string name,
 | --- | --- | --- |
 | parentFolderUri | String | URI родительской папки |
 | name | String | Имя новой папки |
-| permissions | ExchangeFolderPermissionCollection | Разрешение на новую папку |
+| разрешения | ExchangeFolderPermissionCollection | Разрешение на новую папку |
 | folderClass | String | Класс новой папки |
 
 ### Возвращаемое значение
 
 Возвращает информацию о папке
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* class [ExchangeFolderPermissionCollection](../../../aspose.email.clients.exchange/exchangefolderpermissioncollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* class [ExchangeFolderPermissionCollection](../../../aspose.email.clients.exchange/exchangefolderpermissioncollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -110,13 +110,13 @@ public ExchangeFolderInfo CreateFolder(string name, ExchangeFolderType folderTyp
 
 Возвращает информацию о папке
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* enum [ExchangeFolderType](../../../aspose.email.clients.exchange/exchangefoldertype)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* enum [ExchangeFolderType](../../../aspose.email.clients.exchange/exchangefoldertype/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -139,13 +139,13 @@ public ExchangeFolderInfo CreateFolder(string parentFolderUri, string name,
 
 Возвращает информацию о папке
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* enum [ExchangeFolderType](../../../aspose.email.clients.exchange/exchangefoldertype)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* enum [ExchangeFolderType](../../../aspose.email.clients.exchange/exchangefoldertype/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -165,11 +165,11 @@ public ExchangeFolderInfo CreateFolder(string name)
 
 Возвращает информацию о папке
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

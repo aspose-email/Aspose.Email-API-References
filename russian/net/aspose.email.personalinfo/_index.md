@@ -1,47 +1,46 @@
 ---
-title: Aspose.Email.PersonalInfo
-second_title: Справочник по Aspose.Email для .NET API
-description: Aspose.Email.PersonalInfo namespace содержит классы представляющие контактную информацию.
+title: "Aspose.Email.PersonalInfo"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Модель данных контакта, охватывающая имена, номера телефонов, почтовые и электронные адреса, мессенджеры и события"
 type: docs
 weight: 340
 url: /ru/net/aspose.email.personalinfo/
 ---
-**Aspose.Email.PersonalInfo** namespace содержит классы, представляющие контактную информацию.
+Модель данных контактов, охватывающая имена, телефонные номера, почтовые и электронные адреса, мессенджеры и события.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AssociatedPerson](./associatedperson) | Описывает организацию, связанную с человеком. |
-| [AssociatedPersonCategory](./associatedpersoncategory) | Представляет категорию для person |
-| [AssociatedPersonsList](./associatedpersonslist) | Список связанных лиц для контакта |
-| [Contact](./contact) | Представляет контактную информацию. |
-| [ContactPhoto](./contactphoto) | Представляет фото контакта. |
-| [CustomerEvent](./customerevent) | Представляет событие. |
-| [EmailAddress](./emailaddress) | Представляет адрес электронной почты |
-| [EmailAddressCategory](./emailaddresscategory) | Представляет категорию для адреса электронной почты |
-| [EmailAddressList](./emailaddresslist) | Список адресов электронной почты для контакта |
-| [EventCategory](./eventcategory) | Представляет категорию для события |
-| [EventList](./eventlist) | Список событий для контакта |
-| [InstantMessengerAddress](./instantmessengeraddress) | Представляет адрес службы мгновенных сообщений. |
-| [InstantMessengerCategory](./instantmessengercategory) | Представляет категорию для адреса мессенджера |
-| [InstantMessengerList](./instantmessengerlist) | Список адресов мессенджеров для контакта. |
-| [PhoneNumber](./phonenumber) | Представляет номер телефона. |
-| [PhoneNumberCategory](./phonenumbercategory) | Представляет категорию для номера телефона |
-| [PhoneNumberList](./phonenumberlist) | Список номеров телефонов для контакта. |
-| [PostalAddress](./postaladdress) | Представляет почтовый адрес. |
-| [PostalAddressCategory](./postaladdresscategory) | Представляет категорию для почтового адреса |
-| [PostalAddressList](./postaladdresslist) | Список почтовых адресов для контакта. |
-| [Url](./url) | Objects представляет URL-адрес и его категорию. |
-| [UrlCategory](./urlcategory) | Представляет категорию для URL |
-| [UrlList](./urllist) | Список URL для контакта |
-## перечисление
+| [AssociatedPerson](./associatedperson/) | Представляет лицо, связанное с контактом, например, супруг(а), партнёр или помощник. |
+| [AssociatedPersonCategory](./associatedpersoncategory/) | Представляет отношение лица, связанного с контактом, например, супруг, менеджер или пользовательский. |
+| [AssociatedPersonsList](./associatedpersonslist/) | Коллекция объектов [`AssociatedPerson`](../aspose.email.personalinfo/associatedperson/) для контакта. |
+| [Contact](./contact/) | Представляет контактную информацию о человеке: его имена, компанию, адреса, номера телефонов, адреса электронной почты и другие личные данные. |
+| [ContactPhoto](./contactphoto/) | Представляет фотографию, связанную с контактом. |
+| [CustomerEvent](./customerevent/) | Представляет личное событие контакта, например день рождения или годовщину свадьбы. |
+| [EmailAddress](./emailaddress/) | Представляет адрес электронной почты с дополнительными свойствами, такими как категория, тип маршрутизации и предпочтение. |
+| [EmailAddressCategory](./emailaddresscategory/) | Представляет категорию для адреса электронной почты, например Home, Work или Custom. |
+| [EmailAddressList](./emailaddresslist/) | Коллекция объектов [`EmailAddress`](../aspose.email.personalinfo/emailaddress/) для контакта. |
+| [EventCategory](./eventcategory/) | Представляет категорию для личного события контакта, например Birthday, Anniversary или Custom. |
+| [EventList](./eventlist/) | Коллекция объектов [`CustomerEvent`](../aspose.email.personalinfo/customerevent/) для контакта. |
+| [InstantMessengerAddress](./instantmessengeraddress/) | Представляет адрес мессенджера с свойствами категории и предпочтения. |
+| [InstantMessengerCategory](./instantmessengercategory/) | Представляет сервис адреса мессенджера, например Skype, Jabber или Custom. |
+| [InstantMessengerList](./instantmessengerlist/) | Коллекция объектов [`InstantMessengerAddress`](../aspose.email.personalinfo/instantmessengeraddress/) для контакта. |
+| [PhoneNumber](./phonenumber/) | Представляет номер телефона с дополнительными свойствами, такими как категория и предпочтение. |
+| [PhoneNumberCategory](./phonenumbercategory/) | Представляет категорию для номера телефона, например Home, Work, Mobile или Fax. |
+| [PhoneNumberList](./phonenumberlist/) | Коллекция объектов [`PhoneNumber`](../aspose.email.personalinfo/phonenumber/) для контакта. |
+| [PostalAddress](./postaladdress/) | Представляет почтовый адрес со свойствами улицы, города, штата, страны и почтового индекса. |
+| [PostalAddressCategory](./postaladdresscategory/) | Представляет категорию для почтового адреса, например Home или Work. |
+| [PostalAddressList](./postaladdresslist/) | Коллекция объектов [`PostalAddress`](../aspose.email.personalinfo/postaladdress/) для контакта. |
+| [Url](./url/) | Представляет URL с его категорией, например домашнюю страницу, блог или профиль в социальной сети. |
+| [UrlCategory](./urlcategory/) | Представляет категорию для URL, например HomePage, Blog или Custom. |
+| [UrlList](./urllist/) | Коллекция объектов [`Url`](../aspose.email.personalinfo/url/) для контакта. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [ContactLoadFormat](./contactloadformat) | Перечисляет форматы загрузки контактов |
-| [FileAsMapping](./fileasmapping) | Указывает, как создавать и повторно вычислять значение свойства dispidFileAs при изменении других свойств имени контакта. Совпадает с версией MS-OXPROPS 16.2 от 31.07.2014 |
-| [Gender](./gender) | Enum определяет пол человека |
-| [TextFormat](./textformat) | Определяет формат текста. |
+| [FileAsMapping](./fileasmapping/) | Указывает, как генерировать и пересчитывать значение свойства FileAs при изменении других свойств имени контакта. |
+| [Gender](./gender/) | Указывает пол человека. |
+| [TextFormat](./textformat/) | Указывает формат текстового содержимого, например заметок контакта. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

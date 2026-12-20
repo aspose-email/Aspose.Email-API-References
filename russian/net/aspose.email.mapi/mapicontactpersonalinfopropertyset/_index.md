@@ -1,53 +1,54 @@
 ---
-title: MapiContactPersonalInfoPropertySet
-second_title: Справочник по Aspose.Email для .NET API
-description: Указать другую дополнительную контактную информацию
+title: "Класс MapiContactPersonalInfoPropertySet"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiContactPersonalInfoPropertySet. Персональные детали контакта, такие как веб‑страницы, супруг(а), дети, хобби и заметки"
 type: docs
-weight: 18270
+weight: 17200
 url: /ru/net/aspose.email.mapi/mapicontactpersonalinfopropertyset/
 ---
 ## MapiContactPersonalInfoPropertySet class
 
-Указать другую дополнительную контактную информацию
+Личные данные контакта, такие как веб‑страницы, супруг(а), дети, хобби и заметки.
 
 ```csharp
-public sealed class MapiContactPersonalInfoPropertySet
+public sealed class MapiContactPersonalInfoPropertySet : MapiContactPropertySet
 ```
 
 ## Конструкторы
 
 | Имя | Описание |
 | --- | --- |
-| [MapiContactPersonalInfoPropertySet](mapicontactpersonalinfopropertyset#constructor)() | Инициализирует новый экземпляр[`MapiContactPersonalInfoPropertySet`](../mapicontactpersonalinfopropertyset) класс |
-| [MapiContactPersonalInfoPropertySet](mapicontactpersonalinfopropertyset#constructor_1)(MapiPropertyCollection) | Инициализирует новый экземпляр[`MapiContactPersonalInfoPropertySet`](../mapicontactpersonalinfopropertyset) класс |
+| [MapiContactPersonalInfoPropertySet](mapicontactpersonalinfopropertyset/#constructor)() | Инициализирует новый экземпляр класса `MapiContactPersonalInfoPropertySet`. |
+| [MapiContactPersonalInfoPropertySet](mapicontactpersonalinfopropertyset/#constructor_1)(MapiPropertyCollection) | Инициализирует новый экземпляр класса `MapiContactPersonalInfoPropertySet` из свойств контакта. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Account](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/account) { get; set; } | Указывает имя учетной записи контакта |
-| [BusinessHomePage](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/businesshomepage) { get; set; } | Указывает URL-адрес бизнес-веб-страницы контакта |
-| [Children](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/children) { get; set; } | Содержит список имен детей. |
-| [ComputerNetworkName](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/computernetworkname) { get; set; } | Указывает имя сети , к которой подключен компьютер контакта |
-| [CustomerId](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/customerid) { get; set; } | Указывает идентификатор клиента контакта |
-| [FreeBusyLocation](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/freebusylocation) { get; set; } | Указывает URL-адрес, по которому клиент может получить информацию о занятости для контакта в виде файла iCal |
-| [FtpSite](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/ftpsite) { get; set; } | Указывает адрес протокола передачи файлов (FTP) контакта |
-| [Gender](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/gender) { get; set; } | Указывает пол контакта |
-| [GovernmentIdNumber](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/governmentidnumber) { get; set; } | Указывает государственный идентификационный номер контакта |
-| [Hobbies](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/hobbies) { get; set; } | Указывает увлечения контакта |
-| [Html](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/html) { get; set; } | Указывает корпоративную веб-страницу контакта URL |
-| [InstantMessagingAddress](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/instantmessagingaddress) { get; set; } | Указывает адрес контакта для обмена мгновенными сообщениями |
-| [Language](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/language) { get; set; } | Указывает язык , который использует контакт |
-| [Location](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/location) { get; set; } | Указывает расположение контакта |
-| [Notes](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/notes) { get; set; } | Указывает дополнительные примечания |
-| [OrganizationalIdNumber](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/organizationalidnumber) { get; set; } | Указывает идентификационный номер организации для контакта |
-| [PersonalHomePage](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/personalhomepage) { get; set; } | Указывает личную веб-страницу контакта URL |
-| [ReferredByName](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/referredbyname) { get; set; } | Указывает имя человека , который направил этот контакт пользователю |
-| [SpouseName](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/spousename) { get; set; } | Указывает имя супруга/партнера контакта |
+| [Account](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/account/) { get; set; } | Получает или задает имя учетной записи контакта. |
+| [BusinessHomePage](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/businesshomepage/) { get; set; } | Получает или задает URL бизнес‑веб‑страницы. |
+| [Children](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/children/) { get; set; } | Получает или задает имена детей контакта. |
+| [ComputerNetworkName](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/computernetworkname/) { get; set; } | Получает или задает название сети, к которой подключён компьютер контакта. |
+| [CustomerId](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/customerid/) { get; set; } | Получает или задает идентификатор клиента контакта. |
+| [FreeBusyLocation](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/freebusylocation/) { get; set; } | Получает или задает URL, по которому можно получить информацию о занятости контакта в виде файла iCalendar. |
+| [FtpSite](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/ftpsite/) { get; set; } | Получает или задает FTP‑URL контакта. |
+| [Gender](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/gender/) { get; set; } | Получает или задает пол контакта. |
+| [GovernmentIdNumber](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/governmentidnumber/) { get; set; } | Получает или задает государственный идентификационный номер контакта. |
+| [Hobbies](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/hobbies/) { get; set; } | Получает или задает хобби контакта. |
+| [Html](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/html/) { get; set; } | Получает или задает URL бизнес‑веб‑страницы контакта, хранящийся в свойстве `PidLidHtml`. |
+| [InstantMessagingAddress](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/instantmessagingaddress/) { get; set; } | Получает или задает адрес мгновенных сообщений контакта. |
+| [Language](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/language/) { get; set; } | Получает или задает язык, используемый контактом. |
+| [Location](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/location/) { get; set; } | Получает или задает местоположение контакта. |
+| [Notes](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/notes/) { get; set; } | Получает или задает дополнительные заметки о контакте. |
+| [OrganizationalIdNumber](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/organizationalidnumber/) { get; set; } | Получает или задает организационный идентификационный номер контакта. |
+| [PersonalHomePage](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/personalhomepage/) { get; set; } | Получает или задает URL личной веб‑страницы. |
+| [ReferredByName](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/referredbyname/) { get; set; } | Получает или задает имя лица, которое порекомендовало контакт пользователю. |
+| [SpouseName](../../aspose.email.mapi/mapicontactpersonalinfopropertyset/spousename/) { get; set; } | Получает или задает имя супруга(и) или партнёра контакта. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+* class [MapiContactPropertySet](../mapicontactpropertyset/)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

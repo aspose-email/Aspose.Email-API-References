@@ -1,14 +1,14 @@
 ---
-title: GetContents
-second_title: Справочник по Aspose.Email для .NET API
-description: Получить коллекцию сообщений.
+title: "FolderInfo.GetContents"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод FolderInfo. Получает информацию о сообщениях в папке, при необходимости читая повреждённый список сообщений"
 type: docs
 weight: 280
 url: /ru/net/aspose.email.storage.pst/folderinfo/getcontents/
 ---
-## GetContents(bool) {#getcontents_3}
+## GetContents(bool) {#getcontents_4}
 
-Получить коллекцию сообщений.
+Получает информацию о сообщениях в папке, при необходимости читая повреждённый список сообщений.
 
 ```csharp
 public MessageInfoCollection GetContents(bool tryToReadCorruptedContents)
@@ -16,24 +16,24 @@ public MessageInfoCollection GetContents(bool tryToReadCorruptedContents)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tryToReadCorruptedContents | Boolean | Если значение этого параметра равно true, метод попытается прочитать содержимое, даже если файл поврежден. Это значение можно использовать, если метод GetContents() выдает исключение о повреждении файла. Если значение этого параметра равно false, метод работает так же, как и метод GetContents() без параметров. |
+| tryToReadCorruptedContents | Boolean | `true` — попытаться прочитать список сообщений, даже если его части повреждены; используйте, когда `GetContents()` не удаётся из‑за повреждённого файла. `false` даёт тот же результат, что и `GetContents()`. |
 
 ### Возвращаемое значение
 
-Коллекция MessageInfo.
+Информация о сообщениях. Используйте `PersonalStorage.ExtractMessage` для загрузки полного сообщения.
 
-### Смотрите также
+### См. также
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [FolderInfo](../../folderinfo)
-* пространство имен [Aspose.Email.Storage.Pst](../../folderinfo)
-* сборка [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetContents() {#getcontents}
 
-Получить коллекцию сообщений.
+Получает информацию обо всех сообщениях в папке.
 
 ```csharp
 public MessageInfoCollection GetContents()
@@ -41,20 +41,24 @@ public MessageInfoCollection GetContents()
 
 ### Возвращаемое значение
 
-Коллекция MessageInfo.
+Информация о сообщениях. Используйте `PersonalStorage.ExtractMessage` для загрузки полного сообщения.
 
-### Смотрите также
+## Замечания
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [FolderInfo](../../folderinfo)
-* пространство имен [Aspose.Email.Storage.Pst](../../folderinfo)
-* сборка [Aspose.Email](../../../)
+Весь список читается в память. Для большой папки `EnumerateMessages` читает сообщения по одному.
+
+### См. также
+
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetContents(MessageKind) {#getcontents_1}
 
-Получить коллекцию сообщений.
+Получает информацию о сообщениях указанного типа.
 
 ```csharp
 public MessageInfoCollection GetContents(MessageKind kind)
@@ -62,25 +66,25 @@ public MessageInfoCollection GetContents(MessageKind kind)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| kind | MessageKind | Вид сообщения. |
+| kind | MessageKind | Обычные сообщения, элементы связанной с папкой информации (FAI) или оба типа. |
 
 ### Возвращаемое значение
 
-Коллекция MessageInfo.
+Информация о сообщениях. Используйте `PersonalStorage.ExtractMessage` для загрузки полного сообщения.
 
-### Смотрите также
+### См. также
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* enum [MessageKind](../../messagekind)
-* class [FolderInfo](../../folderinfo)
-* пространство имен [Aspose.Email.Storage.Pst](../../folderinfo)
-* сборка [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* enum [MessageKind](../../messagekind/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetContents(MailQuery) {#getcontents_2}
 
-Получить коллекцию сообщений.
+Получает информацию о сообщениях, соответствующих запросу.
 
 ```csharp
 public MessageInfoCollection GetContents(MailQuery query)
@@ -88,25 +92,64 @@ public MessageInfoCollection GetContents(MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет поисковый запрос. |
+| query | MailQuery | Запрос поиска, построенный с помощью [`PersonalStorageQueryBuilder`](../../personalstoragequerybuilder/). |
 
 ### Возвращаемое значение
 
-Коллекция MessageInfo.
+Информация о сообщениях. Используйте `PersonalStorage.ExtractMessage` для загрузки полного сообщения.
 
-### Смотрите также
+### См. также
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* class [FolderInfo](../../folderinfo)
-* пространство имен [Aspose.Email.Storage.Pst](../../folderinfo)
-* сборка [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetContents(int, int) {#getcontents_4}
+## GetContents(MailQuery, int, int) {#getcontents_3}
 
-Получает коллекцию сообщений.
+Получает информацию о диапазоне сообщений, соответствующих запросу.
+
+```csharp
+public MessageInfoCollection GetContents(MailQuery query, int startIndex, int count)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| query | MailQuery | Запрос поиска, построенный с помощью [`PersonalStorageQueryBuilder`](../../personalstoragequerybuilder/). |
+| startIndex | Int32 | Нулевой индекс первого сообщения для возврата. |
+| количество | Int32 | Максимальное количество сообщений для возврата. |
+
+### Возвращаемое значение
+
+Информация о сообщениях. Используйте `PersonalStorage.ExtractMessage` для загрузки полного сообщения.
+
+### Исключения
+
+| исключение | условие |
+| --- | --- |
+| ArgumentOutOfRangeException | *startIndex* меньше 0. |
+| ArgumentOutOfRangeException | *startIndex* больше либо равен количеству сообщений в папке, что включает любой начальный индекс в пустой папке. |
+
+## Замечания
+
+Если *count* отрицательно или больше количества оставшихся сообщений, возвращаются все оставшиеся сообщения.
+
+### См. также
+
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## GetContents(int, int) {#getcontents_5}
+
+Получает информацию о диапазоне сообщений в папке.
 
 ```csharp
 public MessageInfoCollection GetContents(int startIndex, int count)
@@ -114,29 +157,29 @@ public MessageInfoCollection GetContents(int startIndex, int count)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startIndex | Int32 | Индекс начального сообщения. |
-| count | Int32 | Количество сообщений, которые будут получены. |
+| startIndex | Int32 | Нулевой индекс первого сообщения для возврата. |
+| количество | Int32 | Максимальное количество сообщений для возврата. |
 
 ### Возвращаемое значение
 
-Коллекция MessageInfo.
+Информация о сообщениях. Используйте `PersonalStorage.ExtractMessage` для загрузки полного сообщения.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentOutOfRangeException | бросает, если startIndex меньше 0. |
-| ArgumentOutOfRangeException | бросает, если startIndex больше или равен общему количеству сообщений, содержащихся в этой папке. |
+| ArgumentOutOfRangeException | *startIndex* меньше 0. |
+| ArgumentOutOfRangeException | *startIndex* больше либо равен количеству сообщений в папке, что включает любой начальный индекс в пустой папке. |
 
-### Примечания
+## Замечания
 
-Если параметр count меньше 0 или больше количества оставшихся сообщений, то будет возвращено количество оставшихся сообщений.
+Если *count* отрицательно или больше количества оставшихся сообщений, возвращаются все оставшиеся сообщения.
 
-### Смотрите также
+### См. также
 
-* class [MessageInfoCollection](../../messageinfocollection)
-* class [FolderInfo](../../folderinfo)
-* пространство имен [Aspose.Email.Storage.Pst](../../folderinfo)
-* сборка [Aspose.Email](../../../)
+* class [MessageInfoCollection](../../messageinfocollection/)
+* class [FolderInfo](../)
+* namespace [Aspose.Email.Storage.Pst](../../folderinfo/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

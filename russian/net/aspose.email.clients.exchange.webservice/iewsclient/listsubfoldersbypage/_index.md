@@ -1,14 +1,14 @@
 ---
-title: ListSubFoldersByPage
-second_title: Справочник по Aspose.Email для .NET API
-description: Ищет указанную папку в заданной родительской папке с paging Метод поддерживает paging.
+title: "IEWSClient.ListSubFoldersByPage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Ищет указанную папку в заданной родительской папке с поддержкой постраничного вывода. Метод поддерживает постраничный вывод."
 type: docs
 weight: 1190
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/listsubfoldersbypage/
 ---
 ## ListSubFoldersByPage(string, PageInfo) {#listsubfoldersbypage}
 
-Ищет указанную папку в заданной родительской папке с paging Метод поддерживает paging.
+Ищет указанную папку в заданной родительской папке с постраничным выводом. Метод поддерживает постраничный вывод.
 
 ```csharp
 public ExchangeFolderPageInfo ListSubFoldersByPage(string parentFolderUri, PageInfo page)
@@ -17,25 +17,25 @@ public ExchangeFolderPageInfo ListSubFoldersByPage(string parentFolderUri, PageI
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | parentFolderUri | String | URI родительской папки |
-| page | PageInfo | Информация о странице |
+| страница | PageInfo | Информация о странице |
 
 ### Возвращаемое значение
 
-А[`ExchangeFolderPageInfo`](../../../aspose.email.clients.exchange/exchangefolderpageinfo) содержащий найденную папку, если указано имя папки; в противном случае возвращает все подпапки
+Объект [`ExchangeFolderPageInfo`](../../../aspose.email.clients.exchange/exchangefolderpageinfo/), содержащий найденную папку, если указано имя папки; в противном случае возвращает все подпапки.
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderPageInfo](../../../aspose.email.clients.exchange/exchangefolderpageinfo)
-* class [PageInfo](../../../aspose.email.clients/pageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderPageInfo](../../../aspose.email.clients.exchange/exchangefolderpageinfo/)
+* class [PageInfo](../../../aspose.email.clients/pageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListSubFoldersByPage(string, int) {#listsubfoldersbypage_1}
 
-Ищет указанную папку в заданной родительской папке с paging Метод поддерживает пейджинг. Вызывает в первый раз в цикле подкачки.
+Ищет указанную папку в заданной родительской папке с постраничным выводом. Метод поддерживает постраничный вывод. Вызывается впервые в цикле постраничного вывода.
 
 ```csharp
 public ExchangeFolderPageInfo ListSubFoldersByPage(string parentFolderUri, int itemsPerPage)
@@ -48,20 +48,20 @@ public ExchangeFolderPageInfo ListSubFoldersByPage(string parentFolderUri, int i
 
 ### Возвращаемое значение
 
-А[`ExchangeFolderPageInfo`](../../../aspose.email.clients.exchange/exchangefolderpageinfo) содержащий найденную папку, если указано имя папки; в противном случае возвращает все подпапки
+Объект [`ExchangeFolderPageInfo`](../../../aspose.email.clients.exchange/exchangefolderpageinfo/), содержащий найденную папку, если указано имя папки; в противном случае возвращает все подпапки.
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderPageInfo](../../../aspose.email.clients.exchange/exchangefolderpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderPageInfo](../../../aspose.email.clients.exchange/exchangefolderpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListSubFoldersByPage(string, int, int) {#listsubfoldersbypage_2}
 
-Ищет указанную папку в заданной родительской папке с paging Метод поддерживает paging.
+Ищет указанную папку в заданной родительской папке с постраничным выводом. Метод поддерживает постраничный вывод.
 
 ```csharp
 public ExchangeFolderPageInfo ListSubFoldersByPage(string parentFolderUri, int itemsPerPage, 
@@ -72,17 +72,17 @@ public ExchangeFolderPageInfo ListSubFoldersByPage(string parentFolderUri, int i
 | --- | --- | --- |
 | parentFolderUri | String | URI родительской папки |
 | itemsPerPage | Int32 | Количество папок на странице |
-| pageOffset | Int32 | Смещение следующего элемента в поле зрения |
+| pageOffset | Int32 | Смещение следующего элемента в представлении |
 
 ### Возвращаемое значение
 
-А[`ExchangeFolderPageInfo`](../../../aspose.email.clients.exchange/exchangefolderpageinfo) содержащий найденную папку, если указано имя папки; в противном случае возвращает все подпапки
+Объект [`ExchangeFolderPageInfo`](../../../aspose.email.clients.exchange/exchangefolderpageinfo/), содержащий найденную папку, если указано имя папки; в противном случае возвращает все подпапки.
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderPageInfo](../../../aspose.email.clients.exchange/exchangefolderpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderPageInfo](../../../aspose.email.clients.exchange/exchangefolderpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

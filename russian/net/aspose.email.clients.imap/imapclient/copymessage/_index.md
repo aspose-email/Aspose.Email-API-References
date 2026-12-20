@@ -1,9 +1,9 @@
 ---
-title: CopyMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Копирует сообщение
+title: "ImapClient.CopyMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Копирует сообщение"
 type: docs
-weight: 480
+weight: 490
 url: /ru/net/aspose.email.clients.imap/imapclient/copymessage/
 ---
 ## CopyMessage(IConnection, int, string) {#copymessage}
@@ -17,19 +17,19 @@ public string CopyMessage(IConnection connection, int sequenceNumber, string fol
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null Подробнее читайте https://tools.ietf.org/html/rfc4315
+Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null. Пожалуйста, читайте подробнее https://tools.ietf.org/html/rfc4315
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -45,18 +45,18 @@ public string CopyMessage(IConnection connection, string uniqueId, string folder
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | UID сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null Подробнее читайте https://tools.ietf.org/html/rfc4315
+Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null. Пожалуйста, читайте подробнее https://tools.ietf.org/html/rfc4315
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -70,18 +70,18 @@ public string CopyMessage(int sequenceNumber, string folderName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null Подробнее читайте https://tools.ietf.org/html/rfc4315
+Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null. Пожалуйста, читайте подробнее https://tools.ietf.org/html/rfc4315
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,16 +96,16 @@ public string CopyMessage(string uniqueId, string folderName)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | UID сообщения |
-| folderName | String | Имя папки, куда должно быть скопировано сообщение |
+| folderName | String | Имя папки, в которую будет скопировано сообщение |
 
 ### Возвращаемое значение
 
-Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null Подробнее читайте https://tools.ietf.org/html/rfc4315
+Если сервер поддерживает расширение UIDPLUS, возвращает уникальный идентификатор скопированного сообщения, иначе возвращает null. Пожалуйста, читайте подробнее https://tools.ietf.org/html/rfc4315
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

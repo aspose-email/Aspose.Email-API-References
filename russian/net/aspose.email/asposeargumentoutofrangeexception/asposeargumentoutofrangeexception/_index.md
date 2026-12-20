@@ -1,30 +1,30 @@
 ---
-title: AsposeArgumentOutOfRangeException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeArgumentOutOfRangeExceptionaspose.email/asposeargumentoutofrangeexception класс.
+title: "AsposeArgumentOutOfRangeException.AsposeArgumentOutOfRangeException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeArgumentOutOfRangeException. Инициализирует новый экземпляр класса AsposeArgumentOutOfRangeException"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposeargumentoutofrangeexception/asposeargumentoutofrangeexception/
 ---
 ## AsposeArgumentOutOfRangeException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../../asposeargumentoutofrangeexception) класс.
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../).
 
 ```csharp
 public AsposeArgumentOutOfRangeException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentOutOfRangeException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeArgumentOutOfRangeException(string message)
@@ -34,17 +34,17 @@ public AsposeArgumentOutOfRangeException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentOutOfRangeException(string, params object[]) {#constructor_5}
 
-Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../) с сообщением об ошибке, построенным из составной строки формата.
 
 ```csharp
 public AsposeArgumentOutOfRangeException(string format, params object[] parameters)
@@ -52,34 +52,41 @@ public AsposeArgumentOutOfRangeException(string format, params object[] paramete
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameters | Object[] | Параметры формата |
+| формат | String | Составная строка формата, как для `String.Format`. |
+| parameters | Object[] | Объекты, вставляемые в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentOutOfRangeException(string, int) {#constructor_3}
 
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../) с сообщением об ошибке, построенным из строки формата с одним аргументом.
+
 ```csharp
 public AsposeArgumentOutOfRangeException(string format, int parameter)
 ```
 
-### Смотрите также
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| формат | String | Составная строка формата с одним заполнителем, `{0}`. |
+| параметр | Int32 | Значение, вставляемое в *format*. |
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+### См. также
+
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentOutOfRangeException(string, Exception) {#constructor_4}
 
-Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeArgumentOutOfRangeException(string message, Exception innerException)
@@ -87,18 +94,20 @@ public AsposeArgumentOutOfRangeException(string message, Exception innerExceptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentOutOfRangeException(string, string) {#constructor_6}
+
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../) с сообщением об ошибке, построенным из строки формата с одним аргументом.
 
 ```csharp
 public AsposeArgumentOutOfRangeException(string message, string paramName)
@@ -106,20 +115,20 @@ public AsposeArgumentOutOfRangeException(string message, string paramName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String |  |
-| paramName | String |  |
+| message | String | Составная строка формата с одним заполнителем, `{0}`. |
+| paramName | String | Значение, вставляемое в *message*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentOutOfRangeException(Exception) {#constructor_1}
 
-Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../../asposeargumentoutofrangeexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeArgumentOutOfRangeException`](../) со ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeArgumentOutOfRangeException(Exception innerException)
@@ -127,12 +136,12 @@ public AsposeArgumentOutOfRangeException(Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentOutOfRangeException](../../asposeargumentoutofrangeexception)
-* пространство имен [Aspose.Email](../../asposeargumentoutofrangeexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentOutOfRangeException](../)
+* namespace [Aspose.Email](../../asposeargumentoutofrangeexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: ImapIdentificationInfo
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет собой класс-контейнер с идентификационной информацией для обмена между почтовым клиентом и сервером. Подробнее rfc2971 https//tools.ietf.org/html/rfc2971
+title: "Класс ImapIdentificationInfo"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Clients.Imap.ImapIdentificationInfo. Представляет контейнер класса с информацией идентификации для обмена между почтовым клиентом и сервером. Пожалуйста, ознакомьтесь с rfc2971 https//tools.ietf.org/html/rfc2971"
 type: docs
-weight: 16320
+weight: 15130
 url: /ru/net/aspose.email.clients.imap/imapidentificationinfo/
 ---
 ## ImapIdentificationInfo class
 
-Представляет собой класс-контейнер с идентификационной информацией для обмена между почтовым клиентом и сервером. Подробнее rfc2971 https://tools.ietf.org/html/rfc2971
+Представляет контейнер‑класс с идентификационной информацией для обмена между почтовым клиентом и сервером. Пожалуйста, прочитайте подробнее rfc2971 https://tools.ietf.org/html/rfc2971
 
 ```csharp
 public class ImapIdentificationInfo
@@ -18,34 +18,34 @@ public class ImapIdentificationInfo
 
 | Имя | Описание |
 | --- | --- |
-| [ImapIdentificationInfo](imapidentificationinfo)() | Конструктор по умолчанию. |
+| [ImapIdentificationInfo](imapidentificationinfo/)() | Конструктор по умолчанию. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| static [DefaultValue](../../aspose.email.clients.imap/imapidentificationinfo/defaultvalue) { get; } | Значение по умолчанию |
-| [Address](../../aspose.email.clients.imap/imapidentificationinfo/address) { get; set; } | Почтовый адрес контактного лица/поставщика |
-| [Arguments](../../aspose.email.clients.imap/imapidentificationinfo/arguments) { get; set; } | Аргументы, указанные в командной строке, если таковые имеются. |
-| [Command](../../aspose.email.clients.imap/imapidentificationinfo/command) { get; set; } | Команда, используемая для запуска программы |
-| [Date](../../aspose.email.clients.imap/imapidentificationinfo/date) { get; set; } | Дата выпуска программы, указанная как дата-время в IMAP4rev1 |
-| [Environment](../../aspose.email.clients.imap/imapidentificationinfo/environment) { get; set; } | Описание среды, т. е. переменные среды UNIX или параметры реестра Windows |
-| [Name](../../aspose.email.clients.imap/imapidentificationinfo/name) { get; set; } | Название программы |
-| [Os](../../aspose.email.clients.imap/imapidentificationinfo/os) { get; set; } | Название операционной системы |
-| [OsVersion](../../aspose.email.clients.imap/imapidentificationinfo/osversion) { get; set; } | Версия операционной системы |
-| [SupportUrl](../../aspose.email.clients.imap/imapidentificationinfo/supporturl) { get; set; } | URL-адрес для связи со службой поддержки |
-| [Vendor](../../aspose.email.clients.imap/imapidentificationinfo/vendor) { get; set; } | Поставщик клиентского сервера |
-| [Version](../../aspose.email.clients.imap/imapidentificationinfo/version) { get; set; } | Номер версии программы |
+| static [DefaultValue](../../aspose.email.clients.imap/imapidentificationinfo/defaultvalue/) { get; } | Значение по умолчанию |
+| [Address](../../aspose.email.clients.imap/imapidentificationinfo/address/) { get; set; } | Почтовый адрес контакта/поставщика |
+| [Arguments](../../aspose.email.clients.imap/imapidentificationinfo/arguments/) { get; set; } | Аргументы, переданные в командной строке, если есть. |
+| [Command](../../aspose.email.clients.imap/imapidentificationinfo/command/) { get; set; } | Команда, используемая для запуска программы |
+| [Date](../../aspose.email.clients.imap/imapidentificationinfo/date/) { get; set; } | Дата выпуска программы, указана как дата‑время в IMAP4rev1 |
+| [Environment](../../aspose.email.clients.imap/imapidentificationinfo/environment/) { get; set; } | Описание среды, т.е. переменные окружения UNIX или параметры реестра Windows |
+| [Name](../../aspose.email.clients.imap/imapidentificationinfo/name/) { get; set; } | Имя программы |
+| [Os](../../aspose.email.clients.imap/imapidentificationinfo/os/) { get; set; } | Имя операционной системы |
+| [OsVersion](../../aspose.email.clients.imap/imapidentificationinfo/osversion/) { get; set; } | Версия операционной системы |
+| [SupportUrl](../../aspose.email.clients.imap/imapidentificationinfo/supporturl/) { get; set; } | URL для связи со службой поддержки |
+| [Vendor](../../aspose.email.clients.imap/imapidentificationinfo/vendor/) { get; set; } | Поставщик клиентского сервера |
+| [Version](../../aspose.email.clients.imap/imapidentificationinfo/version/) { get; set; } | Номер версии программы |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [ToString](../../aspose.email.clients.imap/imapidentificationinfo/tostring)() | Возвращает строку, представляющую текущий объект. |
+| override [ToString](../../aspose.email.clients.imap/imapidentificationinfo/tostring/)() | Возвращает строку, представляющую текущий объект. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Imap](../../aspose.email.clients.imap)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Imap](../../aspose.email.clients.imap/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

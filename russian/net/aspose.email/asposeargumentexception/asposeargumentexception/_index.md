@@ -1,30 +1,30 @@
 ---
-title: AsposeArgumentException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeArgumentExceptionaspose.email/asposeargumentexception класс.
+title: "AsposeArgumentException.AsposeArgumentException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeArgumentException. Инициализирует новый экземпляр класса AsposeArgumentException."
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposeargumentexception/asposeargumentexception/
 ---
 ## AsposeArgumentException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeArgumentException`](../../asposeargumentexception) класс.
+Инициализирует новый экземпляр класса [`AsposeArgumentException`](../).
 
 ```csharp
 public AsposeArgumentException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* пространство имен [Aspose.Email](../../asposeargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeArgumentException`](../../asposeargumentexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeArgumentException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeArgumentException(string message)
@@ -34,17 +34,17 @@ public AsposeArgumentException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* пространство имен [Aspose.Email](../../asposeargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string, string) {#constructor_5}
 
-Инициализирует новый экземпляр[`AsposeArgumentException`](../../asposeargumentexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeArgumentException`](../) с сообщением об ошибке, сформированным из форматной строки с одним аргументом.
 
 ```csharp
 public AsposeArgumentException(string format, string parameter)
@@ -52,20 +52,20 @@ public AsposeArgumentException(string format, string parameter)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameter | String |  |
+| формат | String | Составная строка формата с одним заполнителем, `{0}`. |
+| параметр | String | Значение, вставляемое в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* пространство имен [Aspose.Email](../../asposeargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string, params object[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`AsposeArgumentException`](../../asposeargumentexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeArgumentException`](../) с сообщением об ошибке, сформированным из составной форматной строки.
 
 ```csharp
 public AsposeArgumentException(string format, params object[] parameters)
@@ -73,20 +73,20 @@ public AsposeArgumentException(string format, params object[] parameters)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameters | Object[] | Параметры формата |
+| формат | String | Составная строка формата, как для `String.Format`. |
+| parameters | Object[] | Объекты, вставляемые в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* пространство имен [Aspose.Email](../../asposeargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(string, Exception) {#constructor_3}
 
-Инициализирует новый экземпляр[`AsposeArgumentException`](../../asposeargumentexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeArgumentException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeArgumentException(string message, Exception innerException)
@@ -94,20 +94,20 @@ public AsposeArgumentException(string message, Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* пространство имен [Aspose.Email](../../asposeargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeArgumentException(Exception) {#constructor_1}
 
-Инициализирует новый экземпляр[`AsposeArgumentException`](../../asposeargumentexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeArgumentException`](../) со ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeArgumentException(Exception innerException)
@@ -115,12 +115,12 @@ public AsposeArgumentException(Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeArgumentException](../../asposeargumentexception)
-* пространство имен [Aspose.Email](../../asposeargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeArgumentException](../)
+* namespace [Aspose.Email](../../asposeargumentexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

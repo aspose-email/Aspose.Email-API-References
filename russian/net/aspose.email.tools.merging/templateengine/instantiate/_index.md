@@ -1,14 +1,14 @@
 ---
-title: Instantiate
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает экземпляр шаблона с DataTable в качестве источника данных.
+title: "TemplateEngine.Instantiate"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод TemplateEngine. Создаёт экземпляр шаблона с DataTable в качестве источника данных"
 type: docs
-weight: 20
+weight: 30
 url: /ru/net/aspose.email.tools.merging/templateengine/instantiate/
 ---
 ## Instantiate(DataTable, IColumnMappingCollection) {#instantiate_3}
 
-Создает экземпляр шаблона с DataTable в качестве источника данных.
+Создаёт экземпляр шаблона с DataTable в качестве источника данных.
 
 ```csharp
 public MailMessageCollection Instantiate(DataTable table, IColumnMappingCollection mappings)
@@ -16,25 +16,25 @@ public MailMessageCollection Instantiate(DataTable table, IColumnMappingCollecti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| table | DataTable | DataTable, который содержит исходные данные для создания экземпляра шаблона. |
-| mappings | IColumnMappingCollection | Коллекция IColumnMappingCollection, представляющая сопоставление между исходным столбцом в DataTable и целевым полем в шаблоне. |
+| table | DataTable | DataTable, содержащий исходные данные для создания шаблона. |
+| соответствия | IColumnMappingCollection | IColumnMappingCollection, представляющий сопоставление между исходным столбцом в DataTable и целевым полем в шаблоне |
 
 ### Возвращаемое значение
 
-Коллекция MailMessageCollection, созданная шаблоном и источником данных.
+MailMessageCollection, сгенерированная шаблоном и источником данных.
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* пространство имен [Aspose.Email.Tools.Merging](../../templateengine)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Instantiate(DataTable) {#instantiate_2}
 
-Создает экземпляр шаблона с DataTable в качестве источника данных.
+Создаёт экземпляр шаблона с DataTable в качестве источника данных.
 
 ```csharp
 public MailMessageCollection Instantiate(DataTable table)
@@ -42,24 +42,24 @@ public MailMessageCollection Instantiate(DataTable table)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| table | DataTable | DataTable, который содержит исходные данные для создания экземпляра шаблона. |
+| table | DataTable | DataTable, содержащий исходные данные для создания шаблона. |
 
 ### Возвращаемое значение
 
-Коллекция MailMessageCollection, созданная шаблоном и источником данных.
+MailMessageCollection, сгенерированная шаблоном и источником данных.
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* пространство имен [Aspose.Email.Tools.Merging](../../templateengine)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Instantiate(DataRowCollection, IColumnMappingCollection) {#instantiate_1}
 
-Создает экземпляр шаблона с DataRowCollection в качестве источника данных.
+Создаёт экземпляр шаблона с DataRowCollection в качестве источника данных.
 
 ```csharp
 public MailMessageCollection Instantiate(DataRowCollection rows, IColumnMappingCollection mappings)
@@ -67,25 +67,25 @@ public MailMessageCollection Instantiate(DataRowCollection rows, IColumnMappingC
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rows | DataRowCollection | Коллекция DataRowCollection, содержащая исходные данные для создания экземпляра шаблона. |
-| mappings | IColumnMappingCollection | Коллекция IColumnMappingCollection, представляющая сопоставление между исходным столбцом в источнике данных и целевым полем в шаблоне. |
+| строки | DataRowCollection | DataRowCollection, содержащий исходные данные для создания шаблона. |
+| соответствия | IColumnMappingCollection | IColumnMappingCollection, представляющий сопоставление между исходным столбцом в источнике данных и целевым полем в шаблоне. |
 
 ### Возвращаемое значение
 
-Коллекция MailMessageCollection, созданная шаблоном и источником данных.
+MailMessageCollection, сгенерированная шаблоном и источником данных.
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* пространство имен [Aspose.Email.Tools.Merging](../../templateengine)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Instantiate(DataRowCollection) {#instantiate}
 
-Создает экземпляр шаблона с DataRowCollection в качестве источника данных.
+Создаёт экземпляр шаблона с DataRowCollection в качестве источника данных.
 
 ```csharp
 public MailMessageCollection Instantiate(DataRowCollection rows)
@@ -93,24 +93,24 @@ public MailMessageCollection Instantiate(DataRowCollection rows)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rows | DataRowCollection | Коллекция DataRowCollection, содержащая исходные данные для создания экземпляра шаблона. |
+| строки | DataRowCollection | DataRowCollection, содержащий исходные данные для создания шаблона. |
 
 ### Возвращаемое значение
 
-Коллекция MailMessageCollection, созданная шаблоном и источником данных.
+MailMessageCollection, сгенерированная шаблоном и источником данных.
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* пространство имен [Aspose.Email.Tools.Merging](../../templateengine)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Instantiate(IDataReader) {#instantiate_4}
 
-Создает экземпляр шаблона с IDataReader в качестве источника данных.
+Создаёт экземпляр шаблона с IDataReader в качестве источника данных.
 
 ```csharp
 public MailMessageCollection Instantiate(IDataReader reader)
@@ -118,17 +118,17 @@ public MailMessageCollection Instantiate(IDataReader reader)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| reader | IDataReader | IDataReader, который предоставит исходные данные для создания экземпляра шаблона. |
+| чтение | IDataReader | IDataReader, который будет предоставлять исходные данные для создания шаблона. |
 
 ### Возвращаемое значение
 
-Коллекция MailMessageCollection, созданная шаблоном и источником данных.
+MailMessageCollection, сгенерированная шаблоном и источником данных.
 
-### Смотрите также
+### См. также
 
-* class [MailMessageCollection](../../../aspose.email/mailmessagecollection)
-* class [TemplateEngine](../../templateengine)
-* пространство имен [Aspose.Email.Tools.Merging](../../templateengine)
-* сборка [Aspose.Email](../../../)
+* class [MailMessageCollection](../../../aspose.email/mailmessagecollection/)
+* class [TemplateEngine](../)
+* namespace [Aspose.Email.Tools.Merging](../../templateengine/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

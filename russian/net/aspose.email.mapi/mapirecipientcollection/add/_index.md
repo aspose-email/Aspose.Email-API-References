@@ -1,84 +1,94 @@
 ---
-title: Add
-second_title: Справочник по Aspose.Email для .NET API
-description: Добавляет нового получателя.
+title: "MapiRecipientCollection.Add"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MapiRecipientCollection. Добавляет получателя."
 type: docs
 weight: 20
 url: /ru/net/aspose.email.mapi/mapirecipientcollection/add/
 ---
-## Add(string, string, MapiRecipientType) {#add_2}
+## Add(string, string, MapiRecipientType) {#add}
 
-Добавляет нового получателя.
+Добавляет получателя.
 
 ```csharp
-public void Add(string address, string displayName, MapiRecipientType recipientType)
+public MapiRecipient Add(string address, string displayName, MapiRecipientType recipientType)
 ```
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес получателя. |
-| displayName | String | Отображаемое имя получателя. |
-| recipientType | MapiRecipientType | Тип получателя. |
+| address | String | Электронный адрес. |
+| displayName | String | Отображаемое имя. |
+| recipientType | MapiRecipientType | Тип: To, CC или BCC. |
+
+### Возвращаемое значение
+
+Новый [`MapiRecipient`](../../mapirecipient/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | бросает, если адрес получателя нулевой или пустой. |
-| ArgumentException | бросает, если адрес получателя не находится в распознанном формате. |
+| ArgumentNullException | *address* равен `null` или пустой. |
+| ArgumentException | *address* недействителен. |
 
-### Примечания
+## Замечания
 
-При добавлении нового получателя значение либо MapiMessage.DisplayTo, либо MapiMessage.DisplayBcc, либо MapiMessage.DisplayCC также обновляется в зависимости от типа получателя.
+Добавление получателя также обновляет [`DisplayTo`](../../mapimessage/displayto/), [`DisplayCc`](../../mapimessage/displaycc/) или [`DisplayBcc`](../../mapimessage/displaybcc/) сообщения в зависимости от типа получателя.
 
-### Смотрите также
+### См. также
 
-* enum [MapiRecipientType](../../mapirecipienttype)
-* class [MapiRecipientCollection](../../mapirecipientcollection)
-* пространство имен [Aspose.Email.Mapi](../../mapirecipientcollection)
-* сборка [Aspose.Email](../../../)
+* class [MapiRecipient](../../mapirecipient/)
+* enum [MapiRecipientType](../../mapirecipienttype/)
+* class [MapiRecipientCollection](../)
+* namespace [Aspose.Email.Mapi](../../mapirecipientcollection/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## Add(string, string, string, MapiRecipientType) {#add_3}
+## Add(string, string, string, MapiRecipientType) {#add_1}
 
-Добавляет нового получателя.
+Добавляет получателя с адресом указанного типа.
 
 ```csharp
-public void Add(string address, string addressType, string displayName, 
+public MapiRecipient Add(string address, string addressType, string displayName, 
     MapiRecipientType recipientType)
 ```
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес получателя. |
-| addressType | String | Тип адреса. |
-| displayName | String | Отображаемое имя получателя. |
-| recipientType | MapiRecipientType | Тип получателя. |
+| address | String | Адрес. |
+| addressType | String | Тип адреса, например `SMTP` или `EX`. |
+| displayName | String | Отображаемое имя. |
+| recipientType | MapiRecipientType | Тип: To, CC или BCC. |
+
+### Возвращаемое значение
+
+Новый [`MapiRecipient`](../../mapirecipient/).
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | бросает, если адрес получателя нулевой или пустой. |
-| ArgumentException | бросает, если адрес получателя не находится в распознанном формате. |
+| ArgumentNullException | *address* равен `null` или пустой. |
+| ArgumentException | *address* недействителен. |
 
-### Примечания
+## Замечания
 
-При добавлении нового получателя значение либо MapiMessage.DisplayTo, либо MapiMessage.DisplayBcc, либо MapiMessage.DisplayCC также обновляется в зависимости от типа получателя.
+Добавление получателя также обновляет [`DisplayTo`](../../mapimessage/displayto/), [`DisplayCc`](../../mapimessage/displaycc/) или [`DisplayBcc`](../../mapimessage/displaybcc/) сообщения в зависимости от типа получателя.
 
-### Смотрите также
+### См. также
 
-* enum [MapiRecipientType](../../mapirecipienttype)
-* class [MapiRecipientCollection](../../mapirecipientcollection)
-* пространство имен [Aspose.Email.Mapi](../../mapirecipientcollection)
-* сборка [Aspose.Email](../../../)
+* class [MapiRecipient](../../mapirecipient/)
+* enum [MapiRecipientType](../../mapirecipienttype/)
+* class [MapiRecipientCollection](../)
+* namespace [Aspose.Email.Mapi](../../mapirecipientcollection/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## Add(MapiRecipient) {#add}
+## Add(MapiRecipient) {#add_2}
 
-Добавляет объект в конецCollection .
+Добавляет существующего получателя в конец коллекции.
 
 ```csharp
 public void Add(MapiRecipient item)
@@ -86,13 +96,13 @@ public void Add(MapiRecipient item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| item | MapiRecipient | Объект, который нужно добавить в конецCollection. Значение может быть нулевым для ссылочных типов. |
+| элемент | MapiRecipient | Получатель для добавления. |
 
-### Смотрите также
+### См. также
 
-* class [MapiRecipient](../../mapirecipient)
-* class [MapiRecipientCollection](../../mapirecipientcollection)
-* пространство имен [Aspose.Email.Mapi](../../mapirecipientcollection)
-* сборка [Aspose.Email](../../../)
+* class [MapiRecipient](../../mapirecipient/)
+* class [MapiRecipientCollection](../)
+* namespace [Aspose.Email.Mapi](../../mapirecipientcollection/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

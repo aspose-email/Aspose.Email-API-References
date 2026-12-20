@@ -1,14 +1,14 @@
 ---
-title: MoveFolderAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Перемещает указанную папку и ее подпапки в новое место.
+title: "ImapClient.MoveFolderAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Перемещает указанную папку и её подпапки в новое место"
 type: docs
-weight: 920
+weight: 930
 url: /ru/net/aspose.email.clients.imap/imapclient/movefolderasync/
 ---
 ## MoveFolderAsync(string, string) {#movefolderasync_2}
 
-Перемещает указанную папку и ее подпапки в новое место.
+Перемещает указанную папку и её подпапки в новое место.
 
 ```csharp
 public Task MoveFolderAsync(string newParentFolder, string folderName)
@@ -16,24 +16,24 @@ public Task MoveFolderAsync(string newParentFolder, string folderName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newParentFolder | String | Новое место для перемещенной папки |
+| newParentFolder | String | Новое место для перемещённой папки |
 | folderName | String | Папка для перемещения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveFolderAsync(IConnection, string, string) {#movefolderasync}
 
-Перемещает указанную папку и ее подпапки в новое место.
+Перемещает указанную папку и её подпапки в новое место.
 
 ```csharp
 public Task MoveFolderAsync(IConnection connection, string newParentFolder, string folderName)
@@ -42,25 +42,25 @@ public Task MoveFolderAsync(IConnection connection, string newParentFolder, stri
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| newParentFolder | String | Новое место для перемещенной папки |
+| newParentFolder | String | Новое место для перемещённой папки |
 | folderName | String | Папка для перемещения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveFolderAsync(string, string, CancellationToken) {#movefolderasync_3}
 
-Перемещает указанную папку и ее подпапки в новое место.
+Перемещает указанную папку и её подпапки в новое место.
 
 ```csharp
 public Task MoveFolderAsync(string newParentFolder, string folderName, CancellationToken token)
@@ -68,25 +68,25 @@ public Task MoveFolderAsync(string newParentFolder, string folderName, Cancellat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newParentFolder | String | Новое место для перемещенной папки |
+| newParentFolder | String | Новое место для перемещённой папки |
 | folderName | String | Папка для перемещения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MoveFolderAsync(IConnection, string, string, CancellationToken) {#movefolderasync_1}
 
-Перемещает указанную папку и ее подпапки в новое место.
+Перемещает указанную папку и её подпапки в новое место.
 
 ```csharp
 public Task MoveFolderAsync(IConnection connection, string newParentFolder, string folderName, 
@@ -96,19 +96,19 @@ public Task MoveFolderAsync(IConnection connection, string newParentFolder, stri
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| newParentFolder | String | Новое место для перемещенной папки |
+| newParentFolder | String | Новое место для перемещённой папки |
 | folderName | String | Папка для перемещения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

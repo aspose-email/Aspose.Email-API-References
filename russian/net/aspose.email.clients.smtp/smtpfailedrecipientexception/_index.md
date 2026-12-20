@@ -1,14 +1,14 @@
 ---
-title: SmtpFailedRecipientException
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет исключение возникающее когда указанный получатель неправильный
+title: "Класс SmtpFailedRecipientException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Aspose.Email.Clients.Smtp.SmtpFailedRecipientException класс. Представляет исключение, которое возникает, когда указанный получатель неверен"
 type: docs
-weight: 17050
+weight: 15970
 url: /ru/net/aspose.email.clients.smtp/smtpfailedrecipientexception/
 ---
 ## SmtpFailedRecipientException class
 
-Представляет исключение, возникающее, когда указанный получатель неправильный
+Представляет исключение, которое возникает, когда указанный получатель неверен.
 
 ```csharp
 public class SmtpFailedRecipientException : SmtpException
@@ -18,33 +18,33 @@ public class SmtpFailedRecipientException : SmtpException
 
 | Имя | Описание |
 | --- | --- |
-| [SmtpFailedRecipientException](smtpfailedrecipientexception#constructor)() | Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../smtpfailedrecipientexception) класс |
-| [SmtpFailedRecipientException](smtpfailedrecipientexception#constructor_3)(string) | Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../smtpfailedrecipientexception) класс |
-| [SmtpFailedRecipientException](smtpfailedrecipientexception#constructor_1)(SmtpStatusCode, string) | Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../smtpfailedrecipientexception) класс |
-| [SmtpFailedRecipientException](smtpfailedrecipientexception#constructor_4)(string, Exception) | Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../smtpfailedrecipientexception) класс |
-| [SmtpFailedRecipientException](smtpfailedrecipientexception#constructor_2)(SmtpStatusCode, string, string) | Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../smtpfailedrecipientexception) класс |
-| [SmtpFailedRecipientException](smtpfailedrecipientexception#constructor_5)(string, string, Exception) | Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../smtpfailedrecipientexception) класс |
+| [SmtpFailedRecipientException](smtpfailedrecipientexception/#constructor)() | Инициализирует новый экземпляр класса `SmtpFailedRecipientException` |
+| [SmtpFailedRecipientException](smtpfailedrecipientexception/#constructor_3)(string) | Инициализирует новый экземпляр класса `SmtpFailedRecipientException` |
+| [SmtpFailedRecipientException](smtpfailedrecipientexception/#constructor_1)(SmtpStatusCode, string) | Инициализирует новый экземпляр класса `SmtpFailedRecipientException` |
+| [SmtpFailedRecipientException](smtpfailedrecipientexception/#constructor_4)(string, Exception) | Инициализирует новый экземпляр класса `SmtpFailedRecipientException` |
+| [SmtpFailedRecipientException](smtpfailedrecipientexception/#constructor_2)(SmtpStatusCode, string, string) | Инициализирует новый экземпляр класса `SmtpFailedRecipientException` |
+| [SmtpFailedRecipientException](smtpfailedrecipientexception/#constructor_5)(string, string, Exception) | Инициализирует новый экземпляр класса `SmtpFailedRecipientException` |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [ErrorDetails](../../aspose.email/asposeexception/errordetails) { get; } | Получает дополнительную информацию об ошибке |
-| [FailedRecipient](../../aspose.email.clients.smtp/smtpfailedrecipientexception/failedrecipient) { get; } | Ошибка получателя |
-| override [Message](../../aspose.email/asposeexception/message) { get; } | Получает сообщение, описывающее текущее исключение. |
-| [OperationDetails](../../aspose.email/smtpexception/operationdetails) { get; } | Получает дополнительную информацию об ошибке |
-| [StatusCode](../../aspose.email/smtpexception/statuscode) { get; set; } | Код статуса smtp |
+| [ErrorDetails](../../aspose.email/asposeexception/errordetails/) { get; } | Получает дополнительную информацию об ошибке, если операция её предоставляет. |
+| [FailedRecipient](../../aspose.email.clients.smtp/smtpfailedrecipientexception/failedrecipient/) { get; } | Неудавшийся получатель |
+| override [Message](../../aspose.email/asposeexception/message/) { get; } | Получает сообщение, описывающее ошибку. |
+| [OperationDetails](../../aspose.email/smtpexception/operationdetails/) { get; } | Получает результат операции: сообщения, которые были отправлены, и сообщения, которые не удалось отправить, с их ошибками. |
+| [StatusCode](../../aspose.email/smtpexception/statuscode/) { get; set; } | Получает или задает код статуса SMTP, возвращаемый сервером. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| override [ToString](../../aspose.email/asposeexception/tostring)() | Возвращает строку, представляющую текущий объект. |
+| override [ToString](../../aspose.email/asposeexception/tostring/)() | Возвращает тип, сообщение и трассировку стека исключения. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpException](../../aspose.email/smtpexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../aspose.email.clients.smtp)
-* сборка [Aspose.Email](../../)
+* class [SmtpException](../../aspose.email/smtpexception/)
+* namespace [Aspose.Email.Clients.Smtp](../../aspose.email.clients.smtp/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

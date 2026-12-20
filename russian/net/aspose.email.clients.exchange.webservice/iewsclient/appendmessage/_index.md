@@ -1,7 +1,7 @@
 ---
-title: AppendMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Загружает почтовое сообщение в указанную папку
+title: "IEWClient.AppendMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Загружает почтовое сообщение в указанную папку"
 type: docs
 weight: 370
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/appendmessage/
@@ -22,12 +22,12 @@ public string AppendMessage(MapiMessage mapiMessage)
 
 URI созданного сообщения
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -42,22 +42,22 @@ public string AppendMessage(MapiMessage mapiMessage, bool markAsSent)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | mapiMessage | MapiMessage | Сообщение для загрузки |
-| markAsSent | Boolean | Значение, указывающее, должно ли сообщение быть добавлено как отправленное сообщение или как черновик. |
+| markAsSent | Boolean | Значение, указывающее, следует ли добавить сообщение как отправленное или как черновик. |
 
 ### Возвращаемое значение
 
 URI созданного сообщения
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## AppendMessage(string, MapiMessage, bool) {#appendmessage_5}
+## AppendMessage(string, MapiMessage, bool) {#appendmessage_4}
 
 Загружает почтовое сообщение в указанную папку
 
@@ -69,7 +69,7 @@ public string AppendMessage(string folderUri, MapiMessage mapiMessage, bool mark
 | --- | --- | --- |
 | folderUri | String | URI папки, в которую загружается сообщение. |
 | mapiMessage | MapiMessage | Сообщение для загрузки |
-| markAsSent | Boolean | Значение, указывающее, должно ли сообщение быть добавлено как отправленное сообщение или как черновик. |
+| markAsSent | Boolean | Значение, указывающее, следует ли добавить сообщение как отправленное или как черновик. |
 
 ### Возвращаемое значение
 
@@ -79,21 +79,21 @@ URI созданного сообщения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | Папка не указана |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *mapiMessage* является`нулевой` |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Каталог не указан |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *mapiMessage* равно `null` |
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessage(MailMessage) {#appendmessage}
 
-Загружает почтовое сообщение в папку «Входящие»
+Загружает сообщение электронной почты в папку Inbox
 
 ```csharp
 public string AppendMessage(MailMessage message)
@@ -107,12 +107,12 @@ public string AppendMessage(MailMessage message)
 
 URI созданного сообщения
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -133,11 +133,11 @@ public string AppendMessage(string folderUri, MailMessage message)
 
 URI созданного сообщения
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

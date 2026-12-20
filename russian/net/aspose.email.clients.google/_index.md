@@ -1,51 +1,57 @@
 ---
-title: Aspose.Email.Clients.Google
-second_title: Справочник по Aspose.Email для .NET API
-description: Aspose.Электронная почта.Клиенты.Google пространство имен предоставляет классы для доступа к учетной записи Google.
+title: "Aspose.Email.Clients.Google"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Доступ к сообщениям Gmail, контактам Google и календарю Google через API Google."
 type: docs
-weight: 200
+weight: 190
 url: /ru/net/aspose.email.clients.google/
 ---
-**Aspose.Электронная почта.Клиенты.Google** пространство имен предоставляет классы для доступа к учетной записи Google.
+Получайте доступ к сообщениям Gmail, контактам Google и календарю Google через API Google.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [AccessControlRule](./accesscontrolrule) | Правило контроля доступа. |
-| [AclScope](./aclscope) | Область действия правила доступа. |
-| [BaseDataObject](./basedataobject) | Базовый класс для объектов данных Google. |
-| [Calendar](./calendar) | Набор метаданных, например описание, для одного календаря. |
-| [Colors](./colors) | Набор цветов для календаря object |
-| [ColorsInfo](./colorsinfo) | Содержит определение цветов для календарей и событий |
-| [ConferenceProperties](./conferenceproperties) | Свойства конференции для этого календаря. |
-| [ContactGroupCollection](./contactgroupcollection) | Представляет коллекцию объектов GmailContactGroup |
-| [ErrorDetails](./errordetails) | Информация об ошибке |
-| [ExtendedCalendar](./extendedcalendar) | Набор расширенных метаданных, таких как цвета, для одного календаря. |
-| [FreebusyCalendarInfo](./freebusycalendarinfo) | Определяет список информации о занятости для указанного календаря. |
-| [FreebusyGroupInfo](./freebusygroupinfo) | Задает список календарей, входящих в группы. |
-| [FreebusyQuery](./freebusyquery) | Запрос информации о занятости для набора календарей. |
-| [FreebusyResponse](./freebusyresponse) | Ответ о свободной занятости |
-| [Gadget](./gadget) | Гаджет, который продлевает это событие. |
-| [GmailClient](./gmailclient) | Базовый класс для клиента Gmail |
-| [GoogleContactGroup](./googlecontactgroup) | Представляет группу , которой принадлежит контакт |
-| [Range](./range) | Диапазон времени, в течение которого календарь считается занятым. |
-| [Reminders](./reminders) | Информация о напоминаниях о событии для аутентифицированного пользователя. |
+| [AccessControlRule](./accesscontrolrule/) | Правило контроля доступа. |
+| [AclScope](./aclscope/) | Область действия правила доступа. |
+| [Action](./action/) | Набор действий, выполняемых над сообщением. |
+| [BaseDataObject](./basedataobject/) | Базовый класс для объектов данных Google. |
+| [Calendar](./calendar/) | Набор метаданных, например описания, для одного календаря. |
+| [Colors](./colors/) | Набор цветов для объекта календаря |
+| [ColorsInfo](./colorsinfo/) | Содержит определение цветов для календарей и событий |
+| [ConferenceProperties](./conferenceproperties/) | Свойства конференций для этого календаря. |
+| [ContactGroupCollection](./contactgroupcollection/) | Представляет коллекцию объектов GmailContactGroup |
+| [Criteria](./criteria/) | Критерии соответствия сообщения. |
+| [ErrorDetails](./errordetails/) | Информация об ошибке |
+| [ExtendedCalendar](./extendedcalendar/) | Набор расширенных метаданных, например цветов, для одного календаря. |
+| [Filter](./filter/) | Определение ресурса для фильтров Gmail. Фильтры применяются к отдельным сообщениям, а не к всей цепочке писем. |
+| [FreebusyCalendarInfo](./freebusycalendarinfo/) | Определяет список информации о занятости/свободном времени для указанного календаря. |
+| [FreebusyGroupInfo](./freebusygroupinfo/) | Указывает список календарей, являющихся членами групп. |
+| [FreebusyQuery](./freebusyquery/) | Запросить информацию о занятости/свободном времени для набора календарей. |
+| [FreebusyResponse](./freebusyresponse/) | Ответ о занятости/свободном времени |
+| [Gadget](./gadget/) | Гаджет, расширяющий это событие. |
+| [GmailClient](./gmailclient/) | Базовый класс для клиента Gmail |
+| [GmailMessageInfo](./gmailmessageinfo/) | Представление ресурса сообщения, которое содержит только id и threadId. |
+| [GoogleContactGroup](./googlecontactgroup/) | Представляет группу, владеющую контактом |
+| [Range](./range/) | Временной диапазон, в течение которого календарь считается занятым. |
+| [Reminders](./reminders/) | Информация о напоминаниях события для аутентифицированного пользователя. |
 ## Интерфейсы
 
 | Интерфейс | Описание |
 | --- | --- |
-| [IBaseGmailClient](./ibasegmailclient) | Интерфейс для базового класса клиента Gmail |
-| [IGmailClient](./igmailclient) | Представляет интерфейс клиента Gmail |
-## перечисление
+| [IBaseGmailClient](./ibasegmailclient/) | Интерфейс базового класса клиента Gmail |
+| [IGmailClient](./igmailclient/) | Представляет интерфейс клиента Gmail |
+| [IGmailClientAsync](./igmailclientasync/) | Представляет интерфейс с асинхронными операциями для клиента Gmail. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [AccessRole](./accessrole) | Эффективная роль доступа, которую имеет аутентифицированный пользователь в календаре. |
-| [AclScopeType](./aclscopetype) | Тип области ACL. |
-| [AllowedConferenceSolutionTypes](./allowedconferencesolutiontypes) | Типы решений для конференций, которые поддерживаются для этого календаря. |
-| [NotificationMethod](./notificationmethod) | Метод, используемый этим уведомлением. |
-| [NotificationType](./notificationtype) | Тип уведомления. |
-| [ReminderMethods](./remindermethods) | Метод, используемый этим напоминанием. |
+| [AccessRole](./accessrole/) | Эффективная роль доступа, которую аутентифицированный пользователь имеет в календаре. |
+| [AclScopeType](./aclscopetype/) | Тип области действия ACL. |
+| [AllowedConferenceSolutionTypes](./allowedconferencesolutiontypes/) | Типы конференц-решений, поддерживаемых для этого календаря. |
+| [NotificationMethod](./notificationmethod/) | Метод, используемый этим уведомлением. |
+| [NotificationType](./notificationtype/) | Тип уведомления. |
+| [ReminderMethods](./remindermethods/) | Метод, используемый этим напоминанием. |
+| [SizeComparison](./sizecomparison/) | Определяет, как поле размера должно сравниваться с размером сообщения. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

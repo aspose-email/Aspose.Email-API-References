@@ -1,14 +1,14 @@
 ---
-title: MapiProperty
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземпляр класса MapiProperty.
+title: "MapiProperty.MapiProperty"
+second_title: "Aspose.Email для .NET справка по API"
+description: "MapiProperty конструктор. Инициализирует новый экземпляр класса MapiProperty с бинарным значением"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.mapi/mapiproperty/mapiproperty/
 ---
 ## MapiProperty(long, byte[]) {#constructor_3}
 
-Инициализирует новый экземпляр класса MapiProperty.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) с бинарным значением.
 
 ```csharp
 public MapiProperty(long tag, byte[] data)
@@ -16,20 +16,20 @@ public MapiProperty(long tag, byte[] data)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Ключ тега свойства. |
-| data | Byte[] | Двоичные данные свойства. |
+| тег | Int64 | Тег свойства. |
+| данные | Byte[] | Значение в виде байтов. |
 
-### Смотрите также
+### См. также
 
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(long) {#constructor_2}
 
-Инициализирует новый экземпляр класса MapiProperty.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) без значения.
 
 ```csharp
 public MapiProperty(long tag)
@@ -37,19 +37,19 @@ public MapiProperty(long tag)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Ключ тега свойства. |
+| тег | Int64 | Тег свойства. |
 
-### Смотрите также
+### См. также
 
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(PidTagPropertyDescriptor, object) {#constructor_1}
 
-Инициализирует новый экземпляр класса MapiProperty.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) из дескриптора свойства.
 
 ```csharp
 public MapiProperty(PidTagPropertyDescriptor pd, object data)
@@ -57,21 +57,21 @@ public MapiProperty(PidTagPropertyDescriptor pd, object data)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pd | PidTagPropertyDescriptor | Дескриптор свойства |
-| data | Object | Данные недвижимости. |
+| pd | PidTagPropertyDescriptor | Дескриптор свойства. |
+| данные | Object | Значение. |
 
-### Смотрите также
+### См. также
 
-* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor)
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [PidTagPropertyDescriptor](../../pidtagpropertydescriptor/)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(PidLidPropertyDescriptor, object) {#constructor}
 
-Инициализирует новый экземпляр класса MapiProperty.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) из дескриптора свойства.
 
 ```csharp
 public MapiProperty(PidLidPropertyDescriptor pd, object data)
@@ -79,21 +79,21 @@ public MapiProperty(PidLidPropertyDescriptor pd, object data)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pd | PidLidPropertyDescriptor | Дескриптор свойства |
-| data | Object | Данные недвижимости. |
+| pd | PidLidPropertyDescriptor | Дескриптор свойства. |
+| данные | Object | Значение. |
 
-### Смотрите также
+### См. также
 
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor/)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(long, IList&lt;object&gt;) {#constructor_5}
 
-Инициализирует новый экземпляр[`MapiProperty`](../../mapiproperty) class. Эта перегрузка используется для создания свойства с несколькими значениями, PT_MV_*.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) с несколькими значениями для многозначного (PT_MV_*) свойства.
 
 ```csharp
 public MapiProperty(long tag, IList<object> values)
@@ -101,20 +101,20 @@ public MapiProperty(long tag, IList<object> values)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Тег свойства. |
-| values | IList`1 | Ценности. |
+| тег | Int64 | Тег свойства. |
+| values | IList`1 | Значения. |
 
-### Смотрите также
+### См. также
 
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(long, long, byte[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`MapiProperty`](../../mapiproperty) класс.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) с бинарным значением и флагом подписи.
 
 ```csharp
 public MapiProperty(long tag, long signedParam, byte[] data)
@@ -122,21 +122,21 @@ public MapiProperty(long tag, long signedParam, byte[] data)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Тег свойства. |
-| signedParam | Int64 | Подписанный. |
-| data | Byte[] | Данные о собственности. |
+| тег | Int64 | Тег свойства. |
+| signedParam | Int64 | Флаг подписи значения. |
+| данные | Byte[] | Значение в виде байтов. |
 
-### Смотрите также
+### См. также
 
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MapiProperty(string, long, long, byte[]) {#constructor_6}
 
-Инициализирует новый экземпляр класса MapiProperty.
+Инициализирует новый экземпляр класса [`MapiProperty`](../) с именем, бинарным значением и флагом подписи.
 
 ```csharp
 public MapiProperty(string name, long tag, long signedParam, byte[] data)
@@ -144,15 +144,15 @@ public MapiProperty(string name, long tag, long signedParam, byte[] data)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Название. |
-| tag | Int64 | Ключ тега свойства. |
-| signedParam | Int64 | Указывает, подписаны данные или нет. |
-| data | Byte[] | Двоичные данные свойства. |
+| name | String | Имя свойства. |
+| тег | Int64 | Тег свойства. |
+| signedParam | Int64 | Флаг подписи значения. |
+| данные | Byte[] | Значение в виде байтов. |
 
-### Смотрите также
+### См. также
 
-* class [MapiProperty](../../mapiproperty)
-* пространство имен [Aspose.Email.Mapi](../../mapiproperty)
-* сборка [Aspose.Email](../../../)
+* class [MapiProperty](../)
+* namespace [Aspose.Email.Mapi](../../mapiproperty/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

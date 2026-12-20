@@ -1,7 +1,7 @@
 ---
-title: GetMailboxInfoAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает информацию о состоянии почтового ящика
+title: "Pop3Client.GetMailboxInfoAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Pop3Client. Получает информацию о статусе почтового ящика."
 type: docs
 weight: 160
 url: /ru/net/aspose.email.clients.pop3/pop3client/getmailboxinfoasync/
@@ -20,15 +20,15 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(IConnection connection)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -43,19 +43,19 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(IConnection connection, bool cl
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| closeTransaction | Boolean | Указывает, должна ли текущая транзакция быть закрыта перед получением списка. |
+| closeTransaction | Boolean | Указывает, нужно ли закрыть текущую транзакцию перед получением списка. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -69,18 +69,18 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(bool closeTransaction)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| closeTransaction | Boolean | Указывает, должна ли текущая транзакция быть закрыта перед получением списка. |
+| closeTransaction | Boolean | Указывает, нужно ли закрыть текущую транзакцию перед получением списка. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -94,14 +94,14 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync()
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -116,19 +116,19 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(IConnection connection, Cancell
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -144,20 +144,20 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(IConnection connection, bool cl
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| closeTransaction | Boolean | Указывает, должна ли текущая транзакция быть закрыта перед получением списка. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| closeTransaction | Boolean | Указывает, нужно ли закрыть текущую транзакцию перед получением списка. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -171,19 +171,19 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(bool closeTransaction, Cancella
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| closeTransaction | Boolean | Указывает, должна ли текущая транзакция быть закрыта перед получением списка. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| closeTransaction | Boolean | Указывает, нужно ли закрыть текущую транзакцию перед получением списка. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -197,17 +197,17 @@ public Task<Pop3MailboxInfo> GetMailboxInfoAsync(CancellationToken token)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3MailboxInfo](../../pop3mailboxinfo)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3MailboxInfo](../../pop3mailboxinfo/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

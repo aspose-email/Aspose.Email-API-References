@@ -1,52 +1,56 @@
 ---
-title: Aspose.Email.Calendar
-second_title: Справочник по Aspose.Email для .NET API
-description: Aspose.Email.Календарь namespace содержит классы для работы с календарем.
+title: "Aspose.Email.Calendar"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Создавайте, читайте и сохраняйте встречи, задачи и напоминания в форматах iCalendar (ICS) и Outlook MSG и преобразуйте их в запросы на встречу по электронной почте"
 type: docs
 weight: 50
 url: /ru/net/aspose.email.calendar/
 ---
-**Aspose.Email.Календарь** namespace содержит классы для работы с календарем.
+Создавайте, читайте и сохраняйте встречи, задачи и напоминания в форматах iCalendar (ICS) и Outlook MSG и преобразуйте их в запросы на встречу по электронной почте.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [Appointment](./appointment) | Представляет календарь электронной почте. |
-| [AppointmentCollection](./appointmentcollection) | Представляет коллекцию объектов Appointment. |
-| [AppointmentFormattingOptions](./appointmentformattingoptions) | Представляет параметры форматирования встречи. |
-| [AppointmentIcsSaveOptions](./appointmenticssaveoptions) | Представляет параметры сохранения iCalendar |
-| [AppointmentLoadOptions](./appointmentloadoptions) | Представляет параметры загрузки встречи |
-| [AppointmentMsgSaveOptions](./appointmentmsgsaveoptions) | Представляет параметры сохранения iCalendar |
-| [AppointmentReminder](./appointmentreminder) | Предоставляет группу свойств компонентов, определяющих аварийный сигнал. |
-| [AppointmentReminderCollection](./appointmentremindercollection) | Содержит коллекцию напоминаний о назначении[`AppointmentReminder`](../aspose.email.calendar/appointmentreminder) объекты. |
-| [AppointmentSaveOptions](./appointmentsaveoptions) | Представляет параметры сохранения базовой встречи |
-| [CalendarReader](./calendarreader) | Позволяет читать календарь с несколькими событиями в объект «Назначение» из файла или потока. |
-| [CalendarWriter](./calendarwriter) | Позволяет записывать набор событий в один файл ics или поток. |
-| [ReminderAttachment](./reminderattachment) | Предоставляет возможность связать объект документа с сигналом тревоги. |
-| [ReminderAttachmentCollection](./reminderattachmentcollection) | Содержит коллекцию ReminderAttachment[`ReminderAttachment`](../aspose.email.calendar/reminderattachment) объекты. |
-| [ReminderAttendee](./reminderattendee) | Определяет «Посетителя» в тревоге. |
-| [ReminderAttendeeCollection](./reminderattendeecollection) | Содержит коллекцию ReminderAttendee[`ReminderAttendee`](../aspose.email.calendar/reminderattendee) объекты. |
-| [ReminderDuration](./reminderduration) | Используется для идентификации свойств, содержащих продолжительность времени. |
-| [ReminderTrigger](./remindertrigger) | Указывает, когда сработает тревога. |
-| [Task](./task) | Представляет информацию о задаче обмена. |
-| [TaskCollection](./taskcollection) | Представляет набор объектов Task. |
-## перечисление
+| [Appointment](./appointment/) | Представляет событие календаря, например встречу или назначение, которое можно прочитать и сохранить в iCalendar (ICS) или Outlook MSG, либо отправить по электронной почте как запрос на встречу. |
+| [AppointmentCollection](./appointmentcollection/) | Коллекция объектов [`Appointment`](../aspose.email.calendar/appointment/), которые можно обрабатывать как единое целое. |
+| [AppointmentFormattingOptions](./appointmentformattingoptions/) | Шаблоны, которые [`GetAppointmentText`](../aspose.email.calendar/appointment/getappointmenttext/) использует для отображения деталей встречи в виде простого текста или HTML. |
+| [AppointmentIcsSaveOptions](./appointmenticssaveoptions/) | Представляет параметры сохранения встречи или совещания в файл ICS (iCalendar). |
+| [AppointmentLoadOptions](./appointmentloadoptions/) | Представляет параметры загрузки встречи из файла ICS (iCalendar). |
+| [AppointmentMsgSaveOptions](./appointmentmsgsaveoptions/) | Представляет параметры сохранения встречи или совещания в виде файла сообщения Outlook (MSG). |
+| [AppointmentReminder](./appointmentreminder/) | Представляет напоминание о событии (компонент iCalendar VALARM). |
+| [AppointmentReminderCollection](./appointmentremindercollection/) | Коллекция объектов [`AppointmentReminder`](../aspose.email.calendar/appointmentreminder/), представляющих напоминания о встрече. |
+| [AppointmentSaveOptions](./appointmentsaveoptions/) | Базовый класс для параметров сохранения встречи; используйте [`AppointmentIcsSaveOptions`](../aspose.email.calendar/appointmenticssaveoptions/) или [`AppointmentMsgSaveOptions`](../aspose.email.calendar/appointmentmsgsaveoptions/). |
+| [CalendarReader](./calendarreader/) | Читает события iCalendar (ICS) файла или потока одно за другим. |
+| [CalendarWriter](./calendarwriter/) | Записывает события в iCalendar (ICS) файл или поток, одно за другим. |
+| [ReminderAttachment](./reminderattachment/) | Представляет файл, прикреплённый к напоминанию, например звук аудио‑напоминания, предоставляемый либо как встроенные данные, либо как URI. |
+| [ReminderAttachmentCollection](./reminderattachmentcollection/) | Представляет список объектов [`ReminderAttachment`](../aspose.email.calendar/reminderattachment/), прикреплённых к напоминанию. |
+| [ReminderAttendee](./reminderattendee/) | Представляет получателя email‑напоминания. |
+| [ReminderAttendeeCollection](./reminderattendeecollection/) | Представляет список объектов [`ReminderAttendee`](../aspose.email.calendar/reminderattendee/), уведомляемых напоминанием. |
+| [ReminderDuration](./reminderduration/) | Представляет длительность времени, используемую триггером напоминания или в качестве интервала повторения. |
+| [ReminderTrigger](./remindertrigger/) | Определяет, когда срабатывает напоминание: в конкретную дату и время или в момент, относительный к началу или окончанию события. |
+| [Task](./task/) | Представляет задачу (компонент iCalendar VTODO), которую можно прочитать из iCalendar и сохранить в iCalendar или Outlook MSG. |
+| [TaskCollection](./taskcollection/) | Коллекция объектов [`Task`](../aspose.email.calendar/task/), которые можно обрабатывать как единое целое. |
+| [TaskIcsSaveOptions](./taskicssaveoptions/) | Параметры сохранения задачи в формате iCalendar (ICS). |
+| [TaskMsgSaveOptions](./taskmsgsaveoptions/) | Параметры сохранения задачи как сообщения Outlook (MSG). |
+| [TaskSaveOptions](./tasksaveoptions/) | Базовый класс для параметров сохранения задачи; используйте [`TaskIcsSaveOptions`](../aspose.email.calendar/taskicssaveoptions/) или [`TaskMsgSaveOptions`](../aspose.email.calendar/taskmsgsaveoptions/). |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [AppointmentAction](./appointmentaction) | Перечисляет методы встреч |
-| [AppointmentClass](./appointmentclass) | Определяет класс доступа для встречи. |
-| [AppointmentFlags](./appointmentflags) | Перечисляет флаги встречи. |
-| [AppointmentMethodType](./appointmentmethodtype) | Определяет тип метода объекта iCalendar, связанный с объектом календаря. |
-| [AppointmentSaveFormat](./appointmentsaveformat) | Перечисляет AppointmentSaveFormat |
-| [AppointmentStatus](./appointmentstatus) | Определяет общий статус или подтверждение встречи. |
-| [AppointmentTransparency](./appointmenttransparency) | Указывает, должна ли эта встреча отображаться при поиске доступности. |
-| [MSBusyStatus](./msbusystatus) | Определяет статус встречи BUSY. |
-| [MSImportance](./msimportance) | Указывает важность встречи. |
-| [MSIntendedStatus](./msintendedstatus) | Определяет НАМЕРЕННЫЙ статус встречи. |
-| [ReminderAction](./reminderaction) | Определяет действие, которое должно выполняться при срабатывании тревоги. |
-| [ReminderRelated](./reminderrelated) | Укажите отношение триггера тревоги к началу или концу события. |
-| [TIPMethod](./tipmethod) | Определяет методы iTIP (iCalendar Transport-Independent Interoperability Protocol), связанные с объектом. |
+| [AppointmentAction](./appointmentaction/) | Указывает, создаёт ли календарное сообщение, обновляет или отменяет событие. |
+| [AppointmentClass](./appointmentclass/) | Определяет классификацию доступа к событию (свойство iCalendar CLASS). |
+| [AppointmentFlags](./appointmentflags/) | Флаги, описывающие специальные характеристики встречи. |
+| [AppointmentMethodType](./appointmentmethodtype/) | Определяет iCalendar METHOD календарного объекта, как указано в iTIP (RFC 5546). |
+| [AppointmentSaveFormat](./appointmentsaveformat/) | Указывает форматы, в которых встреча может быть сохранена. |
+| [AppointmentStatus](./appointmentstatus/) | Определяет общий статус подтверждения события (свойство iCalendar STATUS). |
+| [AppointmentTransparency](./appointmenttransparency/) | Определяет, блокирует ли событие время в поиске свободного/занятого (свойство iCalendar TRANSP). |
+| [MSBusyStatus](./msbusystatus/) | Определяет, как время события отображается в календаре, как используется в Microsoft Outlook и Exchange (свойство X-MICROSOFT-CDO-BUSYSTATUS). |
+| [MSImportance](./msimportance/) | Определяет важность события, как используется в Microsoft Outlook и Exchange (свойство X-MICROSOFT-CDO-IMPORTANCE). |
+| [MSIntendedStatus](./msintendedstatus/) | Определяет, как организатор хочет, чтобы участники отображали время встречи, как используется в Microsoft Outlook и Exchange (свойство X-MICROSOFT-CDO-INTENDEDSTATUS). |
+| [ReminderAction](./reminderaction/) | Определяет, что происходит, когда срабатывает напоминание (свойство iCalendar ACTION). |
+| [ReminderRelated](./reminderrelated/) | Определяет, измеряется ли относительный триггер напоминания от начала или от конца события. |
+| [TaskStatus](./taskstatus/) | Определяет степень выполнения работы над задачей. |
+| [TIPMethod](./tipmethod/) | Определяет методы iTIP (iCalendar Transport-Independent Interoperability Protocol), связанные с объектом. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

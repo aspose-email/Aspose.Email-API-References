@@ -1,30 +1,30 @@
 ---
-title: SmtpFailedRecipientException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярSmtpFailedRecipientExceptionaspose.email.clients.smtp/smtpfailedrecipientexception класс
+title: "SmtpFailedRecipientException.SmtpFailedRecipientException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор SmtpFailedRecipientException. Инициализирует новый экземпляр класса SmtpFailedRecipientException"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients.smtp/smtpfailedrecipientexception/smtpfailedrecipientexception/
 ---
 ## SmtpFailedRecipientException() {#constructor}
 
-Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../../smtpfailedrecipientexception) класс
+Инициализирует новый экземпляр класса [`SmtpFailedRecipientException`](../).
 
 ```csharp
 public SmtpFailedRecipientException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [SmtpFailedRecipientException](../../smtpfailedrecipientexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpFailedRecipientException](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpFailedRecipientException(string) {#constructor_3}
 
-Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../../smtpfailedrecipientexception) класс
+Инициализирует новый экземпляр класса [`SmtpFailedRecipientException`](../).
 
 ```csharp
 public SmtpFailedRecipientException(string message)
@@ -34,17 +34,17 @@ public SmtpFailedRecipientException(string message)
 | --- | --- | --- |
 | message | String | Сообщение об ошибке |
 
-### Смотрите также
+### См. также
 
-* class [SmtpFailedRecipientException](../../smtpfailedrecipientexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpFailedRecipientException](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpFailedRecipientException(string, Exception) {#constructor_4}
 
-Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../../smtpfailedrecipientexception) класс
+Инициализирует новый экземпляр класса [`SmtpFailedRecipientException`](../).
 
 ```csharp
 public SmtpFailedRecipientException(string message, Exception innerException)
@@ -53,19 +53,19 @@ public SmtpFailedRecipientException(string message, Exception innerException)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | String | Сообщение об ошибке |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, являющееся причиной текущего исключения, или ссылка null (Nothing in Visual Basic), если внутреннее исключение не указано. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpFailedRecipientException](../../smtpfailedrecipientexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpFailedRecipientException](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpFailedRecipientException(SmtpStatusCode, string) {#constructor_1}
 
-Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../../smtpfailedrecipientexception) класс
+Инициализирует новый экземпляр класса [`SmtpFailedRecipientException`](../).
 
 ```csharp
 public SmtpFailedRecipientException(SmtpStatusCode statusCode, string failedRecipient)
@@ -74,20 +74,20 @@ public SmtpFailedRecipientException(SmtpStatusCode statusCode, string failedReci
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | statusCode | SmtpStatusCode | Код состояния |
-| failedRecipient | String | Неудачный получатель |
+| failedRecipient | String | Неудавшийся получатель |
 
-### Смотрите также
+### См. также
 
-* enum [SmtpStatusCode](../../smtpstatuscode)
-* class [SmtpFailedRecipientException](../../smtpfailedrecipientexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception)
-* сборка [Aspose.Email](../../../)
+* enum [SmtpStatusCode](../../smtpstatuscode/)
+* class [SmtpFailedRecipientException](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpFailedRecipientException(SmtpStatusCode, string, string) {#constructor_2}
 
-Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../../smtpfailedrecipientexception) класс
+Инициализирует новый экземпляр класса [`SmtpFailedRecipientException`](../).
 
 ```csharp
 public SmtpFailedRecipientException(SmtpStatusCode statusCode, string failedRecipient, 
@@ -97,21 +97,21 @@ public SmtpFailedRecipientException(SmtpStatusCode statusCode, string failedReci
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | statusCode | SmtpStatusCode | Код состояния |
-| failedRecipient | String | Неудачный получатель |
+| failedRecipient | String | Неудавшийся получатель |
 | serverResponse | String | Ответ сервера |
 
-### Смотрите также
+### См. также
 
-* enum [SmtpStatusCode](../../smtpstatuscode)
-* class [SmtpFailedRecipientException](../../smtpfailedrecipientexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception)
-* сборка [Aspose.Email](../../../)
+* enum [SmtpStatusCode](../../smtpstatuscode/)
+* class [SmtpFailedRecipientException](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpFailedRecipientException(string, string, Exception) {#constructor_5}
 
-Инициализирует новый экземпляр[`SmtpFailedRecipientException`](../../smtpfailedrecipientexception) класс
+Инициализирует новый экземпляр класса [`SmtpFailedRecipientException`](../).
 
 ```csharp
 public SmtpFailedRecipientException(string message, string failedRecipient, 
@@ -121,13 +121,13 @@ public SmtpFailedRecipientException(string message, string failedRecipient,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | String | Сообщение об ошибке |
-| failedRecipient | String | Неудачный получатель |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| failedRecipient | String | Неудавшийся получатель |
+| innerException | Exception | Исключение, являющееся причиной текущего исключения, или ссылка null (Nothing in Visual Basic), если внутреннее исключение не указано. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpFailedRecipientException](../../smtpfailedrecipientexception)
-* пространство имен [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpFailedRecipientException](../)
+* namespace [Aspose.Email.Clients.Smtp](../../smtpfailedrecipientexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

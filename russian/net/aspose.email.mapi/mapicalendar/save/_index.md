@@ -1,14 +1,14 @@
 ---
-title: Save
-second_title: Справочник по Aspose.Email для .NET API
-description: Сохраняет объект календаря в файл указанного формата используя параметры сохранения по умолчанию
+title: "MapiCalendar.Save"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MapiCalendar. Сохраняет элемент календаря в файл с указанными параметрами"
 type: docs
-weight: 220
+weight: 260
 url: /ru/net/aspose.email.mapi/mapicalendar/save/
 ---
 ## Save(string, MapiCalendarSaveOptions) {#save_5}
 
-Сохраняет объект календаря в файл указанного формата, используя параметры сохранения по умолчанию
+Сохраняет элемент календаря в файл с указанными параметрами.
 
 ```csharp
 public void Save(string filePath, MapiCalendarSaveOptions saveOptions)
@@ -16,28 +16,28 @@ public void Save(string filePath, MapiCalendarSaveOptions saveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Путь к файлу |
-| saveOptions | MapiCalendarSaveOptions | Параметры сохранения |
+| filePath | String | Путь к файлу для записи. |
+| saveOptions | MapiCalendarSaveOptions | Параметры; они также выбирают формат: [`MapiCalendarIcsSaveOptions`](../../mapicalendaricssaveoptions/) для iCalendar, [`MapiCalendarMsgSaveOptions`](../../mapicalendarmsgsaveoptions/) для MSG. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
-| NotSupportedException | указанные параметры сохранения не поддерживаются |
+| ArgumentException | *filePath* равен `null` или пуст. |
+| NotSupportedException | Формат *saveOptions* не поддерживается. |
 
-### Смотрите также
+### См. также
 
-* class [MapiCalendarSaveOptions](../../mapicalendarsaveoptions)
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiCalendarSaveOptions](../../mapicalendarsaveoptions/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, MapiCalendarSaveOptions) {#save_2}
 
-Сохраняет календарь в поток с указанными параметрами сохранения
+Сохраняет элемент календаря в поток с указанными параметрами.
 
 ```csharp
 public void Save(Stream stream, MapiCalendarSaveOptions saveOptions)
@@ -45,29 +45,29 @@ public void Save(Stream stream, MapiCalendarSaveOptions saveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
-| saveOptions | MapiCalendarSaveOptions | Параметры сохранения |
+| поток | Stream | Поток для записи. |
+| saveOptions | MapiCalendarSaveOptions | Параметры; они также выбирают формат: [`MapiCalendarIcsSaveOptions`](../../mapicalendaricssaveoptions/) для iCalendar, [`MapiCalendarMsgSaveOptions`](../../mapicalendarmsgsaveoptions/) для MSG. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *saveOptions*или же*stream* является`нулевой` |
-| NotSupportedException | указанные параметры сохранения не поддерживаются |
-| NotSupportedException | поток не поддерживает запись |
+| ArgumentNullException | *stream* или *saveOptions* равно `null`. |
+| NotSupportedException | Формат *saveOptions* не поддерживается. |
+| NotSupportedException | *stream* не поддерживает запись. |
 
-### Смотрите также
+### См. также
 
-* class [MapiCalendarSaveOptions](../../mapicalendarsaveoptions)
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiCalendarSaveOptions](../../mapicalendarsaveoptions/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string) {#save_3}
 
-Сохраняет объект календаря в файл формата iCalendar, используя параметры сохранения по умолчанию
+Сохраняет элемент календаря в файл iCalendar (.ics) с параметрами по умолчанию.
 
 ```csharp
 public void Save(string filePath)
@@ -75,25 +75,25 @@ public void Save(string filePath)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Путь к файлу |
+| filePath | String | Путь к файлу для записи. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+### См. также
 
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, AppointmentSaveFormat) {#save_4}
 
-Сохраняет объект календаря в файл указанного формата, используя параметры сохранения по умолчанию
+Сохраняет элемент календаря в файл в указанном формате с параметрами по умолчанию.
 
 ```csharp
 public void Save(string filePath, AppointmentSaveFormat saveFormat)
@@ -101,28 +101,28 @@ public void Save(string filePath, AppointmentSaveFormat saveFormat)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Путь к файлу |
-| saveFormat | AppointmentSaveFormat | Формат сохранения |
+| filePath | String | Путь к файлу для записи. |
+| saveFormat | AppointmentSaveFormat | Формат: ICS или MSG. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
-| NotSupportedException | Указанный*saveFormat* не поддерживается |
+| ArgumentException | *filePath* равен `null` или пуст. |
+| NotSupportedException | *saveFormat* не поддерживается. |
 
-### Смотрите также
+### См. также
 
-* enum [AppointmentSaveFormat](../../../aspose.email.calendar/appointmentsaveformat)
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* enum [AppointmentSaveFormat](../../../aspose.email.calendar/appointmentsaveformat/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream) {#save}
 
-Сохраняет объект календаря в файл формата iCalendar, используя параметры сохранения по умолчанию
+Сохраняет элемент календаря в поток в формате iCalendar с параметрами по умолчанию.
 
 ```csharp
 public void Save(Stream stream)
@@ -130,26 +130,26 @@ public void Save(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
+| поток | Stream | Поток для записи. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | поток не поддерживает запись |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает запись. |
 
-### Смотрите также
+### См. также
 
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, AppointmentSaveFormat) {#save_1}
 
-Сохраняет объект календаря в поток в указанном формате, используя параметры сохранения по умолчанию
+Сохраняет элемент календаря в поток в указанном формате с параметрами по умолчанию.
 
 ```csharp
 public void Save(Stream stream, AppointmentSaveFormat saveFormat)
@@ -157,22 +157,22 @@ public void Save(Stream stream, AppointmentSaveFormat saveFormat)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
-| saveFormat | AppointmentSaveFormat | Формат сохранения |
+| поток | Stream | Поток для записи. |
+| saveFormat | AppointmentSaveFormat | Формат: ICS или MSG. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | Указанный*saveFormat* не поддерживается |
-| NotSupportedException | поток не поддерживает запись |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *saveFormat* не поддерживается. |
+| NotSupportedException | *stream* не поддерживает запись. |
 
-### Смотрите также
+### См. также
 
-* enum [AppointmentSaveFormat](../../../aspose.email.calendar/appointmentsaveformat)
-* class [MapiCalendar](../../mapicalendar)
-* пространство имен [Aspose.Email.Mapi](../../mapicalendar)
-* сборка [Aspose.Email](../../../)
+* enum [AppointmentSaveFormat](../../../aspose.email.calendar/appointmentsaveformat/)
+* class [MapiCalendar](../)
+* namespace [Aspose.Email.Mapi](../../mapicalendar/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

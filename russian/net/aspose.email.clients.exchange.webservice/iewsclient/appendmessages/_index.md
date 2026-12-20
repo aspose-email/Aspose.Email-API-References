@@ -1,7 +1,7 @@
 ---
-title: AppendMessages
-second_title: Справочник по Aspose.Email для .NET API
-description: Загружает почтовое сообщение в указанную папку
+title: "IEWSClient.AppendMessages"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Загружает почтовое сообщение в указанную папку"
 type: docs
 weight: 380
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/appendmessages/
@@ -16,18 +16,18 @@ public string[] AppendMessages(params MailMessage[] messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | MailMessage[] | Сообщения для загрузки |
+| сообщения | MailMessage[] | Сообщения для загрузки |
 
 ### Возвращаемое значение
 
-Список uri созданных сообщений
+Список URI созданных сообщений
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -41,18 +41,18 @@ public string[] AppendMessages(IEnumerable<MailMessage> messages)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| messages | IEnumerable`1 | Сообщения для загрузки |
+| сообщения | IEnumerable`1 | Сообщения для загрузки |
 
 ### Возвращаемое значение
 
-Список uri созданных сообщений
+Список URI созданных сообщений
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -67,24 +67,24 @@ public string[] AppendMessages(string folderUri, params MailMessage[] messages)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | URI папки, в которую загружается сообщение. |
-| messages | MailMessage[] | Сообщения для загрузки |
+| сообщения | MailMessage[] | Сообщения для загрузки |
 
 ### Возвращаемое значение
 
-Список uri созданных сообщений
+Список URI созданных сообщений
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessages(string, IEnumerable&lt;MailMessage&gt;) {#appendmessages_3}
 
-Загружает почтовые сообщения в указанную папку
+Загружает сообщения электронной почты в указанную папку
 
 ```csharp
 public string[] AppendMessages(string folderUri, IEnumerable<MailMessage> messages)
@@ -93,24 +93,24 @@ public string[] AppendMessages(string folderUri, IEnumerable<MailMessage> messag
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | URI папки, в которую загружается сообщение. |
-| messages | IEnumerable`1 | Сообщения для загрузки |
+| сообщения | IEnumerable`1 | Сообщения для загрузки |
 
 ### Возвращаемое значение
 
-Список uri созданных сообщений
+Список URI созданных сообщений
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AppendMessages(string, IEnumerable&lt;MapiMessage&gt;) {#appendmessages_4}
 
-Загружает сообщения mapi в указанную папку
+Загружает сообщения MAPI в указанную папку
 
 ```csharp
 public string[] AppendMessages(string folderUri, IEnumerable<MapiMessage> messages)
@@ -119,17 +119,17 @@ public string[] AppendMessages(string folderUri, IEnumerable<MapiMessage> messag
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | URI папки, в которую загружается сообщение. |
-| messages | IEnumerable`1 | Сообщения для загрузки |
+| сообщения | IEnumerable`1 | Сообщения для загрузки |
 
 ### Возвращаемое значение
 
-Список uri созданных сообщений
+Список URI созданных сообщений
 
-### Смотрите также
+### См. также
 
-* class [MapiMessage](../../../aspose.email.mapi/mapimessage)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiMessage](../../../aspose.email.mapi/mapimessage/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

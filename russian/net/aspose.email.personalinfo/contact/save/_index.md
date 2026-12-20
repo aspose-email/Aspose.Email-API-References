@@ -1,14 +1,14 @@
 ---
-title: Save
-second_title: Справочник по Aspose.Email для .NET API
-description: Сохраняет этоMapiContactaspose.email.mapi/mapicontact в заданный поток с форматом vCard. Поддерживаемая версия vCard 2.1
+title: "Contact.Save"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Contact. Сохраняет этот Contact в указанный поток в формате vCard. Поддерживаемая версия vCard — 2.1"
 type: docs
-weight: 410
+weight: 400
 url: /ru/net/aspose.email.personalinfo/contact/save/
 ---
 ## Save(Stream) {#save}
 
-Сохраняет это[`MapiContact`](../../../aspose.email.mapi/mapicontact) в заданный поток с форматом vCard. Поддерживаемая версия vCard: 2.1
+Сохраняет этот [`Contact`](../) в указанный поток в формате vCard. Поддерживаемая версия vCard — 2.1.
 
 ```csharp
 public void Save(Stream stream)
@@ -16,26 +16,26 @@ public void Save(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
+| поток | Stream | Поток для записи. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает запись |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает запись. |
 
-### Смотрите также
+### См. также
 
-* class [Contact](../../contact)
-* пространство имен [Aspose.Email.PersonalInfo](../../contact)
-* сборка [Aspose.Email](../../../)
+* class [Contact](../)
+* namespace [Aspose.Email.PersonalInfo](../../contact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string) {#save_3}
 
-Сохраняет это[`MapiContact`](../../../aspose.email.mapi/mapicontact) в файл vCard с параметрами по умолчанию. Поддерживаемая версия vCard: 2.1
+Сохраняет этот [`Contact`](../) в файл vCard с параметрами по умолчанию. Поддерживаемая версия vCard — 2.1.
 
 ```csharp
 public void Save(string filePath)
@@ -43,25 +43,33 @@ public void Save(string filePath)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла vCard |
+| filePath | String | Путь к создаваемому файлу vCard. Существующий файл будет перезаписан. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+## Примеры
 
-* class [Contact](../../contact)
-* пространство имен [Aspose.Email.PersonalInfo](../../contact)
-* сборка [Aspose.Email](../../../)
+[C#]
+
+```csharp
+contact.Save("john-doe.vcf");
+```
+
+### См. также
+
+* class [Contact](../)
+* namespace [Aspose.Email.PersonalInfo](../../contact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, ContactSaveOptions) {#save_5}
 
-Сохраняет это[`MapiContact`](../../../aspose.email.mapi/mapicontact) в файл, используя указанные параметры сохранения. Поддерживаемые параметры сохранения:[`VCardSaveOptions`](../../../aspose.email.personalinfo.vcard/vcardsaveoptions)
+Сохраняет этот [`Contact`](../) в файл, используя указанные параметры сохранения. Поддерживаемые параметры сохранения — [`VCardSaveOptions`](../../../aspose.email.personalinfo.vcard/vcardsaveoptions/).
 
 ```csharp
 public void Save(string filePath, ContactSaveOptions saveOptions)
@@ -69,29 +77,29 @@ public void Save(string filePath, ContactSaveOptions saveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла vCard |
-| saveOptions | ContactSaveOptions | Параметры сохранения |
+| filePath | String | Путь к создаваемому файлу vCard. Существующий файл будет перезаписан. |
+| saveOptions | ContactSaveOptions | Параметры, определяющие, как записывается контакт. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
-| ArgumentNullException | *saveOptions* является`нулевой` |
-| NotSupportedException | некоторые опции сохранения не поддерживаются |
+| ArgumentException | *filePath* равен `null` или пуст. |
+| ArgumentNullException | *saveOptions* равно `null`. |
+| NotSupportedException | Указанные параметры сохранения не поддерживаются. |
 
-### Смотрите также
+### См. также
 
-* class [ContactSaveOptions](../../../aspose.email.mapi/contactsaveoptions)
-* class [Contact](../../contact)
-* пространство имен [Aspose.Email.PersonalInfo](../../contact)
-* сборка [Aspose.Email](../../../)
+* class [ContactSaveOptions](../../../aspose.email.mapi/contactsaveoptions/)
+* class [Contact](../)
+* namespace [Aspose.Email.PersonalInfo](../../contact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(string, ContactSaveFormat) {#save_4}
 
-Сохраняет это[`MapiContact`](../../../aspose.email.mapi/mapicontact)в указанный файл в формате, использующем параметры по умолчанию. Поддерживаемый формат сохранения: vCard.
+Сохраняет этот [`Contact`](../) в указанный файл в заданном формате, используя параметры по умолчанию. Поддерживаемый формат сохранения — vCard.
 
 ```csharp
 public void Save(string filePath, ContactSaveFormat saveFormat)
@@ -99,21 +107,28 @@ public void Save(string filePath, ContactSaveFormat saveFormat)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла vCard |
-| saveFormat | ContactSaveFormat | Формат сохранения |
+| filePath | String | Путь к создаваемому файлу. Существующий файл будет перезаписан. |
+| saveFormat | ContactSaveFormat | Формат, в котором сохраняется контакт. |
 
-### Смотрите также
+### Исключения
 
-* enum [ContactSaveFormat](../../../aspose.email.mapi/contactsaveformat)
-* class [Contact](../../contact)
-* пространство имен [Aspose.Email.PersonalInfo](../../contact)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| ArgumentException | *filePath* равен `null` или пуст. |
+| NotSupportedException | *saveFormat* не поддерживается. |
+
+### См. также
+
+* enum [ContactSaveFormat](../../../aspose.email.mapi/contactsaveformat/)
+* class [Contact](../)
+* namespace [Aspose.Email.PersonalInfo](../../contact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, ContactSaveFormat) {#save_1}
 
-Сохраняет это[`Contact`](../../contact) в данный поток с форматом, использующим параметры по умолчанию.
+Сохраняет этот [`Contact`](../) в указанный поток в заданном формате, используя параметры по умолчанию.
 
 ```csharp
 public void Save(Stream stream, ContactSaveFormat saveFormat)
@@ -121,21 +136,28 @@ public void Save(Stream stream, ContactSaveFormat saveFormat)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
-| saveFormat | ContactSaveFormat | Формат сохранения |
+| поток | Stream | Поток для записи. |
+| saveFormat | ContactSaveFormat | Формат, в котором сохраняется контакт. |
 
-### Смотрите также
+### Исключения
 
-* enum [ContactSaveFormat](../../../aspose.email.mapi/contactsaveformat)
-* class [Contact](../../contact)
-* пространство имен [Aspose.Email.PersonalInfo](../../contact)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *saveFormat* не поддерживается. |
+
+### См. также
+
+* enum [ContactSaveFormat](../../../aspose.email.mapi/contactsaveformat/)
+* class [Contact](../)
+* namespace [Aspose.Email.PersonalInfo](../../contact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Save(Stream, ContactSaveOptions) {#save_2}
 
-Сохраняет это[`Contact`](../../contact) в данный поток, используя указанные параметры сохранения.
+Сохраняет этот [`Contact`](../) в указанный поток, используя указанные параметры сохранения.
 
 ```csharp
 public void Save(Stream stream, ContactSaveOptions saveOptions)
@@ -143,14 +165,21 @@ public void Save(Stream stream, ContactSaveOptions saveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для сохранения |
-| saveOptions | ContactSaveOptions | Параметры сохранения |
+| поток | Stream | Поток для записи. |
+| saveOptions | ContactSaveOptions | Параметры, определяющие, как записывается контакт. |
 
-### Смотрите также
+### Исключения
 
-* class [ContactSaveOptions](../../../aspose.email.mapi/contactsaveoptions)
-* class [Contact](../../contact)
-* пространство имен [Aspose.Email.PersonalInfo](../../contact)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *stream* или *saveOptions* равно `null`. |
+| NotSupportedException | Указанные параметры сохранения не поддерживаются. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [ContactSaveOptions](../../../aspose.email.mapi/contactsaveoptions/)
+* class [Contact](../)
+* namespace [Aspose.Email.PersonalInfo](../../contact/)
+* assembly [Aspose.Email](../../../)
+
+

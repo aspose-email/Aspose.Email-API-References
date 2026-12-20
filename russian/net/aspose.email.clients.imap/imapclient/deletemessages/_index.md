@@ -1,14 +1,14 @@
 ---
-title: DeleteMessages
-second_title: Справочник по Aspose.Email для .NET API
-description: Помечает сообщение с указанным порядковым номером как удаленное
+title: "ImapClient.DeleteMessages"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Помечает сообщение с указанным порядковым номером как удалённое"
 type: docs
-weight: 580
+weight: 590
 url: /ru/net/aspose.email.clients.imap/imapclient/deletemessages/
 ---
 ## DeleteMessages(IConnection, IEnumerable&lt;int&gt;) {#deletemessages_6}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet)
@@ -17,20 +17,26 @@ public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *sequenceSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;string&gt;) {#deletemessages_8}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet)
@@ -41,18 +47,24 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet)
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;int&gt;) {#deletemessages_22}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IEnumerable<int> sequenceSet)
@@ -60,19 +72,25 @@ public void DeleteMessages(IEnumerable<int> sequenceSet)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
 
-### Смотрите также
+### Исключения
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *sequenceSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;string&gt;) {#deletemessages_24}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IEnumerable<string> uidSet)
@@ -82,17 +100,23 @@ public void DeleteMessages(IEnumerable<string> uidSet)
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
 
-### Смотрите также
+### Исключения
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;int&gt;, long) {#deletemessages_7}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet, 
@@ -102,21 +126,27 @@ public void DeleteMessages(IConnection connection, IEnumerable<int> sequenceSet,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *sequenceSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;string&gt;, long) {#deletemessages_10}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное
+Помечает сообщение с указанным уникальным идентификатором как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet, 
@@ -127,20 +157,26 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;int&gt;, long) {#deletemessages_23}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IEnumerable<int> sequenceSet, long modificationSequence)
@@ -148,20 +184,26 @@ public void DeleteMessages(IEnumerable<int> sequenceSet, long modificationSequen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceSet | IEnumerable`1 | Набор порядковых номеров для сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| sequenceSet | IEnumerable`1 | Набор номеров последовательностей для сообщений |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *sequenceSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;string&gt;, long) {#deletemessages_26}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное
+Помечает сообщение с указанным уникальным идентификатором как удалённое
 
 ```csharp
 public void DeleteMessages(IEnumerable<string> uidSet, long modificationSequence)
@@ -170,19 +212,25 @@ public void DeleteMessages(IEnumerable<string> uidSet, long modificationSequence
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;string&gt;, bool) {#deletemessages_25}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<string> uidSet, bool commitNow)
@@ -191,19 +239,25 @@ public void DeleteMessages(IEnumerable<string> uidSet, bool commitNow)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;string&gt;, bool) {#deletemessages_9}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet, bool commitNow)
@@ -213,20 +267,26 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet, b
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;string&gt;, long, bool) {#deletemessages_27}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<string> uidSet, long modificationSequence, bool commitNow)
@@ -235,20 +295,26 @@ public void DeleteMessages(IEnumerable<string> uidSet, long modificationSequence
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;string&gt;, long, bool) {#deletemessages_11}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet, 
@@ -259,21 +325,27 @@ public void DeleteMessages(IConnection connection, IEnumerable<string> uidSet,
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uidSet | IEnumerable`1 | Набор UID для сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *uidSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, int, int) {#deletemessages}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, int startSequence, int endSequence)
@@ -282,21 +354,21 @@ public void DeleteMessages(IConnection connection, int startSequence, int endSeq
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, string, string) {#deletemessages_12}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, string startUid, string endUid)
@@ -308,18 +380,18 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(int, int) {#deletemessages_16}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(int startSequence, int endSequence)
@@ -327,20 +399,20 @@ public void DeleteMessages(int startSequence, int endSequence)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(string, string) {#deletemessages_28}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(string startUid, string endUid)
@@ -351,17 +423,17 @@ public void DeleteMessages(string startUid, string endUid)
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, int, int, long) {#deletemessages_1}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, int startSequence, int endSequence, 
@@ -371,22 +443,22 @@ public void DeleteMessages(IConnection connection, int startSequence, int endSeq
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, string, string, long) {#deletemessages_14}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное
+Помечает сообщение с указанным уникальным идентификатором как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, string startUid, string endUid, 
@@ -398,20 +470,20 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(int, int, long) {#deletemessages_17}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(int startSequence, int endSequence, long modificationSequence)
@@ -419,21 +491,21 @@ public void DeleteMessages(int startSequence, int endSequence, long modification
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startSequence | Int32 | Начальный порядковый номер списка сообщений |
-| endSequence | Int32 | Конечный порядковый номер списка сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| startSequence | Int32 | Начальный номер последовательности списка сообщений |
+| endSequence | Int32 | Конечный номер последовательности списка сообщений |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(string, string, long) {#deletemessages_30}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное
+Помечает сообщение с указанным уникальным идентификатором как удалённое
 
 ```csharp
 public void DeleteMessages(string startUid, string endUid, long modificationSequence)
@@ -443,19 +515,19 @@ public void DeleteMessages(string startUid, string endUid, long modificationSequ
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(string, string, bool) {#deletemessages_29}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(string startUid, string endUid, bool commitNow)
@@ -465,19 +537,19 @@ public void DeleteMessages(string startUid, string endUid, bool commitNow)
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, string, string, bool) {#deletemessages_13}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, string startUid, string endUid, bool commitNow)
@@ -488,20 +560,20 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(string, string, long, bool) {#deletemessages_31}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(string startUid, string endUid, long modificationSequence, 
@@ -512,20 +584,20 @@ public void DeleteMessages(string startUid, string endUid, long modificationSequ
 | --- | --- | --- |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### См. также
 
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, string, string, long, bool) {#deletemessages_15}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, string startUid, string endUid, 
@@ -537,21 +609,21 @@ public void DeleteMessages(IConnection connection, string startUid, string endUi
 | connection | IConnection | Подключение к серверу |
 | startUid | String | Начальный UID списка сообщений |
 | endUid | String | Конечный UID списка сообщений |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;ImapMessageInfo&gt;) {#deletemessages_2}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet)
@@ -562,19 +634,25 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;ImapMessageInfo&gt;) {#deletemessages_18}
 
-Помечает сообщение с указанным порядковым номером как удаленное
+Помечает сообщение с указанным номером последовательности как удалённое
 
 ```csharp
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet)
@@ -584,18 +662,24 @@ public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet)
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
 
-### Смотрите также
+### Исключения
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, long) {#deletemessages_4}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное
+Помечает сообщение с указанным уникальным идентификатором как удалённое
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
@@ -606,21 +690,27 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;ImapMessageInfo&gt;, long) {#deletemessages_20}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное
+Помечает сообщение с указанным уникальным идентификатором как удалённое
 
 ```csharp
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence)
@@ -629,20 +719,26 @@ public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, long mod
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;ImapMessageInfo&gt;, bool) {#deletemessages_19}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, bool commitNow)
@@ -651,20 +747,26 @@ public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, bool com
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, bool) {#deletemessages_3}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
@@ -675,21 +777,27 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IEnumerable&lt;ImapMessageInfo&gt;, long, bool) {#deletemessages_21}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, long modificationSequence, 
@@ -699,21 +807,27 @@ public void DeleteMessages(IEnumerable<ImapMessageInfo> messageInfoSet, long mod
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
+
+### См. также
+
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DeleteMessages(IConnection, IEnumerable&lt;ImapMessageInfo&gt;, long, bool) {#deletemessages_5}
 
-Помечает сообщение с указанным уникальным идентификатором как удаленное и фиксирует удаление, если пользователь укажет это. Этот метод работает, только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315
+Помечает сообщение с указанным уникальным идентификатором как удалённое и фиксирует удаление, если пользователь указывает это. Этот метод работает только если сервер поддерживает расширение UIDPLUS. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315
 
 ```csharp
 public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> messageInfoSet, 
@@ -724,15 +838,21 @@ public void DeleteMessages(IConnection connection, IEnumerable<ImapMessageInfo> 
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | messageInfoSet | IEnumerable`1 | Набор ImapMessageInfo для удаления |
-| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc7162 |
-| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте больше https://tools.ietf.org/html/rfc4315 |
+| modificationSequence | Int64 | Последовательность модификаций. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc7162 |
+| commitNow | Boolean | Определяет, должно ли сообщение быть зафиксировано сейчас. Пожалуйста, прочитайте подробнее https://tools.ietf.org/html/rfc4315 |
 
-### Смотрите также
+### Исключения
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapMessageInfo](../../imapmessageinfo)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Если *messageInfoSet* равен null или пустой. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapMessageInfo](../../imapmessageinfo/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
+
+

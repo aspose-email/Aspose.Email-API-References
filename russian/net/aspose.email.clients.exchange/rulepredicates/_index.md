@@ -1,14 +1,14 @@
 ---
-title: RulePredicates
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет правило predicate
+title: "Класс RulePredicates"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Clients.Exchange.RulePredicates. Представляет предикат правила"
 type: docs
-weight: 3550
+weight: 2150
 url: /ru/net/aspose.email.clients.exchange/rulepredicates/
 ---
 ## RulePredicates class
 
-Представляет правило predicate
+Представляет предикат правила.
 
 ```csharp
 public sealed class RulePredicates
@@ -18,34 +18,34 @@ public sealed class RulePredicates
 
 | Имя | Описание |
 | --- | --- |
-| [RulePredicates](rulepredicates)() | Инициализирует новый экземпляр[`RulePredicates`](../rulepredicates) класс |
+| [RulePredicates](rulepredicates/)() | Инициализирует новый экземпляр класса `RulePredicates` |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Categories](../../aspose.email.clients.exchange/rulepredicates/categories) { get; set; } | Получает или задает категории, которыми помечается входящее сообщение для применения условия или исключения. |
-| [ContainsBodyStrings](../../aspose.email.clients.exchange/rulepredicates/containsbodystrings) { get; set; } | Получает или задает строки, которые появляются в теле входящих сообщений для применения условия или исключения. |
-| [ContainsHeaderStrings](../../aspose.email.clients.exchange/rulepredicates/containsheaderstrings) { get; set; } | Получает или задает строки, которые появляются в заголовках входящих сообщений для применения условия или исключения. |
-| [ContainsRecipientStrings](../../aspose.email.clients.exchange/rulepredicates/containsrecipientstrings) { get; set; } | Получает или задает строки, которые отображаются в свойствах ToRecipients или CcRecipients входящих сообщений, чтобы применить условие или исключение. |
-| [ContainsSenderStrings](../../aspose.email.clients.exchange/rulepredicates/containssenderstrings) { get; set; } | Получает или задает строки, которые появляются в свойстве From входящих сообщений, чтобы применить условие или исключение |
-| [ContainsSubjectOrBodyStrings](../../aspose.email.clients.exchange/rulepredicates/containssubjectorbodystrings) { get; set; } | Получает или задает строки, которые появляются либо в теле, либо в теме входящих сообщений, чтобы применить условие или исключение. |
-| [ContainsSubjectStrings](../../aspose.email.clients.exchange/rulepredicates/containssubjectstrings) { get; set; } | Получает или задает строки, которые отображаются в теме входящих сообщений для применения условия или исключения. |
-| [FlaggedForAction](../../aspose.email.clients.exchange/rulepredicates/flaggedforaction) { get; set; } | Получает или задает флаг для значения действия, которое появляется во входящих сообщениях для применения условия или исключения. |
-| [FromAddresses](../../aspose.email.clients.exchange/rulepredicates/fromaddresses) { get; set; } | Получает или задает адреса электронной почты отправителей входящих сообщений для применения условия или исключения. |
-| [FromConnectedAccounts](../../aspose.email.clients.exchange/rulepredicates/fromconnectedaccounts) { get; set; } | Получает или задает имена учетных записей электронной почты, входящие сообщения от которых должны быть агрегированы для применения условия или исключения. |
-| [Importance](../../aspose.email.clients.exchange/rulepredicates/importance) { get; set; } | Получает или задает важность, которая помечается во входящих сообщениях для применения условия или исключения. |
-| [ItemClasses](../../aspose.email.clients.exchange/rulepredicates/itemclasses) { get; set; } | Получает или задает классы элементов, которые должны быть отмечены во входящих сообщениях для применения условия или исключения. |
-| [MessageClassifications](../../aspose.email.clients.exchange/rulepredicates/messageclassifications) { get; set; } | Получает или задает классификации сообщений, которые должны быть отмечены во входящих сообщениях для применения условия или исключения. |
-| [RulePredicateFlags](../../aspose.email.clients.exchange/rulepredicates/rulepredicateflags) { get; set; } | Получает или задает предикат правила flags |
-| [Sensitivity](../../aspose.email.clients.exchange/rulepredicates/sensitivity) { get; set; } | Получает или задает конфиденциальность, которая должна быть отмечена во входящих сообщениях, чтобы применялось условие или исключение. |
-| [SentToAddresses](../../aspose.email.clients.exchange/rulepredicates/senttoaddresses) { get; set; } | Получает или задает адреса электронной почты, на которые должны быть отправлены входящие сообщения, чтобы применялось условие или исключение. |
-| [WithinDateRange](../../aspose.email.clients.exchange/rulepredicates/withindaterange) { get; set; } | Получает или задает диапазон дат, в пределах которого должны быть получены входящие сообщения, чтобы применялось условие или исключение. |
-| [WithinSizeRange](../../aspose.email.clients.exchange/rulepredicates/withinsizerange) { get; set; } | Получает или задает минимальный и максимальный размеры, которые должны быть у входящих сообщений для применения условия или исключения. |
+| [Categories](../../aspose.email.clients.exchange/rulepredicates/categories/) { get; set; } | Получает или задаёт категории, с которыми помечено входящее сообщение, чтобы условие или исключение применялись. |
+| [ContainsBodyStrings](../../aspose.email.clients.exchange/rulepredicates/containsbodystrings/) { get; set; } | Получает или задаёт строки, которые появляются в теле входящих сообщений, чтобы условие или исключение применялись. |
+| [ContainsHeaderStrings](../../aspose.email.clients.exchange/rulepredicates/containsheaderstrings/) { get; set; } | Получает или задаёт строки, которые появляются в заголовках входящих сообщений, чтобы условие или исключение применялись. |
+| [ContainsRecipientStrings](../../aspose.email.clients.exchange/rulepredicates/containsrecipientstrings/) { get; set; } | Получает или задаёт строки, которые появляются в свойствах ToRecipients или CcRecipients входящих сообщений, чтобы условие или исключение применялись. |
+| [ContainsSenderStrings](../../aspose.email.clients.exchange/rulepredicates/containssenderstrings/) { get; set; } | Получает или задаёт строки, которые появляются в свойстве From входящих сообщений, чтобы условие или исключение применялись. |
+| [ContainsSubjectOrBodyStrings](../../aspose.email.clients.exchange/rulepredicates/containssubjectorbodystrings/) { get; set; } | Получает или задаёт строки, которые появляются в теле или теме входящих сообщений, чтобы условие или исключение применялись. |
+| [ContainsSubjectStrings](../../aspose.email.clients.exchange/rulepredicates/containssubjectstrings/) { get; set; } | Получает или задаёт строки, которые появляются в теме входящих сообщений, чтобы условие или исключение применялись. |
+| [FlaggedForAction](../../aspose.email.clients.exchange/rulepredicates/flaggedforaction/) { get; set; } | Получает или задаёт флаг значения действия, который появляется в входящих сообщениях, чтобы условие или исключение применялись. |
+| [FromAddresses](../../aspose.email.clients.exchange/rulepredicates/fromaddresses/) { get; set; } | Получает или задаёт адреса электронной почты отправителей входящих сообщений, чтобы условие или исключение применялись. |
+| [FromConnectedAccounts](../../aspose.email.clients.exchange/rulepredicates/fromconnectedaccounts/) { get; set; } | Получает или задаёт имена учётных записей электронной почты, из которых агрегируются входящие сообщения, чтобы условие или исключение применялись. |
+| [Importance](../../aspose.email.clients.exchange/rulepredicates/importance/) { get; set; } | Получает или задаёт важность, которая ставится в входящих сообщениях, чтобы условие или исключение применялись. |
+| [ItemClasses](../../aspose.email.clients.exchange/rulepredicates/itemclasses/) { get; set; } | Получает или задаёт классы элементов, которые должны быть указаны во входящих сообщениях, чтобы условие или исключение применялись. |
+| [MessageClassifications](../../aspose.email.clients.exchange/rulepredicates/messageclassifications/) { get; set; } | Получает или задаёт классификации сообщений, которые должны быть указаны во входящих сообщениях, чтобы условие или исключение применялись. |
+| [RulePredicateFlags](../../aspose.email.clients.exchange/rulepredicates/rulepredicateflags/) { get; set; } | Получает или задаёт флаги предикатов правила |
+| [Sensitivity](../../aspose.email.clients.exchange/rulepredicates/sensitivity/) { get; set; } | Получает или задаёт чувствительность, которая должна быть указана во входящих сообщениях, чтобы условие или исключение применялись. |
+| [SentToAddresses](../../aspose.email.clients.exchange/rulepredicates/senttoaddresses/) { get; set; } | Получает или задаёт адреса электронной почты, которым должны быть отправлены входящие сообщения, чтобы условие или исключение применялись. |
+| [WithinDateRange](../../aspose.email.clients.exchange/rulepredicates/withindaterange/) { get; set; } | Получает или задает диапазон дат, в течение которого входящие сообщения должны быть получены, чтобы условие или исключение применялись. |
+| [WithinSizeRange](../../aspose.email.clients.exchange/rulepredicates/withinsizerange/) { get; set; } | Получает или задает минимальный и максимальный размеры, которые должны иметь входящие сообщения, чтобы условие или исключение применялись. |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Clients.Exchange](../../aspose.email.clients.exchange/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

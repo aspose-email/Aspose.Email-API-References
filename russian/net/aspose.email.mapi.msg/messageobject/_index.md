@@ -1,14 +1,14 @@
 ---
-title: MessageObject
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет объект сообщения Outlook. Ограничения оценки при загрузке сообщения читается только 1 вложение и 1 получатель при сохранении сообщения будет добавлен водяной знак.
+title: "Класс MessageObject"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.Msg.MessageObject. Представляет объект сообщения Outlook. При оценочной версии при загрузке сообщения читается только 1 вложение и 1 получатель, при сохранении будет добавлен водяной знак."
 type: docs
-weight: 18820
+weight: 17790
 url: /ru/net/aspose.email.mapi.msg/messageobject/
 ---
 ## MessageObject class
 
-Представляет объект сообщения Outlook. Ограничения оценки: при загрузке сообщения читается только 1 вложение и 1 получатель, при сохранении сообщения будет добавлен водяной знак.
+Представляет объект сообщения Outlook. Ограничения оценки: при загрузке сообщения читается только 1 вложение и 1 получатель, при сохранении будет добавлен водяной знак.
 
 ```csharp
 public sealed class MessageObject : IMessageObjectPropertyContainer
@@ -18,30 +18,30 @@ public sealed class MessageObject : IMessageObjectPropertyContainer
 
 | Имя | Описание |
 | --- | --- |
-| [MessageObject](messageobject#constructor)(Stream, MessageObjectLoadFormat) | Инициализирует новый экземпляр[`MessageObject`](../messageobject) класс. |
-| [MessageObject](messageobject#constructor_1)(string, MessageObjectLoadFormat) | Инициализирует новый экземпляр[`MessageObject`](../messageobject) класс. |
+| [MessageObject](messageobject/#constructor)(Stream, MessageObjectLoadFormat) | Инициализирует новый экземпляр класса `MessageObject`. |
+| [MessageObject](messageobject/#constructor_1)(string, MessageObjectLoadFormat) | Инициализирует новый экземпляр класса `MessageObject`. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [Attachments](../../aspose.email.mapi.msg/messageobject/attachments) { get; } | Получает вложения[`MessageObject`](../messageobject) . |
-| [Codepage](../../aspose.email.mapi.msg/messageobject/codepage) { get; } | Получает кодовую страницу, используемую для кодирования/декодирования строковых свойств в случаеPT_STRING8 тип для них используется. |
-| [Properties](../../aspose.email.mapi.msg/messageobject/properties) { get; } | Получает свойства[`MessageObject`](../messageobject) . |
-| [Recipients](../../aspose.email.mapi.msg/messageobject/recipients) { get; } | Получает получателей[`MessageObject`](../messageobject) . |
+| [Attachments](../../aspose.email.mapi.msg/messageobject/attachments/) { get; } | Возвращает вложения `MessageObject`. |
+| [Codepage](../../aspose.email.mapi.msg/messageobject/codepage/) { get; } | Получает кодовую страницу, используемую для кодирования/декодирования строковых свойств в случае, если для них используется тип PT_STRING8. |
+| [Properties](../../aspose.email.mapi.msg/messageobject/properties/) { get; } | Получает свойства `MessageObject`. |
+| [Recipients](../../aspose.email.mapi.msg/messageobject/recipients/) { get; } | Получает получателей `MessageObject`. |
 
 ## Методы
 
 | Имя | Описание |
 | --- | --- |
-| [GetIdForNamedProperty](../../aspose.email.mapi.msg/messageobject/getidfornamedproperty)() | Получает идентификатор, который будет использоваться для именованного свойства, именованные свойства являются специальными свойствами и должны иметь свои идентификаторы в диапазоне [0x8000,0xfffe], выровненные последовательно, начиная с 0x8000. Используйте этот метод, чтобы найти доступный идентификатор, потому что это может быть трудно посчитайте сами. |
-| [Save](../../aspose.email.mapi.msg/messageobject/save#save)(Stream, MessageObjectSaveFormat) | Сохраняет текущий объект сообщения в указанный поток. |
-| [Save](../../aspose.email.mapi.msg/messageobject/save#save_1)(string, MessageObjectSaveFormat) | Сохраняет текущий объект сообщения в указанный файл. |
+| [GetIdForNamedProperty](../../aspose.email.mapi.msg/messageobject/getidfornamedproperty/)() | Получает идентификатор, используемый для именованного свойства; именованные свойства являются специальными свойствами и их идентификаторы должны находиться в диапазоне [0x8000,0xfffe], выравниваясь последовательно, начиная с 0x8000. Используйте этот метод, чтобы найти доступный идентификатор, поскольку вычислить его самостоятельно может быть сложно. |
+| [Save](../../aspose.email.mapi.msg/messageobject/save/#save)(Stream, MessageObjectSaveFormat) | Сохраняет текущий объект сообщения в указанный поток. |
+| [Save](../../aspose.email.mapi.msg/messageobject/save/#save_1)(string, MessageObjectSaveFormat) | Сохраняет текущий объект сообщения в указанный файл. |
 
-### Смотрите также
+### См. также
 
-* interface [IMessageObjectPropertyContainer](../imessageobjectpropertycontainer)
-* пространство имен [Aspose.Email.Mapi.Msg](../../aspose.email.mapi.msg)
-* сборка [Aspose.Email](../../)
+* interface [IMessageObjectPropertyContainer](../imessageobjectpropertycontainer/)
+* namespace [Aspose.Email.Mapi.Msg](../../aspose.email.mapi.msg/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

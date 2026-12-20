@@ -1,14 +1,14 @@
 ---
-title: ConvertPersonalStorageToMbox
-second_title: Справочник по Aspose.Email для .NET API
-description: ПреобразуетPersonalStorageaspose.email.storage.pst/personalstorageв формат mbox используя заданный путь.
+title: "MailboxConverter.ConvertPersonalStorageToMbox"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MailboxConverter. Преобразует PersonalStorage в формат mbox, используя указанный путь."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.storage/mailboxconverter/convertpersonalstoragetombox/
 ---
 ## ConvertPersonalStorageToMbox(PersonalStorage, string, MessageAcceptanceCallback) {#convertpersonalstoragetombox_1}
 
-Преобразует[`PersonalStorage`](../../../aspose.email.storage.pst/personalstorage)в формат mbox, используя заданный путь.
+Преобразует [`PersonalStorage`](../../../aspose.email.storage.pst/personalstorage/) в формат mbox, используя указанный путь.
 
 ```csharp
 public static void ConvertPersonalStorageToMbox(PersonalStorage personalStorage, 
@@ -18,33 +18,33 @@ public static void ConvertPersonalStorageToMbox(PersonalStorage personalStorage,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | personalStorage | PersonalStorage | Личное хранилище. |
-| storagePath | String | Путь к спасению*personalStorage* структура к. |
-| acceptanceCallback | MessageAcceptanceCallback | Обратный вызов принятия может быть нулевым. |
+| storagePath | String | Путь для сохранения структуры *personalStorage*. |
+| acceptanceCallback | MessageAcceptanceCallback | Коллбек принятия может быть null. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Если*personalStorage* нулевой. |
-| ArgumentNullException | Если*storagePath* нулевой. |
+| ArgumentNullException | Если *personalStorage* равно null. |
+| ArgumentNullException | Если *storagePath* равно null. |
 
-### Примечания
+## Замечания
 
-Результирующая папка будет содержать точную копию*personalStorage* например, дерево каталогов будет воссоздано на диске.
+Полученная папка будет содержать точную копию *personalStorage*, например дерево каталогов будет воссоздано на диске.
 
-### Смотрите также
+### См. также
 
-* class [PersonalStorage](../../../aspose.email.storage.pst/personalstorage)
-* delegate [MessageAcceptanceCallback](../../../aspose.email/messageacceptancecallback)
-* class [MailboxConverter](../../mailboxconverter)
-* пространство имен [Aspose.Email.Storage](../../mailboxconverter)
-* сборка [Aspose.Email](../../../)
+* class [PersonalStorage](../../../aspose.email.storage.pst/personalstorage/)
+* delegate [MessageAcceptanceCallback](../../../aspose.email/messageacceptancecallback/)
+* class [MailboxConverter](../)
+* namespace [Aspose.Email.Storage](../../mailboxconverter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ConvertPersonalStorageToMbox(PersonalStorage, MboxStorageWriter, MessageAcceptanceCallback) {#convertpersonalstoragetombox}
 
-Преобразует[`PersonalStorage`](../../../aspose.email.storage.pst/personalstorage) в формат mbox, используя данный[`MboxStorageWriter`](../../../aspose.email.storage.mbox/mboxstoragewriter) .
+Преобразует [`PersonalStorage`](../../../aspose.email.storage.pst/personalstorage/) в формат mbox, используя указанный [`MboxStorageWriter`](../../../aspose.email.storage.mbox/mboxstoragewriter/).
 
 ```csharp
 public static void ConvertPersonalStorageToMbox(PersonalStorage personalStorage, 
@@ -54,27 +54,27 @@ public static void ConvertPersonalStorageToMbox(PersonalStorage personalStorage,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | personalStorage | PersonalStorage | Личное хранилище. |
-| mboxStorageWriter | MboxStorageWriter | Модуль записи хранилища mbox. |
-| acceptanceCallback | MessageAcceptanceCallback | Обратный вызов принятия может быть нулевым. |
+| mboxStorageWriter | MboxStorageWriter | Записыватель mbox-хранилища. |
+| acceptanceCallback | MessageAcceptanceCallback | Коллбек принятия может быть null. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | Если*personalStorage* нулевой. |
-| ArgumentNullException | Если*mboxStorageWriter* нулевой. |
+| ArgumentNullException | Если *personalStorage* равно null. |
+| ArgumentNullException | Если *mboxStorageWriter* равно null. |
 
-### Примечания
+## Замечания
 
-Результирующее хранилище mbox будет содержать только одну обычную папку «Входящие» со всеми сообщениями, если вам нужно сохранить исходную структуру хранилища, используйте вместо этого метод XXX_.
+Полученное mbox-хранилище будет содержать только одну обычную папку входящих с всеми сообщениями; если необходимо сохранить оригинальную структуру хранилища, используйте вместо этого XXX_method.
 
-### Смотрите также
+### См. также
 
-* class [PersonalStorage](../../../aspose.email.storage.pst/personalstorage)
-* class [MboxStorageWriter](../../../aspose.email.storage.mbox/mboxstoragewriter)
-* delegate [MessageAcceptanceCallback](../../../aspose.email/messageacceptancecallback)
-* class [MailboxConverter](../../mailboxconverter)
-* пространство имен [Aspose.Email.Storage](../../mailboxconverter)
-* сборка [Aspose.Email](../../../)
+* class [PersonalStorage](../../../aspose.email.storage.pst/personalstorage/)
+* class [MboxStorageWriter](../../../aspose.email.storage.mbox/mboxstoragewriter/)
+* delegate [MessageAcceptanceCallback](../../../aspose.email/messageacceptancecallback/)
+* class [MailboxConverter](../)
+* namespace [Aspose.Email.Storage](../../mailboxconverter/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

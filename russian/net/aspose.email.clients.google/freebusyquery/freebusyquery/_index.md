@@ -1,7 +1,7 @@
 ---
-title: FreebusyQuery
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземпляр класса FreebusyQuery.
+title: "FreebusyQuery.FreebusyQuery"
+second_title: "Aspose.Email для .NET справка по API"
+description: "FreebusyQuery конструктор. Инициализирует новый экземпляр класса FreebusyQuery"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients.google/freebusyquery/freebusyquery/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.email.clients.google/freebusyquery/freebusyquery/
 public FreebusyQuery()
 ```
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -32,15 +32,15 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, IEnumerable<string> ite
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeMin | DateTime | Конец интервала для запроса. |
-| timeMax | DateTime | Конец интервала для запроса. |
+| timeMin | DateTime | Конец интервала запроса. |
+| timeMax | DateTime | Конец интервала запроса. |
 | items | IEnumerable`1 | Список календарей и/или групп для запроса. Содержит идентификаторы календаря или группы. |
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -54,16 +54,16 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, IEnume
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeMin | DateTime | Конец интервала для запроса. |
-| timeMax | DateTime | Конец интервала для запроса. |
-| timeZone | String | Часовой пояс, указанный в ответе. По желанию. По умолчанию используется UTC. |
+| timeMin | DateTime | Конец интервала запроса. |
+| timeMax | DateTime | Конец интервала запроса. |
+| timeZone | String | Часовой пояс, используемый в ответе. Необязательно. По умолчанию UTC. |
 | items | IEnumerable`1 | Список календарей и/или групп для запроса. Содержит идентификаторы календаря или группы. |
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -78,18 +78,18 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, int? g
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeMin | DateTime | Конец интервала для запроса. |
-| timeMax | DateTime | Конец интервала для запроса. |
-| timeZone | String | Часовой пояс, указанный в ответе. По желанию. По умолчанию используется UTC. |
-| groupExpansionMax | Nullable`1 | Максимальное количество идентификаторов календаря для одной группы. По желанию. Ошибка будет возвращена для группы с большим количеством участников, чем это значение. |
-| calendarExpansionMax | Nullable`1 | Максимальное количество календарей, для которых должна предоставляться информация FreeBusy. Дополнительно. |
+| timeMin | DateTime | Конец интервала запроса. |
+| timeMax | DateTime | Конец интервала запроса. |
+| timeZone | String | Часовой пояс, используемый в ответе. Необязательно. По умолчанию UTC. |
+| groupExpansionMax | Nullable`1 | Максимальное количество идентификаторов календарей, предоставляемых для одной группы. Необязательно. Ошибка будет возвращена для группы, у которой больше участников, чем это значение. |
+| calendarExpansionMax | Nullable`1 | Максимальное количество календарей, для которых предоставляется информация FreeBusy. Необязательно. |
 | items | IEnumerable`1 | Список календарей и/или групп для запроса. Содержит идентификаторы календаря или группы. |
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -103,15 +103,15 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, params string[] items)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeMin | DateTime | Конец интервала для запроса. |
-| timeMax | DateTime | Конец интервала для запроса. |
+| timeMin | DateTime | Конец интервала запроса. |
+| timeMax | DateTime | Конец интервала запроса. |
 | items | String[] | Список календарей и/или групп для запроса. Содержит идентификаторы календаря или группы. |
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -125,16 +125,16 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, params
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeMin | DateTime | Конец интервала для запроса. |
-| timeMax | DateTime | Конец интервала для запроса. |
-| timeZone | String | Часовой пояс, указанный в ответе. По желанию. По умолчанию используется UTC. |
+| timeMin | DateTime | Конец интервала запроса. |
+| timeMax | DateTime | Конец интервала запроса. |
+| timeZone | String | Часовой пояс, используемый в ответе. Необязательно. По умолчанию UTC. |
 | items | String[] | Список календарей и/или групп для запроса. Содержит идентификаторы календаря или группы. |
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -149,17 +149,17 @@ public FreebusyQuery(DateTime timeMin, DateTime timeMax, string timeZone, int? g
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeMin | DateTime | Конец интервала для запроса. |
-| timeMax | DateTime | Конец интервала для запроса. |
-| timeZone | String | Часовой пояс, указанный в ответе. По желанию. По умолчанию используется UTC. |
-| groupExpansionMax | Nullable`1 | Максимальное количество идентификаторов календаря для одной группы. По желанию. Ошибка будет возвращена для группы с большим количеством участников, чем это значение. |
-| calendarExpansionMax | Nullable`1 | Максимальное количество календарей, для которых должна предоставляться информация FreeBusy. Дополнительно. |
+| timeMin | DateTime | Конец интервала запроса. |
+| timeMax | DateTime | Конец интервала запроса. |
+| timeZone | String | Часовой пояс, используемый в ответе. Необязательно. По умолчанию UTC. |
+| groupExpansionMax | Nullable`1 | Максимальное количество идентификаторов календарей, предоставляемых для одной группы. Необязательно. Ошибка будет возвращена для группы, у которой больше участников, чем это значение. |
+| calendarExpansionMax | Nullable`1 | Максимальное количество календарей, для которых предоставляется информация FreeBusy. Необязательно. |
 | items | String[] | Список календарей и/или групп для запроса. Содержит идентификаторы календаря или группы. |
 
-### Смотрите также
+### См. также
 
-* class [FreebusyQuery](../../freebusyquery)
-* пространство имен [Aspose.Email.Clients.Google](../../freebusyquery)
-* сборка [Aspose.Email](../../../)
+* class [FreebusyQuery](../)
+* namespace [Aspose.Email.Clients.Google](../../freebusyquery/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

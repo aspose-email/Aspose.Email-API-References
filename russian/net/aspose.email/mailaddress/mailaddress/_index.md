@@ -1,14 +1,14 @@
 ---
-title: MailAddress
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярMailAddressaspose.email/mailaddress класс.
+title: "MailAddress.MailAddress"
+second_title: "Aspose.Email для .NET справка по API"
+description: "MailAddress конструктор. Инициализирует новый экземпляр класса MailAddress"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/mailaddress/mailaddress/
 ---
 ## MailAddress(string, bool) {#constructor_1}
 
-Инициализирует новый экземпляр[`MailAddress`](../../mailaddress) класс.
+Инициализирует новый экземпляр класса [`MailAddress`](../).
 
 ```csharp
 public MailAddress(string address, bool ignoreSmtpCheck)
@@ -16,20 +16,20 @@ public MailAddress(string address, bool ignoreSmtpCheck)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес. |
-| ignoreSmtpCheck | Boolean | если установлено`истинный` тогда проверка SMTP будет опущена. |
+| address | String | Электронный адрес, опционально с отображаемым именем, например `John Smith <john@example.com>`. |
+| ignoreSmtpCheck | Boolean | `true` чтобы пропустить проверку, что адрес является действительным SMTP‑адресом. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../mailaddress)
-* пространство имен [Aspose.Email](../../mailaddress)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../)
+* namespace [Aspose.Email](../../mailaddress/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MailAddress(string, string, bool) {#constructor_3}
 
-Инициализирует новый экземпляр[`MailAddress`](../../mailaddress) класс.
+Инициализирует новый экземпляр класса [`MailAddress`](../).
 
 ```csharp
 public MailAddress(string address, string displayName, bool ignoreSmtpCheck)
@@ -37,21 +37,21 @@ public MailAddress(string address, string displayName, bool ignoreSmtpCheck)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес. |
+| address | String | Электронный адрес. |
 | displayName | String | Отображаемое имя. |
-| ignoreSmtpCheck | Boolean | если установлено`истинный` тогда проверка SMTP будет опущена. |
+| ignoreSmtpCheck | Boolean | `true` чтобы пропустить проверку, что адрес является действительным SMTP‑адресом. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../mailaddress)
-* пространство имен [Aspose.Email](../../mailaddress)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../)
+* namespace [Aspose.Email](../../mailaddress/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MailAddress(string, string, Encoding) {#constructor_4}
 
-Инициализирует новый экземпляр[`MailAddress`](../../mailaddress) класс.
+Инициализирует новый экземпляр класса [`MailAddress`](../).
 
 ```csharp
 public MailAddress(string address, string displayName, Encoding displayNameEncoding)
@@ -59,21 +59,21 @@ public MailAddress(string address, string displayName, Encoding displayNameEncod
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес. |
+| address | String | Электронный адрес. |
 | displayName | String | Отображаемое имя. |
-| displayNameEncoding | Encoding | Кодировка отображаемого имени. |
+| displayNameEncoding | Encoding | Кодировка отображаемого имени в заголовках. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../mailaddress)
-* пространство имен [Aspose.Email](../../mailaddress)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../)
+* namespace [Aspose.Email](../../mailaddress/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MailAddress(string, string, Encoding, bool) {#constructor_5}
 
-Инициализирует новый экземпляр[`MailAddress`](../../mailaddress) класс.
+Инициализирует новый экземпляр класса [`MailAddress`](../).
 
 ```csharp
 public MailAddress(string address, string displayName, Encoding displayNameEncoding, 
@@ -82,22 +82,22 @@ public MailAddress(string address, string displayName, Encoding displayNameEncod
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес. |
+| address | String | Электронный адрес. |
 | displayName | String | Отображаемое имя. |
-| displayNameEncoding | Encoding | Кодировка отображаемого имени. |
-| ignoreSmtpCheck | Boolean | если установлено`истинный` тогда проверка SMTP будет опущена. |
+| displayNameEncoding | Encoding | Кодировка отображаемого имени в заголовках. |
+| ignoreSmtpCheck | Boolean | `true` чтобы пропустить проверку, что адрес является действительным SMTP‑адресом. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../mailaddress)
-* пространство имен [Aspose.Email](../../mailaddress)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../)
+* namespace [Aspose.Email](../../mailaddress/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MailAddress(string) {#constructor}
 
-Инициализирует новый экземпляр[`MailAddress`](../../mailaddress) класс.
+Инициализирует новый экземпляр класса [`MailAddress`](../).
 
 ```csharp
 public MailAddress(string address)
@@ -105,19 +105,19 @@ public MailAddress(string address)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес. |
+| address | String | Электронный адрес, опционально с отображаемым именем, например `John Smith <john@example.com>`. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../mailaddress)
-* пространство имен [Aspose.Email](../../mailaddress)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../)
+* namespace [Aspose.Email](../../mailaddress/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## MailAddress(string, string) {#constructor_2}
 
-Инициализирует новый экземпляр[`MailAddress`](../../mailaddress) класс.
+Инициализирует новый экземпляр класса [`MailAddress`](../).
 
 ```csharp
 public MailAddress(string address, string displayName)
@@ -125,13 +125,13 @@ public MailAddress(string address, string displayName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| address | String | Почтовый адрес. |
+| address | String | Электронный адрес. |
 | displayName | String | Отображаемое имя. |
 
-### Смотрите также
+### См. также
 
-* class [MailAddress](../../mailaddress)
-* пространство имен [Aspose.Email](../../mailaddress)
-* сборка [Aspose.Email](../../../)
+* class [MailAddress](../)
+* namespace [Aspose.Email](../../mailaddress/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

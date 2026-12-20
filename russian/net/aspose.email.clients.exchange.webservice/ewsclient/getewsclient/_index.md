@@ -1,14 +1,14 @@
 ---
-title: GetEWSClient
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярEWSClientaspose.email.clients.exchange.webservice/ewsclient на основе class
+title: "EWSClient.GetEWSClient"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод EWSClient. Инициализирует новый экземпляр класса, основанного на EWSClient"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients.exchange.webservice/ewsclient/getewsclient/
 ---
-## GetEWSClient(string, ICredentials) {#getewsclient_2}
+## GetEWSClient(string, ICredentials) {#getewsclient_3}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(string mailboxUri, ICredentials credentials)
@@ -21,20 +21,20 @@ public static IEWSClient GetEWSClient(string mailboxUri, ICredentials credential
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetEWSClient(string, string, string) {#getewsclient_4}
+## GetEWSClient(string, string, string) {#getewsclient_6}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(string mailboxUri, string username, string password)
@@ -44,24 +44,24 @@ public static IEWSClient GetEWSClient(string mailboxUri, string username, string
 | --- | --- | --- |
 | mailboxUri | String | URI почтового ящика |
 | username | String | Имя пользователя |
-| password | String | Пароль |
+| пароль | String | Пароль |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetEWSClient(string, string, string, WebProxy) {#getewsclient_5}
+## GetEWSClient(string, string, string, WebProxy) {#getewsclient_7}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(string mailboxUri, string username, string password, 
@@ -72,25 +72,25 @@ public static IEWSClient GetEWSClient(string mailboxUri, string username, string
 | --- | --- | --- |
 | mailboxUri | String | URI почтового ящика |
 | username | String | Имя пользователя |
-| password | String | Пароль |
-| proxy | WebProxy | Содержит настройки HTTP-прокси |
+| пароль | String | Пароль |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetEWSClient(string, string, string, string) {#getewsclient_6}
+## GetEWSClient(string, string, string, string) {#getewsclient_8}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(string mailboxUri, string username, string password, 
@@ -101,25 +101,25 @@ public static IEWSClient GetEWSClient(string mailboxUri, string username, string
 | --- | --- | --- |
 | mailboxUri | String | URI почтового ящика |
 | username | String | Имя пользователя |
-| password | String | Пароль |
-| domain | String | Доменное имя |
+| пароль | String | Пароль |
+| domain | String | Имя домена |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetEWSClient(string, string, string, string, WebProxy) {#getewsclient_7}
+## GetEWSClient(string, string, string, string, WebProxy) {#getewsclient_9}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(string mailboxUri, string username, string password, 
@@ -130,26 +130,26 @@ public static IEWSClient GetEWSClient(string mailboxUri, string username, string
 | --- | --- | --- |
 | mailboxUri | String | URI почтового ящика |
 | username | String | Имя пользователя |
-| password | String | Пароль |
-| domain | String | Доменное имя |
-| proxy | WebProxy | Содержит настройки HTTP-прокси |
+| пароль | String | Пароль |
+| domain | String | Имя домена |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetEWSClient(ExchangeVersion, string, ICredentials, WebProxy) {#getewsclient_1}
+## GetEWSClient(ExchangeVersion, string, ICredentials, WebProxy) {#getewsclient_2}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(ExchangeVersion serverVersion, string mailboxUri, 
@@ -161,25 +161,25 @@ public static IEWSClient GetEWSClient(ExchangeVersion serverVersion, string mail
 | serverVersion | ExchangeVersion | Версии сервера Exchange |
 | mailboxUri | String | URI почтового ящика |
 | credentials | ICredentials | Содержит учетные данные для аутентификации. |
-| proxy | WebProxy | Содержит настройки HTTP-прокси |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* enum [ExchangeVersion](../../exchangeversion)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* enum [ExchangeVersion](../../exchangeversion/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetEWSClient(ExchangeVersion, bool, string, string, ICredentials, WebProxy) {#getewsclient}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(ExchangeVersion serverVersion, 
@@ -190,29 +190,29 @@ public static IEWSClient GetEWSClient(ExchangeVersion serverVersion,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | serverVersion | ExchangeVersion | Версии сервера Exchange |
-| formbasedAuthenticationRequired | Boolean | Установите значение true, если требуется проверка подлинности на основе формы, в противном случае установите значение false. |
-| formbasedAuthenticationLocation | String | URL-адрес для проверки подлинности на основе формы |
+| formbasedAuthenticationRequired | Boolean | Установите true, если требуется аутентификация на основе формы, иначе установите false. |
+| formbasedAuthenticationLocation | String | URL для аутентификации на основе формы |
 | mailboxUri | String | URI почтового ящика |
 | credentials | ICredentials | Содержит учетные данные для аутентификации. |
-| proxy | WebProxy | Содержит настройки HTTP-прокси |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* enum [ExchangeVersion](../../exchangeversion)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* enum [ExchangeVersion](../../exchangeversion/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## GetEWSClient(string, ICredentials, WebProxy) {#getewsclient_3}
+## GetEWSClient(string, ICredentials, WebProxy) {#getewsclient_4}
 
-Инициализирует новый экземпляр[`EWSClient`](../../ewsclient) на основе class
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
 
 ```csharp
 public static IEWSClient GetEWSClient(string mailboxUri, ICredentials credentials, WebProxy proxy)
@@ -222,17 +222,80 @@ public static IEWSClient GetEWSClient(string mailboxUri, ICredentials credential
 | --- | --- | --- |
 | mailboxUri | String | URI почтового ящика |
 | credentials | ICredentials | Содержит учетные данные для аутентификации. |
-| proxy | WebProxy | Содержит настройки HTTP-прокси |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
 
 ### Возвращаемое значение
 
-Экземпляр класса на основе[`EWSClient`](../../ewsclient) учебный класс.
+Экземпляр класса, основанного на классе [`EWSClient`](../).
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* class [EWSClient](../../ewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../ewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## GetEWSClient(ExchangeVersion, bool, string, string, ICredentials, WebProxy, Dictionary&lt;string, string&gt;) {#getewsclient_1}
+
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
+
+```csharp
+public static IEWSClient GetEWSClient(ExchangeVersion serverVersion, 
+    bool formbasedAuthenticationRequired, string formbasedAuthenticationLocation, 
+    string mailboxUri, ICredentials credentials, WebProxy proxy, Dictionary<string, string> headers)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| serverVersion | ExchangeVersion | Версии сервера Exchange |
+| formbasedAuthenticationRequired | Boolean | Установите true, если требуется аутентификация на основе формы, иначе установите false. |
+| formbasedAuthenticationLocation | String | URL для аутентификации на основе формы |
+| mailboxUri | String | URI почтового ящика |
+| credentials | ICredentials | Содержит учетные данные для аутентификации. |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
+| заголовки | Dictionary`2 | Дополнительные заголовки для клиента. |
+
+### Возвращаемое значение
+
+Экземпляр класса, основанного на классе [`EWSClient`](../).
+
+### См. также
+
+* interface [IEWSClient](../../iewsclient/)
+* enum [ExchangeVersion](../../exchangeversion/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## GetEWSClient(string, ICredentials, WebProxy, Dictionary&lt;string, string&gt;) {#getewsclient_5}
+
+Инициализирует новый экземпляр класса, основанного на [`EWSClient`](../)
+
+```csharp
+public static IEWSClient GetEWSClient(string mailboxUri, ICredentials credentials, WebProxy proxy, 
+    Dictionary<string, string> headers)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| mailboxUri | String | URI почтового ящика |
+| credentials | ICredentials | Содержит учетные данные для аутентификации. |
+| прокси | WebProxy | Содержит настройки HTTP‑прокси |
+| заголовки | Dictionary`2 | Дополнительные заголовки для клиента. |
+
+### Возвращаемое значение
+
+Экземпляр класса, основанного на классе [`EWSClient`](../).
+
+### См. также
+
+* interface [IEWSClient](../../iewsclient/)
+* class [EWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../ewsclient/)
+* assembly [Aspose.Email](../../../)
+
+

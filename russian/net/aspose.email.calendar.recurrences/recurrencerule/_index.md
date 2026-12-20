@@ -1,14 +1,12 @@
 ---
-title: RecurrenceRule
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет одно правило повторения или исключения в шаблоне повторения.
+title: "Класс RecurrenceRule"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Calendar.Recurrences.RecurrenceRule."
 type: docs
-weight: 770
+weight: 750
 url: /ru/net/aspose.email.calendar.recurrences/recurrencerule/
 ---
 ## RecurrenceRule class
-
-Представляет одно правило повторения или исключения в шаблоне повторения.
 
 ```csharp
 public class RecurrenceRule
@@ -18,52 +16,32 @@ public class RecurrenceRule
 
 | Имя | Описание |
 | --- | --- |
-| [RecurrenceRule](recurrencerule)() | Инициализирует новый экземпляр[`RecurrenceRule`](../recurrencerule) класс. |
+| [RecurrenceRule](recurrencerule/)() | Инициализирует новый экземпляр класса `RecurrenceRule`, который повторяется ежедневно. |
 
-## Характеристики
+## Свойства
 
 | Имя | Описание |
 | --- | --- |
-| [ByDay](../../aspose.email.calendar.recurrences/recurrencerule/byday) { get; } | Получает по дням. |
-| [ByHour](../../aspose.email.calendar.recurrences/recurrencerule/byhour) { get; } | Получает по часам. |
-| [ByMinute](../../aspose.email.calendar.recurrences/recurrencerule/byminute) { get; } | Получает по минутам. |
-| [ByMonth](../../aspose.email.calendar.recurrences/recurrencerule/bymonth) { get; } | Получает по месяцам. |
-| [ByMonthDay](../../aspose.email.calendar.recurrences/recurrencerule/bymonthday) { get; } | Получает день месяца. |
-| [BySecond](../../aspose.email.calendar.recurrences/recurrencerule/bysecond) { get; } | Получает посекундно. |
-| [BySetPos](../../aspose.email.calendar.recurrences/recurrencerule/bysetpos) { get; } | Получает по заданной позиции |
-| [ByWeekNo](../../aspose.email.calendar.recurrences/recurrencerule/byweekno) { get; } | Получает номер недели. |
-| [ByYearDay](../../aspose.email.calendar.recurrences/recurrencerule/byyearday) { get; } | Получает день по году. |
-| [Count](../../aspose.email.calendar.recurrences/recurrencerule/count) { get; set; } | Получает или задает количество. |
-| [EndType](../../aspose.email.calendar.recurrences/recurrencerule/endtype) { get; set; } | Получает или задает тип окончания. |
-| [Frequency](../../aspose.email.calendar.recurrences/recurrencerule/frequency) { get; set; } | Получает или задает тип правила повторения. |
-| [FriendlyText](../../aspose.email.calendar.recurrences/recurrencerule/friendlytext) { get; } | Получает удобный текст правила. |
-| [Interval](../../aspose.email.calendar.recurrences/recurrencerule/interval) { get; set; } | Получает или задает интервал. |
-| [Until](../../aspose.email.calendar.recurrences/recurrencerule/until) { get; set; } | Получает или задает значение until. |
-| [WeekStart](../../aspose.email.calendar.recurrences/recurrencerule/weekstart) { get; set; } | Получает или задает начальный день недели. |
+| [ByDay](../../aspose.email.calendar.recurrences/recurrencerule/byday/) { get; } | Возвращает дни недели, на которые приходятся повторения (часть правила iCalendar BYDAY). |
+| [ByHour](../../aspose.email.calendar.recurrences/recurrencerule/byhour/) { get; } | Возвращает часы дня, на которые приходятся повторения (часть правила iCalendar BYHOUR). |
+| [ByMinute](../../aspose.email.calendar.recurrences/recurrencerule/byminute/) { get; } | Возвращает минуты в часе, на которые приходятся повторения (часть правила iCalendar BYMINUTE). |
+| [ByMonth](../../aspose.email.calendar.recurrences/recurrencerule/bymonth/) { get; } | Возвращает месяцы года, в которые приходятся повторения (часть правила iCalendar BYMONTH). |
+| [ByMonthDay](../../aspose.email.calendar.recurrences/recurrencerule/bymonthday/) { get; } | Возвращает дни месяца, на которые приходятся повторения (часть правила iCalendar BYMONTHDAY). |
+| [BySecond](../../aspose.email.calendar.recurrences/recurrencerule/bysecond/) { get; } | Возвращает секунды в минуте, на которые приходятся повторения (часть правила iCalendar BYSECOND). |
+| [BySetPos](../../aspose.email.calendar.recurrences/recurrencerule/bysetpos/) { get; } | Возвращает позиции в наборе повторений, которые генерируют другие части правила (часть правила iCalendar BYSETPOS). |
+| [ByWeekNo](../../aspose.email.calendar.recurrences/recurrencerule/byweekno/) { get; } | Возвращает недели года, в которые приходятся повторения (часть правила iCalendar BYWEEKNO). |
+| [ByYearDay](../../aspose.email.calendar.recurrences/recurrencerule/byyearday/) { get; } | Возвращает дни года, на которые приходятся повторения (часть правила iCalendar BYYEARDAY). |
+| [Count](../../aspose.email.calendar.recurrences/recurrencerule/count/) { get; set; } | Получает или задаёт количество повторений, после которых повторение заканчивается. |
+| [EndType](../../aspose.email.calendar.recurrences/recurrencerule/endtype/) { get; set; } | Получает или задает, как заканчивается правило повторения. |
+| [Frequency](../../aspose.email.calendar.recurrences/recurrencerule/frequency/) { get; set; } | Получает или задает частоту правила повторения: единицу времени, в которой считается интервал. |
+| [FriendlyText](../../aspose.email.calendar.recurrences/recurrencerule/friendlytext/) { get; } | Возвращает правило в виде текста правила повторения iCalendar. |
+| [Interval](../../aspose.email.calendar.recurrences/recurrencerule/interval/) { get; set; } | Получает или задает количество единиц частоты между двумя повторениями. |
+| [Until](../../aspose.email.calendar.recurrences/recurrencerule/until/) { get; set; } | Получает или задаёт дату, на которую заканчивается повторение. |
+| [WeekStart](../../aspose.email.calendar.recurrences/recurrencerule/weekstart/) { get; set; } | Получает или задаёт день, с которого начинается неделя. |
 
-### Примечания
+### См. также
 
-Соответствует части RRULE или EXRULE в iCalendar.
+* namespace [Aspose.Email.Calendar.Recurrences](../../aspose.email.calendar.recurrences/)
+* assembly [Aspose.Email](../../)
 
-Чтобы построить правило повторения, вам обычно необходимо:
 
-1. Укажите тип правила в[`Frequency`](./frequency).
-
-2. Укажите, как заканчивается шаблон повторения, используя[`EndType`](./endtype) , [`Count`](./count)или же[`Until`](./until).
-
-3. Укажите значения в одной или нескольких коллекциях ByXXX.
-
-Обратите внимание, что если найдены значения части правила ByXXX, выходящие за рамки available (т. е. BYMONTHDAY=30 в феврале), они просто игнорируются.
-
-Информация, не содержащаяся в правиле, необходимая для определения различных экземпляров повторения время начала и даты получены из[`StartDate`](../calendarrecurrence/startdate). Например, "FREQ=YEARLY;BYMONTH=1" не указывает конкретный день в месяце или время. Эта информация будет такой же, как указано для DTSTART.
-
-Части правила ByXXX каким-то образом изменяют повторение. Части правила ByXXX для периода времени, который на такой же или больше, чем частота, обычно уменьшают или ограничивают количество генерируемых повторений the . Например, "FREQ=DAILY;BYMONTH=1" уменьшает количество повторений со всех дней (если отсутствует тег BYMONTH) на все дни января. Части правила ByXXX за период времени меньше, чем частота, как правило, увеличивают или расширяют количество повторений. Например, "FREQ=YEARLY;BYMONTH=1,2" увеличивает количество дней в наборе годового повторения с 1 (если отсутствует тег BYMONTH) до 2.
-
-Если указано несколько частей правила ByXXX, то после оценки указанных частей правила Frequency и Interval части правила ByXXX применяются к текущему набору оцениваемых вхождений в следующем порядке :[`ByMonth`](./bymonth) ,[`ByWeekNo`](./byweekno) ,[`ByYearDay`](./byyearday) ,[`ByMonthDay`](./bymonthday) , [`ByDay`](./byday) ,[`ByHour`](./byhour) ,[`ByMinute`](./byminute) ,[`BySecond`](./bysecond) и [`BySetPos`](./bysetpos) ; тогда[`Count`](./count) а также[`Until`](./until) оцениваются.
-
-### Смотрите также
-
-* пространство имен [Aspose.Email.Calendar.Recurrences](../../aspose.email.calendar.recurrences)
-* сборка [Aspose.Email](../../)
-
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->

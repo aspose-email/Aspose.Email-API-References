@@ -1,136 +1,145 @@
 ---
-title: Aspose.Email.Mapi
-second_title: Справочник по Aspose.Email для .NET API
-description: Aspose.Email.Mapi пространство имен содержит классы представляющие сообщения Outlook контакты встречи и классы для работы с форматом файлов Microsoft Outlook PSTOST.
+title: "Aspose.Email.Mapi"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Работа с элементами Outlook — сообщениями, контактами, встречами, задачами и заметками — и их свойствами MAPI"
 type: docs
 weight: 310
 url: /ru/net/aspose.email.mapi/
 ---
-**Aspose.Email.Mapi** пространство имен содержит классы, представляющие сообщения Outlook, контакты, встречи и классы для работы с форматом файлов Microsoft Outlook PST\OST.
+Работайте с элементами Outlook — сообщениями, контактами, встречами, задачами и заметками — и их свойствами MAPI.
 
 ## Классы
 
-| Учебный класс | Описание |
+| Класс | Описание |
 | --- | --- |
-| [ContactSaveOptions](./contactsaveoptions) | Представляет базовые параметры сохранения контактов |
-| [FileAccessViolationException](./fileaccessviolationexception) | Это исключение будет вызвано, когда файл будет открыт и заблокирован другим вызывающим абонентом. |
-| [FollowUpManager](./followupmanager) | Предоставляет возможность устанавливать и обрабатывать последующие флаги и категории Outlook. Поддерживает функции добавления и удаления флага в [`MapiMessage`](../aspose.email.mapi/mapimessage) , а также пометить его как выполненное. |
-| [FollowUpOptions](./followupoptions) | Представляет параметры для использования флажков последующих действий и напоминаний в сообщении. |
-| [InlineAttachmentExtractor](./inlineattachmentextractor) | Предоставляет возможность извлекать файлы из пакетов MSO. Может использоваться для обработки «oledata.mso» и подобных файлов, обычно вложенных в сообщения, созданные с помощью Outlook. |
-| [KnownPropertyList](./knownpropertylist) | Основной список свойств, доступный только для чтения, предоставляет разработчикам единый источник информации обо всех свойствах , описанных в спецификациях, составляющих документацию протоколов Exchange Server (MS-OXPROPS). Соответствует версии MS-OXPROPS 16.2 из 7/ 31/2014 |
-| [KnownPropertySets](./knownpropertysets) | [MS-OXCDATA]: часто используемые наборы свойств |
-| [MailConversionOptions](./mailconversionoptions) | Укажите дополнительные параметры при преобразовании из MapiMessage в MailMessage. |
-| [MapiAttachment](./mapiattachment) | Представляет вложение в сообщении электронной почты. |
-| [MapiAttachmentCollection](./mapiattachmentcollection) | Представляет набор объектов MapiAttachment. |
-| [MapiAttachmentPropertyStream](./mapiattachmentpropertystream) | Представляет поток свойств объекта вложения. |
-| [MapiCalendar](./mapicalendar) | Представляет объект календаря mapi |
-| [MapiCalendarAttendees](./mapicalendarattendees) | Представляет участникам календаря mapi |
-| [MapiCalendarDailyRecurrencePattern](./mapicalendardailyrecurrencepattern) | Представляет шаблон ежедневного повторения календаря mapi |
-| [MapiCalendarEventRecurrence](./mapicalendareventrecurrence) | Представляет свойства повторения календаря object |
-| [MapiCalendarExceptionInfo](./mapicalendarexceptioninfo) | Исключение указывает на изменения экземпляра повторяющейся серии. |
-| [MapiCalendarIcsSaveOptions](./mapicalendaricssaveoptions) |  |
-| [MapiCalendarMonthlyNthRecurrencePattern](./mapicalendarmonthlynthrecurrencepattern) | Представляет n-й месячный шаблон повторения календаря mapi |
-| [MapiCalendarMonthlyRecurrencePattern](./mapicalendarmonthlyrecurrencepattern) | Представляет шаблон ежемесячного повторения календаря mapi |
-| [MapiCalendarMsgSaveOptions](./mapicalendarmsgsaveoptions) |  |
-| [MapiCalendarRecurrencePattern](./mapicalendarrecurrencepattern) | Представляет шаблон повторения mapi |
-| [MapiCalendarRecurrencePatternFactory](./mapicalendarrecurrencepatternfactory) | Представляет фабрику MapiCalendarRecurrencePattern |
-| [MapiCalendarSaveOptions](./mapicalendarsaveoptions) |  |
-| [MapiCalendarTimeZone](./mapicalendartimezone) | Представляет информацию о часовом поясе календаря mapi |
-| [MapiCalendarTimeZoneInfo](./mapicalendartimezoneinfo) | Представляет правило часового пояса календаря mapi |
-| [MapiCalendarTimeZoneInfoCollection](./mapicalendartimezoneinfocollection) | Представляет коллекцию MapiCalendarTimeZoneInfo |
-| [MapiCalendarTimeZoneRule](./mapicalendartimezonerule) | Представляет правило часового пояса, указывающее, когда начинать использовать стандартное/летнее время. |
-| [MapiCalendarWeeklyRecurrencePattern](./mapicalendarweeklyrecurrencepattern) | Представляет шаблон еженедельного повторения календаря mapi |
-| [MapiCalendarYearlyAndMonthlyRecurrencePattern](./mapicalendaryearlyandmonthlyrecurrencepattern) | Представляет годовой и ежемесячный шаблон повторяемости календаря mapi |
-| [MapiContact](./mapicontact) | Представляет контактную информацию Outlook |
-| [MapiContactCollection](./mapicontactcollection) | Представляет коллекцию[`MapiContact`](../aspose.email.mapi/mapicontact) |
-| [MapiContactElectronicAddress](./mapicontactelectronicaddress) | Относится к группе свойств, которые определяют адрес электронной почты или адрес факса для контакта. |
-| [MapiContactElectronicAddressPropertySet](./mapicontactelectronicaddresspropertyset) | Укажите свойства до трех разных адресов электронной почты (Email1, Email2 и Email3) и трех разных адресов факса (основной факс, рабочий факс и домашний факс) |
-| [MapiContactEventPropertySet](./mapicontacteventpropertyset) | Укажите события, связанные с контактом |
-| [MapiContactNamePropertySet](./mapicontactnamepropertyset) | Свойства используются для указания имени лица, представленного контактом |
-| [MapiContactOtherPropertySet](./mapicontactotherpropertyset) | Свойства используются для указания дополнительных свойств контакта. |
-| [MapiContactPersonalInfoPropertySet](./mapicontactpersonalinfopropertyset) | Указать другую дополнительную контактную информацию |
-| [MapiContactPhoto](./mapicontactphoto) | Содержит данные и фото типа контакта. |
-| [MapiContactPhysicalAddress](./mapicontactphysicaladdress) | Относится к группе свойств, которые определяют физический адрес для контакта. |
-| [MapiContactPhysicalAddressPropertySet](./mapicontactphysicaladdresspropertyset) | Укажите три физических адреса: Домашний адрес, Рабочий адрес и Другой адрес. Один из адресов может быть помечен как Почтовый адрес |
-| [MapiContactProfessionalPropertySet](./mapicontactprofessionalpropertyset) | Свойства используются для хранения профессиональных сведений о лице, представленном контактом |
-| [MapiContactSaveOptions](./mapicontactsaveoptions) | Указывает параметры сохранения контактов. |
-| [MapiContactTelephonePropertySet](./mapicontacttelephonepropertyset) | Укажите дополнительные телефонные номера для контакта |
-| [MapiConversionOptions](./mapiconversionoptions) | Этот класс позволяет пользователю указать дополнительные параметры при преобразовании из MailMessage в MapiMessage. |
-| [MapiDistributionList](./mapidistributionlist) | Представляет объект личного списка рассылки. |
-| [MapiDistributionListMember](./mapidistributionlistmember) | Представляет членов личного списка рассылки. |
-| [MapiDistributionListMemberCollection](./mapidistributionlistmembercollection) | Представляет набор[`MapiDistributionListMember`](../aspose.email.mapi/mapidistributionlistmember) объекты. |
-| [MapiElectronicAddress](./mapielectronicaddress) | Относится к группе свойств, которые определяют адрес электронной почты или адрес факса. |
-| [MapiJournal](./mapijournal) | Представляет объект журнала Outlook. |
-| [MapiMessage](./mapimessage) | Представляет документ формата сообщения Outlook, который можно анализировать. |
-| [MapiMessageItemBase](./mapimessageitembase) | Представляет базовый класс для всех классов MapiMessageItem и содержит общие наборы свойств mapi, вложений и получателей. |
-| [MapiMessageParseException](./mapimessageparseexception) | Это исключение возникает при возникновении ошибок при синтаксическом анализе MapiMessage. |
-| [MapiMessagePropertyStream](./mapimessagepropertystream) | Представляет поток свойств. |
-| [MapiMessageReader](./mapimessagereader) | Представляет средство чтения, которое может читать документ формата сообщения Microsoft Outlook. |
-| [MapiNamedProperty](./mapinamedproperty) | Представляет тип данных именованного свойства. |
-| [MapiNamedPropertyMappingStorage](./mapinamedpropertymappingstorage) | Представляет именованное свойство mapping |
-| [MapiNote](./mapinote) | Представляет объект Outlook Note («заметка») |
-| [MapiObjectProperty](./mapiobjectproperty) | Представляет настраиваемый объект, включенный в документы сообщений Outlook. |
-| [MapiProperty](./mapiproperty) | Представляет свойство mapi. |
-| [MapiPropertyCollection](./mapipropertycollection) | Представляет коллекцию элементов MapiProperty. |
-| [MapiPropertyContainer](./mapipropertycontainer) | Представляет базовый класс для [`MapiAttachment`](../aspose.email.mapi/mapiattachment) , [`MapiRecipient`](../aspose.email.mapi/mapirecipient) , [`MapiMessage`](../aspose.email.mapi/mapimessage) . |
-| [MapiPropertyStream](./mapipropertystream) | Представляет поток свойств. |
-| [MapiPropertyTag](./mapipropertytag) | Представляет определение тегов свойств MAPI. |
-| [MapiRecipient](./mapirecipient) | Представляет информацию о получателе в сообщении Microsoft Outlook. |
-| [MapiRecipientCollection](./mapirecipientcollection) | Представляет коллекцию объектов MapiRecipient. |
-| [MapiRecipientPropertyStream](./mapirecipientpropertystream) | Представляет поток свойств объекта-получателя. |
-| [MapiTask](./mapitask) | Представляет объект задачи Outlook. |
-| [MapiTaskUsers](./mapitaskusers) | Представляет информацию о пользователях задачи. |
-| [OleDocumentFormat](./oledocumentformat) | Представляет формат документа OLE. |
-| [PidLidPropertyDescriptor](./pidlidpropertydescriptor) | Класс содержит информацию об описании свойства. |
-| [PidNamePropertyDescriptor](./pidnamepropertydescriptor) | Класс содержит информацию об описании свойства. |
-| [PidTagPropertyDescriptor](./pidtagpropertydescriptor) | Класс содержит информацию об описании свойства. |
-| [PropertyDescriptor](./propertydescriptor) | Класс содержит информацию об описании свойства. |
-| [WebDavContactSaveOptions](./webdavcontactsaveoptions) | Указывает параметры сохранения контактов. |
+| [ContactSaveOptions](./contactsaveoptions/) | Базовый класс для параметров, контролирующих сохранение контакта. Производные классы выбирают формат: [`VCardSaveOptions`](../aspose.email.personalinfo.vcard/vcardsaveoptions/) для vCard, [`WebDavContactSaveOptions`](../aspose.email.mapi/webdavcontactsaveoptions/) для WebDAV и [`MapiContactSaveOptions`](../aspose.email.mapi/mapicontactsaveoptions/) для MSG. |
+| [FileAccessViolationException](./fileaccessviolationexception/) | Исключение, которое выбрасывается, когда файл нельзя открыть, потому что другой процесс уже открыл и заблокировал его. |
+| [FollowUpManager](./followupmanager/) | Управляет флагами последующего действия, напоминаниями, категориями и кнопками голосования сообщения в Outlook. |
+| [FollowUpOptions](./followupoptions/) | Настройки последующего действия сообщения: флаг, даты, напоминание, категории и кнопки голосования. |
+| [InlineAttachmentExtractor](./inlineattachmentextractor/) | Извлекает файлы, упакованные в пакет MSO, например вложение `oledata.mso`, которое Outlook добавляет к сообщениям с встроенными изображениями или объектами. |
+| [KnownPropertyList](./knownpropertylist/) | Только для чтения Master Property List предоставляет разработчикам единый источник информации обо всех свойствах, описанных в спецификациях, составляющих документацию протоколов Exchange Server (MS-OXPROPS). Совпадает с редакцией MS-OXPROPS 16.2 от 31.07.2014. |
+| [KnownPropertySets](./knownpropertysets/) | GUID‑ы часто используемых наборов свойств, перечисленные в [MS-OXCDATA]. GUID набора свойств вместе с именем или числовым идентификатором определяет именованное свойство. |
+| [MailConversionOptions](./mailconversionoptions/) | Параметры, управляющие тем, как [`MapiMessage`](../aspose.email.mapi/mapimessage/) преобразуется в [`MailMessage`](../aspose.email/mailmessage/). |
+| [MapiAttachment](./mapiattachment/) | Представляет вложение элемента Outlook. |
+| [MapiAttachmentCollection](./mapiattachmentcollection/) | Вложения элемента Outlook. |
+| [MapiAttachmentPropertyStream](./mapiattachmentpropertystream/) | Поток свойств вложения. |
+| [MapiCalendar](./mapicalendar/) | Представляет элемент календаря Outlook: встречу или совещание. |
+| [MapiCalendarAttendees](./mapicalendarattendees/) | Участники совещания и настройки их ответов. |
+| [MapiCalendarCollection](./mapicalendarcollection/) | Коллекция элементов [`MapiCalendar`](../aspose.email.mapi/mapicalendar/). |
+| [MapiCalendarDailyRecurrencePattern](./mapicalendardailyrecurrencepattern/) | Повторение, которое происходит каждые N дней или в выбранные дни недели. |
+| [MapiCalendarEventRecurrence](./mapicalendareventrecurrence/) | Повторение события календаря: шаблон, часовой пояс и диапазон серии. |
+| [MapiCalendarExceptionInfo](./mapicalendarexceptioninfo/) | Исключение из повторяющейся серии: событие, время, тема или другие детали которого отличаются от серии. |
+| [MapiCalendarIcsSaveOptions](./mapicalendaricssaveoptions/) | Параметры сохранения [`MapiCalendar`](../aspose.email.mapi/mapicalendar/) в формат iCalendar (.ics). |
+| [MapiCalendarMonthlyNthRecurrencePattern](./mapicalendarmonthlynthrecurrencepattern/) | Повторение в N‑й день недели каждого из N месяцев, например «второй понедельник каждого месяца». |
+| [MapiCalendarMonthlyRecurrencePattern](./mapicalendarmonthlyrecurrencepattern/) | Повторение в определённый день каждого из N месяцев, например «15‑е число каждого месяца». |
+| [MapiCalendarMsgSaveOptions](./mapicalendarmsgsaveoptions/) | Параметры сохранения [`MapiCalendar`](../aspose.email.mapi/mapicalendar/) в формат Outlook MSG. |
+| [MapiCalendarRecurrencePattern](./mapicalendarrecurrencepattern/) | Базовый класс шаблонов повторения: как часто повторяется серия, с какого момента и до какого. |
+| [MapiCalendarRecurrencePatternFactory](./mapicalendarrecurrencepatternfactory/) | Создаёт шаблоны повторения из правил повторения iCalendar. |
+| [MapiCalendarSaveOptions](./mapicalendarsaveoptions/) | Базовый класс для параметров сохранения [`MapiCalendar`](../aspose.email.mapi/mapicalendar/). Производный класс выбирает формат. |
+| [MapiCalendarTimeZone](./mapicalendartimezone/) | Часовой пояс элемента календаря с его правилами стандартного и летнего времени. |
+| [MapiCalendarTimeZoneInfo](./mapicalendartimezoneinfo/) | Правило часового пояса: его смещения и время начала и окончания летнего времени. |
+| [MapiCalendarTimeZoneInfoCollection](./mapicalendartimezoneinfocollection/) | Коллекция правил часового пояса. |
+| [MapiCalendarTimeZoneRule](./mapicalendartimezonerule/) | Момент, когда начинается стандартное или летнее время. |
+| [MapiCalendarWeeklyRecurrencePattern](./mapicalendarweeklyrecurrencepattern/) | Повторение в выбранные дни каждых N недель, например «каждые две недели в понедельник и пятницу». |
+| [MapiCalendarYearlyAndMonthlyRecurrencePattern](./mapicalendaryearlyandmonthlyrecurrencepattern/) | Повторение каждые N месяцев: в определённый день месяца или в N‑й день недели месяца. Период, кратный 12, делает его ежегодным повторением. |
+| [MapiContact](./mapicontact/) | Представляет элемент контакта MAPI. |
+| [MapiContactAddress](./mapicontactaddress/) | Базовый класс адресов контакта: адреса электронной почты и факса ([`MapiContactElectronicAddress`](../aspose.email.mapi/mapicontactelectronicaddress/)) и почтовые адреса ([`MapiContactPhysicalAddress`](../aspose.email.mapi/mapicontactphysicaladdress/)). |
+| [MapiContactCollection](./mapicontactcollection/) | Коллекция элементов [`MapiContact`](../aspose.email.mapi/mapicontact/) . |
+| [MapiContactElectronicAddress](./mapicontactelectronicaddress/) | Электронный адрес или номер факса контакта. |
+| [MapiContactElectronicAddressPropertySet](./mapicontactelectronicaddresspropertyset/) | Электронные адреса (Email1, Email2, Email3) и номера факса (primary, business, home) контакта. |
+| [MapiContactEventPropertySet](./mapicontacteventpropertyset/) | Даты, связанные с контактом. |
+| [MapiContactNamePropertySet](./mapicontactnamepropertyset/) | Имя контакта: имя, фамилия, титул и т.д. |
+| [MapiContactOtherPropertySet](./mapicontactotherpropertyset/) | Другие поля контакта: напоминание, конфиденциальность, журналирование и четыре пользовательских поля. |
+| [MapiContactPersonalInfoPropertySet](./mapicontactpersonalinfopropertyset/) | Личные данные контакта, такие как веб‑страницы, супруг(а), дети, хобби и заметки. |
+| [MapiContactPhoto](./mapicontactphoto/) | Фотография контакта: данные изображения и его формат. |
+| [MapiContactPhysicalAddress](./mapicontactphysicaladdress/) | Почтовый адрес контакта: улица, город, штат или провинция, почтовый индекс и страна. |
+| [MapiContactPhysicalAddressPropertySet](./mapicontactphysicaladdresspropertyset/) | Почтовые адреса контакта: домашний, рабочий и другие. Один из них может быть отмечен как почтовый адрес. |
+| [MapiContactProfessionalPropertySet](./mapicontactprofessionalpropertyset/) | Профессиональные данные контакта: компания, должность, отдел, офис, менеджер и помощник. |
+| [MapiContactPropertySet](./mapicontactpropertyset/) | Базовый класс групп свойств контакта, таких как имена, адреса и телефонные номера. |
+| [MapiContactSaveOptions](./mapicontactsaveoptions/) | Параметры сохранения контакта в формат Outlook MSG. |
+| [MapiContactTelephonePropertySet](./mapicontacttelephonepropertyset/) | Телефонные номера контакта. |
+| [MapiConversionOptions](./mapiconversionoptions/) | Параметры, определяющие, как [`MailMessage`](../aspose.email/mailmessage/) преобразуется в [`MapiMessage`](../aspose.email.mapi/mapimessage/). |
+| [MapiDistributionList](./mapidistributionlist/) | Представляет элемент списка рассылки MAPI. |
+| [MapiDistributionListMember](./mapidistributionlistmember/) | Участник личного списка рассылки. |
+| [MapiDistributionListMemberCollection](./mapidistributionlistmembercollection/) | Участники списка рассылки. |
+| [MapiDistributionListSaveOptions](./mapidistributionlistsaveoptions/) | Параметры сохранения списка рассылки. |
+| [MapiElectronicAddress](./mapielectronicaddress/) | Электронный адрес или номер факса, например организатор встречи. |
+| [MapiJournal](./mapijournal/) | Представляет элемент журнала MAPI. |
+| [MapiMessage](./mapimessage/) | Представляет сообщение Outlook: содержимое файла MSG. |
+| [MapiMessageItemBase](./mapimessageitembase/) | Базовый класс элементов Outlook: сообщения, встречи, задачи, контакты и т.п. Содержит их свойства, вложения и получателей. |
+| [MapiMessageParseException](./mapimessageparseexception/) | Исключение, которое выбрасывается, когда сообщение не может быть разобрано. |
+| [MapiMessagePropertyStream](./mapimessagepropertystream/) | Поток свойств сообщения. |
+| [MapiMessageReader](./mapimessagereader/) | Читает сообщения Outlook (файлы MSG) из файла или потока. |
+| [MapiNamedProperty](./mapinamedproperty/) | Именованное свойство: свойство MAPI, идентифицируемое GUID набора свойств и именем или числовым идентификатором, а не фиксированным тегом. |
+| [MapiNamedPropertyMappingStorage](./mapinamedpropertymappingstorage/) | Отображение между именованными свойствами сообщения и тегами, под которыми они хранятся. |
+| [MapiNote](./mapinote/) | Представляет элемент заметки MAPI ("липкая заметка"). |
+| [MapiObjectProperty](./mapiobjectproperty/) | Объект, встроенный во вложение, например вложенное сообщение Outlook или документ OLE. |
+| [MapiProperty](./mapiproperty/) | Свойство MAPI: значение, идентифицируемое тегом, которое содержит идентификатор свойства и тип данных. |
+| [MapiPropertyCollection](./mapipropertycollection/) | Свойства MAPI сообщения, вложения или получателя, индексированные по тегу. |
+| [MapiPropertyContainer](./mapipropertycontainer/) | Базовый класс объектов, состоящих из свойств MAPI: сообщения, вложения и получатели. |
+| [MapiPropertyStream](./mapipropertystream/) | Базовый класс потоков свойств сообщений, вложений и получателей: хранилище, содержащее их свойства фиксированного размера. |
+| [MapiPropertyTag](./mapipropertytag/) | Представляет определение тегов свойств MAPI. |
+| [MapiRecipient](./mapirecipient/) | Получатель сообщения Outlook или другого элемента, например встречи. |
+| [MapiRecipientCollection](./mapirecipientcollection/) | Получатели элемента Outlook. |
+| [MapiRecipientPropertyStream](./mapirecipientpropertystream/) | Поток свойств получателя. |
+| [MapiTask](./mapitask/) | Представляет элемент задачи MAPI. |
+| [MapiTaskCollection](./mapitaskcollection/) | Коллекция элементов [`MapiTask`](../aspose.email.mapi/mapitask/). |
+| [MapiTaskUsers](./mapitaskusers/) | Люди, участвующие в задаче: владелец, назначающий, делегирующий и другие пользователи. |
+| [OleDocumentFormat](./oledocumentformat/) | Формат документа OLE, встроенного во вложение, определяемый его GUID класса. |
+| [PidLidPropertyDescriptor](./pidlidpropertydescriptor/) | Описывает именованное свойство, идентифицируемое числовым ID (LID) в наборе свойств. |
+| [PidNamePropertyDescriptor](./pidnamepropertydescriptor/) | Описывает именованное свойство, идентифицируемое строковым именем в наборе свойств. |
+| [PidTagPropertyDescriptor](./pidtagpropertydescriptor/) | Описывает тегированное свойство: свойство с фиксированным 16-битным ID и 16-битным типом данных. |
+| [PropertyDescriptor](./propertydescriptor/) | Базовый класс дескрипторов свойств: идентичность и тип данных свойства MAPI. |
+| [ReferenceAttachmentOptions](./referenceattachmentoptions/) | Параметры ссылочного вложения: ссылка на файл в облачном хранилище, например OneDrive, вместо самого файла. |
+| [UserReaction](./userreaction/) | Реакция пользователя на сообщение: кто отреагировал, как и когда. |
+| [WebDavContactSaveOptions](./webdavcontactsaveoptions/) | Опции сохранения контакта в формате WebDAV XML сервера Exchange. |
 ## Интерфейсы
 
 | Интерфейс | Описание |
 | --- | --- |
-| [IMapiMessageItem](./imapimessageitem) | Базовый интерфейс для всех элементов сообщений в Outlook |
-| [INamedPropertyTagProvider](./inamedpropertytagprovider) | Интерфейс именованного поставщика тегов свойств mapi. |
-## перечисление
+| [IMapiMessageItem](./imapimessageitem/) | Общий интерфейс элементов Outlook: сообщения, встречи, задачи, контакты, заметки, записи журнала и списки рассылки. |
+| [INamedPropertyTagProvider](./inamedpropertytagprovider/) | Предоставляет теги свойств для именованных свойств, чтобы именованное свойство могло быть сохранено в коллекции свойств. |
+## Перечисление
 
-| перечисление | Описание |
+| Перечисление | Описание |
 | --- | --- |
-| [BodyContentType](./bodycontenttype) | Тип содержимого тела сообщения. |
-| [ContactSaveFormat](./contactsaveformat) | Перечисляет форматы сохранения контактов |
-| [MapiCalendarBusyStatus](./mapicalendarbusystatus) | Перечисляет возможный статус занятости календаря mapi |
-| [MapiCalendarClientIntent](./mapicalendarclientintent) | Перечисляет действия, которые пользователь может выполнять над объектом собрания |
-| [MapiCalendarDayOfWeek](./mapicalendardayofweek) | Перечисляет дни недели шаблона повторения календаря mapi |
-| [MapiCalendarOverrideFlags](./mapicalendaroverrideflags) | Указывает, какие данные в структуре MapiCalendarOverrideFlags имеют значение, отличное от повторяющегося ряда. |
-| [MapiCalendarRecurrenceCalendarType](./mapicalendarrecurrencecalendartype) | Перечислен тип календаря карты recurrence |
-| [MapiCalendarRecurrenceEndType](./mapicalendarrecurrenceendtype) | Перечисляет тип окончания для повторения. |
-| [MapiCalendarRecurrenceFrequency](./mapicalendarrecurrencefrequency) | Перечисляет частоту повторения календаря mapi |
-| [MapiCalendarRecurrencePatternType](./mapicalendarrecurrencepatterntype) | Перечисляет типы шаблонов повторения календаря mapi |
-| [MapiCalendarState](./mapicalendarstate) | Перечисляет состояние встречи |
-| [MapiCalendarTimeZoneFlags](./mapicalendartimezoneflags) | Перечисляет отдельные битовые флаги, которые определяют информацию о TimeZoneRule |
-| [MapiContactGender](./mapicontactgender) | Пол контакта |
-| [MapiContactPhotoImageFormat](./mapicontactphotoimageformat) | Перечисляет формат фотоизображения MapiContact. |
-| [MapiDistributionListContactAddressType](./mapidistributionlistcontactaddresstype) | Представляет тип адреса члена личного списка рассылки. |
-| [MapiDistributionListEntryIdType](./mapidistributionlistentryidtype) | Указывает тип EntryID. |
-| [MapiJournalDocumentStatus](./mapijournaldocumentstatus) | Указывает статус документа. |
-| [MapiJournalFlags](./mapijournalflags) | Содержит метаданные об объекте журнала. Должен быть равен нулю или следующим значениям. |
-| [MapiMessageFlags](./mapimessageflags) | MapiMessageFlags. |
-| [MapiObjectType](./mapiobjecttype) | Представляет тип объекта mapi. |
-| [MapiPropertyType](./mapipropertytype) | Представляет тип данных MapiProperty data. |
-| [MapiRecipientTrackStatus](./mapirecipienttrackstatus) | Представляет статус ответа, возвращенный участником. |
-| [MapiRecipientType](./mapirecipienttype) | Представляет свойство PR_RECIPIENT_TYPE, которое содержит тип получателя для получателя сообщения. |
-| [MapiTaskAcceptanceState](./mapitaskacceptancestate) | Указывает состояние принятия задачи. |
-| [MapiTaskFlags](./mapitaskflags) | Содержит флаги индикации объекта Задачи. |
-| [MapiTaskHistory](./mapitaskhistory) | Указывает тип последнего изменения объекта Task. |
-| [MapiTaskMode](./mapitaskmode) | Представляет статусы назначения объекта задачи. |
-| [MapiTaskOwnership](./mapitaskownership) | Указывает роль текущего пользователя относительно объекта Task. |
-| [MapiTaskPriority](./mapitaskpriority) | Представляет приоритет задачи. |
-| [MapiTaskState](./mapitaskstate) | Указывает состояние назначения объекта Task. |
-| [MapiTaskStatus](./mapitaskstatus) | Представляет статусы выполнения пользователем задачи. |
-| [NoteColor](./notecolor) | Определяет предлагаемый цвет фона объекта Note |
-| [NoteSaveFormat](./notesaveformat) | перечисляет NoteSaveFormat |
-| [OutlookMessageFormat](./outlookmessageformat) | Представляет формат сообщения Outlook. |
-| [PropertyDataType](./propertydatatype) | [MS-OXCDATA]: Структуры данных |
-| [TaskSaveFormat](./tasksaveformat) | перечисляет TaskSaveFormat |
+| [BodyContentType](./bodycontenttype/) | Указывает формат тела сообщения. |
+| [ContactSaveFormat](./contactsaveformat/) | Определяет форматы, в которые можно сохранить контакт. |
+| [MapiCalendarBusyStatus](./mapicalendarbusystatus/) | Определяет, как время события отображается в календаре. |
+| [MapiCalendarClientIntent](./mapicalendarclientintent/) | Определяет действия, которые пользователь предпринял в отношении встречи. Значения могут быть объединены. |
+| [MapiCalendarDayOfWeek](./mapicalendardayofweek/) | Определяет дни недели повторения. Значения могут быть объединены. |
+| [MapiCalendarOverrideFlags](./mapicalendaroverrideflags/) | Определяет, какие детали исключения отличаются от повторяющейся серии. Значения могут быть объединены. |
+| [MapiCalendarRecurrenceCalendarType](./mapicalendarrecurrencecalendartype/) | Определяет календарную систему, в которой рассчитывается повторение. |
+| [MapiCalendarRecurrenceEndType](./mapicalendarrecurrenceendtype/) | Определяет, как заканчивается повторяющаяся серия. |
+| [MapiCalendarRecurrenceFrequency](./mapicalendarrecurrencefrequency/) | Определяет, как часто повторяется серия. |
+| [MapiCalendarRecurrencePatternType](./mapicalendarrecurrencepatterntype/) | Определяет тип шаблона повторения. |
+| [MapiCalendarState](./mapicalendarstate/) | Определяет состояние элемента календаря. Значения могут быть объединены. |
+| [MapiCalendarTimeZoneFlags](./mapicalendartimezoneflags/) | Определяет флаги правила часового пояса. Значения могут быть объединены. |
+| [MapiContactGender](./mapicontactgender/) | Определяет пол контакта. |
+| [MapiContactPhotoImageFormat](./mapicontactphotoimageformat/) | Определяет форматы изображений фотографии контакта. |
+| [MapiDistributionListContactAddressType](./mapidistributionlistcontactaddresstype/) | Определяет, к какому адресу контакта относится член списка рассылки. |
+| [MapiDistributionListEntryIdType](./mapidistributionlistentryidtype/) | Определяет, к чему относится EntryID члена списка рассылки. |
+| [MapiItemType](./mapiitemtype/) | Определяет тип элемента Outlook, который определяет, в какой класс [`ToMapiMessageItem`](../aspose.email.mapi/mapimessage/tomapimessageitem/) преобразует его. |
+| [MapiJournalDocumentStatus](./mapijournaldocumentstatus/) | Определяет, что произошло с документом во время журналируемой активности. Значения могут быть объединены. |
+| [MapiJournalFlags](./mapijournalflags/) | Определяет флаги записи журнала. |
+| [MapiMessageFlags](./mapimessageflags/) | Определяет флаги сообщения, такие как прочитано, неотправлено или имеет вложения. Значения могут быть объединены. |
+| [MapiObjectType](./mapiobjecttype/) | Определяет типы объектов MAPI. |
+| [MapiPropertyType](./mapipropertytype/) | Определяет типы данных свойств MAPI: младшие 16 бит тега свойства. |
+| [MapiRecipientTrackStatus](./mapirecipienttrackstatus/) | Определяет ответы участника на запрос встречи. |
+| [MapiRecipientType](./mapirecipienttype/) | Определяет типы получателей сообщения (свойство `PR_RECIPIENT_TYPE`). |
+| [MapiTaskAcceptanceState](./mapitaskacceptancestate/) | Определяет, принял ли назначенный задачу. |
+| [MapiTaskFlags](./mapitaskflags/) | Определяет флаги задачи. Значения могут быть объединены. |
+| [MapiTaskHistory](./mapitaskhistory/) | Определяет последнее изменение, внесённое в задачу. |
+| [MapiTaskMode](./mapitaskmode/) | Определяет статус назначения задачи. |
+| [MapiTaskOwnership](./mapitaskownership/) | Определяет роль текущего пользователя в задаче. |
+| [MapiTaskPriority](./mapitaskpriority/) | Определяет приоритеты задачи. |
+| [MapiTaskState](./mapitaskstate/) | Определяет состояние назначения задачи. |
+| [MapiTaskStatus](./mapitaskstatus/) | Определяет статус прогресса задачи. |
+| [NoteColor](./notecolor/) | Определяет цвета фона заметки. |
+| [NoteSaveFormat](./notesaveformat/) | Определяет форматы, в которые может быть сохранена заметка. |
+| [OutlookMessageFormat](./outlookmessageformat/) | Определяет строковые форматы сообщения Outlook. |
+| [PropertyDataType](./propertydatatype/) | Определяет типы данных значений свойств, как указано в [MS-OXCDATA]. |
+| [ReactionType](./reactiontype/) | Определяет реакции, которые пользователь может оставить на сообщение. |
+| [TaskSaveFormat](./tasksaveformat/) | Определяет форматы задачи. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

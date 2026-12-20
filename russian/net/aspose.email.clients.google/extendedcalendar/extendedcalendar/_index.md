@@ -1,7 +1,7 @@
 ---
-title: ExtendedCalendar
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземпляр класса ExtendedCalendar.
+title: "ExtendedCalendar.ExtendedCalendar"
+second_title: "Aspose.Email для .NET справка по API"
+description: "ExtendedCalendar конструктор. Инициализирует новый экземпляр класса ExtendedCalendar."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients.google/extendedcalendar/extendedcalendar/
@@ -14,11 +14,11 @@ url: /ru/net/aspose.email.clients.google/extendedcalendar/extendedcalendar/
 public ExtendedCalendar()
 ```
 
-### Смотрите также
+### См. также
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -32,13 +32,13 @@ public ExtendedCalendar(string summary)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| summary | String | Название календаря. |
+| summary | String | Заголовок календаря. |
 
-### Смотрите также
+### См. также
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -53,13 +53,13 @@ public ExtendedCalendar(string id, string summary)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | String | Идентификатор ресурса. |
-| summary | String | Название календаря. |
+| summary | String | Заголовок календаря. |
 
-### Смотрите также
+### См. также
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -73,16 +73,16 @@ public ExtendedCalendar(string summary, string description, string location, str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| summary | String | Название календаря. |
+| summary | String | Заголовок календаря. |
 | description | String | Описание календаря. |
-| location | String | Географическое положение календаря в виде текста произвольной формы. |
+| location | String | Географическое расположение календаря в виде свободного текста. |
 | timeZone | String | Часовой пояс календаря. |
 
-### Смотрите также
+### См. также
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -98,16 +98,16 @@ public ExtendedCalendar(string id, string summary, string description, string lo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | String | Идентификатор ресурса. |
-| summary | String | Название календаря. |
+| summary | String | Заголовок календаря. |
 | description | String | Описание календаря. |
-| location | String | Географическое положение календаря в виде текста произвольной формы. |
+| location | String | Географическое расположение календаря в виде свободного текста. |
 | timeZone | String | Часовой пояс календаря. |
 
-### Смотрите также
+### См. также
 
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -125,27 +125,27 @@ public ExtendedCalendar(string id, string summary, string description, string lo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | String | Идентификатор ресурса. |
-| summary | String | Название календаря. |
+| summary | String | Заголовок календаря. |
 | description | String | Описание календаря. |
-| location | String | Географическое положение календаря в виде текста произвольной формы. |
+| location | String | Географическое расположение календаря в виде свободного текста. |
 | timeZone | String | Часовой пояс календаря. |
-| summaryOverride | String | Сводка, которую пользователь, прошедший проверку подлинности, установил для этого календаря. |
-| colorId | String | Цвет календаря. Это идентификатор, относящийся к записи в разделе «календарь» определения цветов (см. конечную точку «цвета»). |
-| backgroundColor | String | Основной цвет календаря в формате #0088aa. Это свойство заменяет свойство colorId на основе индекса. |
-| foregroundColor | String | Основной цвет календаря в формате #ffffff. Это свойство заменяет свойство colorId на основе индекса. |
-| hidden | Boolean | Был ли календарь скрыт из списка. Значение по умолчанию — Ложь. |
-| selected | Boolean | Отображается ли содержимое календаря в пользовательском интерфейсе календаря. Значение по умолчанию — Ложь. |
-| accessRole | AccessRole | Роль фактического доступа, которую пользователь, прошедший проверку подлинности, имеет в календаре. Только для чтения. Возможные значения: |
-| defaultReminders | KeyValuePair`2[] | Напоминания по умолчанию, которые есть у пользователя, прошедшего проверку подлинности, для этого календаря. |
-| primary | Boolean | Является ли календарь основным календарем аутентифицированного пользователя. Только для чтения. Значение по умолчанию — Ложь. |
+| summaryOverride | String | Сводка, которую аутентифицированный пользователь установил для этого календаря. |
+| colorId | String | Цвет календаря. Это идентификатор, ссылающийся на запись в разделе "calendar" определения цветов (см. конечную точку "colors"). |
+| backgroundColor | String | Основной цвет календаря в формате '#0088aa'. Это свойство заменяет свойство colorId, основанное на индексе. |
+| foregroundColor | String | Цвет переднего плана календаря в формате '#ffffff'. Это свойство заменяет свойство colorId, основанное на индексе. |
+| hidden | Boolean | Указывает, скрыт ли календарь из списка. По умолчанию — False. |
+| selected | Boolean | Указывает, отображается ли содержимое календаря в пользовательском интерфейсе календаря. По умолчанию — False. |
+| accessRole | AccessRole | Эффективная роль доступа, которую аутентифицированный пользователь имеет в календаре. Только для чтения. Возможные значения: |
+| defaultReminders | KeyValuePair`2[] | Напоминания по умолчанию, которые аутентифицированный пользователь имеет для этого календаря. |
+| primary | Boolean | Указывает, является ли календарь основным календарем аутентифицированного пользователя. Только для чтения. По умолчанию — False. |
 
-### Смотрите также
+### См. также
 
-* enum [AccessRole](../../accessrole)
-* enum [ReminderMethods](../../remindermethods)
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* enum [AccessRole](../../accessrole/)
+* enum [ReminderMethods](../../remindermethods/)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -163,27 +163,27 @@ public ExtendedCalendar(string id, string eTag, string summary, string descripti
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | String | Идентификатор ресурса. |
-| eTag | String | Тег объекта |
-| summary | String | Название календаря. |
+| eTag | String | Тег сущности |
+| summary | String | Заголовок календаря. |
 | description | String | Описание календаря. |
-| location | String | Географическое положение календаря в виде текста произвольной формы. |
+| location | String | Географическое расположение календаря в виде свободного текста. |
 | timeZone | String | Часовой пояс календаря. |
-| summaryOverride | String | Сводка, которую пользователь, прошедший проверку подлинности, установил для этого календаря. |
-| colorId | String | Цвет календаря. Это идентификатор, относящийся к записи в разделе «календарь» определения цветов (см. конечную точку «цвета»). |
-| backgroundColor | String | Основной цвет календаря в формате #0088aa. Это свойство заменяет свойство colorId на основе индекса. |
-| foregroundColor | String | Основной цвет календаря в формате #ffffff. Это свойство заменяет свойство colorId на основе индекса. |
-| hidden | Boolean | Был ли календарь скрыт из списка. Значение по умолчанию — Ложь. |
-| selected | Boolean | Отображается ли содержимое календаря в пользовательском интерфейсе календаря. Значение по умолчанию — Ложь. |
-| accessRole | AccessRole | Роль фактического доступа, которую пользователь, прошедший проверку подлинности, имеет в календаре. Только для чтения. Возможные значения: |
-| defaultReminders | KeyValuePair`2[] | Напоминания по умолчанию, которые есть у пользователя, прошедшего проверку подлинности, для этого календаря. |
-| primary | Boolean | Является ли календарь основным календарем аутентифицированного пользователя. Только для чтения. Значение по умолчанию — Ложь. |
+| summaryOverride | String | Сводка, которую аутентифицированный пользователь установил для этого календаря. |
+| colorId | String | Цвет календаря. Это идентификатор, ссылающийся на запись в разделе "calendar" определения цветов (см. конечную точку "colors"). |
+| backgroundColor | String | Основной цвет календаря в формате '#0088aa'. Это свойство заменяет свойство colorId, основанное на индексе. |
+| foregroundColor | String | Цвет переднего плана календаря в формате '#ffffff'. Это свойство заменяет свойство colorId, основанное на индексе. |
+| hidden | Boolean | Указывает, скрыт ли календарь из списка. По умолчанию — False. |
+| selected | Boolean | Указывает, отображается ли содержимое календаря в пользовательском интерфейсе календаря. По умолчанию — False. |
+| accessRole | AccessRole | Эффективная роль доступа, которую аутентифицированный пользователь имеет в календаре. Только для чтения. Возможные значения: |
+| defaultReminders | KeyValuePair`2[] | Напоминания по умолчанию, которые аутентифицированный пользователь имеет для этого календаря. |
+| primary | Boolean | Указывает, является ли календарь основным календарем аутентифицированного пользователя. Только для чтения. По умолчанию — False. |
 
-### Смотрите также
+### См. также
 
-* enum [AccessRole](../../accessrole)
-* enum [ReminderMethods](../../remindermethods)
-* class [ExtendedCalendar](../../extendedcalendar)
-* пространство имен [Aspose.Email.Clients.Google](../../extendedcalendar)
-* сборка [Aspose.Email](../../../)
+* enum [AccessRole](../../accessrole/)
+* enum [ReminderMethods](../../remindermethods/)
+* class [ExtendedCalendar](../)
+* namespace [Aspose.Email.Clients.Google](../../extendedcalendar/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

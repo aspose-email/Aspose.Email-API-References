@@ -1,14 +1,14 @@
 ---
-title: UndeleteMessagesAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Восстанавливает сообщения. Если какие-либо сообщения были помечены сервером POP3 как удаленные они не помечаются.
+title: "Pop3Client.UndeleteMessagesAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Pop3Client. Восстанавливает сообщения. Если какие‑то сообщения были помечены как удалённые сервером POP3, они снимаются с пометки"
 type: docs
 weight: 380
 url: /ru/net/aspose.email.clients.pop3/pop3client/undeletemessagesasync/
 ---
 ## UndeleteMessagesAsync(IConnection) {#undeletemessagesasync_1}
 
-Восстанавливает сообщения. Если какие-либо сообщения были помечены сервером POP3 как удаленные, они не помечаются.
+Восстанавливает сообщения. Если какие‑либо сообщения были помечены как удалённые сервером POP3, они снимаются с пометки.
 
 ```csharp
 public Task UndeleteMessagesAsync(IConnection connection)
@@ -20,20 +20,20 @@ public Task UndeleteMessagesAsync(IConnection connection)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## UndeleteMessagesAsync() {#undeletemessagesasync}
 
-Восстанавливает сообщения. Если какие-либо сообщения были помечены сервером POP3 как удаленные, они не помечаются.
+Восстанавливает сообщения. Если какие‑либо сообщения были помечены как удалённые сервером POP3, они снимаются с пометки.
 
 ```csharp
 public Task UndeleteMessagesAsync()
@@ -41,19 +41,19 @@ public Task UndeleteMessagesAsync()
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## UndeleteMessagesAsync(IConnection, CancellationToken) {#undeletemessagesasync_2}
 
-Восстанавливает сообщения. Если какие-либо сообщения были помечены сервером POP3 как удаленные, они не помечаются.
+Восстанавливает сообщения. Если какие‑либо сообщения были помечены как удалённые сервером POP3, они снимаются с пометки.
 
 ```csharp
 public Task UndeleteMessagesAsync(IConnection connection, CancellationToken token)
@@ -62,24 +62,24 @@ public Task UndeleteMessagesAsync(IConnection connection, CancellationToken toke
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## UndeleteMessagesAsync(CancellationToken) {#undeletemessagesasync_3}
 
-Восстанавливает сообщения. Если какие-либо сообщения были помечены сервером POP3 как удаленные, они не помечаются.
+Восстанавливает сообщения. Если какие‑либо сообщения были помечены как удалённые сервером POP3, они снимаются с пометки.
 
 ```csharp
 public Task UndeleteMessagesAsync(CancellationToken token)
@@ -87,16 +87,16 @@ public Task UndeleteMessagesAsync(CancellationToken token)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

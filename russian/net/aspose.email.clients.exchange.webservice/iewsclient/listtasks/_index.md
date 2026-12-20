@@ -1,72 +1,14 @@
 ---
-title: ListTasks
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает списки задач обмена.
+title: "IEWSClient.ListTasks"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Получает списки задач Exchange для папки по умолчанию"
 type: docs
 weight: 1200
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/listtasks/
 ---
-## ListTasks(string, int, MailQuery) {#listtasks_4}
-
-Получает списки задач обмена.
-
-```csharp
-public TaskCollection ListTasks(string folder, int maxNumberOfItems, MailQuery query)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| folder | String | Папка задач |
-| maxNumberOfItems | Int32 | Максимальное количество предметов |
-| query | MailQuery | Почтовый запрос |
-
-### Возвращаемое значение
-
-Коллекция задач
-
-### Смотрите также
-
-* class [TaskCollection](../../../aspose.email.calendar/taskcollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
-
----
-
-## ListTasks(string, int, MailQuery, bool) {#listtasks_5}
-
-Получает списки задач обмена.
-
-```csharp
-public TaskCollection ListTasks(string folder, int maxNumberOfItems, MailQuery query, 
-    bool recursive)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| folder | String | Папка задач |
-| maxNumberOfItems | Int32 | Максимальное количество предметов |
-| query | MailQuery | Почтовый запрос |
-| recursive | Boolean | Получать задачи рекурсивно |
-
-### Возвращаемое значение
-
-Коллекция задач
-
-### Смотрите также
-
-* class [TaskCollection](../../../aspose.email.calendar/taskcollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
-
----
-
 ## ListTasks() {#listtasks}
 
-Получает списки задач обмена для папки по умолчанию.
+Получает списки задач Exchange для папки по умолчанию.
 
 ```csharp
 public TaskCollection ListTasks()
@@ -76,18 +18,18 @@ public TaskCollection ListTasks()
 
 Коллекция задач
 
-### Смотрите также
+### См. также
 
-* class [TaskCollection](../../../aspose.email.calendar/taskcollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [TaskCollection](../../../aspose.email.calendar/taskcollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListTasks(string) {#listtasks_1}
 
-Получает списки задач обмена.
+Получает списки задач Exchange.
 
 ```csharp
 public TaskCollection ListTasks(string folder)
@@ -95,24 +37,24 @@ public TaskCollection ListTasks(string folder)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folder | String | Папка задач |
+| папка | String | Папка задач |
 
 ### Возвращаемое значение
 
 Коллекция задач
 
-### Смотрите также
+### См. также
 
-* class [TaskCollection](../../../aspose.email.calendar/taskcollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [TaskCollection](../../../aspose.email.calendar/taskcollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListTasks(string, MailQuery) {#listtasks_2}
 
-Получает списки задач обмена.
+Получает списки задач Exchange.
 
 ```csharp
 public TaskCollection ListTasks(string folder, MailQuery query)
@@ -120,26 +62,26 @@ public TaskCollection ListTasks(string folder, MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folder | String | Папка задач |
-| query | MailQuery | Почтовый запрос |
+| папка | String | Папка задач |
+| запрос | MailQuery | Запрос почты |
 
 ### Возвращаемое значение
 
 Коллекция задач
 
-### Смотрите также
+### См. также
 
-* class [TaskCollection](../../../aspose.email.calendar/taskcollection)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [TaskCollection](../../../aspose.email.calendar/taskcollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListTasks(string, int) {#listtasks_3}
 
-Получает списки задач обмена.
+Получает списки задач Exchange.
 
 ```csharp
 public TaskCollection ListTasks(string folder, int maxNumberOfItems)
@@ -147,18 +89,76 @@ public TaskCollection ListTasks(string folder, int maxNumberOfItems)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folder | String | Папка задач |
-| maxNumberOfItems | Int32 | Максимальное количество предметов |
+| папка | String | Папка задач |
+| maxNumberOfItems | Int32 | Максимальное количество элементов |
 
 ### Возвращаемое значение
 
 Коллекция задач
 
-### Смотрите также
+### См. также
 
-* class [TaskCollection](../../../aspose.email.calendar/taskcollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [TaskCollection](../../../aspose.email.calendar/taskcollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## ListTasks(string, int, MailQuery) {#listtasks_4}
+
+Получает списки задач Exchange.
+
+```csharp
+public TaskCollection ListTasks(string folder, int maxNumberOfItems, MailQuery query)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| папка | String | Папка задач |
+| maxNumberOfItems | Int32 | Максимальное количество элементов |
+| запрос | MailQuery | Запрос почты |
+
+### Возвращаемое значение
+
+Коллекция задач
+
+### См. также
+
+* class [TaskCollection](../../../aspose.email.calendar/taskcollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
+
+---
+
+## ListTasks(string, int, MailQuery, bool) {#listtasks_5}
+
+Получает списки задач Exchange.
+
+```csharp
+public TaskCollection ListTasks(string folder, int maxNumberOfItems, MailQuery query, 
+    bool recursive)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| папка | String | Папка задач |
+| maxNumberOfItems | Int32 | Максимальное количество элементов |
+| запрос | MailQuery | Запрос почты |
+| рекурсивный | Boolean | Получить задачи рекурсивно |
+
+### Возвращаемое значение
+
+Коллекция задач
+
+### См. также
+
+* class [TaskCollection](../../../aspose.email.calendar/taskcollection/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
+
+

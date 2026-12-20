@@ -1,14 +1,14 @@
 ---
-title: DelegateAccess
-second_title: Справочник по Aspose.Email для .NET API
-description: Делегирует доступ к основному почтовому ящику указанному пользователю.
+title: "IEWClient.DelegateAccess"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWClient. Делегирует доступ к основному почтовому ящику указанному пользователю"
 type: docs
 weight: 570
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/delegateaccess/
 ---
 ## DelegateAccess(string, ExchangeDelegateFolderPermissionLevel, string) {#delegateaccess_2}
 
-Делегирует доступ к основному почтовому ящику указанному пользователю.
+Предоставляет доступ к основному почтовому ящику указанному пользователю.
 
 ```csharp
 public void DelegateAccess(string delegateSmtpAddress, 
@@ -17,28 +17,28 @@ public void DelegateAccess(string delegateSmtpAddress,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| delegateSmtpAddress | String | Основной smtp-адрес пользователя. |
-| permissionLevel | ExchangeDelegateFolderPermissionLevel | Уровень разрешений, предоставляемый пользователю для всех папок. |
-| mailbox | String | Почтовый ящик для предоставления доступа. |
+| delegateSmtpAddress | String | Основной SMTP-адрес пользователя. |
+| `permissionLevel` | ExchangeDelegateFolderPermissionLevel | Уровень разрешения, предоставляемый пользователю на всех папках. |
+| почтовый ящик | String | Почтовый ящик, для которого предоставляется доступ. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *delegateSmtpAddress*или же*mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *delegateSmtpAddress* или *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* enum [ExchangeDelegateFolderPermissionLevel](../../exchangedelegatefolderpermissionlevel)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* enum [ExchangeDelegateFolderPermissionLevel](../../exchangedelegatefolderpermissionlevel/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DelegateAccess(ExchangeDelegateUser, string) {#delegateaccess}
 
-Делегирует доступ к указанному почтовому ящику указанному пользователю.
+Предоставляет доступ к указанному почтовому ящику указанному пользователю.
 
 ```csharp
 public void DelegateAccess(ExchangeDelegateUser delegateUser, string mailbox)
@@ -46,28 +46,28 @@ public void DelegateAccess(ExchangeDelegateUser delegateUser, string mailbox)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| delegateUser | ExchangeDelegateUser | А[`ExchangeDelegateUser`](../../exchangedelegateuser) содержащий информацию о пользователе и параметры делегирования. |
-| mailbox | String | Почтовый ящик для предоставления доступа. |
+| delegateUser | ExchangeDelegateUser | Объект [`ExchangeDelegateUser`](../../exchangedelegateuser/), содержащий информацию о пользователе и настройки делегирования. |
+| почтовый ящик | String | Почтовый ящик, для которого предоставляется доступ. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *delegateUser* нулевой. |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *delegateUser* равно null. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeDelegateUser](../../exchangedelegateuser)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeDelegateUser](../../exchangedelegateuser/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## DelegateAccess(ExchangeDelegateUserCollection, string) {#delegateaccess_1}
 
-Делегирует доступ к почтовому ящику указанным пользователям.
+Предоставляет доступ к почтовому ящику указанным пользователям.
 
 ```csharp
 public void DelegateAccess(ExchangeDelegateUserCollection delegateUsers, string mailbox)
@@ -75,21 +75,21 @@ public void DelegateAccess(ExchangeDelegateUserCollection delegateUsers, string 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| delegateUsers | ExchangeDelegateUserCollection | А[`ExchangeDelegateUserCollection`](../../exchangedelegateusercollection) содержащий информацию о пользователях и настройки делегирования. |
-| mailbox | String | Почтовый ящик для предоставления доступа. |
+| delegateUsers | ExchangeDelegateUserCollection | Объект [`ExchangeDelegateUserCollection`](../../exchangedelegateusercollection/), содержащий информацию о пользователях и настройки делегирования. |
+| почтовый ящик | String | Почтовый ящик, для которого предоставляется доступ. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *delegateUsers* является`нулевой`. |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | *mailbox* является`нулевой`или же`пустой`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *delegateUsers* равно `null`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | *mailbox* равно `null` или `empty`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeDelegateUserCollection](../../exchangedelegateusercollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeDelegateUserCollection](../../exchangedelegateusercollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

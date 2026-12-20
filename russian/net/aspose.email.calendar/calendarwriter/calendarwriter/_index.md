@@ -1,14 +1,14 @@
 ---
-title: CalendarWriter
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземпляр CalendarReader с исходным файлом и параметрами AppointmentIcsSaveOptions по умолчанию.
+title: "CalendarWriter.CalendarWriter"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор CalendarWriter. Инициализирует новый экземпляр класса CalendarWriter, который создает указанный файл с параметрами по умолчанию."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.calendar/calendarwriter/calendarwriter/
 ---
 ## CalendarWriter(string) {#constructor_2}
 
-Инициализирует новый экземпляр CalendarReader с исходным файлом и параметрами AppointmentIcsSaveOptions по умолчанию.
+Инициализирует новый экземпляр класса [`CalendarWriter`](../), который создает указанный файл с параметрами по умолчанию.
 
 ```csharp
 public CalendarWriter(string path)
@@ -16,19 +16,23 @@ public CalendarWriter(string path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к исходному файлу. |
+| path | String | Путь к создаваемому файлу ICS. Существующий файл будет перезаписан. |
 
-### Смотрите также
+## Замечания
 
-* class [CalendarWriter](../../calendarwriter)
-* пространство имен [Aspose.Email.Calendar](../../calendarwriter)
-* сборка [Aspose.Email](../../../)
+Параметры по умолчанию создают новый календарь, поэтому используйте `CalendarWriter` для добавления событий в уже существующий файл.
+
+### См. также
+
+* class [CalendarWriter](../)
+* namespace [Aspose.Email.Calendar](../../calendarwriter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CalendarWriter(Stream) {#constructor}
 
-Инициализирует новый экземпляр CalendarReader с исходным потоком и AppointmentIcsSaveOptions по умолчанию.
+Инициализирует новый экземпляр класса [`CalendarWriter`](../), который записывает в указанный поток с параметрами по умолчанию.
 
 ```csharp
 public CalendarWriter(Stream stream)
@@ -36,19 +40,26 @@ public CalendarWriter(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Исходный поток. |
+| поток | Stream | Поток для записи. Он должен быть пустым. |
 
-### Смотрите также
+### Исключения
 
-* class [CalendarWriter](../../calendarwriter)
-* пространство имен [Aspose.Email.Calendar](../../calendarwriter)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *stream* равно `null`. |
+| InvalidOperationException | `CreateNew` равно `true` и *stream* не пуст. |
+
+### См. также
+
+* class [CalendarWriter](../)
+* namespace [Aspose.Email.Calendar](../../calendarwriter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CalendarWriter(string, AppointmentIcsSaveOptions) {#constructor_3}
 
-Инициализирует новый экземпляр CalendarReader с исходным файлом и дополнительными параметрами AppointmentIcsSaveOptions.
+Инициализирует новый экземпляр класса [`CalendarWriter`](../), который записывает в указанный файл с указанными параметрами.
 
 ```csharp
 public CalendarWriter(string path, AppointmentIcsSaveOptions icsSaveOptions)
@@ -56,21 +67,21 @@ public CalendarWriter(string path, AppointmentIcsSaveOptions icsSaveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| path | String | Путь к исходному файлу. |
-| icsSaveOptions | AppointmentIcsSaveOptions | Дополнительные параметры AppointmentIcsSaveOptions. |
+| path | String | Путь к файлу ICS. Когда `CreateNew` равно `false`, файл должен существовать, и события будут добавлены в него. |
+| icsSaveOptions | AppointmentIcsSaveOptions | Параметры сохранения или `null` для использования значений по умолчанию. |
 
-### Смотрите также
+### См. также
 
-* class [AppointmentIcsSaveOptions](../../appointmenticssaveoptions)
-* class [CalendarWriter](../../calendarwriter)
-* пространство имен [Aspose.Email.Calendar](../../calendarwriter)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentIcsSaveOptions](../../appointmenticssaveoptions/)
+* class [CalendarWriter](../)
+* namespace [Aspose.Email.Calendar](../../calendarwriter/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CalendarWriter(Stream, AppointmentIcsSaveOptions) {#constructor_1}
 
-Инициализирует новый экземпляр CalendarReader с исходным файлом и дополнительными параметрами AppointmentIcsSaveOptions.
+Инициализирует новый экземпляр класса [`CalendarWriter`](../), который записывает в указанный поток с указанными параметрами.
 
 ```csharp
 public CalendarWriter(Stream stream, AppointmentIcsSaveOptions icsSaveOptions)
@@ -78,14 +89,21 @@ public CalendarWriter(Stream stream, AppointmentIcsSaveOptions icsSaveOptions)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Исходный поток. |
-| icsSaveOptions | AppointmentIcsSaveOptions | Дополнительные параметры AppointmentIcsSaveOptions. |
+| поток | Stream | Поток для записи. Когда `CreateNew` равно `true` (значение по умолчанию), он должен быть пустым. |
+| icsSaveOptions | AppointmentIcsSaveOptions | Параметры сохранения или `null` для использования значений по умолчанию. |
 
-### Смотрите также
+### Исключения
 
-* class [AppointmentIcsSaveOptions](../../appointmenticssaveoptions)
-* class [CalendarWriter](../../calendarwriter)
-* пространство имен [Aspose.Email.Calendar](../../calendarwriter)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *stream* равно `null`. |
+| InvalidOperationException | `CreateNew` равно `true` и *stream* не пуст. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+### См. также
+
+* class [AppointmentIcsSaveOptions](../../appointmenticssaveoptions/)
+* class [CalendarWriter](../)
+* namespace [Aspose.Email.Calendar](../../calendarwriter/)
+* assembly [Aspose.Email](../../../)
+
+

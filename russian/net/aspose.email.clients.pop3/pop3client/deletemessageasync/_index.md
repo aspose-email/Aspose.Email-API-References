@@ -1,7 +1,7 @@
 ---
-title: DeleteMessageAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Удаляет сообщение
+title: "Pop3Client.DeleteMessageAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод Pop3Client. Удаляет сообщение"
 type: docs
 weight: 80
 url: /ru/net/aspose.email.clients.pop3/pop3client/deletemessageasync/
@@ -17,22 +17,22 @@ public Task DeleteMessageAsync(IConnection connection, int sequenceNumber)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -51,18 +51,18 @@ public Task DeleteMessageAsync(IConnection connection, string uniqueId)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -76,21 +76,21 @@ public Task DeleteMessageAsync(int sequenceNumber)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -108,17 +108,17 @@ public Task DeleteMessageAsync(string uniqueId)
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -133,23 +133,23 @@ public Task DeleteMessageAsync(IConnection connection, int sequenceNumber, Cance
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -165,22 +165,22 @@ public Task DeleteMessageAsync(IConnection connection, string uniqueId, Cancella
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -194,22 +194,22 @@ public Task DeleteMessageAsync(int sequenceNumber, CancellationToken token)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -224,20 +224,20 @@ public Task DeleteMessageAsync(string uniqueId, CancellationToken token)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uniqueId | String | Уникальный идентификатор сообщения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Примечания
+## Замечания
 
-Сервер POP3 помечает сообщение как удаленное. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдет в состояние UPDATE.
+Сервер POP3 помечает сообщение как удалённое. Сервер POP3 фактически не удаляет сообщение, пока сеанс POP3 не перейдёт в состояние UPDATE.
 
-### Смотрите также
+### См. также
 
-* class [Pop3Client](../../pop3client)
-* пространство имен [Aspose.Email.Clients.Pop3](../../pop3client)
-* сборка [Aspose.Email](../../../)
+* class [Pop3Client](../)
+* namespace [Aspose.Email.Clients.Pop3](../../pop3client/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

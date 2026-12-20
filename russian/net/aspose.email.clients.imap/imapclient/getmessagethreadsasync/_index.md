@@ -1,14 +1,14 @@
 ---
-title: GetMessageThreadsAsync
-second_title: Справочник по Aspose.Email для .NET API
-description: Получить цепочки сообщений.
+title: "ImapClient.GetMessageThreadsAsync"
+second_title: "Aspose.Email для .NET справка по API"
+description: "ImapClient метод. Получает ветки сообщений"
 type: docs
-weight: 720
+weight: 730
 url: /ru/net/aspose.email.clients.imap/imapclient/getmessagethreadsasync/
 ---
 ## GetMessageThreadsAsync(IConnection, BaseSearchConditions) {#getmessagethreadsasync}
 
-Получить цепочки сообщений.
+Получить ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> GetMessageThreadsAsync(IConnection connection, 
@@ -18,26 +18,26 @@ public Task<List<MessageThreadResult>> GetMessageThreadsAsync(IConnection connec
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| conditions | BaseSearchConditions | Условия потока. |
+| условия | BaseSearchConditions | Условия ветки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [BaseSearchConditions](../../basesearchconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [BaseSearchConditions](../../basesearchconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageThreadsAsync(BaseSearchConditions) {#getmessagethreadsasync_2}
 
-Получить цепочки сообщений.
+Получить ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> GetMessageThreadsAsync(BaseSearchConditions conditions)
@@ -45,25 +45,25 @@ public Task<List<MessageThreadResult>> GetMessageThreadsAsync(BaseSearchConditio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| conditions | BaseSearchConditions | Условия потока. |
+| условия | BaseSearchConditions | Условия ветки. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* class [BaseSearchConditions](../../basesearchconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* class [BaseSearchConditions](../../basesearchconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageThreadsAsync(IConnection, BaseSearchConditions, CancellationToken) {#getmessagethreadsasync_1}
 
-Получить цепочки сообщений.
+Получить ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> GetMessageThreadsAsync(IConnection connection, 
@@ -73,27 +73,27 @@ public Task<List<MessageThreadResult>> GetMessageThreadsAsync(IConnection connec
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| conditions | BaseSearchConditions | Условия потока. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| условия | BaseSearchConditions | Условия ветки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [BaseSearchConditions](../../basesearchconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [BaseSearchConditions](../../basesearchconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## GetMessageThreadsAsync(BaseSearchConditions, CancellationToken) {#getmessagethreadsasync_3}
 
-Получить цепочки сообщений.
+Получить ветки сообщений.
 
 ```csharp
 public Task<List<MessageThreadResult>> GetMessageThreadsAsync(BaseSearchConditions conditions, 
@@ -102,19 +102,19 @@ public Task<List<MessageThreadResult>> GetMessageThreadsAsync(BaseSearchConditio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| conditions | BaseSearchConditions | Условия потока. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
+| условия | BaseSearchConditions | Условия ветки. |
+| token | CancellationToken | Распространяет уведомление о том, что операции следует отменить. |
 
 ### Возвращаемое значение
 
-Объект задачи с делегатом для этой операции
+Объект Task с делегатом для этой операции
 
-### Смотрите также
+### См. также
 
-* class [MessageThreadResult](../../messagethreadresult)
-* class [BaseSearchConditions](../../basesearchconditions)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MessageThreadResult](../../messagethreadresult/)
+* class [BaseSearchConditions](../../basesearchconditions/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

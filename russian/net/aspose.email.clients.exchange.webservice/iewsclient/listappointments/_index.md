@@ -1,7 +1,7 @@
 ---
-title: ListAppointments
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает список встреч для папки календаря по умолчанию
+title: "IEWSClient.ListAppointments"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Получает список встреч для папки календаря по умолчанию"
 type: docs
 weight: 1070
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/listappointments/
@@ -18,12 +18,12 @@ public Appointment[] ListAppointments()
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -43,12 +43,12 @@ public Appointment[] ListAppointments(string folderUri)
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -63,18 +63,18 @@ public Appointment[] ListAppointments(string folderUri, bool recursive)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| recursive | Boolean | Указывает, рекурсивный листинг или нет. |
+| рекурсивный | Boolean | Указывает, является ли листинг рекурсивным или нет. |
 
 ### Возвращаемое значение
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -88,18 +88,18 @@ public Appointment[] ListAppointments(bool recursive)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| recursive | Boolean | Указывает, рекурсивный листинг или нет. |
+| рекурсивный | Boolean | Указывает, является ли листинг рекурсивным или нет. |
 
 ### Возвращаемое значение
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -113,19 +113,19 @@ public Appointment[] ListAppointments(MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
 
 ### Возвращаемое значение
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -140,19 +140,19 @@ public Appointment[] ListAppointments(string folderUri, MailQuery query)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
 
 ### Возвращаемое значение
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -166,20 +166,20 @@ public Appointment[] ListAppointments(MailQuery query, bool recursive)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
-| recursive | Boolean | Указывает, рекурсивный листинг или нет. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
+| рекурсивный | Boolean | Указывает, является ли листинг рекурсивным или нет. |
 
 ### Возвращаемое значение
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -194,19 +194,19 @@ public Appointment[] ListAppointments(string folderUri, MailQuery query, bool re
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
-| recursive | Boolean | Указывает, рекурсивный листинг или нет. |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
+| рекурсивный | Boolean | Указывает, является ли листинг рекурсивным или нет. |
 
 ### Возвращаемое значение
 
 Возвращает массив встреч
 
-### Смотрите также
+### См. также
 
-* class [Appointment](../../../aspose.email.calendar/appointment)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [Appointment](../../../aspose.email.calendar/appointment/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

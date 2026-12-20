@@ -1,14 +1,14 @@
 ---
-title: FromStream
-second_title: Справочник по Aspose.Email для .NET API
-description: Загрузить PST из потока.
+title: "PersonalStorage.FromStream"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод PersonalStorage. Открывает PST или OST из потока."
 type: docs
 weight: 40
 url: /ru/net/aspose.email.storage.pst/personalstorage/fromstream/
 ---
-## FromStream(Stream, bool) {#fromstream_3}
+## FromStream(Stream, bool) {#fromstream_2}
 
-Загрузить PST из потока.
+Открывает PST или OST из потока.
 
 ```csharp
 public static PersonalStorage FromStream(Stream stream, bool writable)
@@ -16,24 +16,28 @@ public static PersonalStorage FromStream(Stream stream, bool writable)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | System.IO.Stream. |
-| writable | Boolean | если установлено`истинный` тогда pst будет поддерживать запись, иначе он будет открыт в режиме только для чтения. |
+| поток | Stream | Поток с данными PST или OST. |
+| записываемый | Boolean | `true` чтобы открыть PST для чтения и записи; `false` только для чтения. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий текущий PST.
+Открытое хранилище.
 
-### Смотрите также
+## Замечания
 
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+Поток закрывается при освобождении хранилища. Чтобы оставить его открытым, используйте перегрузку с [`PersonalStorageLoadOptions`](../../personalstorageloadoptions/) и установите её свойство `LeaveStreamOpen`.
+
+### См. также
+
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FromStream(Stream, PersonalStorageLoadOptions) {#fromstream_1}
 
-Загрузить PST из потока.
+Открывает PST или OST из потока с указанными параметрами.
 
 ```csharp
 public static PersonalStorage FromStream(Stream stream, PersonalStorageLoadOptions loadOptions)
@@ -41,25 +45,29 @@ public static PersonalStorage FromStream(Stream stream, PersonalStorageLoadOptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | System.IO.Stream. |
-| loadOptions | PersonalStorageLoadOptions | Варианты загрузки. |
+| поток | Stream | Поток с данными PST или OST. |
+| loadOptions | PersonalStorageLoadOptions | Параметры для открытия потока. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий текущий PST.
+Открытое хранилище.
 
-### Смотрите также
+## Замечания
 
-* class [PersonalStorageLoadOptions](../../personalstorageloadoptions)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+PST открывается для записи только если `PersonalStorageLoadOptions.Writable` равно `true`, что не является значением по умолчанию.
+
+### См. также
+
+* class [PersonalStorageLoadOptions](../../personalstorageloadoptions/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FromStream(Stream) {#fromstream}
 
-Загрузить PST из потока.
+Открывает PST или OST из потока для чтения и записи.
 
 ```csharp
 public static PersonalStorage FromStream(Stream stream)
@@ -67,95 +75,26 @@ public static PersonalStorage FromStream(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | System.IO.Stream. |
+| поток | Stream | Поток с данными PST или OST. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий текущий PST.
+Открытое хранилище.
 
-### Примечания
+### Исключения
 
-По умолчанию pst поддерживает запись.
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *stream* равно `null`. |
 
-### Смотрите также
+## Замечания
 
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+Поток закрывается при освобождении хранилища. Чтобы оставить его открытым, используйте перегрузку с [`PersonalStorageLoadOptions`](../../personalstorageloadoptions/) и установите её свойство `LeaveStreamOpen`.
 
----
+### См. также
 
-## FromStream(Stream, CancellationToken) {#fromstream_5}
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
-Загрузить PST из файла.
 
-```csharp
-public static PersonalStorage FromStream(Stream stream, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | System.IO.Stream. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий текущий PST.
-
-### Примечания
-
-По умолчанию pst поддерживает запись.
-
-### Смотрите также
-
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## FromStream(Stream, bool, CancellationToken) {#fromstream_4}
-
-```csharp
-public static PersonalStorage FromStream(Stream stream, bool writable, CancellationToken token)
-```
-
-### Смотрите также
-
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## FromStream(Stream, PersonalStorageLoadOptions, CancellationToken) {#fromstream_2}
-
-Загрузить PST из файла.
-
-```csharp
-public static PersonalStorage FromStream(Stream stream, PersonalStorageLoadOptions loadOptions, 
-    CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | System.IO.Stream. |
-| loadOptions | PersonalStorageLoadOptions | Варианты загрузки. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий текущий PST.
-
-### Примечания
-
-По умолчанию pst поддерживает запись.
-
-### Смотрите также
-
-* class [PersonalStorageLoadOptions](../../personalstorageloadoptions)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->

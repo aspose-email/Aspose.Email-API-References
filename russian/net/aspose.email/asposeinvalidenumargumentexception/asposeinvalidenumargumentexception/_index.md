@@ -1,30 +1,30 @@
 ---
-title: AsposeInvalidEnumArgumentException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeInvalidEnumArgumentExceptionaspose.email/asposeinvalidenumargumentexception класс.
+title: "AsposeInvalidEnumArgumentException.AsposeInvalidEnumArgumentException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeInvalidEnumArgumentException. Инициализирует новый экземпляр класса AsposeInvalidEnumArgumentException"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposeinvalidenumargumentexception/asposeinvalidenumargumentexception/
 ---
 ## AsposeInvalidEnumArgumentException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeInvalidEnumArgumentException`](../../asposeinvalidenumargumentexception) класс.
+Инициализирует новый экземпляр класса [`AsposeInvalidEnumArgumentException`](../).
 
 ```csharp
 public AsposeInvalidEnumArgumentException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidEnumArgumentException](../../asposeinvalidenumargumentexception)
-* пространство имен [Aspose.Email](../../asposeinvalidenumargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidEnumArgumentException](../)
+* namespace [Aspose.Email](../../asposeinvalidenumargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidEnumArgumentException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeInvalidEnumArgumentException`](../../asposeinvalidenumargumentexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidEnumArgumentException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeInvalidEnumArgumentException(string message)
@@ -34,17 +34,17 @@ public AsposeInvalidEnumArgumentException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidEnumArgumentException](../../asposeinvalidenumargumentexception)
-* пространство имен [Aspose.Email](../../asposeinvalidenumargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidEnumArgumentException](../)
+* namespace [Aspose.Email](../../asposeinvalidenumargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidEnumArgumentException(string, params object[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`AsposeInvalidEnumArgumentException`](../../asposeinvalidenumargumentexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidEnumArgumentException`](../) с сообщением об ошибке, построенным из составной строки формата.
 
 ```csharp
 public AsposeInvalidEnumArgumentException(string format, params object[] parameters)
@@ -52,20 +52,20 @@ public AsposeInvalidEnumArgumentException(string format, params object[] paramet
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameters | Object[] | Параметры формата |
+| формат | String | Составная строка формата, как для `String.Format`. |
+| parameters | Object[] | Объекты, вставляемые в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidEnumArgumentException](../../asposeinvalidenumargumentexception)
-* пространство имен [Aspose.Email](../../asposeinvalidenumargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidEnumArgumentException](../)
+* namespace [Aspose.Email](../../asposeinvalidenumargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidEnumArgumentException(string, Exception) {#constructor_3}
 
-Инициализирует новый экземпляр[`AsposeInvalidEnumArgumentException`](../../asposeinvalidenumargumentexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeInvalidEnumArgumentException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeInvalidEnumArgumentException(string message, Exception innerException)
@@ -73,20 +73,20 @@ public AsposeInvalidEnumArgumentException(string message, Exception innerExcepti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidEnumArgumentException](../../asposeinvalidenumargumentexception)
-* пространство имен [Aspose.Email](../../asposeinvalidenumargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidEnumArgumentException](../)
+* namespace [Aspose.Email](../../asposeinvalidenumargumentexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidEnumArgumentException(Exception) {#constructor_1}
 
-Инициализирует новый экземпляр[`AsposeInvalidEnumArgumentException`](../../asposeinvalidenumargumentexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeInvalidEnumArgumentException`](../) со ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeInvalidEnumArgumentException(Exception innerException)
@@ -94,12 +94,12 @@ public AsposeInvalidEnumArgumentException(Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidEnumArgumentException](../../asposeinvalidenumargumentexception)
-* пространство имен [Aspose.Email](../../asposeinvalidenumargumentexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidEnumArgumentException](../)
+* namespace [Aspose.Email](../../asposeinvalidenumargumentexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

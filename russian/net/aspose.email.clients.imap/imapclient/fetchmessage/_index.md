@@ -1,9 +1,9 @@
 ---
-title: FetchMessage
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает сообщение
+title: "ImapClient.FetchMessage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод ImapClient. Получает сообщение"
 type: docs
-weight: 650
+weight: 660
 url: /ru/net/aspose.email.clients.imap/imapclient/fetchmessage/
 ---
 ## FetchMessage(IConnection, int) {#fetchmessage}
@@ -17,19 +17,19 @@ public MailMessage FetchMessage(IConnection connection, int sequenceNumber)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-[`MailMessage`](../../../aspose.email/mailmessage) который представляет сообщение электронной почты message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -44,20 +44,20 @@ public MailMessage FetchMessage(IConnection connection, int sequenceNumber, bool
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | connection | IConnection | Подключение к серверу |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| ignoreAttachment | Boolean | Значение, определяющее, следует ли загружать вложения. Если установлено значение`истинный` , то извлекаются только заголовки сообщений, тело сообщения и информация о вложениях. Содержимое вложения не загружено |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| ignoreAttachment | Boolean | Значение, определяющее, следует ли не загружать вложения. Если оно установлено в `true`, то загружаются только заголовки сообщения, тело сообщения и информация о вложениях. Содержимое вложения не загружается |
 
 ### Возвращаемое значение
 
-[`MailMessage`](../../../aspose.email/mailmessage) который представляет сообщение электронной почты message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -71,18 +71,18 @@ public MailMessage FetchMessage(int sequenceNumber)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
 
 ### Возвращаемое значение
 
-[`MailMessage`](../../../aspose.email/mailmessage) который представляет сообщение электронной почты message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,19 +96,19 @@ public MailMessage FetchMessage(int sequenceNumber, bool ignoreAttachment)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sequenceNumber | Int32 | Порядковый номер сообщения |
-| ignoreAttachment | Boolean | Значение, определяющее, следует ли загружать вложения. Если установлено значение`истинный` , то извлекаются только заголовки сообщений, тело сообщения и информация о вложениях. Содержимое вложения не загружено |
+| sequenceNumber | Int32 | Последовательный номер сообщения |
+| ignoreAttachment | Boolean | Значение, определяющее, следует ли не загружать вложения. Если оно установлено в `true`, то загружаются только заголовки сообщения, тело сообщения и информация о вложениях. Содержимое вложения не загружается |
 
 ### Возвращаемое значение
 
-[`MailMessage`](../../../aspose.email/mailmessage) который представляет сообщение электронной почты message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -127,15 +127,15 @@ public MailMessage FetchMessage(IConnection connection, string uniqueId)
 
 ### Возвращаемое значение
 
-[`MailMessage`](../../../aspose.email/mailmessage) который представляет сообщение электронной почты message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* interface [IConnection](../../../aspose.email.clients/iconnection)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* interface [IConnection](../../../aspose.email.clients/iconnection/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -153,13 +153,13 @@ public MailMessage FetchMessage(string uniqueId)
 
 ### Возвращаемое значение
 
-[`MailMessage`](../../../aspose.email/mailmessage) который представляет сообщение электронной почты message
+[`MailMessage`](../../../aspose.email/mailmessage/) that represents e-mail message
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../../aspose.email/mailmessage)
-* class [ImapClient](../../imapclient)
-* пространство имен [Aspose.Email.Clients.Imap](../../imapclient)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../../aspose.email/mailmessage/)
+* class [ImapClient](../)
+* namespace [Aspose.Email.Clients.Imap](../../imapclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

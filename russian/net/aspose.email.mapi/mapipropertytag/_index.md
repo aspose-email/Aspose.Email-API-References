@@ -1,9 +1,9 @@
 ---
-title: MapiPropertyTag
-second_title: Справочник по Aspose.Email для .NET API
-description: Представляет определение тегов свойств MAPI.
+title: "Класс MapiPropertyTag"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Класс Aspose.Email.Mapi.MapiPropertyTag. Представляет определение тегов свойств MAPI"
 type: docs
-weight: 18600
+weight: 17560
 url: /ru/net/aspose.email.mapi/mapipropertytag/
 ---
 ## MapiPropertyTag class
@@ -18,2052 +18,2056 @@ public static class MapiPropertyTag
 
 | Имя | Описание |
 | --- | --- |
-| static [GetPropertyName](../../aspose.email.mapi/mapipropertytag/getpropertyname)(long) | Получает имя свойства. |
+| static [GetPropertyName](../../aspose.email.mapi/mapipropertytag/getpropertyname/)(long) | Получает имя свойства. |
 
 ## Поля
 
 | Имя | Описание |
 | --- | --- |
-| static readonly [PidTagUrlName](../../aspose.email.mapi/mapipropertytag/pidtagurlname) |  |
-| static readonly [PR_7BIT_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name) | Свойство PR_7BIT_DISPLAY_NAME содержит 7-битную ASCII-версию имени пользователя системы обмена сообщениями. |
-| static readonly [PR_7BIT_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_a) | Одноранговый узел ASCII для PR_7BIT_DISPLAY_NAME. |
-| static readonly [PR_7BIT_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_w) | Одноранговый узел Unicode для PR_7BIT_DISPLAY_NAME. |
-| static readonly [PR_ABSTRACT](../../aspose.email.mapi/mapipropertytag/pr_abstract) |  |
-| static readonly [PR_ABSTRACT_A](../../aspose.email.mapi/mapipropertytag/pr_abstract_a) |  |
-| static readonly [PR_ABSTRACT_W](../../aspose.email.mapi/mapipropertytag/pr_abstract_w) |  |
-| static readonly [PR_AB_DEFAULT_DIR](../../aspose.email.mapi/mapipropertytag/pr_ab_default_dir) | Свойство PR_AB_DEFAULT_DIR содержит идентификатор записи контейнера адресной книги, который сначала должен быть показан пользователю. |
-| static readonly [PR_AB_DEFAULT_PAB](../../aspose.email.mapi/mapipropertytag/pr_ab_default_pab) | Свойство PR_AB_DEFAULT_PAB содержит идентификатор записи контейнера адресной книги, который будет использоваться в качестве личной адресной книги. |
-| static readonly [PR_AB_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_ab_providers) | Свойство PR_AB_PROVIDERS содержит список идентификаторов поставщиков адресных книг в текущем профиле. |
-| static readonly [PR_AB_PROVIDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ab_provider_id) | Свойство PR_AB_DEFAULT_PAB содержит идентификатор записи контейнера адресной книги, который будет использоваться в качестве личной адресной книги. |
-| static readonly [PR_AB_SEARCH_PATH](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path) | Свойство PR_AB_PROVIDERS содержит список идентификаторов поставщиков адресных книг в текущем профиле. |
-| static readonly [PR_AB_SEARCH_PATH_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path_update) |  |
-| static readonly [PR_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_access) |  |
-| static readonly [PR_ACCESS_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_access_level) |  |
-| static readonly [PR_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_account) |  |
-| static readonly [PR_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_account_a) |  |
-| static readonly [PR_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_account_w) |  |
-| static readonly [PR_ACKNOWLEDGEMENT_MODE](../../aspose.email.mapi/mapipropertytag/pr_acknowledgement_mode) |  |
-| static readonly [PR_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_acl_data) |  |
-| static readonly [PR_ACL_TABLE](../../aspose.email.mapi/mapipropertytag/pr_acl_table) |  |
-| static readonly [PR_ACTIVE_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_active_user_entryid) |  |
-| static readonly [PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_addrbook_for_local_site_entryid) |  |
-| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name) |  |
-| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_a) |  |
-| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_w) |  |
-| static readonly [PR_ADDRESS_BOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_address_book_entryid) |  |
-| static readonly [PR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_addrtype) |  |
-| static readonly [PR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_addrtype_a) |  |
-| static readonly [PR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_addrtype_w) |  |
-| static readonly [PR_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient) |  |
-| static readonly [PR_ALTERNATE_RECIPIENT_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient_allowed) |  |
-| static readonly [PR_ANR](../../aspose.email.mapi/mapipropertytag/pr_anr) |  |
-| static readonly [PR_ANR_A](../../aspose.email.mapi/mapipropertytag/pr_anr_a) |  |
-| static readonly [PR_ANR_W](../../aspose.email.mapi/mapipropertytag/pr_anr_w) |  |
-| static readonly [PR_ARRIVAL_TIME](../../aspose.email.mapi/mapipropertytag/pr_arrival_time) |  |
-| static readonly [PR_ASSISTANT](../../aspose.email.mapi/mapipropertytag/pr_assistant) |  |
-| static readonly [PR_ASSISTANT_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_a) |  |
-| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number) |  |
-| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_a) |  |
-| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_w) |  |
-| static readonly [PR_ASSISTANT_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_w) |  |
-| static readonly [PR_ASSOC_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_content_count) |  |
-| static readonly [PR_ASSOC_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size) |  |
-| static readonly [PR_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size_extended) |  |
-| static readonly [PR_ASSOC_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_msg_w_attach_count) |  |
-| static readonly [PR_ATTACHMENT_CONTACTPHOTO](../../aspose.email.mapi/mapipropertytag/pr_attachment_contactphoto) |  |
-| static readonly [PR_ATTACHMENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attachment_flags) |  |
-| static readonly [PR_ATTACHMENT_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_attachment_hidden) |  |
-| static readonly [PR_ATTACHMENT_X400_PARAMETERS](../../aspose.email.mapi/mapipropertytag/pr_attachment_x400_parameters) |  |
-| static readonly [PR_ATTACH_ADDITIONAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_attach_additional_info) |  |
-| static readonly [PR_ATTACH_CONTENT_ID](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id) | Содержит заголовок идентификации содержимого вложения сообщения MIME. Это свойство используется для поддержки MHTML. |
-| static readonly [PR_ATTACH_CONTENT_ID_A](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_a) | Содержит заголовок идентификации содержимого вложения сообщения MIME. Это свойство используется для поддержки MHTML. Компиляция без UNICODE. |
-| static readonly [PR_ATTACH_CONTENT_ID_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_w) | Содержит заголовок идентификации содержимого вложения сообщения MIME. Это свойство используется для поддержки MHTML. Компиляция UNICODE. |
-| static readonly [PR_ATTACH_DATA_BIN](../../aspose.email.mapi/mapipropertytag/pr_attach_data_bin) |  |
-| static readonly [PR_ATTACH_DATA_OBJ](../../aspose.email.mapi/mapipropertytag/pr_attach_data_obj) |  |
-| static readonly [PR_ATTACH_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_attach_encoding) |  |
-| static readonly [PR_ATTACH_EXTENSION](../../aspose.email.mapi/mapipropertytag/pr_attach_extension) |  |
-| static readonly [PR_ATTACH_EXTENSION_A](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_a) |  |
-| static readonly [PR_ATTACH_EXTENSION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_w) |  |
-| static readonly [PR_ATTACH_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_filename) |  |
-| static readonly [PR_ATTACH_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_a) |  |
-| static readonly [PR_ATTACH_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_w) |  |
-| static readonly [PR_ATTACH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attach_flags) | Содержит битовую маску флагов для вложения. |
-| static readonly [PR_ATTACH_LONG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename) |  |
-| static readonly [PR_ATTACH_LONG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_a) |  |
-| static readonly [PR_ATTACH_LONG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_w) |  |
-| static readonly [PR_ATTACH_LONG_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname) |  |
-| static readonly [PR_ATTACH_LONG_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_a) |  |
-| static readonly [PR_ATTACH_LONG_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_w) |  |
-| static readonly [PR_ATTACH_METHOD](../../aspose.email.mapi/mapipropertytag/pr_attach_method) |  |
-| static readonly [PR_ATTACH_MIME_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag) |  |
-| static readonly [PR_ATTACH_MIME_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_a) |  |
-| static readonly [PR_ATTACH_MIME_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_w) |  |
-| static readonly [PR_ATTACH_NUM](../../aspose.email.mapi/mapipropertytag/pr_attach_num) |  |
-| static readonly [PR_ATTACH_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_assoc_msg_count) |  |
-| static readonly [PR_ATTACH_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_normal_msg_count) |  |
-| static readonly [PR_ATTACH_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname) |  |
-| static readonly [PR_ATTACH_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_a) |  |
-| static readonly [PR_ATTACH_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_w) |  |
-| static readonly [PR_ATTACH_RENDERING](../../aspose.email.mapi/mapipropertytag/pr_attach_rendering) |  |
-| static readonly [PR_ATTACH_SIZE](../../aspose.email.mapi/mapipropertytag/pr_attach_size) |  |
-| static readonly [PR_ATTACH_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_tag) |  |
-| static readonly [PR_ATTACH_TRANSPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name) |  |
-| static readonly [PR_ATTACH_TRANSPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_a) |  |
-| static readonly [PR_ATTACH_TRANSPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_w) |  |
-| static readonly [PR_AUTHORIZING_USERS](../../aspose.email.mapi/mapipropertytag/pr_authorizing_users) |  |
-| static readonly [PR_AUTO_ADD_NEW_SUBS](../../aspose.email.mapi/mapipropertytag/pr_auto_add_new_subs) |  |
-| static readonly [PR_AUTO_FORWARDED](../../aspose.email.mapi/mapipropertytag/pr_auto_forwarded) |  |
-| static readonly [PR_AUTO_FORWARD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment) |  |
-| static readonly [PR_AUTO_FORWARD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_a) |  |
-| static readonly [PR_AUTO_FORWARD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_w) |  |
-| static readonly [PR_AUTO_RESPONSE_SUPPRESS](../../aspose.email.mapi/mapipropertytag/pr_auto_response_suppress) |  |
-| static readonly [PR_BEEPER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number) |  |
-| static readonly [PR_BEEPER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_a) |  |
-| static readonly [PR_BEEPER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_w) |  |
-| static readonly [PR_BILATERAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_bilateral_info) |  |
-| static readonly [PR_BIRTHDAY](../../aspose.email.mapi/mapipropertytag/pr_birthday) |  |
-| static readonly [PR_BODY](../../aspose.email.mapi/mapipropertytag/pr_body) |  |
-| static readonly [PR_BODY_A](../../aspose.email.mapi/mapipropertytag/pr_body_a) |  |
-| static readonly [PR_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_body_crc) |  |
-| static readonly [PR_BODY_HTML](../../aspose.email.mapi/mapipropertytag/pr_body_html) | Содержит тело текста в кодировке языка разметки гипертекста (HTML). |
-| static readonly [PR_BODY_HTML_A](../../aspose.email.mapi/mapipropertytag/pr_body_html_a) | Содержит тело текста в кодировке HTML. Компиляция без UNICODE. |
-| static readonly [PR_BODY_HTML_W](../../aspose.email.mapi/mapipropertytag/pr_body_html_w) | Содержит тело текста в кодировке HTML. Компиляция UNICODE. |
-| static readonly [PR_BODY_W](../../aspose.email.mapi/mapipropertytag/pr_body_w) |  |
-| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number) |  |
-| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_a) |  |
-| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_business_address_city) |  |
-| static readonly [PR_BUSINESS_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_business_address_country) |  |
-| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_w) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_business_address_street) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_a) |  |
-| static readonly [PR_BUSINESS_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_w) |  |
-| static readonly [PR_BUSINESS_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number) |  |
-| static readonly [PR_BUSINESS_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_a) |  |
-| static readonly [PR_BUSINESS_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_w) |  |
-| static readonly [PR_BUSINESS_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_business_home_page) |  |
-| static readonly [PR_BUSINESS_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_a) |  |
-| static readonly [PR_BUSINESS_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_w) |  |
-| static readonly [PR_BUSINESS_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number) |  |
-| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_a) |  |
-| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_w) |  |
-| static readonly [PR_CACHED_COLUMN_COUNT](../../aspose.email.mapi/mapipropertytag/pr_cached_column_count) |  |
-| static readonly [PR_CALLBACK_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number) |  |
-| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_a) |  |
-| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_w) |  |
-| static readonly [PR_CAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number) |  |
-| static readonly [PR_CAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_a) |  |
-| static readonly [PR_CAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_w) |  |
-| static readonly [PR_CATEG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_categ_count) |  |
-| static readonly [PR_CELLULAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number) |  |
-| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_a) |  |
-| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_w) |  |
-| static readonly [PR_CHANGE_ADVISOR](../../aspose.email.mapi/mapipropertytag/pr_change_advisor) |  |
-| static readonly [PR_CHANGE_KEY](../../aspose.email.mapi/mapipropertytag/pr_change_key) |  |
-| static readonly [PR_CHANGE_NOTIFICATION_GUID](../../aspose.email.mapi/mapipropertytag/pr_change_notification_guid) |  |
-| static readonly [PR_CHILDRENS_NAMES](../../aspose.email.mapi/mapipropertytag/pr_childrens_names) |  |
-| static readonly [PR_CLIENT_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_client_actions) |  |
-| static readonly [PR_CLIENT_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_client_submit_time) |  |
-| static readonly [PR_CODE_PAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_code_page_id) |  |
-| static readonly [PR_COLLECTOR](../../aspose.email.mapi/mapipropertytag/pr_collector) |  |
-| static readonly [PR_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_comment) |  |
-| static readonly [PR_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_comment_a) |  |
-| static readonly [PR_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_comment_w) |  |
-| static readonly [PR_COMMON_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_common_views_entryid) |  |
-| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number) |  |
-| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_a) |  |
-| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_w) |  |
-| static readonly [PR_COMPANY_NAME](../../aspose.email.mapi/mapipropertytag/pr_company_name) |  |
-| static readonly [PR_COMPANY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_company_name_a) |  |
-| static readonly [PR_COMPANY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_company_name_w) |  |
-| static readonly [PR_COMPUTER_NETWORK_NAME](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name) |  |
-| static readonly [PR_COMPUTER_NETWORK_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_a) |  |
-| static readonly [PR_COMPUTER_NETWORK_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_w) |  |
-| static readonly [PR_CONFLICT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_conflict_entryid) |  |
-| static readonly [PR_CONTACT_ADDRTYPES](../../aspose.email.mapi/mapipropertytag/pr_contact_addrtypes) |  |
-| static readonly [PR_CONTACT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_contact_count) |  |
-| static readonly [PR_CONTACT_DEFAULT_ADDRESS_INDEX](../../aspose.email.mapi/mapipropertytag/pr_contact_default_address_index) |  |
-| static readonly [PR_CONTACT_EMAIL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_contact_email_addresses) |  |
-| static readonly [PR_CONTACT_ENTRYIDS](../../aspose.email.mapi/mapipropertytag/pr_contact_entryids) |  |
-| static readonly [PR_CONTACT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_contact_version) |  |
-| static readonly [PR_CONTAINER_CLASS](../../aspose.email.mapi/mapipropertytag/pr_container_class) |  |
-| static readonly [PR_CONTAINER_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_container_class_a) |  |
-| static readonly [PR_CONTAINER_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_container_class_w) |  |
-| static readonly [PR_CONTAINER_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_container_contents) |  |
-| static readonly [PR_CONTAINER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_container_flags) |  |
-| static readonly [PR_CONTAINER_HIERARCHY](../../aspose.email.mapi/mapipropertytag/pr_container_hierarchy) |  |
-| static readonly [PR_CONTAINER_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_container_modify_version) |  |
-| static readonly [PR_CONTENTS_SORT_ORDER](../../aspose.email.mapi/mapipropertytag/pr_contents_sort_order) |  |
-| static readonly [PR_CONTENTS_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_contents_synchronizer) |  |
-| static readonly [PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID](../../aspose.email.mapi/mapipropertytag/pr_content_confidentiality_algorithm_id) |  |
-| static readonly [PR_CONTENT_CORRELATOR](../../aspose.email.mapi/mapipropertytag/pr_content_correlator) |  |
-| static readonly [PR_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_content_count) |  |
-| static readonly [PR_CONTENT_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_content_identifier) |  |
-| static readonly [PR_CONTENT_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_a) |  |
-| static readonly [PR_CONTENT_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_w) |  |
-| static readonly [PR_CONTENT_INTEGRITY_CHECK](../../aspose.email.mapi/mapipropertytag/pr_content_integrity_check) |  |
-| static readonly [PR_CONTENT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_content_length) |  |
-| static readonly [PR_CONTENT_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_content_return_requested) |  |
-| static readonly [PR_CONTENT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_content_search_key) |  |
-| static readonly [PR_CONTENT_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_content_unread) |  |
-| static readonly [PR_CONTROL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_control_flags) |  |
-| static readonly [PR_CONTROL_ID](../../aspose.email.mapi/mapipropertytag/pr_control_id) |  |
-| static readonly [PR_CONTROL_STRUCTURE](../../aspose.email.mapi/mapipropertytag/pr_control_structure) |  |
-| static readonly [PR_CONTROL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_control_type) |  |
-| static readonly [PR_CONVERSATION_INDEX](../../aspose.email.mapi/mapipropertytag/pr_conversation_index) |  |
-| static readonly [PR_CONVERSATION_INDEX_TRACKING](../../aspose.email.mapi/mapipropertytag/pr_conversation_index_tracking) |  |
-| static readonly [PR_CONVERSATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_conversation_key) |  |
-| static readonly [PR_CONVERSATION_TOPIC](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic) |  |
-| static readonly [PR_CONVERSATION_TOPIC_A](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_a) |  |
-| static readonly [PR_CONVERSATION_TOPIC_W](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_w) |  |
-| static readonly [PR_CONVERSION_EITS](../../aspose.email.mapi/mapipropertytag/pr_conversion_eits) |  |
-| static readonly [PR_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_prohibited) |  |
-| static readonly [PR_CONVERSION_WITH_LOSS_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_with_loss_prohibited) |  |
-| static readonly [PR_CONVERTED_EITS](../../aspose.email.mapi/mapipropertytag/pr_converted_eits) |  |
-| static readonly [PR_CORRELATE](../../aspose.email.mapi/mapipropertytag/pr_correlate) |  |
-| static readonly [PR_CORRELATE_MTSID](../../aspose.email.mapi/mapipropertytag/pr_correlate_mtsid) |  |
-| static readonly [PR_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_country) |  |
-| static readonly [PR_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_country_a) |  |
-| static readonly [PR_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_country_w) |  |
-| static readonly [PR_CREATE_TEMPLATES](../../aspose.email.mapi/mapipropertytag/pr_create_templates) |  |
-| static readonly [PR_CREATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_creation_time) |  |
-| static readonly [PR_CREATION_VERSION](../../aspose.email.mapi/mapipropertytag/pr_creation_version) |  |
-| static readonly [PR_CREATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_creator_entryid) |  |
-| static readonly [PR_CREATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_creator_name) |  |
-| static readonly [PR_CREATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_creator_name_a) |  |
-| static readonly [PR_CREATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_creator_name_w) |  |
-| static readonly [PR_CURRENT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_current_version) |  |
-| static readonly [PR_CUSTOMER_ID](../../aspose.email.mapi/mapipropertytag/pr_customer_id) |  |
-| static readonly [PR_CUSTOMER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_customer_id_a) |  |
-| static readonly [PR_CUSTOMER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_customer_id_w) |  |
-| static readonly [PR_DAM_BACK_PATCHED](../../aspose.email.mapi/mapipropertytag/pr_dam_back_patched) |  |
-| static readonly [PR_DAM_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_dam_original_entryid) |  |
-| static readonly [PR_DEFAULT_PROFILE](../../aspose.email.mapi/mapipropertytag/pr_default_profile) |  |
-| static readonly [PR_DEFAULT_STORE](../../aspose.email.mapi/mapipropertytag/pr_default_store) |  |
-| static readonly [PR_DEFAULT_VIEW_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_default_view_entryid) |  |
-| static readonly [PR_DEFERRED_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_delivery_time) |  |
-| static readonly [PR_DEFERRED_SEND_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_number) |  |
-| static readonly [PR_DEFERRED_SEND_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_time) |  |
-| static readonly [PR_DEFERRED_SEND_UNITS](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_units) |  |
-| static readonly [PR_DEF_CREATE_DL](../../aspose.email.mapi/mapipropertytag/pr_def_create_dl) |  |
-| static readonly [PR_DEF_CREATE_MAILUSER](../../aspose.email.mapi/mapipropertytag/pr_def_create_mailuser) |  |
-| static readonly [PR_DELEGATED_BY_RULE](../../aspose.email.mapi/mapipropertytag/pr_delegated_by_rule) |  |
-| static readonly [PR_DELEGATION](../../aspose.email.mapi/mapipropertytag/pr_delegation) |  |
-| static readonly [PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_message_size_extended) |  |
-| static readonly [PR_DELETED_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_msg_count) |  |
-| static readonly [PR_DELETED_FOLDER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_folder_count) |  |
-| static readonly [PR_DELETED_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_message_size_extended) |  |
-| static readonly [PR_DELETED_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_msg_count) |  |
-| static readonly [PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_normal_message_size_extended) |  |
-| static readonly [PR_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_deleted_on) |  |
-| static readonly [PR_DELETE_AFTER_SUBMIT](../../aspose.email.mapi/mapipropertytag/pr_delete_after_submit) |  |
-| static readonly [PR_DELIVERY_POINT](../../aspose.email.mapi/mapipropertytag/pr_delivery_point) |  |
-| static readonly [PR_DELIVER_TIME](../../aspose.email.mapi/mapipropertytag/pr_deliver_time) |  |
-| static readonly [PR_DELTAX](../../aspose.email.mapi/mapipropertytag/pr_deltax) |  |
-| static readonly [PR_DELTAY](../../aspose.email.mapi/mapipropertytag/pr_deltay) |  |
-| static readonly [PR_DEPARTMENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_department_name) |  |
-| static readonly [PR_DEPARTMENT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_department_name_a) |  |
-| static readonly [PR_DEPARTMENT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_department_name_w) |  |
-| static readonly [PR_DEPTH](../../aspose.email.mapi/mapipropertytag/pr_depth) |  |
-| static readonly [PR_DESIGN_IN_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_design_in_progress) |  |
-| static readonly [PR_DETAILS_TABLE](../../aspose.email.mapi/mapipropertytag/pr_details_table) |  |
-| static readonly [PR_DISABLE_FULL_FIDELITY](../../aspose.email.mapi/mapipropertytag/pr_disable_full_fidelity) |  |
-| static readonly [PR_DISABLE_WINSOCK](../../aspose.email.mapi/mapipropertytag/pr_disable_winsock) |  |
-| static readonly [PR_DISCARD_REASON](../../aspose.email.mapi/mapipropertytag/pr_discard_reason) |  |
-| static readonly [PR_DISCLOSE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclose_recipients) |  |
-| static readonly [PR_DISCLOSURE_OF_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclosure_of_recipients) |  |
-| static readonly [PR_DISCRETE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_discrete_values) |  |
-| static readonly [PR_DISC_VAL](../../aspose.email.mapi/mapipropertytag/pr_disc_val) |  |
-| static readonly [PR_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_display_bcc) |  |
-| static readonly [PR_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_a) |  |
-| static readonly [PR_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_w) |  |
-| static readonly [PR_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_display_cc) |  |
-| static readonly [PR_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_display_cc_a) |  |
-| static readonly [PR_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_display_cc_w) |  |
-| static readonly [PR_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_display_name) |  |
-| static readonly [PR_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_a) |  |
-| static readonly [PR_DISPLAY_NAME_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix) |  |
-| static readonly [PR_DISPLAY_NAME_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_a) |  |
-| static readonly [PR_DISPLAY_NAME_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_w) |  |
-| static readonly [PR_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_w) |  |
-| static readonly [PR_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_display_to) |  |
-| static readonly [PR_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_display_to_a) |  |
-| static readonly [PR_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_display_to_w) |  |
-| static readonly [PR_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_display_type) |  |
-| static readonly [PR_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_history) |  |
-| static readonly [PR_DL_EXPANSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_prohibited) |  |
-| static readonly [PR_DL_REPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_dl_report_flags) |  |
-| static readonly [PR_EFORMS_FOR_LOCALE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_for_locale_entryid) |  |
-| static readonly [PR_EFORMS_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_eforms_locale_id) |  |
-| static readonly [PR_EFORMS_REGISTRY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_registry_entryid) |  |
-| static readonly [PR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_email_address) |  |
-| static readonly [PR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_email_address_a) |  |
-| static readonly [PR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_email_address_w) |  |
-| static readonly [PR_EMS_AB_ACCESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_access_category) |  |
-| static readonly [PR_EMS_AB_ACTIVATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_schedule) |  |
-| static readonly [PR_EMS_AB_ACTIVATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_style) |  |
-| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table) |  |
-| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table_msdos) |  |
-| static readonly [PR_EMS_AB_ADDRESS_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_syntax) |  |
-| static readonly [PR_EMS_AB_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type) |  |
-| static readonly [PR_EMS_AB_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_a) |  |
-| static readonly [PR_EMS_AB_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_w) |  |
-| static readonly [PR_EMS_AB_ADMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd) |  |
-| static readonly [PR_EMS_AB_ADMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_a) |  |
-| static readonly [PR_EMS_AB_ADMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_w) |  |
-| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description) |  |
-| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_a) |  |
-| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_w) |  |
-| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name) |  |
-| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_a) |  |
-| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_w) |  |
-| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll) |  |
-| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_a) |  |
-| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_w) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_a) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_o) |  |
-| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_w) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_a) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl_o) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_o) |  |
-| static readonly [PR_EMS_AB_ALT_RECIPIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_w) |  |
-| static readonly [PR_EMS_AB_ANCESTOR_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ancestor_id) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_access) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_a) |  |
-| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_w) |  |
-| static readonly [PR_EMS_AB_ASSOCIATION_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_association_lifetime) |  |
-| static readonly [PR_EMS_AB_ASSOC_NT_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_nt_account) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_a) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_o) |  |
-| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_w) |  |
-| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa) |  |
-| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa_o) |  |
-| static readonly [PR_EMS_AB_ATTRIBUTE_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_attribute_certificate) |  |
-| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use) |  |
-| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_a) |  |
-| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_w) |  |
-| static readonly [PR_EMS_AB_AUTHORITY_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authority_revocation_list) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_a) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_w) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password_confirm) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_USER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_a) |  |
-| static readonly [PR_EMS_AB_AUTHORIZED_USER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_w) |  |
-| static readonly [PR_EMS_AB_AUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl) |  |
-| static readonly [PR_EMS_AB_AUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl_o) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_a) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_w) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_a) |  |
-| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_w) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_authorization_packages) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_a) |  |
-| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_w) |  |
-| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers) |  |
-| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers_o) |  |
-| static readonly [PR_EMS_AB_BUSINESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_category) |  |
-| static readonly [PR_EMS_AB_BUSINESS_ROLES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_roles) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_o) |  |
-| static readonly [PR_EMS_AB_CAN_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_o) |  |
-| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_o) |  |
-| static readonly [PR_EMS_AB_CAN_PRESERVE_DNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_preserve_dns) |  |
-| static readonly [PR_EMS_AB_CA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ca_certificate) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_CHAIN_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_chain_v3) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v1) |  |
-| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v3) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_a) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_list) |  |
-| static readonly [PR_EMS_AB_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_w) |  |
-| static readonly [PR_EMS_AB_CHILD_RDNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_child_rdns) |  |
-| static readonly [PR_EMS_AB_CLIENT_ACCESS_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_client_access_enabled) |  |
-| static readonly [PR_EMS_AB_CLOCK_ALERT_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_offset) |  |
-| static readonly [PR_EMS_AB_CLOCK_ALERT_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_repair) |  |
-| static readonly [PR_EMS_AB_CLOCK_WARNING_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_offset) |  |
-| static readonly [PR_EMS_AB_CLOCK_WARNING_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_repair) |  |
-| static readonly [PR_EMS_AB_COMPROMISED_KEY_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_compromised_key_list) |  |
-| static readonly [PR_EMS_AB_COMPUTER_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name) |  |
-| static readonly [PR_EMS_AB_COMPUTER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_a) |  |
-| static readonly [PR_EMS_AB_COMPUTER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_w) |  |
-| static readonly [PR_EMS_AB_CONNECTED_DOMAINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connected_domains) |  |
-| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter) |  |
-| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter_type) |  |
-| static readonly [PR_EMS_AB_CONNECTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_type) |  |
-| static readonly [PR_EMS_AB_CONTAINERID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_containerid) |  |
-| static readonly [PR_EMS_AB_CONTAINER_INFO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_container_info) |  |
-| static readonly [PR_EMS_AB_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_content_type) |  |
-| static readonly [PR_EMS_AB_CONTROL_MSG_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_folder_id) |  |
-| static readonly [PR_EMS_AB_CONTROL_MSG_RULES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_rules) |  |
-| static readonly [PR_EMS_AB_COST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cost) |  |
-| static readonly [PR_EMS_AB_COUNTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name) |  |
-| static readonly [PR_EMS_AB_COUNTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_a) |  |
-| static readonly [PR_EMS_AB_COUNTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_w) |  |
-| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_CRL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_crl) |  |
-| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_PAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_pair) |  |
-| static readonly [PR_EMS_AB_DEFAULT_MESSAGE_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_default_message_format) |  |
-| static readonly [PR_EMS_AB_DELEGATE_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delegate_user) |  |
-| static readonly [PR_EMS_AB_DELIVERY_MECHANISM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delivery_mechanism) |  |
-| static readonly [PR_EMS_AB_DELIVER_AND_REDIRECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliver_and_redirect) |  |
-| static readonly [PR_EMS_AB_DELIV_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_cont_length) |  |
-| static readonly [PR_EMS_AB_DELIV_EITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_eits) |  |
-| static readonly [PR_EMS_AB_DELIV_EXT_CONT_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_ext_cont_types) |  |
-| static readonly [PR_EMS_AB_DELTA_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delta_revocation_list) |  |
-| static readonly [PR_EMS_AB_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_description) |  |
-| static readonly [PR_EMS_AB_DESTINATION_INDICATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_destination_indicator) |  |
-| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key) |  |
-| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_a) |  |
-| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_w) |  |
-| static readonly [PR_EMS_AB_DISABLED_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disabled_gateway_proxy) |  |
-| static readonly [PR_EMS_AB_DISABLE_DEFERRED_COMMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disable_deferred_commit) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_OVERRIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_override) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_a) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_w) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_a) |  |
-| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_w) |  |
-| static readonly [PR_EMS_AB_DL_MEMBER_RULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_member_rule) |  |
-| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl) |  |
-| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl_o) |  |
-| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl) |  |
-| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl_o) |  |
-| static readonly [PR_EMS_AB_DMD_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name) |  |
-| static readonly [PR_EMS_AB_DMD_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_a) |  |
-| static readonly [PR_EMS_AB_DMD_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_w) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_a) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_o) |  |
-| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_w) |  |
-| static readonly [PR_EMS_AB_DOMAIN_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name) |  |
-| static readonly [PR_EMS_AB_DOMAIN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_a) |  |
-| static readonly [PR_EMS_AB_DOMAIN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_w) |  |
-| static readonly [PR_EMS_AB_DOS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dos_entryid) |  |
-| static readonly [PR_EMS_AB_DO_OAB_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_do_oab_version) |  |
-| static readonly [PR_EMS_AB_DSA_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dsa_signature) |  |
-| static readonly [PR_EMS_AB_DXA_ADMIN_COPY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_copy) |  |
-| static readonly [PR_EMS_AB_DXA_ADMIN_FORWARD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_forward) |  |
-| static readonly [PR_EMS_AB_DXA_ADMIN_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_update) |  |
-| static readonly [PR_EMS_AB_DXA_APPEND_REQCN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_append_reqcn) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list_o) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_REQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_req_time) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_CONF_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_exchange_options) |  |
-| static readonly [PR_EMS_AB_DXA_EXPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_export_now) |  |
-| static readonly [PR_EMS_AB_DXA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_flags) |  |
-| static readonly [PR_EMS_AB_DXA_IMPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_import_now) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_time) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_IMP_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_IN_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_in_template_map) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_a) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_o) |  |
-| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_w) |  |
-| static readonly [PR_EMS_AB_DXA_LOGGING_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_logging_level) |  |
-| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type) |  |
-| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_a) |  |
-| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_w) |  |
-| static readonly [PR_EMS_AB_DXA_OUT_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_out_template_map) |  |
-| static readonly [PR_EMS_AB_DXA_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password) |  |
-| static readonly [PR_EMS_AB_DXA_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_a) |  |
-| static readonly [PR_EMS_AB_DXA_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_w) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_exchange_options) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_export_native_only) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_in_exchange_sensitivity) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_a) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_o) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_w) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_replication_sensitivity) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_template_options) |  |
-| static readonly [PR_EMS_AB_DXA_PREV_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_types) |  |
-| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp) |  |
-| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_a) |  |
-| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_w) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_a) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_o) |  |
-| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_w) |  |
-| static readonly [PR_EMS_AB_DXA_REQNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname) |  |
-| static readonly [PR_EMS_AB_DXA_REQNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_a) |  |
-| static readonly [PR_EMS_AB_DXA_REQNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_w) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_time) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_REQ_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_a) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_time) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_usn) |  |
-| static readonly [PR_EMS_AB_DXA_SVR_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_w) |  |
-| static readonly [PR_EMS_AB_DXA_TASK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_task) |  |
-| static readonly [PR_EMS_AB_DXA_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_options) |  |
-| static readonly [PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_timestamp) |  |
-| static readonly [PR_EMS_AB_DXA_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_types) |  |
-| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list) |  |
-| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list_o) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_a) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_w) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_a) |  |
-| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_w) |  |
-| static readonly [PR_EMS_AB_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled) |  |
-| static readonly [PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_authorization_packages) |  |
-| static readonly [PR_EMS_AB_ENABLED_PROTOCOLS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocols) |  |
-| static readonly [PR_EMS_AB_ENABLED_PROTOCOL_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocol_cfg) |  |
-| static readonly [PR_EMS_AB_ENABLE_COMPATIBILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enable_compatibility) |  |
-| static readonly [PR_EMS_AB_ENCAPSULATION_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encapsulation_method) |  |
-| static readonly [PR_EMS_AB_ENCRYPT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_na) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_other) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_a) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_w) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_a) |  |
-| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_w) |  |
-| static readonly [PR_EMS_AB_EXPAND_DLS_LOCALLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expand_dls_locally) |  |
-| static readonly [PR_EMS_AB_EXPIRATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expiration_time) |  |
-| static readonly [PR_EMS_AB_EXPORT_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers) |  |
-| static readonly [PR_EMS_AB_EXPORT_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers_o) |  |
-| static readonly [PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_custom_recipients) |  |
-| static readonly [PR_EMS_AB_EXTENDED_CHARS_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extended_chars_allowed) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_a) |  |
-| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_w) |  |
-| static readonly [PR_EMS_AB_EXTENSION_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_data) |  |
-| static readonly [PR_EMS_AB_EXTENSION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name) |  |
-| static readonly [PR_EMS_AB_EXTENSION_NAME_INHERITED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name_inherited) |  |
-| static readonly [PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_facsimile_telephone_number) |  |
-| static readonly [PR_EMS_AB_FILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_file_version) |  |
-| static readonly [PR_EMS_AB_FILTER_LOCAL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_filter_local_addresses) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_a) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_o) |  |
-| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_w) |  |
-| static readonly [PR_EMS_AB_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname) |  |
-| static readonly [PR_EMS_AB_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_a) |  |
-| static readonly [PR_EMS_AB_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_w) |  |
-| static readonly [PR_EMS_AB_FORM_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_form_data) |  |
-| static readonly [PR_EMS_AB_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address) |  |
-| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_a) |  |
-| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_w) |  |
-| static readonly [PR_EMS_AB_GARBAGE_COLL_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_garbage_coll_period) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_a) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_w) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_a) |  |
-| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_w) |  |
-| static readonly [PR_EMS_AB_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_proxy) |  |
-| static readonly [PR_EMS_AB_GATEWAY_ROUTING_TREE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_routing_tree) |  |
-| static readonly [PR_EMS_AB_GENERATION_QUALIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier) |  |
-| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_a) |  |
-| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_o) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_w) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_a) |  |
-| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_w) |  |
-| static readonly [PR_EMS_AB_GWART_LAST_MODIFIED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gwart_last_modified) |  |
-| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs) |  |
-| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs_o) |  |
-| static readonly [PR_EMS_AB_HAS_MASTER_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs) |  |
-| static readonly [PR_EMS_AB_HAS_MASTER_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs_o) |  |
-| static readonly [PR_EMS_AB_HELP_DATA16](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data16) |  |
-| static readonly [PR_EMS_AB_HELP_DATA32](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data32) |  |
-| static readonly [PR_EMS_AB_HELP_FILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name) |  |
-| static readonly [PR_EMS_AB_HELP_FILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_a) |  |
-| static readonly [PR_EMS_AB_HELP_FILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_w) |  |
-| static readonly [PR_EMS_AB_HEURISTICS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_heuristics) |  |
-| static readonly [PR_EMS_AB_HIDE_DL_MEMBERSHIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_dl_membership) |  |
-| static readonly [PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_from_address_book) |  |
-| static readonly [PR_EMS_AB_HIERARCHY_PATH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path) |  |
-| static readonly [PR_EMS_AB_HIERARCHY_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_a) |  |
-| static readonly [PR_EMS_AB_HIERARCHY_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_w) |  |
-| static readonly [PR_EMS_AB_HOME_MDB](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_a) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl_o) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_o) |  |
-| static readonly [PR_EMS_AB_HOME_MDB_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_w) |  |
-| static readonly [PR_EMS_AB_HOME_MTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta) |  |
-| static readonly [PR_EMS_AB_HOME_MTA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_a) |  |
-| static readonly [PR_EMS_AB_HOME_MTA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_o) |  |
-| static readonly [PR_EMS_AB_HOME_MTA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_w) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_a) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_o) |  |
-| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_w) |  |
-| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier) |  |
-| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_a) |  |
-| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_w) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_ab_attributes) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_GAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_GAL_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal_limit) |  |
-| static readonly [PR_EMS_AB_HTTP_PUB_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_pf) |  |
-| static readonly [PR_EMS_AB_HTTP_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_servers) |  |
-| static readonly [PR_EMS_AB_IMPORTED_FROM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from) |  |
-| static readonly [PR_EMS_AB_IMPORTED_FROM_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_a) |  |
-| static readonly [PR_EMS_AB_IMPORTED_FROM_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_w) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_a) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_o) |  |
-| static readonly [PR_EMS_AB_IMPORT_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_w) |  |
-| static readonly [PR_EMS_AB_IMPORT_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_sensitivity) |  |
-| static readonly [PR_EMS_AB_INBOUND_ACCEPT_ALL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_accept_all) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_a) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_o) |  |
-| static readonly [PR_EMS_AB_INBOUND_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_w) |  |
-| static readonly [PR_EMS_AB_INBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_host) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_a) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_type) |  |
-| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_w) |  |
-| static readonly [PR_EMS_AB_INBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites) |  |
-| static readonly [PR_EMS_AB_INBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites_o) |  |
-| static readonly [PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_msg_size_limit) |  |
-| static readonly [PR_EMS_AB_INCOMING_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_password) |  |
-| static readonly [PR_EMS_AB_INSADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin) |  |
-| static readonly [PR_EMS_AB_INSADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_a) |  |
-| static readonly [PR_EMS_AB_INSADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_o) |  |
-| static readonly [PR_EMS_AB_INSADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_w) |  |
-| static readonly [PR_EMS_AB_INSTANCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_instance_type) |  |
-| static readonly [PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_international_isdn_number) |  |
-| static readonly [PR_EMS_AB_INVOCATION_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_invocation_id) |  |
-| static readonly [PR_EMS_AB_IS_DELETED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_deleted) |  |
-| static readonly [PR_EMS_AB_IS_MASTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_master) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_a) |  |
-| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_w) |  |
-| static readonly [PR_EMS_AB_IS_SINGLE_VALUED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_single_valued) |  |
-| static readonly [PR_EMS_AB_KCC_STATUS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_kcc_status) |  |
-| static readonly [PR_EMS_AB_KM_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server) |  |
-| static readonly [PR_EMS_AB_KM_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_a) |  |
-| static readonly [PR_EMS_AB_KM_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_o) |  |
-| static readonly [PR_EMS_AB_KM_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_w) |  |
-| static readonly [PR_EMS_AB_KNOWLEDGE_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_knowledge_information) |  |
-| static readonly [PR_EMS_AB_LABELEDURI](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri) |  |
-| static readonly [PR_EMS_AB_LABELEDURI_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_a) |  |
-| static readonly [PR_EMS_AB_LABELEDURI_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_w) |  |
-| static readonly [PR_EMS_AB_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language) |  |
-| static readonly [PR_EMS_AB_LANGUAGE_ISO639](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639) |  |
-| static readonly [PR_EMS_AB_LANGUAGE_ISO639_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_a) |  |
-| static readonly [PR_EMS_AB_LANGUAGE_ISO639_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_w) |  |
-| static readonly [PR_EMS_AB_LDAP_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_display_name) |  |
-| static readonly [PR_EMS_AB_LDAP_SEARCH_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_search_cfg) |  |
-| static readonly [PR_EMS_AB_LINE_WRAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_line_wrap) |  |
-| static readonly [PR_EMS_AB_LINK_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_link_id) |  |
-| static readonly [PR_EMS_AB_LIST_PUBLIC_FOLDERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_list_public_folders) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_a) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_a) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_w) |  |
-| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_w) |  |
-| static readonly [PR_EMS_AB_LOCAL_INITIAL_TURN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_initial_turn) |  |
-| static readonly [PR_EMS_AB_LOCAL_SCOPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope) |  |
-| static readonly [PR_EMS_AB_LOCAL_SCOPE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope_o) |  |
-| static readonly [PR_EMS_AB_LOG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename) |  |
-| static readonly [PR_EMS_AB_LOG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_a) |  |
-| static readonly [PR_EMS_AB_LOG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_w) |  |
-| static readonly [PR_EMS_AB_LOG_ROLLOVER_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_rollover_interval) |  |
-| static readonly [PR_EMS_AB_MAIL_DROP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop) |  |
-| static readonly [PR_EMS_AB_MAIL_DROP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_a) |  |
-| static readonly [PR_EMS_AB_MAIL_DROP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_w) |  |
-| static readonly [PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maintain_autoreply_history) |  |
-| static readonly [PR_EMS_AB_MANAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager) |  |
-| static readonly [PR_EMS_AB_MANAGER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t) |  |
-| static readonly [PR_EMS_AB_MANAGER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_a) |  |
-| static readonly [PR_EMS_AB_MANAGER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_w) |  |
-| static readonly [PR_EMS_AB_MAPI_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_display_type) |  |
-| static readonly [PR_EMS_AB_MAPI_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_id) |  |
-| static readonly [PR_EMS_AB_MAXIMUM_OBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maximum_object_id) |  |
-| static readonly [PR_EMS_AB_MDB_BACKOFF_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_backoff_interval) |  |
-| static readonly [PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_msg_time_out_period) |  |
-| static readonly [PR_EMS_AB_MDB_OVER_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_over_quota_limit) |  |
-| static readonly [PR_EMS_AB_MDB_STORAGE_QUOTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_storage_quota) |  |
-| static readonly [PR_EMS_AB_MDB_UNREAD_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_unread_limit) |  |
-| static readonly [PR_EMS_AB_MDB_USE_DEFAULTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_use_defaults) |  |
-| static readonly [PR_EMS_AB_MEMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member) |  |
-| static readonly [PR_EMS_AB_MEMBER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t) |  |
-| static readonly [PR_EMS_AB_MEMBER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_a) |  |
-| static readonly [PR_EMS_AB_MEMBER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_w) |  |
-| static readonly [PR_EMS_AB_MESSAGE_TRACKING_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_message_tracking_enabled) |  |
-| static readonly [PR_EMS_AB_MIME_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mime_types) |  |
-| static readonly [PR_EMS_AB_MODERATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderated) |  |
-| static readonly [PR_EMS_AB_MODERATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator) |  |
-| static readonly [PR_EMS_AB_MODERATOR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_a) |  |
-| static readonly [PR_EMS_AB_MODERATOR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_w) |  |
-| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations) |  |
-| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations_o) |  |
-| static readonly [PR_EMS_AB_MONITORED_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers) |  |
-| static readonly [PR_EMS_AB_MONITORED_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers_o) |  |
-| static readonly [PR_EMS_AB_MONITORED_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_services) |  |
-| static readonly [PR_EMS_AB_MONITORING_ALERT_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_delay) |  |
-| static readonly [PR_EMS_AB_MONITORING_ALERT_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_style) |  |
-| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_window) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc) |  |
-| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_escalation_procedure) |  |
-| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_o) |  |
-| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_interval) |  |
-| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_units) |  |
-| static readonly [PR_EMS_AB_MONITORING_WARNING_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_delay) |  |
-| static readonly [PR_EMS_AB_MONITORING_WARNING_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_units) |  |
-| static readonly [PR_EMS_AB_MONITOR_CLOCK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_clock) |  |
-| static readonly [PR_EMS_AB_MONITOR_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_servers) |  |
-| static readonly [PR_EMS_AB_MONITOR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_services) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_a) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_w) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_a) |  |
-| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_w) |  |
-| static readonly [PR_EMS_AB_NETWORK_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_network_address) |  |
-| static readonly [PR_EMS_AB_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsfeed_type) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_a) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_list) |  |
-| static readonly [PR_EMS_AB_NEWSGROUP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_w) |  |
-| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set) |  |
-| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_a) |  |
-| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_w) |  |
-| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format) |  |
-| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_a) |  |
-| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_w) |  |
-| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions) |  |
-| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions_flag) |  |
-| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds) |  |
-| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds_o) |  |
-| static readonly [PR_EMS_AB_NT_MACHINE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name) |  |
-| static readonly [PR_EMS_AB_NT_MACHINE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_a) |  |
-| static readonly [PR_EMS_AB_NT_MACHINE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_w) |  |
-| static readonly [PR_EMS_AB_NT_SECURITY_DESCRIPTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_security_descriptor) |  |
-| static readonly [PR_EMS_AB_NUM_OF_OPEN_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_open_retries) |  |
-| static readonly [PR_EMS_AB_NUM_OF_TRANSFER_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_transfer_retries) |  |
-| static readonly [PR_EMS_AB_N_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address) |  |
-| static readonly [PR_EMS_AB_N_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address_type) |  |
-| static readonly [PR_EMS_AB_OBJECT_CLASS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_class_category) |  |
-| static readonly [PR_EMS_AB_OBJECT_OID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_oid) |  |
-| static readonly [PR_EMS_AB_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_version) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_a) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_o) |  |
-| static readonly [PR_EMS_AB_OBJ_DIST_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_w) |  |
-| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers) |  |
-| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers_o) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers_o) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_schedule) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_a) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_o) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_w) |  |
-| static readonly [PR_EMS_AB_OFF_LINE_AB_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_style) |  |
-| static readonly [PR_EMS_AB_OID_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oid_type) |  |
-| static readonly [PR_EMS_AB_OM_OBJECT_CLASS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_object_class) |  |
-| static readonly [PR_EMS_AB_OM_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_syntax) |  |
-| static readonly [PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oof_reply_to_originator) |  |
-| static readonly [PR_EMS_AB_OPEN_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_open_retry_interval) |  |
-| static readonly [PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organizational_unit_name) |  |
-| static readonly [PR_EMS_AB_ORGANIZATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organization_name) |  |
-| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table) |  |
-| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table_msdos) |  |
-| static readonly [PR_EMS_AB_OTHER_RECIPS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_other_recips) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_HOST_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host_type) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_a) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_w) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites) |  |
-| static readonly [PR_EMS_AB_OUTBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites_o) |  |
-| static readonly [PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outgoing_msg_size_limit) |  |
-| static readonly [PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_override_nntp_content_format) |  |
-| static readonly [PR_EMS_AB_OWA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server) |  |
-| static readonly [PR_EMS_AB_OWA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_a) |  |
-| static readonly [PR_EMS_AB_OWA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_w) |  |
-| static readonly [PR_EMS_AB_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner) |  |
-| static readonly [PR_EMS_AB_OWNER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_a) |  |
-| static readonly [PR_EMS_AB_OWNER_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl) |  |
-| static readonly [PR_EMS_AB_OWNER_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl_o) |  |
-| static readonly [PR_EMS_AB_OWNER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_o) |  |
-| static readonly [PR_EMS_AB_OWNER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_w) |  |
-| static readonly [PR_EMS_AB_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_parent_entryid) |  |
-| static readonly [PR_EMS_AB_PERIOD_REPL_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_repl_stagger) |  |
-| static readonly [PR_EMS_AB_PERIOD_REP_SYNC_TIMES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_rep_sync_times) |  |
-| static readonly [PR_EMS_AB_PERSONAL_TITLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title) |  |
-| static readonly [PR_EMS_AB_PERSONAL_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_a) |  |
-| static readonly [PR_EMS_AB_PERSONAL_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_w) |  |
-| static readonly [PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_msg_dialog_display_table) |  |
-| static readonly [PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_recip_dialog_display_table) |  |
-| static readonly [PR_EMS_AB_PF_CONTACTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts) |  |
-| static readonly [PR_EMS_AB_PF_CONTACTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts_o) |  |
-| static readonly [PR_EMS_AB_POP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set) |  |
-| static readonly [PR_EMS_AB_POP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_a) |  |
-| static readonly [PR_EMS_AB_POP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_w) |  |
-| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format) |  |
-| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_a) |  |
-| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_w) |  |
-| static readonly [PR_EMS_AB_PORT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_port_number) |  |
-| static readonly [PR_EMS_AB_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_postal_address) |  |
-| static readonly [PR_EMS_AB_PREFERRED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preferred_delivery_method) |  |
-| static readonly [PR_EMS_AB_PRESERVE_INTERNET_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preserve_internet_content) |  |
-| static readonly [PR_EMS_AB_PRMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd) |  |
-| static readonly [PR_EMS_AB_PRMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_a) |  |
-| static readonly [PR_EMS_AB_PRMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_w) |  |
-| static readonly [PR_EMS_AB_PROMO_EXPIRATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_promo_expiration) |  |
-| static readonly [PR_EMS_AB_PROTOCOL_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_protocol_settings) |  |
-| static readonly [PR_EMS_AB_PROXY_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_addresses) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATION_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generation_enabled) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_a) |  |
-| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_w) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl_o) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_a) |  |
-| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_w) |  |
-| static readonly [PR_EMS_AB_P_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector) |  |
-| static readonly [PR_EMS_AB_P_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector_inbound) |  |
-| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_schedule) |  |
-| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_style) |  |
-| static readonly [PR_EMS_AB_RANGE_LOWER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_lower) |  |
-| static readonly [PR_EMS_AB_RANGE_UPPER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_upper) |  |
-| static readonly [PR_EMS_AB_RAS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account) |  |
-| static readonly [PR_EMS_AB_RAS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_a) |  |
-| static readonly [PR_EMS_AB_RAS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_w) |  |
-| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number) |  |
-| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_a) |  |
-| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_w) |  |
-| static readonly [PR_EMS_AB_RAS_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_password) |  |
-| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name) |  |
-| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_a) |  |
-| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_w) |  |
-| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number) |  |
-| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_a) |  |
-| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_w) |  |
-| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name) |  |
-| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_a) |  |
-| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_w) |  |
-| static readonly [PR_EMS_AB_REFERRAL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_referral_list) |  |
-| static readonly [PR_EMS_AB_REGISTERED_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_registered_address) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_w) |  |
-| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_w) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_o) |  |
-| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_w) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_a) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_o) |  |
-| static readonly [PR_EMS_AB_REMOTE_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_w) |  |
-| static readonly [PR_EMS_AB_REPLICATED_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replicated_object_version) |  |
-| static readonly [PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_mail_msg_size) |  |
-| static readonly [PR_EMS_AB_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_sensitivity) |  |
-| static readonly [PR_EMS_AB_REPLICATION_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_stagger) |  |
-| static readonly [PR_EMS_AB_REPORTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports) |  |
-| static readonly [PR_EMS_AB_REPORTS_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports_t) |  |
-| static readonly [PR_EMS_AB_REPORT_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_originator) |  |
-| static readonly [PR_EMS_AB_REPORT_TO_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_owner) |  |
-| static readonly [PR_EMS_AB_REQUIRE_SSL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_require_ssl) |  |
-| static readonly [PR_EMS_AB_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_req_seq) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_a) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_o) |  |
-| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_w) |  |
-| static readonly [PR_EMS_AB_RETURN_EXACT_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_return_exact_msg_size) |  |
-| static readonly [PR_EMS_AB_RID_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server) |  |
-| static readonly [PR_EMS_AB_RID_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_a) |  |
-| static readonly [PR_EMS_AB_RID_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_o) |  |
-| static readonly [PR_EMS_AB_RID_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_w) |  |
-| static readonly [PR_EMS_AB_ROLE_OCCUPANT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant) |  |
-| static readonly [PR_EMS_AB_ROLE_OCCUPANT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant_o) |  |
-| static readonly [PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_root_newsgroups_folder_id) |  |
-| static readonly [PR_EMS_AB_ROUTING_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_routing_list) |  |
-| static readonly [PR_EMS_AB_RTS_CHECKPOINT_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_checkpoint_size) |  |
-| static readonly [PR_EMS_AB_RTS_RECOVERY_TIMEOUT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_recovery_timeout) |  |
-| static readonly [PR_EMS_AB_RTS_WINDOW_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_window_size) |  |
-| static readonly [PR_EMS_AB_RUNS_ON](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on) |  |
-| static readonly [PR_EMS_AB_RUNS_ON_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on_o) |  |
-| static readonly [PR_EMS_AB_SCHEMA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_flags) |  |
-| static readonly [PR_EMS_AB_SCHEMA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_version) |  |
-| static readonly [PR_EMS_AB_SEARCH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_flags) |  |
-| static readonly [PR_EMS_AB_SEARCH_GUIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_guide) |  |
-| static readonly [PR_EMS_AB_SECURITY_POLICY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_policy) |  |
-| static readonly [PR_EMS_AB_SECURITY_PROTOCOL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_protocol) |  |
-| static readonly [PR_EMS_AB_SEE_ALSO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also) |  |
-| static readonly [PR_EMS_AB_SEE_ALSO_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also_o) |  |
-| static readonly [PR_EMS_AB_SEND_EMAIL_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_email_message) |  |
-| static readonly [PR_EMS_AB_SEND_TNEF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_tnef) |  |
-| static readonly [PR_EMS_AB_SERIAL_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_serial_number) |  |
-| static readonly [PR_EMS_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server) |  |
-| static readonly [PR_EMS_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_a) |  |
-| static readonly [PR_EMS_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_w) |  |
-| static readonly [PR_EMS_AB_SERVICE_ACTION_FIRST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_first) |  |
-| static readonly [PR_EMS_AB_SERVICE_ACTION_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_other) |  |
-| static readonly [PR_EMS_AB_SERVICE_ACTION_SECOND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_second) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_delay) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_a) |  |
-| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_w) |  |
-| static readonly [PR_EMS_AB_SESSION_DISCONNECT_TIMER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_session_disconnect_timer) |  |
-| static readonly [PR_EMS_AB_SITE_AFFINITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_affinity) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_guid) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_a) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_o) |  |
-| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_w) |  |
-| static readonly [PR_EMS_AB_SITE_PROXY_SPACE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_proxy_space) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_na) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_other) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_a) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_w) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_a) |  |
-| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_w) |  |
-| static readonly [PR_EMS_AB_SPACE_LAST_COMPUTED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_space_last_computed) |  |
-| static readonly [PR_EMS_AB_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address) |  |
-| static readonly [PR_EMS_AB_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_a) |  |
-| static readonly [PR_EMS_AB_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_w) |  |
-| static readonly [PR_EMS_AB_SUBMISSION_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_submission_cont_length) |  |
-| static readonly [PR_EMS_AB_SUB_REFS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs) |  |
-| static readonly [PR_EMS_AB_SUB_REFS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs_o) |  |
-| static readonly [PR_EMS_AB_SUB_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site) |  |
-| static readonly [PR_EMS_AB_SUB_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_a) |  |
-| static readonly [PR_EMS_AB_SUB_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_w) |  |
-| static readonly [PR_EMS_AB_SUPPORTED_ALGORITHMS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_algorithms) |  |
-| static readonly [PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_application_context) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl_o) |  |
-| static readonly [PR_EMS_AB_SUPPORTING_STACK_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_o) |  |
-| static readonly [PR_EMS_AB_SUPPORT_SMIME_SIGNATURES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_support_smime_signatures) |  |
-| static readonly [PR_EMS_AB_S_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector) |  |
-| static readonly [PR_EMS_AB_S_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector_inbound) |  |
-| static readonly [PR_EMS_AB_TAGGED_X509_CERT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tagged_x509_cert) |  |
-| static readonly [PR_EMS_AB_TARGET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address) |  |
-| static readonly [PR_EMS_AB_TARGET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_a) |  |
-| static readonly [PR_EMS_AB_TARGET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_w) |  |
-| static readonly [PR_EMS_AB_TARGET_MTAS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_mtas) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_number) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_a) |  |
-| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_w) |  |
-| static readonly [PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_teletex_terminal_identifier) |  |
-| static readonly [PR_EMS_AB_TEMP_ASSOC_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_temp_assoc_threshold) |  |
-| static readonly [PR_EMS_AB_TOMBSTONE_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tombstone_lifetime) |  |
-| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name) |  |
-| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_a) |  |
-| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_w) |  |
-| static readonly [PR_EMS_AB_TRANSFER_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_retry_interval) |  |
-| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_non_urgent) |  |
-| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_normal) |  |
-| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_urgent) |  |
-| static readonly [PR_EMS_AB_TRANSLATION_TABLE_USED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_translation_table_used) |  |
-| static readonly [PR_EMS_AB_TRANSPORT_EXPEDITED_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transport_expedited_data) |  |
-| static readonly [PR_EMS_AB_TRANS_RETRY_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_retry_mins) |  |
-| static readonly [PR_EMS_AB_TRANS_TIMEOUT_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_timeout_mins) |  |
-| static readonly [PR_EMS_AB_TRUST_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trust_level) |  |
-| static readonly [PR_EMS_AB_TURN_REQUEST_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_turn_request_threshold) |  |
-| static readonly [PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_two_way_alternate_facility) |  |
-| static readonly [PR_EMS_AB_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type) |  |
-| static readonly [PR_EMS_AB_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_a) |  |
-| static readonly [PR_EMS_AB_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_w) |  |
-| static readonly [PR_EMS_AB_T_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector) |  |
-| static readonly [PR_EMS_AB_T_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector_inbound) |  |
-| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl) |  |
-| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl_o) |  |
-| static readonly [PR_EMS_AB_USENET_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name) |  |
-| static readonly [PR_EMS_AB_USENET_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_a) |  |
-| static readonly [PR_EMS_AB_USENET_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_w) |  |
-| static readonly [PR_EMS_AB_USER_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_user_password) |  |
-| static readonly [PR_EMS_AB_USE_SERVER_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_server_values) |  |
-| static readonly [PR_EMS_AB_USE_SITE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_site_values) |  |
-| static readonly [PR_EMS_AB_USN_CHANGED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_changed) |  |
-| static readonly [PR_EMS_AB_USN_CREATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_created) |  |
-| static readonly [PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_dsa_last_obj_removed) |  |
-| static readonly [PR_EMS_AB_USN_INTERSITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_intersite) |  |
-| static readonly [PR_EMS_AB_USN_LAST_OBJ_REM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_last_obj_rem) |  |
-| static readonly [PR_EMS_AB_USN_SOURCE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_source) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_a) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_w) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_a) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_w) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_a) |  |
-| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_w) |  |
-| static readonly [PR_EMS_AB_VIEW_DEFINITION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_definition) |  |
-| static readonly [PR_EMS_AB_VIEW_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_flags) |  |
-| static readonly [PR_EMS_AB_VIEW_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site) |  |
-| static readonly [PR_EMS_AB_VIEW_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_a) |  |
-| static readonly [PR_EMS_AB_VIEW_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_w) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_flags) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_GREETINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_greetings) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_a) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_w) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDED_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recorded_name) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recording_length) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_SPEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_speed) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_system_guid) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_a) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_w) |  |
-| static readonly [PR_EMS_AB_VOICE_MAIL_VOLUME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_volume) |  |
-| static readonly [PR_EMS_AB_WWW_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page) |  |
-| static readonly [PR_EMS_AB_WWW_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_a) |  |
-| static readonly [PR_EMS_AB_WWW_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_w) |  |
-| static readonly [PR_EMS_AB_X121_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x121_address) |  |
-| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_incoming) |  |
-| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_outgoing) |  |
-| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_incoming) |  |
-| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_outgoing) |  |
-| static readonly [PR_EMS_AB_X25_LEASED_LINE_PORT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_line_port) |  |
-| static readonly [PR_EMS_AB_X25_LEASED_OR_SWITCHED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_or_switched) |  |
-| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone) |  |
-| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_a) |  |
-| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_w) |  |
-| static readonly [PR_EMS_AB_X400_ATTACHMENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_attachment_type) |  |
-| static readonly [PR_EMS_AB_X400_SELECTOR_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_selector_syntax) |  |
-| static readonly [PR_EMS_AB_X500_ACCESS_CONTROL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_access_control_list) |  |
-| static readonly [PR_EMS_AB_X500_NC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc) |  |
-| static readonly [PR_EMS_AB_X500_NC_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_a) |  |
-| static readonly [PR_EMS_AB_X500_NC_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_w) |  |
-| static readonly [PR_EMS_AB_X500_RDN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn) |  |
-| static readonly [PR_EMS_AB_X500_RDN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_a) |  |
-| static readonly [PR_EMS_AB_X500_RDN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_w) |  |
-| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_non_urgent) |  |
-| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_normal) |  |
-| static readonly [PR_EMS_AB_XMIT_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_urgent) |  |
-| static readonly [PR_END_DATE](../../aspose.email.mapi/mapipropertytag/pr_end_date) |  |
-| static readonly [PR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_entryid) |  |
-| static readonly [PR_EVENTS_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_events_root_folder_entryid) |  |
-| static readonly [PR_EXCEPTION_ENDTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_endtime) | Содержит дату и время окончания исключения в локальном часовом поясе компьютера при создании исключения. |
-| static readonly [PR_EXCEPTION_REPLACETIME](../../aspose.email.mapi/mapipropertytag/pr_exception_replacetime) | Указывает исходную дату и время в формате UTC, когда экземпляр в шаблоне повторения произошел бы, если бы он не был исключением. |
-| static readonly [PR_EXCEPTION_STARTTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_starttime) | Содержит дату и время начала исключения в локальном часовом поясе компьютера при создании исключения. |
-| static readonly [PR_EXCESS_STORAGE_USED](../../aspose.email.mapi/mapipropertytag/pr_excess_storage_used) |  |
-| static readonly [PR_EXPIRY_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_expiry_number) |  |
-| static readonly [PR_EXPIRY_TIME](../../aspose.email.mapi/mapipropertytag/pr_expiry_time) |  |
-| static readonly [PR_EXPIRY_UNITS](../../aspose.email.mapi/mapipropertytag/pr_expiry_units) |  |
-| static readonly [PR_EXPLICIT_CONVERSION](../../aspose.email.mapi/mapipropertytag/pr_explicit_conversion) |  |
-| static readonly [PR_EXTENDED_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_extended_acl_data) |  |
-| static readonly [PR_FAST_TRANSFER](../../aspose.email.mapi/mapipropertytag/pr_fast_transfer) |  |
-| static readonly [PR_FAVORITES_DEFAULT_NAME](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name) |  |
-| static readonly [PR_FAVORITES_DEFAULT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_a) |  |
-| static readonly [PR_FAVORITES_DEFAULT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_w) |  |
-| static readonly [PR_FILTERING_HOOKS](../../aspose.email.mapi/mapipropertytag/pr_filtering_hooks) |  |
-| static readonly [PR_FINDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_finder_entryid) |  |
-| static readonly [PR_FLAG_COMPLETE_TIME](../../aspose.email.mapi/mapipropertytag/pr_flag_complete_time) | Указывает дату и время по всемирному координированному времени (UTC), когда объект сообщения был помечен как завершенный. |
-| static readonly [PR_FLAG_ICON](../../aspose.email.mapi/mapipropertytag/pr_flag_icon) | Определяет значок флага объекта сообщения. |
-| static readonly [PR_FLAG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_flag_status) | Определяет состояние флага объекта сообщения. |
-| static readonly [PR_FOLDER_ASSOCIATED_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_folder_associated_contents) |  |
-| static readonly [PR_FOLDER_CHILD_COUNT](../../aspose.email.mapi/mapipropertytag/pr_folder_child_count) |  |
-| static readonly [PR_FOLDER_DESIGN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_design_flags) |  |
-| static readonly [PR_FOLDER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_flags) |  |
-| static readonly [PR_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname) |  |
-| static readonly [PR_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_a) |  |
-| static readonly [PR_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_w) |  |
-| static readonly [PR_FOLDER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_folder_type) |  |
-| static readonly [PR_FOREIGN_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_id) |  |
-| static readonly [PR_FOREIGN_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_report_id) |  |
-| static readonly [PR_FOREIGN_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_subject_id) |  |
-| static readonly [PR_FORM_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_form_category) |  |
-| static readonly [PR_FORM_CATEGORY_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_a) |  |
-| static readonly [PR_FORM_CATEGORY_SUB](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub) |  |
-| static readonly [PR_FORM_CATEGORY_SUB_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_a) |  |
-| static readonly [PR_FORM_CATEGORY_SUB_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_w) |  |
-| static readonly [PR_FORM_CATEGORY_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_w) |  |
-| static readonly [PR_FORM_CLSID](../../aspose.email.mapi/mapipropertytag/pr_form_clsid) |  |
-| static readonly [PR_FORM_CONTACT_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name) |  |
-| static readonly [PR_FORM_CONTACT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_a) |  |
-| static readonly [PR_FORM_CONTACT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_w) |  |
-| static readonly [PR_FORM_DESIGNER_GUID](../../aspose.email.mapi/mapipropertytag/pr_form_designer_guid) |  |
-| static readonly [PR_FORM_DESIGNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name) |  |
-| static readonly [PR_FORM_DESIGNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_a) |  |
-| static readonly [PR_FORM_DESIGNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_w) |  |
-| static readonly [PR_FORM_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_form_hidden) |  |
-| static readonly [PR_FORM_HOST_MAP](../../aspose.email.mapi/mapipropertytag/pr_form_host_map) |  |
-| static readonly [PR_FORM_MESSAGE_BEHAVIOR](../../aspose.email.mapi/mapipropertytag/pr_form_message_behavior) |  |
-| static readonly [PR_FORM_VERSION](../../aspose.email.mapi/mapipropertytag/pr_form_version) |  |
-| static readonly [PR_FORM_VERSION_A](../../aspose.email.mapi/mapipropertytag/pr_form_version_a) |  |
-| static readonly [PR_FORM_VERSION_W](../../aspose.email.mapi/mapipropertytag/pr_form_version_w) |  |
-| static readonly [PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_free_busy_for_local_site_entryid) |  |
-| static readonly [PR_FTP_SITE](../../aspose.email.mapi/mapipropertytag/pr_ftp_site) |  |
-| static readonly [PR_FTP_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_a) |  |
-| static readonly [PR_FTP_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_w) |  |
-| static readonly [PR_GENDER](../../aspose.email.mapi/mapipropertytag/pr_gender) |  |
-| static readonly [PR_GENERATION](../../aspose.email.mapi/mapipropertytag/pr_generation) |  |
-| static readonly [PR_GENERATION_A](../../aspose.email.mapi/mapipropertytag/pr_generation_a) |  |
-| static readonly [PR_GENERATION_W](../../aspose.email.mapi/mapipropertytag/pr_generation_w) |  |
-| static readonly [PR_GIVEN_NAME](../../aspose.email.mapi/mapipropertytag/pr_given_name) |  |
-| static readonly [PR_GIVEN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_given_name_a) |  |
-| static readonly [PR_GIVEN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_given_name_w) |  |
-| static readonly [PR_GOVERNMENT_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_government_id_number) |  |
-| static readonly [PR_GOVERNMENT_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_a) |  |
-| static readonly [PR_GOVERNMENT_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_w) |  |
-| static readonly [PR_GW_ADMIN_OPERATIONS](../../aspose.email.mapi/mapipropertytag/pr_gw_admin_operations) |  |
-| static readonly [PR_GW_MTSIN_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsin_entryid) |  |
-| static readonly [PR_GW_MTSOUT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsout_entryid) |  |
-| static readonly [PR_HASATTACH](../../aspose.email.mapi/mapipropertytag/pr_hasattach) |  |
-| static readonly [PR_HAS_DAMS](../../aspose.email.mapi/mapipropertytag/pr_has_dams) |  |
-| static readonly [PR_HAS_MODERATOR_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_moderator_rules) |  |
-| static readonly [PR_HAS_NAMED_PROPERTIES](../../aspose.email.mapi/mapipropertytag/pr_has_named_properties) |  |
-| static readonly [PR_HAS_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_rules) |  |
-| static readonly [PR_HEADER_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_header_folder_entryid) |  |
-| static readonly [PR_HIERARCHY_CHANGE_NUM](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_change_num) |  |
-| static readonly [PR_HIERARCHY_SERVER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server) |  |
-| static readonly [PR_HIERARCHY_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_a) |  |
-| static readonly [PR_HIERARCHY_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_w) |  |
-| static readonly [PR_HIERARCHY_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_synchronizer) |  |
-| static readonly [PR_HOBBIES](../../aspose.email.mapi/mapipropertytag/pr_hobbies) |  |
-| static readonly [PR_HOBBIES_A](../../aspose.email.mapi/mapipropertytag/pr_hobbies_a) |  |
-| static readonly [PR_HOBBIES_W](../../aspose.email.mapi/mapipropertytag/pr_hobbies_w) |  |
-| static readonly [PR_HOME2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number) |  |
-| static readonly [PR_HOME2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_a) |  |
-| static readonly [PR_HOME2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_w) |  |
-| static readonly [PR_HOME_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_home_address_city) |  |
-| static readonly [PR_HOME_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_a) |  |
-| static readonly [PR_HOME_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_w) |  |
-| static readonly [PR_HOME_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_home_address_country) |  |
-| static readonly [PR_HOME_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_a) |  |
-| static readonly [PR_HOME_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_w) |  |
-| static readonly [PR_HOME_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code) |  |
-| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_a) |  |
-| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_w) |  |
-| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box) |  |
-| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_a) |  |
-| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_w) |  |
-| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province) |  |
-| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_a) |  |
-| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_w) |  |
-| static readonly [PR_HOME_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_home_address_street) |  |
-| static readonly [PR_HOME_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_a) |  |
-| static readonly [PR_HOME_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_w) |  |
-| static readonly [PR_HOME_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number) |  |
-| static readonly [PR_HOME_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_a) |  |
-| static readonly [PR_HOME_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_w) |  |
-| static readonly [PR_HOME_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number) |  |
-| static readonly [PR_HOME_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_a) |  |
-| static readonly [PR_HOME_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_w) |  |
-| static readonly [PR_HTML](../../aspose.email.mapi/mapipropertytag/pr_html) |  |
-| static readonly [PR_ICON](../../aspose.email.mapi/mapipropertytag/pr_icon) |  |
-| static readonly [PR_IDENTITY_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_identity_display) |  |
-| static readonly [PR_IDENTITY_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_identity_display_a) |  |
-| static readonly [PR_IDENTITY_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_identity_display_w) |  |
-| static readonly [PR_IDENTITY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_identity_entryid) |  |
-| static readonly [PR_IDENTITY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_identity_search_key) |  |
-| static readonly [PR_IMAP_INTERNAL_DATE](../../aspose.email.mapi/mapipropertytag/pr_imap_internal_date) |  |
-| static readonly [PR_IMPLICIT_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_implicit_conversion_prohibited) |  |
-| static readonly [PR_IMPORTANCE](../../aspose.email.mapi/mapipropertytag/pr_importance) |  |
-| static readonly [PR_INBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn) |  |
-| static readonly [PR_INBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_a) |  |
-| static readonly [PR_INBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_w) |  |
-| static readonly [PR_INCOMPLETE_COPY](../../aspose.email.mapi/mapipropertytag/pr_incomplete_copy) |  |
-| static readonly [PR_INITIALS](../../aspose.email.mapi/mapipropertytag/pr_initials) |  |
-| static readonly [PR_INITIALS_A](../../aspose.email.mapi/mapipropertytag/pr_initials_a) |  |
-| static readonly [PR_INITIALS_W](../../aspose.email.mapi/mapipropertytag/pr_initials_w) |  |
-| static readonly [PR_INITIAL_DETAILS_PANE](../../aspose.email.mapi/mapipropertytag/pr_initial_details_pane) |  |
-| static readonly [PR_INSTANCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_instance_key) |  |
-| static readonly [PR_INTERNAL_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_internal_trace_info) |  |
-| static readonly [PR_INTERNET_APPROVED](../../aspose.email.mapi/mapipropertytag/pr_internet_approved) |  |
-| static readonly [PR_INTERNET_APPROVED_A](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_a) |  |
-| static readonly [PR_INTERNET_APPROVED_W](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_w) |  |
-| static readonly [PR_INTERNET_ARTICLE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_internet_article_number) |  |
-| static readonly [PR_INTERNET_CHARSET](../../aspose.email.mapi/mapipropertytag/pr_internet_charset) |  |
-| static readonly [PR_INTERNET_CHARSET_A](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_a) |  |
-| static readonly [PR_INTERNET_CHARSET_W](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_w) |  |
-| static readonly [PR_INTERNET_CONTROL](../../aspose.email.mapi/mapipropertytag/pr_internet_control) |  |
-| static readonly [PR_INTERNET_CONTROL_A](../../aspose.email.mapi/mapipropertytag/pr_internet_control_a) |  |
-| static readonly [PR_INTERNET_CONTROL_W](../../aspose.email.mapi/mapipropertytag/pr_internet_control_w) |  |
-| static readonly [PR_INTERNET_CPID](../../aspose.email.mapi/mapipropertytag/pr_internet_cpid) |  |
-| static readonly [PR_INTERNET_DISTRIBUTION](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution) |  |
-| static readonly [PR_INTERNET_DISTRIBUTION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_a) |  |
-| static readonly [PR_INTERNET_DISTRIBUTION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_w) |  |
-| static readonly [PR_INTERNET_FOLLOWUP_TO](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to) |  |
-| static readonly [PR_INTERNET_FOLLOWUP_TO_A](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_a) |  |
-| static readonly [PR_INTERNET_FOLLOWUP_TO_W](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_w) |  |
-| static readonly [PR_INTERNET_LINES](../../aspose.email.mapi/mapipropertytag/pr_internet_lines) |  |
-| static readonly [PR_INTERNET_MESSAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id) |  |
-| static readonly [PR_INTERNET_MESSAGE_ID_A](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_a) |  |
-| static readonly [PR_INTERNET_MESSAGE_ID_W](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_w) |  |
-| static readonly [PR_INTERNET_NEWSGROUPS](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups) |  |
-| static readonly [PR_INTERNET_NEWSGROUPS_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_a) |  |
-| static readonly [PR_INTERNET_NEWSGROUPS_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_w) |  |
-| static readonly [PR_INTERNET_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name) |  |
-| static readonly [PR_INTERNET_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_a) |  |
-| static readonly [PR_INTERNET_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_w) |  |
-| static readonly [PR_INTERNET_NNTP_PATH](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path) |  |
-| static readonly [PR_INTERNET_NNTP_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_a) |  |
-| static readonly [PR_INTERNET_NNTP_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_w) |  |
-| static readonly [PR_INTERNET_ORGANIZATION](../../aspose.email.mapi/mapipropertytag/pr_internet_organization) |  |
-| static readonly [PR_INTERNET_ORGANIZATION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_a) |  |
-| static readonly [PR_INTERNET_ORGANIZATION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_w) |  |
-| static readonly [PR_INTERNET_PRECEDENCE](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence) |  |
-| static readonly [PR_INTERNET_PRECEDENCE_A](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_a) |  |
-| static readonly [PR_INTERNET_PRECEDENCE_W](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_w) |  |
-| static readonly [PR_INTERNET_REFERENCES](../../aspose.email.mapi/mapipropertytag/pr_internet_references) |  |
-| static readonly [PR_INTERNET_REFERENCES_A](../../aspose.email.mapi/mapipropertytag/pr_internet_references_a) |  |
-| static readonly [PR_INTERNET_REFERENCES_W](../../aspose.email.mapi/mapipropertytag/pr_internet_references_w) |  |
-| static readonly [PR_IN_CONFLICT](../../aspose.email.mapi/mapipropertytag/pr_in_conflict) |  |
-| static readonly [PR_IN_REPLY_TO_ID](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id) |  |
-| static readonly [PR_IN_REPLY_TO_ID_A](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_a) |  |
-| static readonly [PR_IN_REPLY_TO_ID_W](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_w) |  |
-| static readonly [PR_IN_TRANSIT](../../aspose.email.mapi/mapipropertytag/pr_in_transit) |  |
-| static readonly [PR_IPM_APPOINTMENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_appointment_entryid) | Содержит EntryID папки календаря Outlook. |
-| static readonly [PR_IPM_CONTACT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_contact_entryid) | Содержит EntryID папки контактов Outlook. |
-| static readonly [PR_IPM_DAF_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_daf_entryid) |  |
-| static readonly [PR_IPM_DRAFTS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_drafts_entryid) | Содержит EntryID папки Outlook Drafts. |
-| static readonly [PR_IPM_FAVORITES_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_favorites_entryid) |  |
-| static readonly [PR_IPM_ID](../../aspose.email.mapi/mapipropertytag/pr_ipm_id) |  |
-| static readonly [PR_IPM_JOURNAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_journal_entryid) | Содержит EntryID папки журнала Outlook. |
-| static readonly [PR_IPM_NOTE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_note_entryid) | Содержит EntryID папки Outlook Notes. |
-| static readonly [PR_IPM_OUTBOX_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_entryid) |  |
-| static readonly [PR_IPM_OUTBOX_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_search_key) |  |
-| static readonly [PR_IPM_PUBLIC_FOLDERS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_public_folders_entryid) |  |
-| static readonly [PR_IPM_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_ipm_return_requested) |  |
-| static readonly [PR_IPM_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_entryid) |  |
-| static readonly [PR_IPM_SENTMAIL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_search_key) |  |
-| static readonly [PR_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_entryid) |  |
-| static readonly [PR_IPM_SUBTREE_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_search_key) |  |
-| static readonly [PR_IPM_TASK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_task_entryid) | Содержит EntryID папки задач Outlook. |
-| static readonly [PR_IPM_WASTEBASKET_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_entryid) |  |
-| static readonly [PR_IPM_WASTEBASKET_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_search_key) |  |
-| static readonly [PR_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_isdn_number) |  |
-| static readonly [PR_ISDN_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_a) |  |
-| static readonly [PR_ISDN_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_w) |  |
-| static readonly [PR_IS_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup) |  |
-| static readonly [PR_IS_NEWSGROUP_ANCHOR](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup_anchor) |  |
-| static readonly [PR_KEYWORD](../../aspose.email.mapi/mapipropertytag/pr_keyword) |  |
-| static readonly [PR_KEYWORD_A](../../aspose.email.mapi/mapipropertytag/pr_keyword_a) |  |
-| static readonly [PR_KEYWORD_W](../../aspose.email.mapi/mapipropertytag/pr_keyword_w) |  |
-| static readonly [PR_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_language) |  |
-| static readonly [PR_LANGUAGES](../../aspose.email.mapi/mapipropertytag/pr_languages) |  |
-| static readonly [PR_LANGUAGES_A](../../aspose.email.mapi/mapipropertytag/pr_languages_a) |  |
-| static readonly [PR_LANGUAGES_W](../../aspose.email.mapi/mapipropertytag/pr_languages_w) |  |
-| static readonly [PR_LANGUAGE_A](../../aspose.email.mapi/mapipropertytag/pr_language_a) |  |
-| static readonly [PR_LANGUAGE_W](../../aspose.email.mapi/mapipropertytag/pr_language_w) |  |
-| static readonly [PR_LAST_ACCESS_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_access_time) |  |
-| static readonly [PR_LAST_FULL_BACKUP](../../aspose.email.mapi/mapipropertytag/pr_last_full_backup) |  |
-| static readonly [PR_LAST_LOGOFF_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logoff_time) |  |
-| static readonly [PR_LAST_LOGON_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logon_time) |  |
-| static readonly [PR_LAST_MODIFICATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_modification_time) |  |
-| static readonly [PR_LAST_MODIFIER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_entryid) |  |
-| static readonly [PR_LAST_MODIFIER_NAME](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name) |  |
-| static readonly [PR_LAST_MODIFIER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_a) |  |
-| static readonly [PR_LAST_MODIFIER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_w) |  |
-| static readonly [PR_LAST_VERB_EXECUTED](../../aspose.email.mapi/mapipropertytag/pr_last_verb_executed) | Определяет последнюю команду, выполненную для элемента сообщения, с которым она связана |
-| static readonly [PR_LAST_VERB_EXECUTION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_verb_execution_time) | Содержит время выполнения последней команды. |
-| static readonly [PR_LATEST_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_latest_delivery_time) |  |
-| static readonly [PR_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_locale_id) |  |
-| static readonly [PR_LOCALITY](../../aspose.email.mapi/mapipropertytag/pr_locality) |  |
-| static readonly [PR_LOCALITY_A](../../aspose.email.mapi/mapipropertytag/pr_locality_a) |  |
-| static readonly [PR_LOCALITY_W](../../aspose.email.mapi/mapipropertytag/pr_locality_w) |  |
-| static readonly [PR_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_location) |  |
-| static readonly [PR_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_location_a) |  |
-| static readonly [PR_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_location_w) |  |
-| static readonly [PR_LONGTERM_ENTRYID_FROM_TABLE](../../aspose.email.mapi/mapipropertytag/pr_longterm_entryid_from_table) |  |
-| static readonly [PR_LTP_ROW_ID](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_id) | Идентификатор строки LTP. |
-| static readonly [PR_LTP_ROW_VER](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_ver) | Строка LTP Вер. |
-| static readonly [PR_MAILBOX_OWNER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_entryid) |  |
-| static readonly [PR_MAILBOX_OWNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name) |  |
-| static readonly [PR_MAILBOX_OWNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_a) |  |
-| static readonly [PR_MAILBOX_OWNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_w) |  |
-| static readonly [PR_MAIL_PERMISSION](../../aspose.email.mapi/mapipropertytag/pr_mail_permission) |  |
-| static readonly [PR_MANAGER_NAME](../../aspose.email.mapi/mapipropertytag/pr_manager_name) |  |
-| static readonly [PR_MANAGER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_manager_name_a) |  |
-| static readonly [PR_MANAGER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_manager_name_w) |  |
-| static readonly [PR_MAPPING_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_mapping_signature) |  |
-| static readonly [PR_MDB_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_mdb_provider) |  |
-| static readonly [PR_MEMBER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_member_entryid) |  |
-| static readonly [PR_MEMBER_ID](../../aspose.email.mapi/mapipropertytag/pr_member_id) |  |
-| static readonly [PR_MEMBER_NAME](../../aspose.email.mapi/mapipropertytag/pr_member_name) |  |
-| static readonly [PR_MEMBER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_member_name_a) |  |
-| static readonly [PR_MEMBER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_member_name_w) |  |
-| static readonly [PR_MEMBER_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_member_rights) |  |
-| static readonly [PR_MESSAGE_ATTACHMENTS](../../aspose.email.mapi/mapipropertytag/pr_message_attachments) |  |
-| static readonly [PR_MESSAGE_CC_ME](../../aspose.email.mapi/mapipropertytag/pr_message_cc_me) |  |
-| static readonly [PR_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_message_class) |  |
-| static readonly [PR_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_message_class_a) |  |
-| static readonly [PR_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_message_class_w) |  |
-| static readonly [PR_MESSAGE_CODEPAGE](../../aspose.email.mapi/mapipropertytag/pr_message_codepage) |  |
-| static readonly [PR_MESSAGE_DELIVERY_ID](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_id) |  |
-| static readonly [PR_MESSAGE_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_time) |  |
-| static readonly [PR_MESSAGE_DOWNLOAD_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_download_time) |  |
-| static readonly [PR_MESSAGE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_message_flags) |  |
-| static readonly [PR_MESSAGE_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_message_locale_id) |  |
-| static readonly [PR_MESSAGE_PROCESSED](../../aspose.email.mapi/mapipropertytag/pr_message_processed) |  |
-| static readonly [PR_MESSAGE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_message_recipients) |  |
-| static readonly [PR_MESSAGE_RECIP_ME](../../aspose.email.mapi/mapipropertytag/pr_message_recip_me) |  |
-| static readonly [PR_MESSAGE_SECURITY_LABEL](../../aspose.email.mapi/mapipropertytag/pr_message_security_label) |  |
-| static readonly [PR_MESSAGE_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_message_site_name) |  |
-| static readonly [PR_MESSAGE_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_a) |  |
-| static readonly [PR_MESSAGE_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_w) |  |
-| static readonly [PR_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_message_size) |  |
-| static readonly [PR_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_message_size_extended) |  |
-| static readonly [PR_MESSAGE_SUBMISSION_ID](../../aspose.email.mapi/mapipropertytag/pr_message_submission_id) |  |
-| static readonly [PR_MESSAGE_TOKEN](../../aspose.email.mapi/mapipropertytag/pr_message_token) |  |
-| static readonly [PR_MESSAGE_TO_ME](../../aspose.email.mapi/mapipropertytag/pr_message_to_me) |  |
-| static readonly [PR_MHS_COMMON_NAME](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name) |  |
-| static readonly [PR_MHS_COMMON_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_a) |  |
-| static readonly [PR_MHS_COMMON_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_w) |  |
-| static readonly [PR_MIDDLE_NAME](../../aspose.email.mapi/mapipropertytag/pr_middle_name) |  |
-| static readonly [PR_MIDDLE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_middle_name_a) |  |
-| static readonly [PR_MIDDLE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_middle_name_w) |  |
-| static readonly [PR_MINI_ICON](../../aspose.email.mapi/mapipropertytag/pr_mini_icon) |  |
-| static readonly [PR_MOBILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number) |  |
-| static readonly [PR_MOBILE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_a) |  |
-| static readonly [PR_MOBILE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_w) |  |
-| static readonly [PR_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_modify_version) |  |
-| static readonly [PR_MOVE_TO_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_folder_entryid) |  |
-| static readonly [PR_MOVE_TO_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_store_entryid) |  |
-| static readonly [PR_MSG_BODY_ID](../../aspose.email.mapi/mapipropertytag/pr_msg_body_id) |  |
-| static readonly [PR_MSG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_msg_status) |  |
-| static readonly [PR_MTS_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_id) |  |
-| static readonly [PR_MTS_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_report_id) |  |
-| static readonly [PR_MTS_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_subject_id) |  |
-| static readonly [PR_NDR_DIAG_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_diag_code) |  |
-| static readonly [PR_NDR_REASON_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_reason_code) |  |
-| static readonly [PR_NEWSFEED_INFO](../../aspose.email.mapi/mapipropertytag/pr_newsfeed_info) |  |
-| static readonly [PR_NEWSGROUP_COMPONENT](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component) |  |
-| static readonly [PR_NEWSGROUP_COMPONENT_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_a) |  |
-| static readonly [PR_NEWSGROUP_COMPONENT_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_w) |  |
-| static readonly [PR_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name) |  |
-| static readonly [PR_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_a) |  |
-| static readonly [PR_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_w) |  |
-| static readonly [PR_NEWSGROUP_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_root_folder_entryid) |  |
-| static readonly [PR_NEW_SUBS_GET_AUTO_ADD](../../aspose.email.mapi/mapipropertytag/pr_new_subs_get_auto_add) |  |
-| static readonly [PR_NICKNAME](../../aspose.email.mapi/mapipropertytag/pr_nickname) |  |
-| static readonly [PR_NICKNAME_A](../../aspose.email.mapi/mapipropertytag/pr_nickname_a) |  |
-| static readonly [PR_NICKNAME_W](../../aspose.email.mapi/mapipropertytag/pr_nickname_w) |  |
-| static readonly [PR_NNTP_ARTICLE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_article_folder_entryid) |  |
-| static readonly [PR_NNTP_CONTROL_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_control_folder_entryid) |  |
-| static readonly [PR_NNTP_XREF](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref) |  |
-| static readonly [PR_NNTP_XREF_A](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_a) |  |
-| static readonly [PR_NNTP_XREF_W](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_w) |  |
-| static readonly [PR_NON_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_non_ipm_subtree_entryid) |  |
-| static readonly [PR_NON_RECEIPT_NOTIFICATION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_notification_requested) |  |
-| static readonly [PR_NON_RECEIPT_REASON](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_reason) |  |
-| static readonly [PR_NORMALIZED_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject) |  |
-| static readonly [PR_NORMALIZED_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_a) |  |
-| static readonly [PR_NORMALIZED_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_w) |  |
-| static readonly [PR_NORMAL_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size) |  |
-| static readonly [PR_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size_extended) |  |
-| static readonly [PR_NORMAL_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_normal_msg_w_attach_count) |  |
-| static readonly [PR_NT_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name) |  |
-| static readonly [PR_NT_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_a) |  |
-| static readonly [PR_NT_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_w) |  |
-| static readonly [PR_OBJECT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_object_type) |  |
-| static readonly [PR_OBSOLETED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_obsoleted_ipms) |  |
-| static readonly [PR_OFFICE2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number) |  |
-| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_a) |  |
-| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_w) |  |
-| static readonly [PR_OFFICE_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_office_location) |  |
-| static readonly [PR_OFFICE_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_office_location_a) |  |
-| static readonly [PR_OFFICE_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_office_location_w) |  |
-| static readonly [PR_OFFICE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number) |  |
-| static readonly [PR_OFFICE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_a) |  |
-| static readonly [PR_OFFICE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_w) |  |
-| static readonly [PR_OFFLINE_ADDRBOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_addrbook_entryid) |  |
-| static readonly [PR_OFFLINE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_offline_flags) |  |
-| static readonly [PR_OFFLINE_MESSAGE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_message_entryid) |  |
-| static readonly [PR_OLDEST_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_oldest_deleted_on) |  |
-| static readonly [PR_OOF_STATE](../../aspose.email.mapi/mapipropertytag/pr_oof_state) |  |
-| static readonly [PR_ORGANIZATIONAL_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number) |  |
-| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_a) |  |
-| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_w) |  |
-| static readonly [PR_ORG_EMAIL_ADDR](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr) |  |
-| static readonly [PR_ORG_EMAIL_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_a) |  |
-| static readonly [PR_ORG_EMAIL_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_w) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIPIENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recipient_name) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_a) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_w) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_a) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_w) |  |
-| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_entryid) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_a) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_w) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_a) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_w) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_author_entryid) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_author_name) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_a) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_w) |  |
-| static readonly [PR_ORIGINAL_AUTHOR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_author_search_key) |  |
-| static readonly [PR_ORIGINAL_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_delivery_time) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_w) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_w) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_display_name) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_w) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_original_display_to) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_a) |  |
-| static readonly [PR_ORIGINAL_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_w) |  |
-| static readonly [PR_ORIGINAL_EITS](../../aspose.email.mapi/mapipropertytag/pr_original_eits) |  |
-| static readonly [PR_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_entryid) |  |
-| static readonly [PR_ORIGINAL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_search_key) |  |
-| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype) |  |
-| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_a) |  |
-| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_w) |  |
-| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address) |  |
-| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_a) |  |
-| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_w) |  |
-| static readonly [PR_ORIGINAL_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sender_entryid) |  |
-| static readonly [PR_ORIGINAL_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name) |  |
-| static readonly [PR_ORIGINAL_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_a) |  |
-| static readonly [PR_ORIGINAL_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_w) |  |
-| static readonly [PR_ORIGINAL_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sender_search_key) |  |
-| static readonly [PR_ORIGINAL_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_original_sensitivity) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_a) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_w) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_a) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_w) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_entryid) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_a) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_w) |  |
-| static readonly [PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_search_key) |  |
-| static readonly [PR_ORIGINAL_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_original_subject) |  |
-| static readonly [PR_ORIGINAL_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_original_subject_a) |  |
-| static readonly [PR_ORIGINAL_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_original_subject_w) |  |
-| static readonly [PR_ORIGINAL_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_submit_time) |  |
-| static readonly [PR_ORIGINATING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originating_mta_certificate) |  |
-| static readonly [PR_ORIGINATOR_ADDR](../../aspose.email.mapi/mapipropertytag/pr_originator_addr) |  |
-| static readonly [PR_ORIGINATOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype) |  |
-| static readonly [PR_ORIGINATOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_a) |  |
-| static readonly [PR_ORIGINATOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_w) |  |
-| static readonly [PR_ORIGINATOR_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_a) |  |
-| static readonly [PR_ORIGINATOR_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_w) |  |
-| static readonly [PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_originator_and_dl_expansion_history) |  |
-| static readonly [PR_ORIGINATOR_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originator_certificate) |  |
-| static readonly [PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_delivery_report_requested) |  |
-| static readonly [PR_ORIGINATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originator_entryid) |  |
-| static readonly [PR_ORIGINATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_originator_name) |  |
-| static readonly [PR_ORIGINATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_originator_name_a) |  |
-| static readonly [PR_ORIGINATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_originator_name_w) |  |
-| static readonly [PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_non_delivery_report_requested) |  |
-| static readonly [PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_originator_requested_alternate_recipient) |  |
-| static readonly [PR_ORIGINATOR_RETURN_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originator_return_address) |  |
-| static readonly [PR_ORIGIN_CHECK](../../aspose.email.mapi/mapipropertytag/pr_origin_check) |  |
-| static readonly [PR_ORIG_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class) |  |
-| static readonly [PR_ORIG_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_a) |  |
-| static readonly [PR_ORIG_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_w) |  |
-| static readonly [PR_OST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_ost_encryption) |  |
-| static readonly [PR_OTHER_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_other_address_city) |  |
-| static readonly [PR_OTHER_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_a) |  |
-| static readonly [PR_OTHER_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_w) |  |
-| static readonly [PR_OTHER_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_other_address_country) |  |
-| static readonly [PR_OTHER_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_a) |  |
-| static readonly [PR_OTHER_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_w) |  |
-| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code) |  |
-| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_a) |  |
-| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_w) |  |
-| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box) |  |
-| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_a) |  |
-| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_w) |  |
-| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province) |  |
-| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_a) |  |
-| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_w) |  |
-| static readonly [PR_OTHER_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_other_address_street) |  |
-| static readonly [PR_OTHER_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_a) |  |
-| static readonly [PR_OTHER_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_w) |  |
-| static readonly [PR_OTHER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number) |  |
-| static readonly [PR_OTHER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_a) |  |
-| static readonly [PR_OTHER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_w) |  |
-| static readonly [PR_OUTBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn) |  |
-| static readonly [PR_OUTBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_a) |  |
-| static readonly [PR_OUTBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_w) |  |
-| static readonly [PR_OVERALL_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_age_limit) |  |
-| static readonly [PR_OVERALL_MSG_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_msg_age_limit) |  |
-| static readonly [PR_OWA_URL](../../aspose.email.mapi/mapipropertytag/pr_owa_url) |  |
-| static readonly [PR_OWA_URL_A](../../aspose.email.mapi/mapipropertytag/pr_owa_url_a) |  |
-| static readonly [PR_OWA_URL_W](../../aspose.email.mapi/mapipropertytag/pr_owa_url_w) |  |
-| static readonly [PR_OWNER_APPT_ID](../../aspose.email.mapi/mapipropertytag/pr_owner_appt_id) |  |
-| static readonly [PR_OWNER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_owner_count) |  |
-| static readonly [PR_OWN_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_own_store_entryid) |  |
-| static readonly [PR_P1_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_p1_content) |  |
-| static readonly [PR_P1_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_p1_content_type) |  |
-| static readonly [PR_PAGER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number) |  |
-| static readonly [PR_PAGER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_a) |  |
-| static readonly [PR_PAGER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_w) |  |
-| static readonly [PR_PARENT_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_parent_display) |  |
-| static readonly [PR_PARENT_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_parent_display_a) |  |
-| static readonly [PR_PARENT_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_parent_display_w) |  |
-| static readonly [PR_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_parent_entryid) |  |
-| static readonly [PR_PARENT_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_key) |  |
-| static readonly [PR_PARENT_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_source_key) |  |
-| static readonly [PR_PERSONAL_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page) |  |
-| static readonly [PR_PERSONAL_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_a) |  |
-| static readonly [PR_PERSONAL_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_w) |  |
-| static readonly [PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_bureau_fax_delivery) |  |
-| static readonly [PR_PHYSICAL_DELIVERY_MODE](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_mode) |  |
-| static readonly [PR_PHYSICAL_DELIVERY_REPORT_REQUEST](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_report_request) |  |
-| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address) |  |
-| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address_requested) |  |
-| static readonly [PR_PHYSICAL_FORWARDING_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_prohibited) |  |
-| static readonly [PR_PHYSICAL_RENDITION_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_physical_rendition_attributes) |  |
-| static readonly [PR_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_postal_address) |  |
-| static readonly [PR_POSTAL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_postal_address_a) |  |
-| static readonly [PR_POSTAL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_postal_address_w) |  |
-| static readonly [PR_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_postal_code) |  |
-| static readonly [PR_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_postal_code_a) |  |
-| static readonly [PR_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_postal_code_w) |  |
-| static readonly [PR_POST_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_entries) |  |
-| static readonly [PR_POST_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names) |  |
-| static readonly [PR_POST_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_a) |  |
-| static readonly [PR_POST_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_w) |  |
-| static readonly [PR_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_post_office_box) |  |
-| static readonly [PR_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_a) |  |
-| static readonly [PR_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_w) |  |
-| static readonly [PR_POST_REPLY_DENIED](../../aspose.email.mapi/mapipropertytag/pr_post_reply_denied) |  |
-| static readonly [PR_POST_REPLY_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_entries) |  |
-| static readonly [PR_POST_REPLY_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names) |  |
-| static readonly [PR_POST_REPLY_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_a) |  |
-| static readonly [PR_POST_REPLY_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_w) |  |
-| static readonly [PR_PREDECESSOR_CHANGE_LIST](../../aspose.email.mapi/mapipropertytag/pr_predecessor_change_list) |  |
-| static readonly [PR_PREFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name) |  |
-| static readonly [PR_PREFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_a) |  |
-| static readonly [PR_PREFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_w) |  |
-| static readonly [PR_PREPROCESS](../../aspose.email.mapi/mapipropertytag/pr_preprocess) |  |
-| static readonly [PR_PREVENT_MSG_CREATE](../../aspose.email.mapi/mapipropertytag/pr_prevent_msg_create) |  |
-| static readonly [PR_PREVIEW](../../aspose.email.mapi/mapipropertytag/pr_preview) |  |
-| static readonly [PR_PREVIEW_A](../../aspose.email.mapi/mapipropertytag/pr_preview_a) |  |
-| static readonly [PR_PREVIEW_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_preview_unread) |  |
-| static readonly [PR_PREVIEW_UNREAD_A](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_a) |  |
-| static readonly [PR_PREVIEW_UNREAD_W](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_w) |  |
-| static readonly [PR_PREVIEW_W](../../aspose.email.mapi/mapipropertytag/pr_preview_w) |  |
-| static readonly [PR_PRIMARY_CAPABILITY](../../aspose.email.mapi/mapipropertytag/pr_primary_capability) |  |
-| static readonly [PR_PRIMARY_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number) |  |
-| static readonly [PR_PRIMARY_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_a) |  |
-| static readonly [PR_PRIMARY_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_w) |  |
-| static readonly [PR_PRIMARY_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number) |  |
-| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_a) |  |
-| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_w) |  |
-| static readonly [PR_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_priority) |  |
-| static readonly [PR_PROFESSION](../../aspose.email.mapi/mapipropertytag/pr_profession) |  |
-| static readonly [PR_PROFESSION_A](../../aspose.email.mapi/mapipropertytag/pr_profession_a) |  |
-| static readonly [PR_PROFESSION_W](../../aspose.email.mapi/mapipropertytag/pr_profession_w) |  |
-| static readonly [PR_PROFILE_AB_FILES_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path) |  |
-| static readonly [PR_PROFILE_AB_FILES_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_a) |  |
-| static readonly [PR_PROFILE_AB_FILES_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_w) |  |
-| static readonly [PR_PROFILE_ADDR_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_addr_info) |  |
-| static readonly [PR_PROFILE_ALLPUB_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment) |  |
-| static readonly [PR_PROFILE_ALLPUB_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_a) |  |
-| static readonly [PR_PROFILE_ALLPUB_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_w) |  |
-| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name) |  |
-| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_a) |  |
-| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_w) |  |
-| static readonly [PR_PROFILE_AUTH_PACKAGE](../../aspose.email.mapi/mapipropertytag/pr_profile_auth_package) |  |
-| static readonly [PR_PROFILE_BINDING_ORDER](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order) |  |
-| static readonly [PR_PROFILE_BINDING_ORDER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_a) |  |
-| static readonly [PR_PROFILE_BINDING_ORDER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_w) |  |
-| static readonly [PR_PROFILE_CONFIG_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_config_flags) |  |
-| static readonly [PR_PROFILE_CONNECT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_connect_flags) |  |
-| static readonly [PR_PROFILE_FAVFLD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment) |  |
-| static readonly [PR_PROFILE_FAVFLD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_a) |  |
-| static readonly [PR_PROFILE_FAVFLD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_w) |  |
-| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name) |  |
-| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_a) |  |
-| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_w) |  |
-| static readonly [PR_PROFILE_HOME_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_a) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_ADDRS](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_addrs) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_a) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_w) |  |
-| static readonly [PR_PROFILE_HOME_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_w) |  |
-| static readonly [PR_PROFILE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox) |  |
-| static readonly [PR_PROFILE_MAILBOX_A](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_a) |  |
-| static readonly [PR_PROFILE_MAILBOX_W](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_w) |  |
-| static readonly [PR_PROFILE_MAX_RESTRICT](../../aspose.email.mapi/mapipropertytag/pr_profile_max_restrict) |  |
-| static readonly [PR_PROFILE_MOAB](../../aspose.email.mapi/mapipropertytag/pr_profile_moab) |  |
-| static readonly [PR_PROFILE_MOAB_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_a) |  |
-| static readonly [PR_PROFILE_MOAB_GUID](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid) |  |
-| static readonly [PR_PROFILE_MOAB_GUID_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_a) |  |
-| static readonly [PR_PROFILE_MOAB_GUID_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_w) |  |
-| static readonly [PR_PROFILE_MOAB_SEQ](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_seq) |  |
-| static readonly [PR_PROFILE_MOAB_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_w) |  |
-| static readonly [PR_PROFILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_name) |  |
-| static readonly [PR_PROFILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_name_a) |  |
-| static readonly [PR_PROFILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_name_w) |  |
-| static readonly [PR_PROFILE_OFFLINE_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_info) |  |
-| static readonly [PR_PROFILE_OFFLINE_STORE_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path) |  |
-| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_a) |  |
-| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_w) |  |
-| static readonly [PR_PROFILE_OPEN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_open_flags) |  |
-| static readonly [PR_PROFILE_OPTIONS_DATA](../../aspose.email.mapi/mapipropertytag/pr_profile_options_data) |  |
-| static readonly [PR_PROFILE_SECURE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_secure_mailbox) |  |
-| static readonly [PR_PROFILE_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_server) |  |
-| static readonly [PR_PROFILE_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_a) |  |
-| static readonly [PR_PROFILE_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn) |  |
-| static readonly [PR_PROFILE_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_a) |  |
-| static readonly [PR_PROFILE_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_w) |  |
-| static readonly [PR_PROFILE_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_w) |  |
-| static readonly [PR_PROFILE_TRANSPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_transport_flags) |  |
-| static readonly [PR_PROFILE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_profile_type) |  |
-| static readonly [PR_PROFILE_UI_STATE](../../aspose.email.mapi/mapipropertytag/pr_profile_ui_state) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_a) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_w) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_a) |  |
-| static readonly [PR_PROFILE_UNRESOLVED_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_w) |  |
-| static readonly [PR_PROFILE_USER](../../aspose.email.mapi/mapipropertytag/pr_profile_user) |  |
-| static readonly [PR_PROFILE_USER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_user_a) |  |
-| static readonly [PR_PROFILE_USER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_user_w) |  |
-| static readonly [PR_PROFILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_profile_version) |  |
-| static readonly [PR_PROMOTE_PROP_ID_LIST](../../aspose.email.mapi/mapipropertytag/pr_promote_prop_id_list) |  |
-| static readonly [PR_PROOF_OF_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery) |  |
-| static readonly [PR_PROOF_OF_DELIVERY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery_requested) |  |
-| static readonly [PR_PROOF_OF_SUBMISSION](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission) |  |
-| static readonly [PR_PROOF_OF_SUBMISSION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission_requested) |  |
-| static readonly [PR_PROVIDER_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_provider_display) |  |
-| static readonly [PR_PROVIDER_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_provider_display_a) |  |
-| static readonly [PR_PROVIDER_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_provider_display_w) |  |
-| static readonly [PR_PROVIDER_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name) |  |
-| static readonly [PR_PROVIDER_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_a) |  |
-| static readonly [PR_PROVIDER_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_w) |  |
-| static readonly [PR_PROVIDER_ORDINAL](../../aspose.email.mapi/mapipropertytag/pr_provider_ordinal) |  |
-| static readonly [PR_PROVIDER_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_provider_submit_time) |  |
-| static readonly [PR_PROVIDER_UID](../../aspose.email.mapi/mapipropertytag/pr_provider_uid) |  |
-| static readonly [PR_PST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_pst_encryption) |  |
-| static readonly [PR_PST_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_pst_password) | Содержит хэш CRC-32 строки пароля PST. Если свойство существует и не равно нулю, то файл PST защищен паролем. |
-| static readonly [PR_PST_PATH](../../aspose.email.mapi/mapipropertytag/pr_pst_path) |  |
-| static readonly [PR_PST_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_pst_path_a) |  |
-| static readonly [PR_PST_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_pst_path_w) |  |
-| static readonly [PR_PST_PW_SZ_NEW](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new) |  |
-| static readonly [PR_PST_PW_SZ_NEW_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_a) |  |
-| static readonly [PR_PST_PW_SZ_NEW_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_w) |  |
-| static readonly [PR_PST_PW_SZ_OLD](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old) |  |
-| static readonly [PR_PST_PW_SZ_OLD_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_a) |  |
-| static readonly [PR_PST_PW_SZ_OLD_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_w) |  |
-| static readonly [PR_PST_REMEMBER_PW](../../aspose.email.mapi/mapipropertytag/pr_pst_remember_pw) |  |
-| static readonly [PR_PUBLIC_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_public_folder_entryid) |  |
-| static readonly [PR_PUBLISH_IN_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_publish_in_address_book) |  |
-| static readonly [PR_RADIO_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number) |  |
-| static readonly [PR_RADIO_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_a) |  |
-| static readonly [PR_RADIO_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype) |  |
-| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_a) |  |
-| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address) |  |
-| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_a) |  |
-| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_entryid) |  |
-| static readonly [PR_RCVD_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name) |  |
-| static readonly [PR_RCVD_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_a) |  |
-| static readonly [PR_RCVD_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_w) |  |
-| static readonly [PR_RCVD_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_search_key) |  |
-| static readonly [PR_READ_RECEIPT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_entryid) |  |
-| static readonly [PR_READ_RECEIPT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_requested) |  |
-| static readonly [PR_READ_RECEIPT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_search_key) |  |
-| static readonly [PR_RECEIPT_TIME](../../aspose.email.mapi/mapipropertytag/pr_receipt_time) |  |
-| static readonly [PR_RECEIVED_BY_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype) |  |
-| static readonly [PR_RECEIVED_BY_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_a) |  |
-| static readonly [PR_RECEIVED_BY_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_w) |  |
-| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address) |  |
-| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_a) |  |
-| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_w) |  |
-| static readonly [PR_RECEIVED_BY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_received_by_entryid) |  |
-| static readonly [PR_RECEIVED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_received_by_name) |  |
-| static readonly [PR_RECEIVED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_a) |  |
-| static readonly [PR_RECEIVED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_w) |  |
-| static readonly [PR_RECEIVED_BY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_received_by_search_key) |  |
-| static readonly [PR_RECEIVE_FOLDER_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_receive_folder_settings) |  |
-| static readonly [PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE](../../aspose.email.mapi/mapipropertytag/pr_recipient_autoresponse_prop_response) |  |
-| static readonly [PR_RECIPIENT_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_recipient_certificate) |  |
-| static readonly [PR_RECIPIENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_recipient_flags) | Указывает битовое поле, описывающее статус получателя. |
-| static readonly [PR_RECIPIENT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_recipient_number) |  |
-| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice) |  |
-| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_A](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_a) |  |
-| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_W](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_w) |  |
-| static readonly [PR_RECIPIENT_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_assoc_msg_count) |  |
-| static readonly [PR_RECIPIENT_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_normal_msg_count) |  |
-| static readonly [PR_RECIPIENT_REASSIGNMENT_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_recipient_reassignment_prohibited) |  |
-| static readonly [PR_RECIPIENT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_status) |  |
-| static readonly [PR_RECIPIENT_TRACKSTATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus) |  |
-| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time) | Указывает дату и время ответа участника. Значение указывается в формате UTC. |
-| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_delivery) | Указывает дату и время доставки сообщения. Значение указывается в формате UTC. |
-| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_READ](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_read) | Указывает дату и время, когда получатель прочитал сообщение. Значение указывается в формате UTC. |
-| static readonly [PR_RECIPIENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_recipient_type) |  |
-| static readonly [PR_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_record_key) |  |
-| static readonly [PR_REDIRECTION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_redirection_history) |  |
-| static readonly [PR_REFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name) |  |
-| static readonly [PR_REFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_a) |  |
-| static readonly [PR_REFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_w) |  |
-| static readonly [PR_REGISTERED_MAIL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_registered_mail_type) |  |
-| static readonly [PR_RELATED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_related_ipms) |  |
-| static readonly [PR_REMOTE_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_remote_progress) |  |
-| static readonly [PR_REMOTE_PROGRESS_TEXT](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text) |  |
-| static readonly [PR_REMOTE_PROGRESS_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_a) |  |
-| static readonly [PR_REMOTE_PROGRESS_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_w) |  |
-| static readonly [PR_REMOTE_VALIDATE_OK](../../aspose.email.mapi/mapipropertytag/pr_remote_validate_ok) |  |
-| static readonly [PR_RENDERING_POSITION](../../aspose.email.mapi/mapipropertytag/pr_rendering_position) |  |
-| static readonly [PR_REPLICATION_ALWAYS_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_replication_always_interval) |  |
-| static readonly [PR_REPLICATION_MESSAGE_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_replication_message_priority) |  |
-| static readonly [PR_REPLICATION_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_replication_msg_size) |  |
-| static readonly [PR_REPLICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_replication_schedule) |  |
-| static readonly [PR_REPLICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_replication_style) |  |
-| static readonly [PR_REPLICA_LIST](../../aspose.email.mapi/mapipropertytag/pr_replica_list) |  |
-| static readonly [PR_REPLICA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_replica_server) |  |
-| static readonly [PR_REPLICA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_replica_server_a) |  |
-| static readonly [PR_REPLICA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_replica_server_w) |  |
-| static readonly [PR_REPLICA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_replica_version) |  |
-| static readonly [PR_REPLY_RECIPIENT_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_entries) |  |
-| static readonly [PR_REPLY_RECIPIENT_NAMES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names) |  |
-| static readonly [PR_REPLY_RECIPIENT_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_a) |  |
-| static readonly [PR_REPLY_RECIPIENT_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_w) |  |
-| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies) |  |
-| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_a) |  |
-| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_w) |  |
-| static readonly [PR_REPLY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_reply_requested) |  |
-| static readonly [PR_REPLY_TIME](../../aspose.email.mapi/mapipropertytag/pr_reply_time) |  |
-| static readonly [PR_REPORTING_DL_NAME](../../aspose.email.mapi/mapipropertytag/pr_reporting_dl_name) |  |
-| static readonly [PR_REPORTING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_reporting_mta_certificate) |  |
-| static readonly [PR_REPORT_DESTINATION_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_destination_entryid) |  |
-| static readonly [PR_REPORT_DESTINATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name) |  |
-| static readonly [PR_REPORT_DESTINATION_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_a) |  |
-| static readonly [PR_REPORT_DESTINATION_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_w) |  |
-| static readonly [PR_REPORT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_entryid) |  |
-| static readonly [PR_REPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_name) |  |
-| static readonly [PR_REPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_name_a) |  |
-| static readonly [PR_REPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_name_w) |  |
-| static readonly [PR_REPORT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_report_search_key) |  |
-| static readonly [PR_REPORT_TAG](../../aspose.email.mapi/mapipropertytag/pr_report_tag) |  |
-| static readonly [PR_REPORT_TEXT](../../aspose.email.mapi/mapipropertytag/pr_report_text) |  |
-| static readonly [PR_REPORT_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_report_text_a) |  |
-| static readonly [PR_REPORT_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_report_text_w) |  |
-| static readonly [PR_REPORT_TIME](../../aspose.email.mapi/mapipropertytag/pr_report_time) |  |
-| static readonly [PR_REQUESTED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_requested_delivery_method) |  |
-| static readonly [PR_RESOLVE_METHOD](../../aspose.email.mapi/mapipropertytag/pr_resolve_method) |  |
-| static readonly [PR_RESOURCE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_resource_flags) |  |
-| static readonly [PR_RESOURCE_METHODS](../../aspose.email.mapi/mapipropertytag/pr_resource_methods) |  |
-| static readonly [PR_RESOURCE_PATH](../../aspose.email.mapi/mapipropertytag/pr_resource_path) |  |
-| static readonly [PR_RESOURCE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_resource_path_a) |  |
-| static readonly [PR_RESOURCE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_resource_path_w) |  |
-| static readonly [PR_RESOURCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_resource_type) |  |
-| static readonly [PR_RESPONSE_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_response_requested) |  |
-| static readonly [PR_RESPONSIBILITY](../../aspose.email.mapi/mapipropertytag/pr_responsibility) |  |
-| static readonly [PR_RESTRICTION_COUNT](../../aspose.email.mapi/mapipropertytag/pr_restriction_count) |  |
-| static readonly [PR_RETENTION_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_retention_age_limit) |  |
-| static readonly [PR_RETURNED_IPM](../../aspose.email.mapi/mapipropertytag/pr_returned_ipm) |  |
-| static readonly [PR_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_rights) |  |
-| static readonly [PR_ROWID](../../aspose.email.mapi/mapipropertytag/pr_rowid) |  |
-| static readonly [PR_ROW_TYPE](../../aspose.email.mapi/mapipropertytag/pr_row_type) |  |
-| static readonly [PR_RTF_COMPRESSED](../../aspose.email.mapi/mapipropertytag/pr_rtf_compressed) |  |
-| static readonly [PR_RTF_IN_SYNC](../../aspose.email.mapi/mapipropertytag/pr_rtf_in_sync) |  |
-| static readonly [PR_RTF_SYNC_BODY_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_count) |  |
-| static readonly [PR_RTF_SYNC_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_crc) |  |
-| static readonly [PR_RTF_SYNC_BODY_TAG](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag) |  |
-| static readonly [PR_RTF_SYNC_BODY_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_a) |  |
-| static readonly [PR_RTF_SYNC_BODY_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_w) |  |
-| static readonly [PR_RTF_SYNC_PREFIX_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_prefix_count) |  |
-| static readonly [PR_RTF_SYNC_TRAILING_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_trailing_count) |  |
-| static readonly [PR_RULES_DATA](../../aspose.email.mapi/mapipropertytag/pr_rules_data) |  |
-| static readonly [PR_RULES_TABLE](../../aspose.email.mapi/mapipropertytag/pr_rules_table) |  |
-| static readonly [PR_RULE_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_rule_actions) |  |
-| static readonly [PR_RULE_ACTION_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_rule_action_number) |  |
-| static readonly [PR_RULE_ACTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_rule_action_type) |  |
-| static readonly [PR_RULE_CONDITION](../../aspose.email.mapi/mapipropertytag/pr_rule_condition) |  |
-| static readonly [PR_RULE_ERROR](../../aspose.email.mapi/mapipropertytag/pr_rule_error) |  |
-| static readonly [PR_RULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rule_folder_entryid) |  |
-| static readonly [PR_RULE_ID](../../aspose.email.mapi/mapipropertytag/pr_rule_id) |  |
-| static readonly [PR_RULE_IDS](../../aspose.email.mapi/mapipropertytag/pr_rule_ids) |  |
-| static readonly [PR_RULE_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_rule_level) |  |
-| static readonly [PR_RULE_NAME](../../aspose.email.mapi/mapipropertytag/pr_rule_name) |  |
-| static readonly [PR_RULE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rule_name_a) |  |
-| static readonly [PR_RULE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rule_name_w) |  |
-| static readonly [PR_RULE_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_rule_provider) |  |
-| static readonly [PR_RULE_PROVIDER_A](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_a) |  |
-| static readonly [PR_RULE_PROVIDER_DATA](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_data) |  |
-| static readonly [PR_RULE_PROVIDER_W](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_w) |  |
-| static readonly [PR_RULE_SEQUENCE](../../aspose.email.mapi/mapipropertytag/pr_rule_sequence) |  |
-| static readonly [PR_RULE_STATE](../../aspose.email.mapi/mapipropertytag/pr_rule_state) |  |
-| static readonly [PR_RULE_TRIGGER_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_rule_trigger_history) |  |
-| static readonly [PR_RULE_USER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_rule_user_flags) |  |
-| static readonly [PR_SCHEDULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_schedule_folder_entryid) |  |
-| static readonly [PR_SEARCH](../../aspose.email.mapi/mapipropertytag/pr_search) |  |
-| static readonly [PR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_search_key) |  |
-| static readonly [PR_SECURE_IN_SITE](../../aspose.email.mapi/mapipropertytag/pr_secure_in_site) |  |
-| static readonly [PR_SECURE_ORIGINATION](../../aspose.email.mapi/mapipropertytag/pr_secure_origination) |  |
-| static readonly [PR_SECURITY](../../aspose.email.mapi/mapipropertytag/pr_security) |  |
-| static readonly [PR_SELECTABLE](../../aspose.email.mapi/mapipropertytag/pr_selectable) |  |
-| static readonly [PR_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype) |  |
-| static readonly [PR_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_a) |  |
-| static readonly [PR_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_w) |  |
-| static readonly [PR_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address) |  |
-| static readonly [PR_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_a) |  |
-| static readonly [PR_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_w) |  |
-| static readonly [PR_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sender_entryid) |  |
-| static readonly [PR_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_sender_name) |  |
-| static readonly [PR_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sender_name_a) |  |
-| static readonly [PR_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sender_name_w) |  |
-| static readonly [PR_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sender_search_key) |  |
-| static readonly [PR_SENDER_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address) |  |
-| static readonly [PR_SENDER_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_a) |  |
-| static readonly [PR_SENDER_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_w) |  |
-| static readonly [PR_SEND_INTERNET_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_send_internet_encoding) |  |
-| static readonly [PR_SEND_RICH_INFO](../../aspose.email.mapi/mapipropertytag/pr_send_rich_info) |  |
-| static readonly [PR_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_sensitivity) |  |
-| static readonly [PR_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sentmail_entryid) |  |
-| static readonly [PR_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype) |  |
-| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_a) |  |
-| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_w) |  |
-| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address) |  |
-| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_a) |  |
-| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_w) |  |
-| static readonly [PR_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_entryid) |  |
-| static readonly [PR_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name) |  |
-| static readonly [PR_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_a) |  |
-| static readonly [PR_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_w) |  |
-| static readonly [PR_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_search_key) |  |
-| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address) |  |
-| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_a) |  |
-| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_w) |  |
-| static readonly [PR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_services) |  |
-| static readonly [PR_SERVICE_DELETE_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_delete_files) |  |
-| static readonly [PR_SERVICE_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name) |  |
-| static readonly [PR_SERVICE_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_a) |  |
-| static readonly [PR_SERVICE_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_w) |  |
-| static readonly [PR_SERVICE_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name) |  |
-| static readonly [PR_SERVICE_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_a) |  |
-| static readonly [PR_SERVICE_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_w) |  |
-| static readonly [PR_SERVICE_EXTRA_UIDS](../../aspose.email.mapi/mapipropertytag/pr_service_extra_uids) |  |
-| static readonly [PR_SERVICE_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_name) |  |
-| static readonly [PR_SERVICE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_name_a) |  |
-| static readonly [PR_SERVICE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_name_w) |  |
-| static readonly [PR_SERVICE_SUPPORT_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_support_files) |  |
-| static readonly [PR_SERVICE_UID](../../aspose.email.mapi/mapipropertytag/pr_service_uid) |  |
-| static readonly [PR_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_smtp_address) |  |
-| static readonly [PR_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_smtp_address_w) |  |
-| static readonly [PR_SORT_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_sort_locale_id) |  |
-| static readonly [PR_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_source_key) |  |
-| static readonly [PR_SPLUS_FREE_BUSY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_splus_free_busy_entryid) |  |
-| static readonly [PR_SPOOLER_STATUS](../../aspose.email.mapi/mapipropertytag/pr_spooler_status) |  |
-| static readonly [PR_SPOUSE_NAME](../../aspose.email.mapi/mapipropertytag/pr_spouse_name) |  |
-| static readonly [PR_SPOUSE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_a) |  |
-| static readonly [PR_SPOUSE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_w) |  |
-| static readonly [PR_START_DATE](../../aspose.email.mapi/mapipropertytag/pr_start_date) |  |
-| static readonly [PR_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_state_or_province) |  |
-| static readonly [PR_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_a) |  |
-| static readonly [PR_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_w) |  |
-| static readonly [PR_STATUS](../../aspose.email.mapi/mapipropertytag/pr_status) |  |
-| static readonly [PR_STATUS_CODE](../../aspose.email.mapi/mapipropertytag/pr_status_code) |  |
-| static readonly [PR_STATUS_STRING](../../aspose.email.mapi/mapipropertytag/pr_status_string) |  |
-| static readonly [PR_STATUS_STRING_A](../../aspose.email.mapi/mapipropertytag/pr_status_string_a) |  |
-| static readonly [PR_STATUS_STRING_W](../../aspose.email.mapi/mapipropertytag/pr_status_string_w) |  |
-| static readonly [PR_STORAGE_LIMIT_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_storage_limit_information) |  |
-| static readonly [PR_STORAGE_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_storage_quota_limit) |  |
-| static readonly [PR_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_store_entryid) |  |
-| static readonly [PR_STORE_OFFLINE](../../aspose.email.mapi/mapipropertytag/pr_store_offline) |  |
-| static readonly [PR_STORE_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_store_providers) |  |
-| static readonly [PR_STORE_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_store_record_key) |  |
-| static readonly [PR_STORE_SLOWLINK](../../aspose.email.mapi/mapipropertytag/pr_store_slowlink) |  |
-| static readonly [PR_STORE_STATE](../../aspose.email.mapi/mapipropertytag/pr_store_state) |  |
-| static readonly [PR_STORE_SUPPORT_MASK](../../aspose.email.mapi/mapipropertytag/pr_store_support_mask) |  |
-| static readonly [PR_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_street_address) |  |
-| static readonly [PR_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_street_address_a) |  |
-| static readonly [PR_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_street_address_w) |  |
-| static readonly [PR_SUBFOLDERS](../../aspose.email.mapi/mapipropertytag/pr_subfolders) |  |
-| static readonly [PR_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_subject) |  |
-| static readonly [PR_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_subject_a) |  |
-| static readonly [PR_SUBJECT_IPM](../../aspose.email.mapi/mapipropertytag/pr_subject_ipm) |  |
-| static readonly [PR_SUBJECT_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix) |  |
-| static readonly [PR_SUBJECT_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_a) |  |
-| static readonly [PR_SUBJECT_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_w) |  |
-| static readonly [PR_SUBJECT_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_subject_trace_info) |  |
-| static readonly [PR_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_subject_w) |  |
-| static readonly [PR_SUBMIT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_submit_flags) |  |
-| static readonly [PR_SUPERSEDES](../../aspose.email.mapi/mapipropertytag/pr_supersedes) |  |
-| static readonly [PR_SUPERSEDES_A](../../aspose.email.mapi/mapipropertytag/pr_supersedes_a) |  |
-| static readonly [PR_SUPERSEDES_W](../../aspose.email.mapi/mapipropertytag/pr_supersedes_w) |  |
-| static readonly [PR_SUPPLEMENTARY_INFO](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info) |  |
-| static readonly [PR_SUPPLEMENTARY_INFO_A](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_a) |  |
-| static readonly [PR_SUPPLEMENTARY_INFO_W](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_w) |  |
-| static readonly [PR_SURNAME](../../aspose.email.mapi/mapipropertytag/pr_surname) |  |
-| static readonly [PR_SURNAME_A](../../aspose.email.mapi/mapipropertytag/pr_surname_a) |  |
-| static readonly [PR_SURNAME_W](../../aspose.email.mapi/mapipropertytag/pr_surname_w) |  |
-| static readonly [PR_SVR_GENERATING_QUOTA_MSG](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg) |  |
-| static readonly [PR_SVR_GENERATING_QUOTA_MSG_A](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_a) |  |
-| static readonly [PR_SVR_GENERATING_QUOTA_MSG_W](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_w) |  |
-| static readonly [PR_SWAPPED_TODO_DATA](../../aspose.email.mapi/mapipropertytag/pr_swapped_todo_data) | Поддерживает второй набор значений свойств, которые не влияют на отмеченное состояние объекта Message. |
-| static readonly [PR_SYNCHRONIZE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_synchronize_flags) |  |
-| static readonly [PR_SYS_CONFIG_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sys_config_folder_entryid) |  |
-| static readonly [PR_TELEX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_telex_number) |  |
-| static readonly [PR_TELEX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_telex_number_a) |  |
-| static readonly [PR_TELEX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_telex_number_w) |  |
-| static readonly [PR_TEMPLATEID](../../aspose.email.mapi/mapipropertytag/pr_templateid) |  |
-| static readonly [PR_TEST_LINE_SPEED](../../aspose.email.mapi/mapipropertytag/pr_test_line_speed) |  |
-| static readonly [PR_TITLE](../../aspose.email.mapi/mapipropertytag/pr_title) |  |
-| static readonly [PR_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_title_a) |  |
-| static readonly [PR_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_title_w) |  |
-| static readonly [PR_TNEF_CORRELATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_tnef_correlation_key) |  |
-| static readonly [PR_TODO_ITEM_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_todo_item_flags) | Представляет отмеченное состояние элемента списка дел. |
-| static readonly [PR_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_trace_info) |  |
-| static readonly [PR_TRANSFER_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_transfer_enabled) |  |
-| static readonly [PR_TRANSMITABLE_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name) |  |
-| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_a) |  |
-| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_w) |  |
-| static readonly [PR_TRANSPORT_KEY](../../aspose.email.mapi/mapipropertytag/pr_transport_key) |  |
-| static readonly [PR_TRANSPORT_MESSAGE_HEADERS](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers) |  |
-| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_A](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_a) |  |
-| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_W](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_w) |  |
-| static readonly [PR_TRANSPORT_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_transport_providers) |  |
-| static readonly [PR_TRANSPORT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_transport_status) |  |
-| static readonly [PR_TTYTDD_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number) |  |
-| static readonly [PR_TTYTDD_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_a) |  |
-| static readonly [PR_TTYTDD_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_w) |  |
-| static readonly [PR_TYPE_OF_MTS_USER](../../aspose.email.mapi/mapipropertytag/pr_type_of_mts_user) |  |
-| static readonly [PR_USER_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_certificate) |  |
-| static readonly [PR_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_user_entryid) |  |
-| static readonly [PR_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_user_name) |  |
-| static readonly [PR_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_user_name_a) |  |
-| static readonly [PR_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_user_name_w) |  |
-| static readonly [PR_USER_X509_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_x509_certificate) |  |
-| static readonly [PR_VALID_FOLDER_MASK](../../aspose.email.mapi/mapipropertytag/pr_valid_folder_mask) |  |
-| static readonly [PR_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_views_entryid) |  |
-| static readonly [PR_WEDDING_ANNIVERSARY](../../aspose.email.mapi/mapipropertytag/pr_wedding_anniversary) |  |
-| static readonly [PR_X400_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_content_type) |  |
-| static readonly [PR_X400_DEFERRED_DELIVERY_CANCEL](../../aspose.email.mapi/mapipropertytag/pr_x400_deferred_delivery_cancel) |  |
-| static readonly [PR_X400_ENVELOPE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_envelope_type) |  |
-| static readonly [PR_XPOS](../../aspose.email.mapi/mapipropertytag/pr_xpos) |  |
-| static readonly [PR_YPOS](../../aspose.email.mapi/mapipropertytag/pr_ypos) |  |
+| static readonly [PidTagUrlName](../../aspose.email.mapi/mapipropertytag/pidtagurlname/) | Тег свойства MAPI PidTagUrlName. Тег свойства: 0x6707001E (PT_STRING8). |
+| static readonly [PR_7BIT_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name/) | Свойство PR_7BIT_DISPLAY_NAME содержит 7‑битную ASCII‑версию имени пользователя сообщения. |
+| static readonly [PR_7BIT_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_a/) | ASCII‑версия для PR_7BIT_DISPLAY_NAME. |
+| static readonly [PR_7BIT_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_7bit_display_name_w/) | Unicode‑версия для PR_7BIT_DISPLAY_NAME. |
+| static readonly [PR_ABSTRACT](../../aspose.email.mapi/mapipropertytag/pr_abstract/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FDA001E (PT_STRING8). |
+| static readonly [PR_ABSTRACT_A](../../aspose.email.mapi/mapipropertytag/pr_abstract_a/) | ANSI‑форма [`PR_ABSTRACT`](./pr_abstract/). Тег свойства: 0x3FDA001E (PT_STRING8). |
+| static readonly [PR_ABSTRACT_W](../../aspose.email.mapi/mapipropertytag/pr_abstract_w/) | Unicode‑форма [`PR_ABSTRACT`](./pr_abstract/). Тег свойства: 0x3FDA001F (PT_UNICODE). |
+| static readonly [PR_AB_DEFAULT_DIR](../../aspose.email.mapi/mapipropertytag/pr_ab_default_dir/) | Свойство PR_AB_DEFAULT_DIR содержит идентификатор записи контейнера адресной книги, который будет показан пользователю первым. |
+| static readonly [PR_AB_DEFAULT_PAB](../../aspose.email.mapi/mapipropertytag/pr_ab_default_pab/) | Свойство PR_AB_DEFAULT_PAB содержит идентификатор записи контейнера адресной книги, который будет использоваться в качестве личной адресной книги. |
+| static readonly [PR_AB_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_ab_providers/) | Свойство PR_AB_PROVIDERS содержит список идентификаторов провайдеров адресных книг в текущем профиле. |
+| static readonly [PR_AB_PROVIDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ab_provider_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x36150102 (PT_BINARY). |
+| static readonly [PR_AB_SEARCH_PATH](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D051102 (PT_MV_BINARY). |
+| static readonly [PR_AB_SEARCH_PATH_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ab_search_path_update/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D110102 (PT_BINARY). |
+| static readonly [PR_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_access/) | Указывает операции, доступные клиенту для объекта. Каноническое имя: PidTagAccess. Тег свойства: 0x0FF40003 (PT_LONG). |
+| static readonly [PR_ACCESS_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_access_level/) | Указывает уровень доступа клиента к объекту. Каноническое имя: PidTagAccessLevel. Тег свойства: 0x0FF70003 (PT_LONG). |
+| static readonly [PR_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_account/) | Содержит псевдоним объекта адресной книги, который является альтернативным именем, по которому объект может быть идентифицирован. Каноническое имя: PidTagAccount. Тег свойства: 0x3A00001E (PT_STRING8). |
+| static readonly [PR_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_account_a/) | ANSI‑форма [`PR_ACCOUNT`](./pr_account/). Тег свойства: 0x3A00001E (PT_STRING8). |
+| static readonly [PR_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_account_w/) | Unicode‑форма [`PR_ACCOUNT`](./pr_account/). Тег свойства: 0x3A00001F (PT_UNICODE). |
+| static readonly [PR_ACKNOWLEDGEMENT_MODE](../../aspose.email.mapi/mapipropertytag/pr_acknowledgement_mode/) | Описывает элементы управления, используемые в шаблоне, который применяется для получения информации из адресной книги. Каноническое имя: PidTagTemplateData. Тег свойства: 0x00010003 (PT_LONG). |
+| static readonly [PR_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_acl_data/) | Содержит список разрешений для папки. Каноническое имя: PidTagAccessControlListData. Тег свойства: 0x3FE00102 (PT_BINARY). |
+| static readonly [PR_ACL_TABLE](../../aspose.email.mapi/mapipropertytag/pr_acl_table/) | Содержит список разрешений для папки. Каноническое имя: PidTagAccessControlListData. Тег свойства: 0x3FE0000D (PT_OBJECT). |
+| static readonly [PR_ACTIVE_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_active_user_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66520102 (PT_BINARY). |
+| static readonly [PR_ADDRBOOK_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_addrbook_for_local_site_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66260102 (PT_BINARY). |
+| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE8001E (PT_STRING8). |
+| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_a/) | ANSI‑форма [`PR_ADDRESS_BOOK_DISPLAY_NAME`](./pr_address_book_display_name/). Тег свойства: 0x3FE8001E (PT_STRING8). |
+| static readonly [PR_ADDRESS_BOOK_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_address_book_display_name_w/) | Unicode‑форма [`PR_ADDRESS_BOOK_DISPLAY_NAME`](./pr_address_book_display_name/). Тег свойства: 0x3FE8001F (PT_UNICODE). |
+| static readonly [PR_ADDRESS_BOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_address_book_entryid/) | Содержит EntryID службы имен каталога объекта, который ссылается на общедоступную папку. Каноническое имя: PidTagAddressBookEntryId. Тег свойства: 0x663B0102 (PT_BINARY). |
+| static readonly [PR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_addrtype/) | Содержит тип адреса электронной почты объекта Message. Каноническое имя: PidTagAddressType. Тег свойства: 0x3002001E (PT_STRING8). |
+| static readonly [PR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_addrtype_a/) | ANSI‑форма [`PR_ADDRTYPE`](./pr_addrtype/). Тег свойства: 0x3002001E (PT_STRING8). |
+| static readonly [PR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_addrtype_w/) | Unicode‑форма [`PR_ADDRTYPE`](./pr_addrtype/). Тег свойства: 0x3002001F (PT_UNICODE). |
+| static readonly [PR_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A010102 (PT_BINARY). |
+| static readonly [PR_ALTERNATE_RECIPIENT_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_alternate_recipient_allowed/) | Указывает, разрешает ли отправитель автоматическую пересылку сообщения. Каноническое имя: PidTagAlternateRecipientAllowed. Тег свойства: 0x0002000B (PT_BOOLEAN). |
+| static readonly [PR_ANR](../../aspose.email.mapi/mapipropertytag/pr_anr/) | Содержит значение фильтра, используемое при разрешении неоднозначных имён. Каноническое имя: PidTagAnr. Тег свойства: 0x360C001E (PT_STRING8). |
+| static readonly [PR_ANR_A](../../aspose.email.mapi/mapipropertytag/pr_anr_a/) | ANSI‑форма [`PR_ANR`](./pr_anr/). Тег свойства: 0x360C001E (PT_STRING8). |
+| static readonly [PR_ANR_W](../../aspose.email.mapi/mapipropertytag/pr_anr_w/) | Unicode‑форма [`PR_ANR`](./pr_anr/). Тег свойства: 0x360C001F (PT_UNICODE). |
+| static readonly [PR_ARRIVAL_TIME](../../aspose.email.mapi/mapipropertytag/pr_arrival_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x665F0040 (PT_SYSTIME). |
+| static readonly [PR_ASSISTANT](../../aspose.email.mapi/mapipropertytag/pr_assistant/) | Содержит имя административного помощника почтового пользователя. Каноническое имя: PidTagAssistant. Тег свойства: 0x3A30001E (PT_STRING8). |
+| static readonly [PR_ASSISTANT_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_a/) | ANSI‑форма [`PR_ASSISTANT`](./pr_assistant/). Тег свойства: 0x3A30001E (PT_STRING8). |
+| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number/) | Содержит номер телефона административного помощника почтового пользователя. Каноническое имя: PidTagAssistantTelephoneNumber. Тег свойства: 0x3A2E001E (PT_STRING8). |
+| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_a/) | ANSI-форма [`PR_ASSISTANT_TELEPHONE_NUMBER`](./pr_assistant_telephone_number/). Тег свойства: 0x3A2E001E (PT_STRING8). |
+| static readonly [PR_ASSISTANT_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_telephone_number_w/) | Unicode-форма [`PR_ASSISTANT_TELEPHONE_NUMBER`](./pr_assistant_telephone_number/). Тег свойства: 0x3A2E001F (PT_UNICODE). |
+| static readonly [PR_ASSISTANT_W](../../aspose.email.mapi/mapipropertytag/pr_assistant_w/) | Unicode-форма [`PR_ASSISTANT`](./pr_assistant/). Тег свойства: 0x3A30001F (PT_UNICODE). |
+| static readonly [PR_ASSOC_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_content_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x36170003 (PT_LONG). |
+| static readonly [PR_ASSOC_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B40003 (PT_LONG). |
+| static readonly [PR_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_assoc_message_size_extended/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B40014 (PT_LONGLONG). |
+| static readonly [PR_ASSOC_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_assoc_msg_w_attach_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66AE0003 (PT_LONG). |
+| static readonly [PR_ATTACHMENT_CONTACTPHOTO](../../aspose.email.mapi/mapipropertytag/pr_attachment_contactphoto/) | Указывает, что вложение с фотографией контакта прикреплено к объекту Contact. Каноническое имя: PidTagAttachmentContactPhoto. Тег свойства: 0x7FFF000B (PT_BOOLEAN). |
+| static readonly [PR_ATTACHMENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attachment_flags/) | Указывает на специальную обработку объекта Attachment. Каноническое имя: PidTagAttachmentFlags. Тег свойства: 0x7FFD0003 (PT_LONG). |
+| static readonly [PR_ATTACHMENT_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_attachment_hidden/) | Указывает, скрыт ли объект Attachment от конечного пользователя. Каноническое имя: PidTagAttachmentHidden. Тег свойства: 0x7FFE000B (PT_BOOLEAN). |
+| static readonly [PR_ATTACHMENT_X400_PARAMETERS](../../aspose.email.mapi/mapipropertytag/pr_attachment_x400_parameters/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x37000102 (PT_BINARY). |
+| static readonly [PR_ATTACH_ADDITIONAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_attach_additional_info/) | Содержит информацию о кодировании вложения. Каноническое имя: PidTagAttachAdditionalInformation. Тег свойства: 0x370F0102 (PT_BINARY). |
+| static readonly [PR_ATTACH_CONTENT_ID](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id/) | Содержит заголовок идентификации содержимого вложения MIME‑сообщения. Это свойство используется для поддержки MHTML. |
+| static readonly [PR_ATTACH_CONTENT_ID_A](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_a/) | Содержит заголовок идентификации содержимого вложения MIME‑сообщения. Это свойство используется для поддержки MHTML. Сборка без UNICODE. |
+| static readonly [PR_ATTACH_CONTENT_ID_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_id_w/) | Содержит заголовок идентификации содержимого вложения MIME‑сообщения. Это свойство используется для поддержки MHTML. Сборка с UNICODE. |
+| static readonly [PR_ATTACH_CONTENT_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_attach_content_location/) | Содержит относительный или полный URI, соответствующий ссылке в HTML‑теле объекта Message. Каноническое имя: PidTagAttachContentLocation. Тег свойства: 0x3713001E (PT_STRING8). |
+| static readonly [PR_ATTACH_CONTENT_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_content_location_w/) | Unicode-форма [`PR_ATTACH_CONTENT_LOCATION`](./pr_attach_content_location/). Тег свойства: 0x3713001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_DATA_BIN](../../aspose.email.mapi/mapipropertytag/pr_attach_data_bin/) | Содержит содержимое файла для вложения. Каноническое имя: PidTagAttachDataBinary. Тег свойства: 0x37010102 (PT_BINARY). |
+| static readonly [PR_ATTACH_DATA_OBJ](../../aspose.email.mapi/mapipropertytag/pr_attach_data_obj/) | Содержит бинарное представление объекта Attachment в специфическом для приложения формате. Каноническое имя: PidTagAttachDataObject. Тег свойства: 0x3701000D (PT_OBJECT). |
+| static readonly [PR_ATTACH_DISPOSITION](../../aspose.email.mapi/mapipropertytag/pr_attach_disposition/) | Содержит значение заголовка MIME Content-Disposition вложения. |
+| static readonly [PR_ATTACH_DISPOSITION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_disposition_w/) | Unicode-форма [`PR_ATTACH_DISPOSITION`](./pr_attach_disposition/). |
+| static readonly [PR_ATTACH_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_attach_encoding/) | Содержит информацию о кодировании объекта Attachment. Каноническое имя: PidTagAttachEncoding. Тег свойства: 0x37020102 (PT_BINARY). |
+| static readonly [PR_ATTACH_EXTENSION](../../aspose.email.mapi/mapipropertytag/pr_attach_extension/) | Содержит расширение имени файла, указывающее тип документа вложения. Каноническое имя: PidTagAttachExtension. Тег свойства: 0x3703001E (PT_STRING8). |
+| static readonly [PR_ATTACH_EXTENSION_A](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_a/) | ANSI-форма [`PR_ATTACH_EXTENSION`](./pr_attach_extension/). Тег свойства: 0x3703001E (PT_STRING8). |
+| static readonly [PR_ATTACH_EXTENSION_W](../../aspose.email.mapi/mapipropertytag/pr_attach_extension_w/) | Unicode-форма [`PR_ATTACH_EXTENSION`](./pr_attach_extension/). Тег свойства: 0x3703001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_filename/) | Содержит 8.3‑имя свойства PidTagAttachLongFilename (раздел 2.586). Каноническое имя: PidTagAttachFilename. Тег свойства: 0x3704001E (PT_STRING8). |
+| static readonly [PR_ATTACH_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_a/) | ANSI‑форма [`PR_ATTACH_FILENAME`](./pr_attach_filename/). Тег свойства: 0x3704001E (PT_STRING8). |
+| static readonly [PR_ATTACH_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_filename_w/) | Unicode‑форма [`PR_ATTACH_FILENAME`](./pr_attach_filename/). Тег свойства: 0x3704001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_attach_flags/) | Содержит битовую маску флагов вложения. |
+| static readonly [PR_ATTACH_LONG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename/) | Содержит полное имя файла и расширение объекта Attachment. Каноническое имя: PidTagAttachLongFilename. Тег свойства: 0x3707001E (PT_STRING8). |
+| static readonly [PR_ATTACH_LONG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_a/) | ANSI‑форма [`PR_ATTACH_LONG_FILENAME`](./pr_attach_long_filename/). Тег свойства: 0x3707001E (PT_STRING8). |
+| static readonly [PR_ATTACH_LONG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_filename_w/) | Unicode‑форма [`PR_ATTACH_LONG_FILENAME`](./pr_attach_long_filename/). Тег свойства: 0x3707001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_LONG_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname/) | Содержит полностью квалифицированный путь и имя файла с расширением. Каноническое имя: PidTagAttachLongPathname. Тег свойства: 0x370D001E (PT_STRING8). |
+| static readonly [PR_ATTACH_LONG_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_a/) | ANSI‑форма [`PR_ATTACH_LONG_PATHNAME`](./pr_attach_long_pathname/). Тег свойства: 0x370D001E (PT_STRING8). |
+| static readonly [PR_ATTACH_LONG_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_long_pathname_w/) | Unicode‑форма [`PR_ATTACH_LONG_PATHNAME`](./pr_attach_long_pathname/). Тег свойства: 0x370D001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_METHOD](../../aspose.email.mapi/mapipropertytag/pr_attach_method/) | Представляет способ доступа к содержимому вложения. Каноническое имя: PidTagAttachMethod. Тег свойства: 0x37050003 (PT_LONG). |
+| static readonly [PR_ATTACH_MIME_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag/) | Содержит заголовок MIME типа содержимого. Каноническое имя: PidTagAttachMimeTag. Тег свойства: 0x370E001E (PT_STRING8). |
+| static readonly [PR_ATTACH_MIME_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_a/) | ANSI‑форма [`PR_ATTACH_MIME_TAG`](./pr_attach_mime_tag/). Тег свойства: 0x370E001E (PT_STRING8). |
+| static readonly [PR_ATTACH_MIME_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_attach_mime_tag_w/) | Unicode‑форма [`PR_ATTACH_MIME_TAG`](./pr_attach_mime_tag/). Тег свойства: 0x370E001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_NUM](../../aspose.email.mapi/mapipropertytag/pr_attach_num/) | Идентифицирует объект Attachment внутри его объекта Message. Каноническое имя: PidTagAttachNumber. Тег свойства: 0x0E210003 (PT_LONG). |
+| static readonly [PR_ATTACH_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_assoc_msg_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B20003 (PT_LONG). |
+| static readonly [PR_ATTACH_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_attach_on_normal_msg_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B10003 (PT_LONG). |
+| static readonly [PR_ATTACH_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname/) | Содержит 8.3‑имя свойства PidTagAttachLongPathname (раздел 2.587). Каноническое имя: PidTagAttachPathname. Тег свойства: 0x3708001E (PT_STRING8). |
+| static readonly [PR_ATTACH_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_a/) | ANSI‑форма [`PR_ATTACH_PATHNAME`](./pr_attach_pathname/). Тег свойства: 0x3708001E (PT_STRING8). |
+| static readonly [PR_ATTACH_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_pathname_w/) | Unicode‑форма [`PR_ATTACH_PATHNAME`](./pr_attach_pathname/). Тег свойства: 0x3708001F (PT_UNICODE). |
+| static readonly [PR_ATTACH_RENDERING](../../aspose.email.mapi/mapipropertytag/pr_attach_rendering/) | Содержит Windows Metafile, как указано в [MS-WMF], для объекта Attachment. Каноническое имя: PidTagAttachRendering. Тег свойства: 0x37090102 (PT_BINARY). |
+| static readonly [PR_ATTACH_SIZE](../../aspose.email.mapi/mapipropertytag/pr_attach_size/) | Содержит размер в байтах, занимаемый объектом Attachment на сервере. Каноническое имя: PidTagAttachSize. Тег свойства: 0x0E200003 (PT_LONG). |
+| static readonly [PR_ATTACH_TAG](../../aspose.email.mapi/mapipropertytag/pr_attach_tag/) | Содержит идентификационную информацию о приложении, предоставившем данные объекта Attachment. Каноническое имя: PidTagAttachTag. Тег свойства: 0x370A0102 (PT_BINARY). |
+| static readonly [PR_ATTACH_TRANSPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name/) | Содержит имя файла вложения, изменённое для корреляции с сообщениями TNEF. Каноническое имя: PidTagAttachTransportName. Тег свойства: 0x370C001E (PT_STRING8). |
+| static readonly [PR_ATTACH_TRANSPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_a/) | ANSI‑форма [`PR_ATTACH_TRANSPORT_NAME`](./pr_attach_transport_name/). Тег свойства: 0x370C001E (PT_STRING8). |
+| static readonly [PR_ATTACH_TRANSPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_attach_transport_name_w/) | Unicode-форма [`PR_ATTACH_TRANSPORT_NAME`](./pr_attach_transport_name/). Тег свойства: 0x370C001F (PT_UNICODE). |
+| static readonly [PR_AUTHORIZING_USERS](../../aspose.email.mapi/mapipropertytag/pr_authorizing_users/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00030102 (PT_BINARY). |
+| static readonly [PR_AUTO_ADD_NEW_SUBS](../../aspose.email.mapi/mapipropertytag/pr_auto_add_new_subs/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65E5000B (PT_BOOLEAN). |
+| static readonly [PR_AUTO_FORWARDED](../../aspose.email.mapi/mapipropertytag/pr_auto_forwarded/) | Указывает, что объект Message был автоматически сгенерирован или автоматически переслан. Каноническое имя: PidTagAutoForwarded. Тег свойства: 0x0005000B (PT_BOOLEAN). |
+| static readonly [PR_AUTO_FORWARD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment/) | Содержит текст, включённый в автоматически сгенерированное сообщение. Каноническое имя: PidTagAutoForwardComment. Тег свойства: 0x0004001E (PT_STRING8). |
+| static readonly [PR_AUTO_FORWARD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_a/) | ANSI-форма [`PR_AUTO_FORWARD_COMMENT`](./pr_auto_forward_comment/). Тег свойства: 0x0004001E (PT_STRING8). |
+| static readonly [PR_AUTO_FORWARD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_auto_forward_comment_w/) | Unicode-форма [`PR_AUTO_FORWARD_COMMENT`](./pr_auto_forward_comment/). Тег свойства: 0x0004001F (PT_UNICODE). |
+| static readonly [PR_AUTO_RESPONSE_SUPPRESS](../../aspose.email.mapi/mapipropertytag/pr_auto_response_suppress/) | Указывает, следует ли клиентскому или серверному приложению воздержаться от отправки автоматических ответов в ответ на это сообщение. Каноническое имя: PidTagAutoResponseSuppress. Тег свойства: 0x3FDF0003 (PT_LONG). |
+| static readonly [PR_BEEPER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number/) | Содержит номер телефона пейджера пользователя почты. Каноническое имя: PidTagPagerTelephoneNumber. Тег свойства: 0x3A21001E (PT_STRING8). |
+| static readonly [PR_BEEPER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_a/) | ANSI-форма [`PR_BEEPER_TELEPHONE_NUMBER`](./pr_beeper_telephone_number/). Тег свойства: 0x3A21001E (PT_STRING8). |
+| static readonly [PR_BEEPER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_beeper_telephone_number_w/) | Unicode-форма [`PR_BEEPER_TELEPHONE_NUMBER`](./pr_beeper_telephone_number/). Тег свойства: 0x3A21001F (PT_UNICODE). |
+| static readonly [PR_BILATERAL_INFO](../../aspose.email.mapi/mapipropertytag/pr_bilateral_info/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FDC0102 (PT_BINARY). |
+| static readonly [PR_BIRTHDAY](../../aspose.email.mapi/mapipropertytag/pr_birthday/) | Содержит дату рождения пользователя почты в полночь. Каноническое имя: PidTagBirthday. Тег свойства: 0x3A420040 (PT_SYSTIME). |
+| static readonly [PR_BODY](../../aspose.email.mapi/mapipropertytag/pr_body/) | Содержит текст тела сообщения в формате простого текста. Каноническое имя: PidTagBody. Тег свойства: 0x1000001E (PT_STRING8). |
+| static readonly [PR_BODY_A](../../aspose.email.mapi/mapipropertytag/pr_body_a/) | ANSI-форма [`PR_BODY`](./pr_body/). Тег свойства: 0x1000001E (PT_STRING8). |
+| static readonly [PR_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_body_crc/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E1C0003 (PT_LONG). |
+| static readonly [PR_BODY_HTML](../../aspose.email.mapi/mapipropertytag/pr_body_html/) | Содержит текст тела, закодированный в Hypertext Markup Language (HTML). |
+| static readonly [PR_BODY_HTML_A](../../aspose.email.mapi/mapipropertytag/pr_body_html_a/) | Содержит HTML‑закодированный текст тела. Сборка без UNICODE. |
+| static readonly [PR_BODY_HTML_W](../../aspose.email.mapi/mapipropertytag/pr_body_html_w/) | Содержит HTML‑закодированный текст тела. Сборка с UNICODE. |
+| static readonly [PR_BODY_W](../../aspose.email.mapi/mapipropertytag/pr_body_w/) | Unicode-форма [`PR_BODY`](./pr_body/). Тег свойства: 0x1000001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number/) | Тег свойства MAPI PR_BUSINESS2_TELEPHONE_NUMBER. Тег свойства: 0x3A1B001E (PT_STRING8). |
+| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_a/) | ANSI-форма [`PR_BUSINESS2_TELEPHONE_NUMBER`](./pr_business2_telephone_number/). Тег свойства: 0x3A1B001E (PT_STRING8). |
+| static readonly [PR_BUSINESS2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business2_telephone_number_w/) | Unicode-форма [`PR_BUSINESS2_TELEPHONE_NUMBER`](./pr_business2_telephone_number/). Тег свойства: 0x3A1B001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_business_address_city/) | Содержит название местности пользователя почты, например, город или поселок. Каноническое имя: PidTagLocality. Тег свойства: 0x3A27001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_a/) | ANSI-форма [`PR_BUSINESS_ADDRESS_CITY`](./pr_business_address_city/). Тег свойства: 0x3A27001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_city_w/) | Unicode-форма [`PR_BUSINESS_ADDRESS_CITY`](./pr_business_address_city/). Тег свойства: 0x3A27001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_business_address_country/) | Содержит название страны/региона пользователя почты. Каноническое имя: PidTagCountry. Тег свойства: 0x3A26001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_a/) | ANSI-форма [`PR_BUSINESS_ADDRESS_COUNTRY`](./pr_business_address_country/). Тег свойства: 0x3A26001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_country_w/) | Unicode-форма [`PR_BUSINESS_ADDRESS_COUNTRY`](./pr_business_address_country/). Тег свойства: 0x3A26001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code/) | Содержит почтовый индекс почтового адреса пользователя. Каноническое имя: PidTagPostalCode. Тег свойства: 0x3A2A001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_a/) | ANSI-форма [`PR_BUSINESS_ADDRESS_POSTAL_CODE`](./pr_business_address_postal_code/). Тег свойства: 0x3A2A001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_postal_code_w/) | Unicode-форма [`PR_BUSINESS_ADDRESS_POSTAL_CODE`](./pr_business_address_postal_code/). Тег свойства: 0x3A2A001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box/) | Содержит номер или идентификатор почтового ящика пользователя. Каноническое имя: PidTagPostOfficeBox. Тег свойства: 0x3A2B001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_a/) | ANSI-форма [`PR_BUSINESS_ADDRESS_POST_OFFICE_BOX`](./pr_business_address_post_office_box/). Тег свойства: 0x3A2B001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_post_office_box_w/) | Unicode-форма [`PR_BUSINESS_ADDRESS_POST_OFFICE_BOX`](./pr_business_address_post_office_box/). Тег свойства: 0x3A2B001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province/) | Содержит название штата или провинции пользователя. Каноническое имя: PidTagStateOrProvince. Тег свойства: 0x3A28001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_a/) | ANSI-форма [`PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE`](./pr_business_address_state_or_province/). Тег свойства: 0x3A28001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_state_or_province_w/) | Unicode-форма [`PR_BUSINESS_ADDRESS_STATE_OR_PROVINCE`](./pr_business_address_state_or_province/). Тег свойства: 0x3A28001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_business_address_street/) | Содержит уличный адрес пользователя. Каноническое имя: PidTagStreetAddress. Тег свойства: 0x3A29001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_a/) | ANSI-форма [`PR_BUSINESS_ADDRESS_STREET`](./pr_business_address_street/). Тег свойства: 0x3A29001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_business_address_street_w/) | Unicode-форма [`PR_BUSINESS_ADDRESS_STREET`](./pr_business_address_street/). Тег свойства: 0x3A29001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number/) | Содержит номер телефона факса бизнеса пользователя. Каноническое имя: PidTagBusinessFaxNumber. Тег свойства: 0x3A24001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_a/) | ANSI-форма [`PR_BUSINESS_FAX_NUMBER`](./pr_business_fax_number/). Тег свойства: 0x3A24001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_fax_number_w/) | Unicode-форма [`PR_BUSINESS_FAX_NUMBER`](./pr_business_fax_number/). Тег свойства: 0x3A24001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_business_home_page/) | Содержит URL домашней страницы бизнеса пользователя. Каноническое имя: PidTagBusinessHomePage. Тег свойства: 0x3A51001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_a/) | ANSI-форма [`PR_BUSINESS_HOME_PAGE`](./pr_business_home_page/). Тег свойства: 0x3A51001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_business_home_page_w/) | Unicode-форма [`PR_BUSINESS_HOME_PAGE`](./pr_business_home_page/). Тег свойства: 0x3A51001F (PT_UNICODE). |
+| static readonly [PR_BUSINESS_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number/) | Содержит основной номер телефона места работы пользователя. Каноническое имя: PidTagBusinessTelephoneNumber. Тег свойства: 0x3A08001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_a/) | ANSI-форма [`PR_BUSINESS_TELEPHONE_NUMBER`](./pr_business_telephone_number/). Тег свойства: 0x3A08001E (PT_STRING8). |
+| static readonly [PR_BUSINESS_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_business_telephone_number_w/) | Unicode-форма [`PR_BUSINESS_TELEPHONE_NUMBER`](./pr_business_telephone_number/). Тег свойства: 0x3A08001F (PT_UNICODE). |
+| static readonly [PR_CACHED_COLUMN_COUNT](../../aspose.email.mapi/mapipropertytag/pr_cached_column_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66AC0003 (PT_LONG). |
+| static readonly [PR_CALLBACK_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number/) | Содержит телефонный номер для связи с пользователем почты. Каноническое имя: PidTagCallbackTelephoneNumber. Тег свойства: 0x3A02001E (PT_STRING8). |
+| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_a/) | ANSI-версия [`PR_CALLBACK_TELEPHONE_NUMBER`](./pr_callback_telephone_number/). Тег свойства: 0x3A02001E (PT_STRING8). |
+| static readonly [PR_CALLBACK_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_callback_telephone_number_w/) | Unicode-версия [`PR_CALLBACK_TELEPHONE_NUMBER`](./pr_callback_telephone_number/). Тег свойства: 0x3A02001F (PT_UNICODE). |
+| static readonly [PR_CAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number/) | Содержит автомобильный телефонный номер пользователя почты. Каноническое имя: PidTagCarTelephoneNumber. Тег свойства: 0x3A1E001E (PT_STRING8). |
+| static readonly [PR_CAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_a/) | ANSI-версия [`PR_CAR_TELEPHONE_NUMBER`](./pr_car_telephone_number/). Тег свойства: 0x3A1E001E (PT_STRING8). |
+| static readonly [PR_CAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_car_telephone_number_w/) | Unicode-версия [`PR_CAR_TELEPHONE_NUMBER`](./pr_car_telephone_number/). Тег свойства: 0x3A1E001F (PT_UNICODE). |
+| static readonly [PR_CATEG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_categ_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66AB0003 (PT_LONG). |
+| static readonly [PR_CELLULAR_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number/) | Содержит сотовый телефонный номер пользователя почты. Каноническое имя: PidTagMobileTelephoneNumber. Тег свойства: 0x3A1C001E (PT_STRING8). |
+| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_a/) | ANSI-версия [`PR_CELLULAR_TELEPHONE_NUMBER`](./pr_cellular_telephone_number/). Тег свойства: 0x3A1C001E (PT_STRING8). |
+| static readonly [PR_CELLULAR_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_cellular_telephone_number_w/) | Unicode-версия [`PR_CELLULAR_TELEPHONE_NUMBER`](./pr_cellular_telephone_number/). Тег свойства: 0x3A1C001F (PT_UNICODE). |
+| static readonly [PR_CHANGE_ADVISOR](../../aspose.email.mapi/mapipropertytag/pr_change_advisor/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6634000D (PT_OBJECT). |
+| static readonly [PR_CHANGE_KEY](../../aspose.email.mapi/mapipropertytag/pr_change_key/) | Содержит структуру, идентифицирующую последнее изменение объекта. Каноническое имя: PidTagChangeKey. Тег свойства: 0x65E20102 (PT_BINARY). |
+| static readonly [PR_CHANGE_NOTIFICATION_GUID](../../aspose.email.mapi/mapipropertytag/pr_change_notification_guid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66370048 (PT_CLSID). |
+| static readonly [PR_CHILDRENS_NAMES](../../aspose.email.mapi/mapipropertytag/pr_childrens_names/) | Указывает имена детей контакта. Каноническое имя: PidTagChildrensNames. Тег свойства: 0x3A58101E (PT_MV_STRING8). |
+| static readonly [PR_CLIENT_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_client_actions/) | Указывает действия, которые клиент должен выполнить над сообщением. Каноническое имя: PidTagClientActions. Тег свойства: 0x66450102 (PT_BINARY). |
+| static readonly [PR_CLIENT_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_client_submit_time/) | Содержит текущее время в UTC, когда сообщение электронной почты отправлено. Каноническое имя: PidTagClientSubmitTime. Тег свойства: 0x00390040 (PT_SYSTIME). |
+| static readonly [PR_CODE_PAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_code_page_id/) | Содержит идентификатор кодовой страницы клиента, используемой для преобразования строк из Unicode в набор двойных байтов (DBCS). Каноническое имя: PidTagCodePageId. Тег свойства: 0x66C30003 (PT_LONG). |
+| static readonly [PR_COLLECTOR](../../aspose.email.mapi/mapipropertytag/pr_collector/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x662E000D (PT_OBJECT). |
+| static readonly [PR_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_comment/) | Содержит комментарий о назначении или содержимом объекта адресной книги. Каноническое имя: PidTagComment. Тег свойства: 0x3004001E (PT_STRING8). |
+| static readonly [PR_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_comment_a/) | ANSI-версия [`PR_COMMENT`](./pr_comment/). Тег свойства: 0x3004001E (PT_STRING8). |
+| static readonly [PR_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_comment_w/) | Unicode-версия [`PR_COMMENT`](./pr_comment/). Тег свойства: 0x3004001F (PT_UNICODE). |
+| static readonly [PR_COMMON_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_common_views_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E60102 (PT_BINARY). |
+| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number/) | Содержит основной телефонный номер компании пользователя почты. Каноническое имя: PidTagCompanyMainTelephoneNumber. Тег свойства: 0x3A57001E (PT_STRING8). |
+| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_a/) | ANSI-версия [`PR_COMPANY_MAIN_PHONE_NUMBER`](./pr_company_main_phone_number/). Тег свойства: 0x3A57001E (PT_STRING8). |
+| static readonly [PR_COMPANY_MAIN_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_company_main_phone_number_w/) | Unicode-форма [`PR_COMPANY_MAIN_PHONE_NUMBER`](./pr_company_main_phone_number/). Тег свойства: 0x3A57001F (PT_UNICODE). |
+| static readonly [PR_COMPANY_NAME](../../aspose.email.mapi/mapipropertytag/pr_company_name/) | Содержит название компании пользователя почты. Каноническое имя: PidTagCompanyName. Тег свойства: 0x3A16001E (PT_STRING8). |
+| static readonly [PR_COMPANY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_company_name_a/) | ANSI-форма [`PR_COMPANY_NAME`](./pr_company_name/). Тег свойства: 0x3A16001E (PT_STRING8). |
+| static readonly [PR_COMPANY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_company_name_w/) | Unicode-форма [`PR_COMPANY_NAME`](./pr_company_name/). Тег свойства: 0x3A16001F (PT_UNICODE). |
+| static readonly [PR_COMPUTER_NETWORK_NAME](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name/) | Содержит название компьютерной сети пользователя почты. Каноническое имя: PidTagComputerNetworkName. Тег свойства: 0x3A49001E (PT_STRING8). |
+| static readonly [PR_COMPUTER_NETWORK_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_a/) | ANSI-форма [`PR_COMPUTER_NETWORK_NAME`](./pr_computer_network_name/). Тег свойства: 0x3A49001E (PT_STRING8). |
+| static readonly [PR_COMPUTER_NETWORK_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_computer_network_name_w/) | Unicode-форма [`PR_COMPUTER_NETWORK_NAME`](./pr_computer_network_name/). Тег свойства: 0x3A49001F (PT_UNICODE). |
+| static readonly [PR_CONFLICT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_conflict_entryid/) | Содержит EntryID сообщения разрешения конфликта. Каноническое имя: PidTagConflictEntryId. Тег свойства: 0x3FF00102 (PT_BINARY). |
+| static readonly [PR_CONTACT_ADDRTYPES](../../aspose.email.mapi/mapipropertytag/pr_contact_addrtypes/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A54101E (PT_MV_STRING8). |
+| static readonly [PR_CONTACT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_contact_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B70003 (PT_LONG). |
+| static readonly [PR_CONTACT_DEFAULT_ADDRESS_INDEX](../../aspose.email.mapi/mapipropertytag/pr_contact_default_address_index/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A550003 (PT_LONG). |
+| static readonly [PR_CONTACT_EMAIL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_contact_email_addresses/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A56101E (PT_MV_STRING8). |
+| static readonly [PR_CONTACT_ENTRYIDS](../../aspose.email.mapi/mapipropertytag/pr_contact_entryids/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A531102 (PT_MV_BINARY). |
+| static readonly [PR_CONTACT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_contact_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A520048 (PT_CLSID). |
+| static readonly [PR_CONTAINER_CLASS](../../aspose.email.mapi/mapipropertytag/pr_container_class/) | Содержит строковое значение, описывающее тип объекта Message, содержащегося в папке. Каноническое имя: PidTagContainerClass. Тег свойства: 0x3613001E (PT_STRING8). |
+| static readonly [PR_CONTAINER_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_container_class_a/) | ANSI-форма [`PR_CONTAINER_CLASS`](./pr_container_class/). Тег свойства: 0x3613001E (PT_STRING8). |
+| static readonly [PR_CONTAINER_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_container_class_w/) | Unicode-форма [`PR_CONTAINER_CLASS`](./pr_container_class/). Тег свойства: 0x3613001F (PT_UNICODE). |
+| static readonly [PR_CONTAINER_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_container_contents/) | Всегда пусто. Сервер NSPI определяет это значение для списков рассылки, и оно отсутствует для других объектов. Каноническое имя: PidTagContainerContents. Тег свойства: 0x360F000D (PT_OBJECT). |
+| static readonly [PR_CONTAINER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_container_flags/) | Содержит битовую маску флагов, описывающих возможности контейнера адресной книги. Каноническое имя: PidTagContainerFlags. Тег свойства: 0x36000003 (PT_LONG). |
+| static readonly [PR_CONTAINER_HIERARCHY](../../aspose.email.mapi/mapipropertytag/pr_container_hierarchy/) | Идентифицирует все подпапки текущей папки. Каноническое имя: PidTagContainerHierarchy. Тег свойства: 0x360E000D (PT_OBJECT). |
+| static readonly [PR_CONTAINER_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_container_modify_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x36140014 (PT_LONGLONG). |
+| static readonly [PR_CONTENTS_SORT_ORDER](../../aspose.email.mapi/mapipropertytag/pr_contents_sort_order/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x360D1003 (PT_MV_LONG). |
+| static readonly [PR_CONTENTS_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_contents_synchronizer/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x662D000D (PT_OBJECT). |
+| static readonly [PR_CONTENT_CONFIDENTIALITY_ALGORITHM_ID](../../aspose.email.mapi/mapipropertytag/pr_content_confidentiality_algorithm_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00060102 (PT_BINARY). |
+| static readonly [PR_CONTENT_CORRELATOR](../../aspose.email.mapi/mapipropertytag/pr_content_correlator/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00070102 (PT_BINARY). |
+| static readonly [PR_CONTENT_COUNT](../../aspose.email.mapi/mapipropertytag/pr_content_count/) | Указывает количество строк под строкой заголовка. Каноническое имя: PidTagContentCount. Тег свойства: 0x36020003 (PT_LONG). |
+| static readonly [PR_CONTENT_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_content_identifier/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0008001E (PT_STRING8). |
+| static readonly [PR_CONTENT_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_a/) | ANSI-версия [`PR_CONTENT_IDENTIFIER`](./pr_content_identifier/). Тег свойства: 0x0008001E (PT_STRING8). |
+| static readonly [PR_CONTENT_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_content_identifier_w/) | Unicode-версия [`PR_CONTENT_IDENTIFIER`](./pr_content_identifier/). Тег свойства: 0x0008001F (PT_UNICODE). |
+| static readonly [PR_CONTENT_INTEGRITY_CHECK](../../aspose.email.mapi/mapipropertytag/pr_content_integrity_check/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C000102 (PT_BINARY). |
+| static readonly [PR_CONTENT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_content_length/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00090003 (PT_LONG). |
+| static readonly [PR_CONTENT_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_content_return_requested/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x000A000B (PT_BOOLEAN). |
+| static readonly [PR_CONTENT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_content_search_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66660102 (PT_BINARY). |
+| static readonly [PR_CONTENT_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_content_unread/) | Указывает количество строк под строкой заголовка, у которых свойство PidTagRead (раздел 2.869) установлено в FALSE. Каноническое имя: PidTagContentUnreadCount. Тег свойства: 0x36030003 (PT_LONG). |
+| static readonly [PR_CONTROL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_control_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F000003 (PT_LONG). |
+| static readonly [PR_CONTROL_ID](../../aspose.email.mapi/mapipropertytag/pr_control_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F070102 (PT_BINARY). |
+| static readonly [PR_CONTROL_STRUCTURE](../../aspose.email.mapi/mapipropertytag/pr_control_structure/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F010102 (PT_BINARY). |
+| static readonly [PR_CONTROL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_control_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F020003 (PT_LONG). |
+| static readonly [PR_CONVERSATION_INDEX](../../aspose.email.mapi/mapipropertytag/pr_conversation_index/) | Указывает относительное положение этого сообщения в цепочке разговора. Каноническое имя: PidTagConversationIndex. Тег свойства: 0x00710102 (PT_BINARY). |
+| static readonly [PR_CONVERSATION_INDEX_TRACKING](../../aspose.email.mapi/mapipropertytag/pr_conversation_index_tracking/) | Указывает, следует ли использовать часть GUID свойства PidTagConversationIndex (раздел 2.641) для вычисления свойства PidTagConversationId (раздел 2.640). Каноническое имя: PidTagConversationIndexTracking. Тег свойства: 0x3016000B (PT_BOOLEAN). |
+| static readonly [PR_CONVERSATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_conversation_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x000B0102 (PT_BINARY). |
+| static readonly [PR_CONVERSATION_TOPIC](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic/) | Содержит неизменную копию оригинальной темы. Каноническое имя: PidTagConversationTopic. Тег свойства: 0x0070001E (PT_STRING8). |
+| static readonly [PR_CONVERSATION_TOPIC_A](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_a/) | ANSI-версия [`PR_CONVERSATION_TOPIC`](./pr_conversation_topic/). Тег свойства: 0x0070001E (PT_STRING8). |
+| static readonly [PR_CONVERSATION_TOPIC_W](../../aspose.email.mapi/mapipropertytag/pr_conversation_topic_w/) | Unicode-версия [`PR_CONVERSATION_TOPIC`](./pr_conversation_topic/). Тег свойства: 0x0070001F (PT_UNICODE). |
+| static readonly [PR_CONVERSION_EITS](../../aspose.email.mapi/mapipropertytag/pr_conversion_eits/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x000C0102 (PT_BINARY). |
+| static readonly [PR_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_prohibited/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A03000B (PT_BOOLEAN). |
+| static readonly [PR_CONVERSION_WITH_LOSS_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_conversion_with_loss_prohibited/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x000D000B (PT_BOOLEAN). |
+| static readonly [PR_CONVERTED_EITS](../../aspose.email.mapi/mapipropertytag/pr_converted_eits/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x000E0102 (PT_BINARY). |
+| static readonly [PR_CORRELATE](../../aspose.email.mapi/mapipropertytag/pr_correlate/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E0C000B (PT_BOOLEAN). |
+| static readonly [PR_CORRELATE_MTSID](../../aspose.email.mapi/mapipropertytag/pr_correlate_mtsid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E0D0102 (PT_BINARY). |
+| static readonly [PR_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_country/) | Содержит название страны/региона пользователя почты. Каноническое имя: PidTagCountry. Тег свойства: 0x3A26001E (PT_STRING8). |
+| static readonly [PR_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_country_a/) | ANSI-форма [`PR_COUNTRY`](./pr_country/). Тег свойства: 0x3A26001E (PT_STRING8). |
+| static readonly [PR_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_country_w/) | Unicode-форма [`PR_COUNTRY`](./pr_country/). Тег свойства: 0x3A26001F (PT_UNICODE). |
+| static readonly [PR_CREATE_TEMPLATES](../../aspose.email.mapi/mapipropertytag/pr_create_templates/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3604000D (PT_OBJECT). |
+| static readonly [PR_CREATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_creation_time/) | Содержит время (в UTC), когда объект был создан. Каноническое имя: PidTagCreationTime. Тег свойства: 0x30070040 (PT_SYSTIME). |
+| static readonly [PR_CREATION_VERSION](../../aspose.email.mapi/mapipropertytag/pr_creation_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E190014 (PT_LONGLONG). |
+| static readonly [PR_CREATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_creator_entryid/) | Указывает оригинального автора сообщения согласно его EntryID в адресной книге. Каноническое имя: PidTagCreatorEntryId. Тег свойства: 0x3FF90102 (PT_BINARY). |
+| static readonly [PR_CREATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_creator_name/) | Содержит имя создателя объекта Message. Каноническое имя: PidTagCreatorName. Тег свойства: 0x3FF8001E (PT_STRING8). |
+| static readonly [PR_CREATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_creator_name_a/) | ANSI-форма [`PR_CREATOR_NAME`](./pr_creator_name/). Тег свойства: 0x3FF8001E (PT_STRING8). |
+| static readonly [PR_CREATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_creator_name_w/) | Unicode-форма [`PR_CREATOR_NAME`](./pr_creator_name/). Тег свойства: 0x3FF8001F (PT_UNICODE). |
+| static readonly [PR_CURRENT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_current_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E000014 (PT_LONGLONG). |
+| static readonly [PR_CUSTOMER_ID](../../aspose.email.mapi/mapipropertytag/pr_customer_id/) | Содержит номер идентификации клиента почтового пользователя. Каноническое имя: PidTagCustomerId. Тег свойства: 0x3A4A001E (PT_STRING8). |
+| static readonly [PR_CUSTOMER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_customer_id_a/) | ANSI-форма [`PR_CUSTOMER_ID`](./pr_customer_id/). Тег свойства: 0x3A4A001E (PT_STRING8). |
+| static readonly [PR_CUSTOMER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_customer_id_w/) | Unicode-форма [`PR_CUSTOMER_ID`](./pr_customer_id/). Тег свойства: 0x3A4A001F (PT_UNICODE). |
+| static readonly [PR_DAM_BACK_PATCHED](../../aspose.email.mapi/mapipropertytag/pr_dam_back_patched/) | Указывает, было ли отложенное действие сообщения (DAM) обновлено сервером. Каноническое имя: PidTagDamBackPatched. Тег свойства: 0x6647000B (PT_BOOLEAN). |
+| static readonly [PR_DAM_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_dam_original_entryid/) | Содержит EntryID доставленного сообщения, которое клиент должен обработать. Каноническое имя: PidTagDamOriginalEntryId. Тег свойства: 0x66460102 (PT_BINARY). |
+| static readonly [PR_DEFAULT_PROFILE](../../aspose.email.mapi/mapipropertytag/pr_default_profile/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D04000B (PT_BOOLEAN). |
+| static readonly [PR_DEFAULT_STORE](../../aspose.email.mapi/mapipropertytag/pr_default_store/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3400000B (PT_BOOLEAN). |
+| static readonly [PR_DEFAULT_VIEW_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_default_view_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x36160102 (PT_BINARY). |
+| static readonly [PR_DEFERRED_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_delivery_time/) | Содержит дату и время (в UTC), когда отправитель предпочитает доставить сообщение. Каноническое имя: PidTagDeferredDeliveryTime. Тег свойства: 0x000F0040 (PT_SYSTIME). |
+| static readonly [PR_DEFERRED_SEND_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_number/) | Содержит число, используемое при расчёте длительности отложенной отправки сообщения. Каноническое имя: PidTagDeferredSendNumber. Тег свойства: 0x3FEB0003 (PT_LONG). |
+| static readonly [PR_DEFERRED_SEND_TIME](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_time/) | Содержит промежуток времени, после которого клиент хотел бы отложить отправку сообщения. Каноническое имя: PidTagDeferredSendTime. Тег свойства: 0x3FEF0040 (PT_SYSTIME). |
+| static readonly [PR_DEFERRED_SEND_UNITS](../../aspose.email.mapi/mapipropertytag/pr_deferred_send_units/) | Указывает единицу времени, используемую в качестве множителя со значением свойства PidTagDeferredSendNumber (раздел 2.654). Каноническое имя: PidTagDeferredSendUnits. Тег свойства: 0x3FEC0003 (PT_LONG). |
+| static readonly [PR_DEF_CREATE_DL](../../aspose.email.mapi/mapipropertytag/pr_def_create_dl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x36110102 (PT_BINARY). |
+| static readonly [PR_DEF_CREATE_MAILUSER](../../aspose.email.mapi/mapipropertytag/pr_def_create_mailuser/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x36120102 (PT_BINARY). |
+| static readonly [PR_DELEGATED_BY_RULE](../../aspose.email.mapi/mapipropertytag/pr_delegated_by_rule/) | Указывает, было ли сообщение переслано из‑за срабатывания правила пересылки делегата. Каноническое имя: PidTagDelegatedByRule. Тег свойства: 0x3FE3000B (PT_BOOLEAN). |
+| static readonly [PR_DELEGATION](../../aspose.email.mapi/mapipropertytag/pr_delegation/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x007E0102 (PT_BINARY). |
+| static readonly [PR_DELETED_ASSOC_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_message_size_extended/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x669D0014 (PT_LONGLONG). |
+| static readonly [PR_DELETED_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_assoc_msg_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66430003 (PT_LONG). |
+| static readonly [PR_DELETED_FOLDER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_folder_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66410003 (PT_LONG). |
+| static readonly [PR_DELETED_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_message_size_extended/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x669B0014 (PT_LONGLONG). |
+| static readonly [PR_DELETED_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_deleted_msg_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66400003 (PT_LONG). |
+| static readonly [PR_DELETED_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_deleted_normal_message_size_extended/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x669C0014 (PT_LONGLONG). |
+| static readonly [PR_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_deleted_on/) | Указывает время в UTC, когда элемент или папка были мягко удалены. Каноническое имя: PidTagDeletedOn. Тег свойства: 0x668F0040 (PT_SYSTIME). |
+| static readonly [PR_DELETE_AFTER_SUBMIT](../../aspose.email.mapi/mapipropertytag/pr_delete_after_submit/) | Указывает, что оригинальное сообщение должно быть удалено после отправки. Каноническое имя: PidTagDeleteAfterSubmit. Тег свойства: 0x0E01000B (PT_BOOLEAN). |
+| static readonly [PR_DELIVERY_POINT](../../aspose.email.mapi/mapipropertytag/pr_delivery_point/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C070003 (PT_LONG). |
+| static readonly [PR_DELIVER_TIME](../../aspose.email.mapi/mapipropertytag/pr_deliver_time/) | Содержит время доставки для уведомления о статусе доставки, как указано в [RFC3464], или уведомления о состоянии сообщения, как указано в [RFC3798]. Каноническое имя: PidTagDeliverTime. Тег свойства: 0x00100040 (PT_SYSTIME). |
+| static readonly [PR_DELTAX](../../aspose.email.mapi/mapipropertytag/pr_deltax/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F030003 (PT_LONG). |
+| static readonly [PR_DELTAY](../../aspose.email.mapi/mapipropertytag/pr_deltay/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F040003 (PT_LONG). |
+| static readonly [PR_DEPARTMENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_department_name/) | Содержит название отдела, в котором работает почтовый пользователь. Каноническое имя: PidTagDepartmentName. Тег свойства: 0x3A18001E (PT_STRING8). |
+| static readonly [PR_DEPARTMENT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_department_name_a/) | ANSI-форма свойства [`PR_DEPARTMENT_NAME`](./pr_department_name/). Тег свойства: 0x3A18001E (PT_STRING8). |
+| static readonly [PR_DEPARTMENT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_department_name_w/) | Unicode-форма свойства [`PR_DEPARTMENT_NAME`](./pr_department_name/). Тег свойства: 0x3A18001F (PT_UNICODE). |
+| static readonly [PR_DEPTH](../../aspose.email.mapi/mapipropertytag/pr_depth/) | Указывает количество вложенных категорий, в которых находится данная строка. Каноническое имя: PidTagDepth. Тег свойства: 0x30050003 (PT_LONG). |
+| static readonly [PR_DESIGN_IN_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_design_in_progress/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE4000B (PT_BOOLEAN). |
+| static readonly [PR_DETAILS_TABLE](../../aspose.email.mapi/mapipropertytag/pr_details_table/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3605000D (PT_OBJECT). |
+| static readonly [PR_DISABLE_FULL_FIDELITY](../../aspose.email.mapi/mapipropertytag/pr_disable_full_fidelity/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10F2000B (PT_BOOLEAN). |
+| static readonly [PR_DISABLE_WINSOCK](../../aspose.email.mapi/mapipropertytag/pr_disable_winsock/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66180003 (PT_LONG). |
+| static readonly [PR_DISCARD_REASON](../../aspose.email.mapi/mapipropertytag/pr_discard_reason/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00110003 (PT_LONG). |
+| static readonly [PR_DISCLOSE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclose_recipients/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A04000B (PT_BOOLEAN). |
+| static readonly [PR_DISCLOSURE_OF_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_disclosure_of_recipients/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0012000B (PT_BOOLEAN). |
+| static readonly [PR_DISCRETE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_discrete_values/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E0E000B (PT_BOOLEAN). |
+| static readonly [PR_DISC_VAL](../../aspose.email.mapi/mapipropertytag/pr_disc_val/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x004A000B (PT_BOOLEAN). |
+| static readonly [PR_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_display_bcc/) | Содержит список отображаемых имён получателей скрытой копии (Bcc). Каноническое имя: PidTagDisplayBcc. Тег свойства: 0x0E02001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_a/) | ANSI‑версия [`PR_DISPLAY_BCC`](./pr_display_bcc/). Тег свойства: 0x0E02001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_display_bcc_w/) | Unicode‑версия [`PR_DISPLAY_BCC`](./pr_display_bcc/). Тег свойства: 0x0E02001F (PT_UNICODE). |
+| static readonly [PR_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_display_cc/) | Содержит список отображаемых имён получателей копии (Cc). Каноническое имя: PidTagDisplayCc. Тег свойства: 0x0E03001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_display_cc_a/) | ANSI‑версия [`PR_DISPLAY_CC`](./pr_display_cc/). Тег свойства: 0x0E03001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_display_cc_w/) | Unicode‑версия [`PR_DISPLAY_CC`](./pr_display_cc/). Тег свойства: 0x0E03001F (PT_UNICODE). |
+| static readonly [PR_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_display_name/) | Содержит отображаемое имя папки. Каноническое имя: PidTagDisplayName. Тег свойства: 0x3001001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_a/) | ANSI‑версия [`PR_DISPLAY_NAME`](./pr_display_name/). Тег свойства: 0x3001001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_NAME_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix/) | Содержит почётное обращение пользователя почты. Каноническое имя: PidTagDisplayNamePrefix. Тег свойства: 0x3A45001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_NAME_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_a/) | ANSI‑версия [`PR_DISPLAY_NAME_PREFIX`](./pr_display_name_prefix/). Тег свойства: 0x3A45001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_NAME_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_prefix_w/) | Unicode‑версия [`PR_DISPLAY_NAME_PREFIX`](./pr_display_name_prefix/). Тег свойства: 0x3A45001F (PT_UNICODE). |
+| static readonly [PR_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_display_name_w/) | Unicode‑версия [`PR_DISPLAY_NAME`](./pr_display_name/). Тег свойства: 0x3001001F (PT_UNICODE). |
+| static readonly [PR_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_display_to/) | Содержит список отображаемых имён основных получателей, разделённых точкой с запятой, когда электронное сообщение имеет основных получателей. Каноническое имя: PidTagDisplayTo. Тег свойства: 0x0E04001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_display_to_a/) | ANSI‑версия [`PR_DISPLAY_TO`](./pr_display_to/). Тег свойства: 0x0E04001E (PT_STRING8). |
+| static readonly [PR_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_display_to_w/) | Unicode‑версия [`PR_DISPLAY_TO`](./pr_display_to/). Тег свойства: 0x0E04001F (PT_UNICODE). |
+| static readonly [PR_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_display_type/) | Содержит целочисленное значение, указывающее, как отображать объект адресной книги в таблице или как получателя в сообщении. Каноническое имя: PidTagDisplayType. Тег свойства: 0x39000003 (PT_LONG). |
+| static readonly [PR_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_history/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00130102 (PT_BINARY). |
+| static readonly [PR_DL_EXPANSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_dl_expansion_prohibited/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0014000B (PT_BOOLEAN). |
+| static readonly [PR_DL_REPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_dl_report_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FDB0003 (PT_LONG). |
+| static readonly [PR_EFORMS_FOR_LOCALE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_for_locale_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66240102 (PT_BINARY). |
+| static readonly [PR_EFORMS_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_eforms_locale_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE90003 (PT_LONG). |
+| static readonly [PR_EFORMS_REGISTRY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_eforms_registry_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66210102 (PT_BINARY). |
+| static readonly [PR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_email_address/) | Содержит адрес электронной почты объекта Message. Каноническое имя: PidTagEmailAddress. Тег свойства: 0x3003001E (PT_STRING8). |
+| static readonly [PR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_email_address_a/) | ANSI‑версия [`PR_EMAIL_ADDRESS`](./pr_email_address/). Тег свойства: 0x3003001E (PT_STRING8). |
+| static readonly [PR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_email_address_w/) | Unicode-форма [`PR_EMAIL_ADDRESS`](./pr_email_address/). Тег свойства: 0x3003001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ACCESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_access_category/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80440003 (PT_LONG). |
+| static readonly [PR_EMS_AB_ACTIVATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_schedule/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80450102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ACTIVATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_activation_style/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80460003 (PT_LONG). |
+| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80170102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ADDRESS_ENTRY_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_entry_display_table_msdos/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80470102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ADDRESS_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_syntax/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80180102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8048001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_a/) | ANSI-форма [`PR_EMS_AB_ADDRESS_TYPE`](./pr_ems_ab_address_type/). Тег свойства: 0x8048001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_address_type_w/) | Unicode-форма [`PR_EMS_AB_ADDRESS_TYPE`](./pr_ems_ab_address_type/). Тег свойства: 0x8048001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ADMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8049001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_a/) | ANSI-форма [`PR_EMS_AB_ADMD`](./pr_ems_ab_admd/). Тег свойства: 0x8049001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admd_w/) | Unicode-форма [`PR_EMS_AB_ADMD`](./pr_ems_ab_admd/). Тег свойства: 0x8049001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_a/) | ANSI-форма [`PR_EMS_AB_ADMIN_DESCRIPTION`](./pr_ems_ab_admin_description/). Тег свойства: 0x804A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMIN_DESCRIPTION_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_description_w/) | Unicode-форма [`PR_EMS_AB_ADMIN_DESCRIPTION`](./pr_ems_ab_admin_description/). Тег свойства: 0x804A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_a/) | ANSI-форма [`PR_EMS_AB_ADMIN_DISPLAY_NAME`](./pr_ems_ab_admin_display_name/). Тег свойства: 0x804B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMIN_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_display_name_w/) | Unicode-форма [`PR_EMS_AB_ADMIN_DISPLAY_NAME`](./pr_ems_ab_admin_display_name/). Тег свойства: 0x804B001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_a/) | ANSI-форма [`PR_EMS_AB_ADMIN_EXTENSION_DLL`](./pr_ems_ab_admin_extension_dll/). Тег свойства: 0x804C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ADMIN_EXTENSION_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_admin_extension_dll_w/) | Unicode-форма [`PR_EMS_AB_ADMIN_EXTENSION_DLL`](./pr_ems_ab_admin_extension_dll/). Тег свойства: 0x804C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_a/) | ANSI-форма [`PR_EMS_AB_ALIASED_OBJECT_NAME`](./pr_ems_ab_aliased_object_name/). Тег свойства: 0x804D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_o/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804D000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_ALIASED_OBJECT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_aliased_object_name_w/) | Unicode‑форма [`PR_EMS_AB_ALIASED_OBJECT_NAME`](./pr_ems_ab_aliased_object_name/). Тег свойства: 0x804D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_a/) | ANSI‑форма [`PR_EMS_AB_ALT_RECIPIENT`](./pr_ems_ab_alt_recipient/). Тег свойства: 0x804E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804F000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x804E000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_ALT_RECIPIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_alt_recipient_w/) | Unicode‑форма [`PR_EMS_AB_ALT_RECIPIENT`](./pr_ems_ab_alt_recipient/). Тег свойства: 0x804E001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ANCESTOR_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ancestor_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80500102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_access/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8187000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C26001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_a/) | ANSI‑форма [`PR_EMS_AB_ANONYMOUS_ACCOUNT`](./pr_ems_ab_anonymous_account/). Тег свойства: 0x8C26001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ANONYMOUS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_anonymous_account_w/) | Unicode‑форма [`PR_EMS_AB_ANONYMOUS_ACCOUNT`](./pr_ems_ab_anonymous_account/). Тег свойства: 0x8C26001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ASSOCIATION_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_association_lifetime/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80520003 (PT_LONG). |
+| static readonly [PR_EMS_AB_ASSOC_NT_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_nt_account/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80270102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A5001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_a/) | ANSI‑форма [`PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP`](./pr_ems_ab_assoc_protocol_cfg_nntp/). Тег свойства: 0x81A5001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A5000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_protocol_cfg_nntp_w/) | Unicode‑форма [`PR_EMS_AB_ASSOC_PROTOCOL_CFG_NNTP`](./pr_ems_ab_assoc_protocol_cfg_nntp/). Тег свойства: 0x81A5001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8051101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ASSOC_REMOTE_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_assoc_remote_dxa_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8051000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_ATTRIBUTE_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_attribute_certificate/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C451102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x819A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_a/) | ANSI‑форма [`PR_EMS_AB_AUTHENTICATION_TO_USE`](./pr_ems_ab_authentication_to_use/). Тег свойства: 0x819A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTHENTICATION_TO_USE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authentication_to_use_w/) | Unicode‑форма [`PR_EMS_AB_AUTHENTICATION_TO_USE`](./pr_ems_ab_authentication_to_use/). Тег свойства: 0x819A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_AUTHORITY_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authority_revocation_list/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80261102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8054001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_a/) | ANSI-версия [`PR_EMS_AB_AUTHORIZED_DOMAIN`](./pr_ems_ab_authorized_domain/). Тег свойства: 0x8054001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTHORIZED_DOMAIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_domain_w/) | Unicode-версия [`PR_EMS_AB_AUTHORIZED_DOMAIN`](./pr_ems_ab_authorized_domain/). Тег свойства: 0x8054001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80550102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_AUTHORIZED_PASSWORD_CONFIRM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_password_confirm/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81920102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_AUTHORIZED_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8056001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTHORIZED_USER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_a/) | ANSI-версия [`PR_EMS_AB_AUTHORIZED_USER`](./pr_ems_ab_authorized_user/). Тег свойства: 0x8056001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTHORIZED_USER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_authorized_user_w/) | Unicode-версия [`PR_EMS_AB_AUTHORIZED_USER`](./pr_ems_ab_authorized_user/). Тег свойства: 0x8056001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_AUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8053101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_AUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_auth_orig_bl_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8053000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_AUTOREPLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x800B000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x800A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_a/) | ANSI-версия [`PR_EMS_AB_AUTOREPLY_MESSAGE`](./pr_ems_ab_autoreply_message/). Тег свойства: 0x800A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTOREPLY_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_message_w/) | Unicode-версия [`PR_EMS_AB_AUTOREPLY_MESSAGE`](./pr_ems_ab_autoreply_message/). Тег свойства: 0x800A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x803E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_a/) | ANSI-версия [`PR_EMS_AB_AUTOREPLY_SUBJECT`](./pr_ems_ab_autoreply_subject/). Тег свойства: 0x803E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AUTOREPLY_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_autoreply_subject_w/) | Unicode-версия [`PR_EMS_AB_AUTOREPLY_SUBJECT`](./pr_ems_ab_autoreply_subject/). Тег свойства: 0x803E001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_AVAILABLE_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_authorization_packages/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8181101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x818B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_a/) | ANSI-версия [`PR_EMS_AB_AVAILABLE_DISTRIBUTIONS`](./pr_ems_ab_available_distributions/). Тег свойства: 0x818B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_AVAILABLE_DISTRIBUTIONS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_available_distributions_w/) | Unicode-версия [`PR_EMS_AB_AVAILABLE_DISTRIBUTIONS`](./pr_ems_ab_available_distributions/). Тег свойства: 0x818B001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8174101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_BRIDGEHEAD_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_bridgehead_servers_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8174000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_BUSINESS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_category/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8057101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_BUSINESS_ROLES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_business_roles/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80230102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8058101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8059101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8059000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805A101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805B101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805B000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_dl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805A000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_create_pf_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8058000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805C101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805D101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805D000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805E101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805F000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_DL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_dl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805E000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_NOT_CREATE_PF_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_not_create_pf_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x805C000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_CAN_PRESERVE_DNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_can_preserve_dns/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8060000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_CA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ca_certificate/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80031102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_CERTIFICATE_CHAIN_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_chain_v3/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C270102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80160102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v1/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C290102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CERTIFICATE_REVOCATION_LIST_V3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_certificate_revocation_list_v3/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C280102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8185001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_a/) | ANSI-форма [`PR_EMS_AB_CHARACTER_SET`](./pr_ems_ab_character_set/). Тег свойства: 0x8185001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_CHARACTER_SET_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_list/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8182101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_character_set_w/) | Unicode-версия [`PR_EMS_AB_CHARACTER_SET`](./pr_ems_ab_character_set/). Тег свойства: 0x8185001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_CHILD_RDNS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_child_rdns/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0xFFF8101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CLIENT_ACCESS_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_client_access_enabled/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C24000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_CLOCK_ALERT_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_offset/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80610003 (PT_LONG). |
+| static readonly [PR_EMS_AB_CLOCK_ALERT_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_alert_repair/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8062000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_CLOCK_WARNING_OFFSET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_offset/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80630003 (PT_LONG). |
+| static readonly [PR_EMS_AB_CLOCK_WARNING_REPAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_clock_warning_repair/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8064000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_COMPROMISED_KEY_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_compromised_key_list/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C40102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_COMPUTER_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8065001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_COMPUTER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_a/) | ANSI-версия [`PR_EMS_AB_COMPUTER_NAME`](./pr_ems_ab_computer_name/). Тег свойства: 0x8065001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_COMPUTER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_computer_name_w/) | Unicode-версия [`PR_EMS_AB_COMPUTER_NAME`](./pr_ems_ab_computer_name/). Тег свойства: 0x8065001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_CONNECTED_DOMAINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connected_domains/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8066101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81800102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CONNECTION_LIST_FILTER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_list_filter_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B40003 (PT_LONG). |
+| static readonly [PR_EMS_AB_CONNECTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_connection_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B3000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_CONTAINERID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_containerid/) | Содержит идентификатор контейнера на сервере NSPI. Каноническое имя: PidTagAddressBookContainerId. Тег свойства: 0xFFFD0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_CONTAINER_INFO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_container_info/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80670003 (PT_LONG). |
+| static readonly [PR_EMS_AB_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_content_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81860003 (PT_LONG). |
+| static readonly [PR_EMS_AB_CONTROL_MSG_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_folder_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81880102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_CONTROL_MSG_RULES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_control_msg_rules/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x818A0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_COST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cost/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80680003 (PT_LONG). |
+| static readonly [PR_EMS_AB_COUNTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8069001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_COUNTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_a/) | ANSI-версия [`PR_EMS_AB_COUNTRY_NAME`](./pr_ems_ab_country_name/). Тег свойства: 0x8069001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_COUNTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_country_name_w/) | Unicode-версия [`PR_EMS_AB_COUNTRY_NAME`](./pr_ems_ab_country_name/). Тег свойства: 0x8069001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_CRL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_crl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C301102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_CROSS_CERTIFICATE_PAIR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_cross_certificate_pair/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80251102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_DEFAULT_MESSAGE_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_default_message_format/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C37000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DELEGATE_USER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delegate_user/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C49000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DELIVERY_MECHANISM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delivery_mechanism/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x806E0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DELIVER_AND_REDIRECT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliver_and_redirect/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x806D000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DELIV_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_cont_length/) | Указывает максимальный размер сообщения в байтах, который получатель может получить. Каноническое имя: PidTagAddressBookDeliveryContentLength. Тег свойства: 0x806A0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DELIV_EITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_eits/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x806B1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_DELIV_EXT_CONT_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_deliv_ext_cont_types/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x806C1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_DELTA_REVOCATION_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_delta_revocation_list/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C461102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_DESCRIPTION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_description/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x806F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DESTINATION_INDICATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_destination_indicator/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8070101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8071001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_a/) | ANSI-версия [`PR_EMS_AB_DIAGNOSTIC_REG_KEY`](./pr_ems_ab_diagnostic_reg_key/). Тег свойства: 0x8071001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DIAGNOSTIC_REG_KEY_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_diagnostic_reg_key_w/) | Unicode-версия [`PR_EMS_AB_DIAGNOSTIC_REG_KEY`](./pr_ems_ab_diagnostic_reg_key/). Тег свойства: 0x8071001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DISABLED_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disabled_gateway_proxy/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C3101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DISABLE_DEFERRED_COMMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_disable_deferred_commit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C23000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_OVERRIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_override/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8001000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable/) | Содержит печатаемую строковую версию отображаемого имени. Каноническое имя: PidTagAddressBookDisplayNamePrintable. Тег свойства: 0x39FF001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_a/) | ANSI-версия [`PR_EMS_AB_DISPLAY_NAME_PRINTABLE`](./pr_ems_ab_display_name_printable/). Тег свойства: 0x39FF001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_PRINTABLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_printable_w/) | Unicode-версия [`PR_EMS_AB_DISPLAY_NAME_PRINTABLE`](./pr_ems_ab_display_name_printable/). Тег свойства: 0x39FF001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C44001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_a/) | ANSI-версия [`PR_EMS_AB_DISPLAY_NAME_SUFFIX`](./pr_ems_ab_display_name_suffix/). Тег свойства: 0x8C44001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DISPLAY_NAME_SUFFIX_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_display_name_suffix_w/) | Unicode-версия [`PR_EMS_AB_DISPLAY_NAME_SUFFIX`](./pr_ems_ab_display_name_suffix/). Тег свойства: 0x8C44001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DL_MEMBER_RULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_member_rule/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80741102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8072101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DL_MEM_REJECT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_reject_perms_bl_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8072000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl/) | Тег свойства PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL MAPI. Тег свойства: 0x8073101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DL_MEM_SUBMIT_PERMS_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dl_mem_submit_perms_bl_o/) | Указывает, что для получателя существуют ограничения доставки. Каноническое имя: PidTagAddressBookDistributionListMemberSubmitAccepted. Тег свойства: 0x8073000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DMD_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C56001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DMD_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_a/) | ANSI‑версия [`PR_EMS_AB_DMD_NAME`](./pr_ems_ab_dmd_name/). Тег свойства: 0x8C56001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DMD_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dmd_name_w/) | Unicode‑версия [`PR_EMS_AB_DMD_NAME`](./pr_ems_ab_dmd_name/). Тег свойства: 0x8C56001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8075001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_a/) | ANSI‑версия [`PR_EMS_AB_DOMAIN_DEF_ALT_RECIP`](./pr_ems_ab_domain_def_alt_recip/). Тег свойства: 0x8075001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8075000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DOMAIN_DEF_ALT_RECIP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_def_alt_recip_w/) | Unicode‑версия [`PR_EMS_AB_DOMAIN_DEF_ALT_RECIP`](./pr_ems_ab_domain_def_alt_recip/). Тег свойства: 0x8075001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DOMAIN_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8076001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DOMAIN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_a/) | ANSI‑версия [`PR_EMS_AB_DOMAIN_NAME`](./pr_ems_ab_domain_name/). Тег свойства: 0x8076001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DOMAIN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_domain_name_w/) | Unicode‑версия [`PR_EMS_AB_DOMAIN_NAME`](./pr_ems_ab_domain_name/). Тег свойства: 0x8076001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DOS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dos_entryid/) | Тег свойства MAPI PR_EMS_AB_DOS_ENTRYID. Тег свойства: 0xFFFD0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DO_OAB_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_do_oab_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C3A0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DSA_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dsa_signature/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80770102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_DXA_ADMIN_COPY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_copy/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8078000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DXA_ADMIN_FORWARD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_forward/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8079000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DXA_ADMIN_UPDATE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_admin_update/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807A0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_APPEND_REQCN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_append_reqcn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807B000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807C101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DXA_CONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_container_list_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807C000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DXA_CONF_REQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_req_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807D0040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_a/) | ANSI‑форма [`PR_EMS_AB_DXA_CONF_SEQ`](./pr_ems_ab_dxa_conf_seq/). Тег свойства: 0x807E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_usn/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x807F0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_CONF_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_conf_seq_w/) | Unicode‑форма [`PR_EMS_AB_DXA_CONF_SEQ`](./pr_ems_ab_dxa_conf_seq/). Тег свойства: 0x807E001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_exchange_options/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80800003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_EXPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_export_now/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8081000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DXA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80820003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_IMPORT_NOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_import_now/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8086000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8083001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_a/) | ANSI‑форма [`PR_EMS_AB_DXA_IMP_SEQ`](./pr_ems_ab_dxa_imp_seq/). Тег свойства: 0x8083001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_time/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80840040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_usn/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80850003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_IMP_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_imp_seq_w/) | Unicode‑форма [`PR_EMS_AB_DXA_IMP_SEQ`](./pr_ems_ab_dxa_imp_seq/). Тег свойства: 0x8083001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_IN_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_in_template_map/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8087101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8088001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_a/) | ANSI‑форма [`PR_EMS_AB_DXA_LOCAL_ADMIN`](./pr_ems_ab_dxa_local_admin/). Тег свойства: 0x8088001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8088000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DXA_LOCAL_ADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_local_admin_w/) | Unicode‑форма [`PR_EMS_AB_DXA_LOCAL_ADMIN`](./pr_ems_ab_dxa_local_admin/). Тег свойства: 0x8088001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_LOGGING_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_logging_level/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80890003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x808A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_a/) | ANSI‑форма [`PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE`](./pr_ems_ab_dxa_native_address_type/). Тег свойства: 0x808A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_native_address_type_w/) | Unicode‑форма [`PR_EMS_AB_DXA_NATIVE_ADDRESS_TYPE`](./pr_ems_ab_dxa_native_address_type/). Тег свойства: 0x808A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_OUT_TEMPLATE_MAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_out_template_map/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x808B101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DXA_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x808C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_a/) | ANSI‑форма [`PR_EMS_AB_DXA_PASSWORD`](./pr_ems_ab_dxa_password/). Тег свойства: 0x808C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_password_w/) | Unicode‑форма [`PR_EMS_AB_DXA_PASSWORD`](./pr_ems_ab_dxa_password/). Тег свойства: 0x808C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_PREV_EXCHANGE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_exchange_options/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x808D0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_PREV_EXPORT_NATIVE_ONLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_export_native_only/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x808E000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_DXA_PREV_IN_EXCHANGE_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_in_exchange_sensitivity/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x808F0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8090001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_a/) | ANSI-версия [`PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES`](./pr_ems_ab_dxa_prev_remote_entries/). Тег свойства: 0x8090001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8090000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_remote_entries_w/) | Unicode-версия [`PR_EMS_AB_DXA_PREV_REMOTE_ENTRIES`](./pr_ems_ab_dxa_prev_remote_entries/). Тег свойства: 0x8090001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_PREV_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_replication_sensitivity/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80910003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_PREV_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_template_options/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80920003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_PREV_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_prev_types/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80930003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8094001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_a/) | ANSI-версия [`PR_EMS_AB_DXA_RECIPIENT_CP`](./pr_ems_ab_dxa_recipient_cp/). Тег свойства: 0x8094001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_RECIPIENT_CP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_recipient_cp_w/) | Unicode-версия [`PR_EMS_AB_DXA_RECIPIENT_CP`](./pr_ems_ab_dxa_recipient_cp/). Тег свойства: 0x8094001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8095001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_a/) | ANSI-версия [`PR_EMS_AB_DXA_REMOTE_CLIENT`](./pr_ems_ab_dxa_remote_client/). Тег свойства: 0x8095001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8095000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_DXA_REMOTE_CLIENT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_remote_client_w/) | Unicode-версия [`PR_EMS_AB_DXA_REMOTE_CLIENT`](./pr_ems_ab_dxa_remote_client/). Тег свойства: 0x8095001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_REQNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8099001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_REQNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_a/) | ANSI-версия [`PR_EMS_AB_DXA_REQNAME`](./pr_ems_ab_dxa_reqname/). Тег свойства: 0x8099001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_REQNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_reqname_w/) | Unicode-версия [`PR_EMS_AB_DXA_REQNAME`](./pr_ems_ab_dxa_reqname/). Тег свойства: 0x8099001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8096001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_a/) | ANSI-версия [`PR_EMS_AB_DXA_REQ_SEQ`](./pr_ems_ab_dxa_req_seq/). Тег свойства: 0x8096001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80970040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_usn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80980003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_REQ_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_req_seq_w/) | Unicode-версия [`PR_EMS_AB_DXA_REQ_SEQ`](./pr_ems_ab_dxa_req_seq/). Тег свойства: 0x8096001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x809A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_a/) | ANSI‑версия [`PR_EMS_AB_DXA_SVR_SEQ`](./pr_ems_ab_dxa_svr_seq/). Тег свойства: 0x809A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_time/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x809B0040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_USN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_usn/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x809C0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_SVR_SEQ_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_svr_seq_w/) | Unicode‑версия [`PR_EMS_AB_DXA_SVR_SEQ`](./pr_ems_ab_dxa_svr_seq/). Тег свойства: 0x809A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_DXA_TASK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_task/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x809D0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_TEMPLATE_OPTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_options/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x809E0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_TEMPLATE_TIMESTAMP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_template_timestamp/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x809F0040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_DXA_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_types/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A00003 (PT_LONG). |
+| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A1101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_DXA_UNCONF_CONTAINER_LIST_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_dxa_unconf_container_list_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A1000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C67001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_a/) | ANSI‑версия [`PR_EMS_AB_EMPLOYEE_NUMBER`](./pr_ems_ab_employee_number/). Тег свойства: 0x8C67001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EMPLOYEE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_number_w/) | Unicode‑версия [`PR_EMS_AB_EMPLOYEE_NUMBER`](./pr_ems_ab_employee_number/). Тег свойства: 0x8C67001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EMPLOYEE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C69001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_a/) | ANSI‑версия [`PR_EMS_AB_EMPLOYEE_TYPE`](./pr_ems_ab_employee_type/). Тег свойства: 0x8C69001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EMPLOYEE_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_employee_type_w/) | Unicode‑версия [`PR_EMS_AB_EMPLOYEE_TYPE`](./pr_ems_ab_employee_type/). Тег свойства: 0x8C69001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C21000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_ENABLED_AUTHORIZATION_PACKAGES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_authorization_packages/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8184101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ENABLED_PROTOCOLS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocols/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x817F0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_ENABLED_PROTOCOL_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enabled_protocol_cfg/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A8000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_ENABLE_COMPATIBILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_enable_compatibility/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C32000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_ENCAPSULATION_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encapsulation_method/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A20003 (PT_LONG). |
+| static readonly [PR_EMS_AB_ENCRYPT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A3000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_na/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8040101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_list_other/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8041101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8043001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_a/) | ANSI-форма [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA`](./pr_ems_ab_encrypt_alg_selected_na/). Тег свойства: 0x8043001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_na_w/) | Unicode-форма [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_NA`](./pr_ems_ab_encrypt_alg_selected_na/). Тег свойства: 0x8043001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x803D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_a/) | ANSI-форма [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER`](./pr_ems_ab_encrypt_alg_selected_other/). Тег свойства: 0x803D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_encrypt_alg_selected_other_w/) | Unicode-форма [`PR_EMS_AB_ENCRYPT_ALG_SELECTED_OTHER`](./pr_ems_ab_encrypt_alg_selected_other/). Тег свойства: 0x803D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXPAND_DLS_LOCALLY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expand_dls_locally/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A4000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_EXPIRATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_expiration_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80280040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_EXPORT_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A5101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_EXPORT_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_containers_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A5000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_EXPORT_CUSTOM_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_export_custom_recipients/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A6000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_EXTENDED_CHARS_ALLOWED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extended_chars_allowed/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A7000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute1. Тег свойства: 0x802D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute10. Тег свойства: 0x8036001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_10`](./pr_ems_ab_extension_attribute_10/). Тег свойства: 0x8036001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_10_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_10_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_10`](./pr_ems_ab_extension_attribute_10/). Тег свойства: 0x8036001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute11. Тег свойства: 0x8C57001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_11`](./pr_ems_ab_extension_attribute_11/). Тег свойства: 0x8C57001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_11_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_11_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_11`](./pr_ems_ab_extension_attribute_11/). Тег свойства: 0x8C57001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute12. Тег свойства: 0x8C58001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_12`](./pr_ems_ab_extension_attribute_12/). Тег свойства: 0x8C58001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_12_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_12_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_12`](./pr_ems_ab_extension_attribute_12/). Тег свойства: 0x8C58001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute13. Тег свойства: 0x8C59001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_13`](./pr_ems_ab_extension_attribute_13/). Тег свойства: 0x8C59001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_13_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_13_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_13`](./pr_ems_ab_extension_attribute_13/). Тег свойства: 0x8C59001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute14. Тег свойства: 0x8C60001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_14`](./pr_ems_ab_extension_attribute_14/). Тег свойства: 0x8C60001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_14_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_14_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_14`](./pr_ems_ab_extension_attribute_14/). Тег свойства: 0x8C60001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute15. Тег свойства: 0x8C61001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_15`](./pr_ems_ab_extension_attribute_15/). Тег свойства: 0x8C61001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_15_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_15_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_15`](./pr_ems_ab_extension_attribute_15/). Тег свойства: 0x8C61001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_1`](./pr_ems_ab_extension_attribute_1/). Тег свойства: 0x802D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_1_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_1`](./pr_ems_ab_extension_attribute_1/). Тег свойства: 0x802D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute2. Тег свойства: 0x802E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_2`](./pr_ems_ab_extension_attribute_2/). Тег свойства: 0x802E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_2_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_2`](./pr_ems_ab_extension_attribute_2/). Тег свойства: 0x802E001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute3. Тег свойства: 0x802F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_3`](./pr_ems_ab_extension_attribute_3/). Тег свойства: 0x802F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_3_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_3`](./pr_ems_ab_extension_attribute_3/). Тег свойства: 0x802F001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute4. Тег свойства: 0x8030001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_4`](./pr_ems_ab_extension_attribute_4/). Тег свойства: 0x8030001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_4_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_4`](./pr_ems_ab_extension_attribute_4/). Тег свойства: 0x8030001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute5. Тег свойства: 0x8031001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_5`](./pr_ems_ab_extension_attribute_5/). Тег свойства: 0x8031001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_5_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_5_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_5`](./pr_ems_ab_extension_attribute_5/). Тег свойства: 0x8031001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute6. Тег свойства: 0x8032001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_a/) | ANSI-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_6`](./pr_ems_ab_extension_attribute_6/). Тег свойства: 0x8032001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_6_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_6_w/) | Unicode-форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_6`](./pr_ems_ab_extension_attribute_6/). Тег свойства: 0x8032001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute7. Тег свойства: 0x8033001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_a/) | ANSI‑форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_7`](./pr_ems_ab_extension_attribute_7/). Тег свойства: 0x8033001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_7_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_7_w/) | Unicode‑форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_7`](./pr_ems_ab_extension_attribute_7/). Тег свойства: 0x8033001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute8. Тег свойства: 0x8034001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_a/) | ANSI‑форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_8`](./pr_ems_ab_extension_attribute_8/). Тег свойства: 0x8034001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_8_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_8_w/) | Unicode‑форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_8`](./pr_ems_ab_extension_attribute_8/). Тег свойства: 0x8034001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9/) | Содержит пользовательские значения, определённые и заполненные организацией, изменившей шаблоны отображения. Каноническое имя: PidTagAddressBookExtensionAttribute9. Тег свойства: 0x8035001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_a/) | ANSI‑форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_9`](./pr_ems_ab_extension_attribute_9/). Тег свойства: 0x8035001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_ATTRIBUTE_9_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_attribute_9_w/) | Unicode‑форма [`PR_EMS_AB_EXTENSION_ATTRIBUTE_9`](./pr_ems_ab_extension_attribute_9/). Тег свойства: 0x8035001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_EXTENSION_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_data/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A81102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_EXTENSION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80A9101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_EXTENSION_NAME_INHERITED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_extension_name_inherited/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AA101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_FACSIMILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_facsimile_telephone_number/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AB1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_FILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_file_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AC0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_FILTER_LOCAL_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_filter_local_addresses/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AD000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AE001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_a/) | ANSI‑форма [`PR_EMS_AB_FOLDERS_CONTAINER`](./pr_ems_ab_folders_container/). Тег свойства: 0x80AE001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AE000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_FOLDERS_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folders_container_w/) | Unicode‑форма [`PR_EMS_AB_FOLDERS_CONTAINER`](./pr_ems_ab_folders_container/). Тег свойства: 0x80AE001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname/) | Это свойство устарело и должно игнорироваться. Каноническое имя: PidTagAddressBookFolderPathname. Тег свойства: 0x8004001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_a/) | ANSI‑форма [`PR_EMS_AB_FOLDER_PATHNAME`](./pr_ems_ab_folder_pathname/). Тег свойства: 0x8004001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_folder_pathname_w/) | Unicode‑форма [`PR_EMS_AB_FOLDER_PATHNAME`](./pr_ems_ab_folder_pathname/). Тег свойства: 0x8004001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_FORM_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_form_data/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C650102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C64001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_a/) | ANSI‑форма [`PR_EMS_AB_FORWARDING_ADDRESS`](./pr_ems_ab_forwarding_address/). Тег свойства: 0x8C64001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_FORWARDING_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_forwarding_address_w/) | Unicode‑форма [`PR_EMS_AB_FORWARDING_ADDRESS`](./pr_ems_ab_forwarding_address/). Тег свойства: 0x8C64001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GARBAGE_COLL_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_garbage_coll_period/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80AF0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B0001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_a/) | ANSI‑форма [`PR_EMS_AB_GATEWAY_LOCAL_CRED`](./pr_ems_ab_gateway_local_cred/). Тег свойства: 0x80B0001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_cred_w/) | Unicode‑форма [`PR_EMS_AB_GATEWAY_LOCAL_CRED`](./pr_ems_ab_gateway_local_cred/). Тег свойства: 0x80B0001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B1001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_a/) | ANSI‑форма [`PR_EMS_AB_GATEWAY_LOCAL_DESIG`](./pr_ems_ab_gateway_local_desig/). Тег свойства: 0x80B1001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GATEWAY_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_local_desig_w/) | Unicode‑форма [`PR_EMS_AB_GATEWAY_LOCAL_DESIG`](./pr_ems_ab_gateway_local_desig/). Тег свойства: 0x80B1001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GATEWAY_PROXY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_proxy/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B2101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_GATEWAY_ROUTING_TREE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gateway_routing_tree/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B30102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_GENERATION_QUALIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C53001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_a/) | ANSI‑форма [`PR_EMS_AB_GENERATION_QUALIFIER`](./pr_ems_ab_generation_qualifier/). Тег свойства: 0x8C53001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GENERATION_QUALIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_generation_qualifier_w/) | Unicode‑форма [`PR_EMS_AB_GENERATION_QUALIFIER`](./pr_ems_ab_generation_qualifier/). Тег свойства: 0x8C53001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B7001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_a/) | ANSI‑форма [`PR_EMS_AB_GROUP_BY_ATTR_1`](./pr_ems_ab_group_by_attr_1/). Тег свойства: 0x81B7001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_1_w/) | Unicode‑форма [`PR_EMS_AB_GROUP_BY_ATTR_1`](./pr_ems_ab_group_by_attr_1/). Тег свойства: 0x81B7001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B8001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_a/) | ANSI‑форма [`PR_EMS_AB_GROUP_BY_ATTR_2`](./pr_ems_ab_group_by_attr_2/). Тег свойства: 0x81B8001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_2_w/) | Unicode‑форма [`PR_EMS_AB_GROUP_BY_ATTR_2`](./pr_ems_ab_group_by_attr_2/). Тег свойства: 0x81B8001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B9001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_a/) | ANSI‑форма [`PR_EMS_AB_GROUP_BY_ATTR_3`](./pr_ems_ab_group_by_attr_3/). Тег свойства: 0x81B9001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_3_w/) | Unicode‑форма [`PR_EMS_AB_GROUP_BY_ATTR_3`](./pr_ems_ab_group_by_attr_3/). Тег свойства: 0x81B9001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81BA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_a/) | ANSI‑форма [`PR_EMS_AB_GROUP_BY_ATTR_4`](./pr_ems_ab_group_by_attr_4/). Тег свойства: 0x81BA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_4_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_4_w/) | Unicode‑форма [`PR_EMS_AB_GROUP_BY_ATTR_4`](./pr_ems_ab_group_by_attr_4/). Тег свойства: 0x81BA001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_a/) | ANSI-форма [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN`](./pr_ems_ab_group_by_attr_value_dn/). Тег свойства: 0x8C1A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1A000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_dn_w/) | Unicode-форма [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_DN`](./pr_ems_ab_group_by_attr_value_dn/). Тег свойства: 0x8C1A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C19001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_a/) | ANSI-форма [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR`](./pr_ems_ab_group_by_attr_value_str/). Тег свойства: 0x8C19001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_group_by_attr_value_str_w/) | Unicode-форма [`PR_EMS_AB_GROUP_BY_ATTR_VALUE_STR`](./pr_ems_ab_group_by_attr_value_str/). Тег свойства: 0x8C19001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_GWART_LAST_MODIFIED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_gwart_last_modified/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B40040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B5101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_HAS_FULL_REPLICA_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_full_replica_ncs_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B5000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_HAS_MASTER_NCS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B6101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_HAS_MASTER_NCS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_has_master_ncs_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B6000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_HELP_DATA16](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data16/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x803A0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_HELP_DATA32](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_data32/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80100102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_HELP_FILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x803B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HELP_FILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_a/) | ANSI-форма [`PR_EMS_AB_HELP_FILE_NAME`](./pr_ems_ab_help_file_name/). Тег свойства: 0x803B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HELP_FILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_help_file_name_w/) | Unicode-форма [`PR_EMS_AB_HELP_FILE_NAME`](./pr_ems_ab_help_file_name/). Тег свойства: 0x803B001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_HEURISTICS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_heuristics/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B70003 (PT_LONG). |
+| static readonly [PR_EMS_AB_HIDE_DL_MEMBERSHIP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_dl_membership/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B8000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_HIDE_FROM_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hide_from_address_book/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80B9000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_HIERARCHY_PATH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0xFFF9001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HIERARCHY_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_a/) | ANSI-форма [`PR_EMS_AB_HIERARCHY_PATH`](./pr_ems_ab_hierarchy_path/). Тег свойства: 0xFFF9001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HIERARCHY_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_hierarchy_path_w/) | Unicode-форма [`PR_EMS_AB_HIERARCHY_PATH`](./pr_ems_ab_hierarchy_path/). Тег свойства: 0xFFF9001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_HOME_MDB](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb/) | Содержит DN, выраженный в формате X500 DN. Это свойство возвращается как PtypString8. Каноническое имя: PidTagAddressBookHomeMessageDatabase. Тег свойства: 0x8006001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOME_MDB_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_a/) | ANSI-форма [`PR_EMS_AB_HOME_MDB`](./pr_ems_ab_home_mdb/). Тег свойства: 0x8006001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOME_MDB_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8014101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_HOME_MDB_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8014000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_HOME_MDB_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_o/) | Тег свойства MAPI PR_EMS_AB_HOME_MDB_O. Тег свойства: 0x8006000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_HOME_MDB_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mdb_w/) | Юникод-версия [`PR_EMS_AB_HOME_MDB`](./pr_ems_ab_home_mdb/). Тег свойства: 0x8006001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_HOME_MTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8007001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOME_MTA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_a/) | ANSI-версия [`PR_EMS_AB_HOME_MTA`](./pr_ems_ab_home_mta/). Тег свойства: 0x8007001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOME_MTA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8007000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_HOME_MTA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_mta_w/) | Юникод-версия [`PR_EMS_AB_HOME_MTA`](./pr_ems_ab_home_mta/). Тег свойства: 0x8007001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x803F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_a/) | ANSI-версия [`PR_EMS_AB_HOME_PUBLIC_SERVER`](./pr_ems_ab_home_public_server/). Тег свойства: 0x803F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x803F000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_HOME_PUBLIC_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_home_public_server_w/) | Юникод-версия [`PR_EMS_AB_HOME_PUBLIC_SERVER`](./pr_ems_ab_home_public_server/). Тег свойства: 0x803F001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C54001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_a/) | ANSI-версия [`PR_EMS_AB_HOUSE_IDENTIFIER`](./pr_ems_ab_house_identifier/). Тег свойства: 0x8C54001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_HOUSE_IDENTIFIER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_house_identifier_w/) | Юникод-версия [`PR_EMS_AB_HOUSE_IDENTIFIER`](./pr_ems_ab_house_identifier/). Тег свойства: 0x8C54001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_HTTP_PUB_AB_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_ab_attributes/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A9101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_HTTP_PUB_GAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x819B000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_HTTP_PUB_GAL_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_gal_limit/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x819C0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_HTTP_PUB_PF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_pub_pf/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x819E1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_HTTP_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_http_servers/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81AB101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_IMPORTED_FROM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8042001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_IMPORTED_FROM_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_a/) | ANSI-версия [`PR_EMS_AB_IMPORTED_FROM`](./pr_ems_ab_imported_from/). Тег свойства: 0x8042001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_IMPORTED_FROM_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_imported_from_w/) | Юникод-версия [`PR_EMS_AB_IMPORTED_FROM`](./pr_ems_ab_imported_from/). Тег свойства: 0x8042001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_a/) | ANSI-версия [`PR_EMS_AB_IMPORT_CONTAINER`](./pr_ems_ab_import_container/). Тег свойства: 0x80BA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BA000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_IMPORT_CONTAINER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_container_w/) | Unicode-форма [`PR_EMS_AB_IMPORT_CONTAINER`](./pr_ems_ab_import_container/). Тег свойства: 0x80BA001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_IMPORT_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_import_sensitivity/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BB0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_INBOUND_ACCEPT_ALL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_accept_all/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C20000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_INBOUND_DN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_INBOUND_DN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_a/) | ANSI-форма [`PR_EMS_AB_INBOUND_DN`](./pr_ems_ab_inbound_dn/). Тег свойства: 0x8C1E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_INBOUND_DN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1E000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_INBOUND_DN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_dn_w/) | Unicode-форма [`PR_EMS_AB_INBOUND_DN`](./pr_ems_ab_inbound_dn/). Тег свойства: 0x8C1E001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_INBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_host/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x818E101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8193001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_a/) | ANSI-форма [`PR_EMS_AB_INBOUND_NEWSFEED`](./pr_ems_ab_inbound_newsfeed/). Тег свойства: 0x8193001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1F000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_INBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_newsfeed_w/) | Unicode-форма [`PR_EMS_AB_INBOUND_NEWSFEED`](./pr_ems_ab_inbound_newsfeed/). Тег свойства: 0x8193001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_INBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BC101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_INBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_inbound_sites_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BC000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_INCOMING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_msg_size_limit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81900003 (PT_LONG). |
+| static readonly [PR_EMS_AB_INCOMING_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_incoming_password/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81AF0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_INSADMIN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C5001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_INSADMIN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_a/) | ANSI-форма [`PR_EMS_AB_INSADMIN`](./pr_ems_ab_insadmin/). Тег свойства: 0x81C5001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_INSADMIN_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C5000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_INSADMIN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_insadmin_w/) | Unicode-форма [`PR_EMS_AB_INSADMIN`](./pr_ems_ab_insadmin/). Тег свойства: 0x81C5001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_INSTANCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_instance_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BD0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_INTERNATIONAL_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_international_isdn_number/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BE101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_INVOCATION_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_invocation_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80BF0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_IS_DELETED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_deleted/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C0000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_IS_MASTER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_master/) | Содержит логическое значение TRUE, если возможно создавать объекты адресной книги в этом контейнере, и FALSE в противном случае. Каноническое имя: PidTagAddressBookIsMaster. Тег свойства: 0xFFFB000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl/) | Перечисляет все списки рассылки, членом которых является объект. Это свойство возвращается сервером NSPI как PtypEmbeddedTable. В противном случае тип данных — PtypString8. Каноническое имя: PidTagAddressBookIsMemberOfDistributionList. Тег свойства: 0x8008000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t/) | Тег свойства MAPI PR_EMS_AB_IS_MEMBER_OF_DL_T. Тег свойства: 0x8008001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_a/) | ANSI‑версия [`PR_EMS_AB_IS_MEMBER_OF_DL_T`](./pr_ems_ab_is_member_of_dl_t/). Тег свойства: 0x8008001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_IS_MEMBER_OF_DL_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_member_of_dl_t_w/) | Unicode‑версия [`PR_EMS_AB_IS_MEMBER_OF_DL_T`](./pr_ems_ab_is_member_of_dl_t/). Тег свойства: 0x8008001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_IS_SINGLE_VALUED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_is_single_valued/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C1000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_KCC_STATUS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_kcc_status/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C21102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_KM_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x800D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_KM_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_a/) | ANSI‑версия [`PR_EMS_AB_KM_SERVER`](./pr_ems_ab_km_server/). Тег свойства: 0x800D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_KM_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x800D000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_KM_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_km_server_w/) | Unicode‑версия [`PR_EMS_AB_KM_SERVER`](./pr_ems_ab_km_server/). Тег свойства: 0x800D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_KNOWLEDGE_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_knowledge_information/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C3101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_LABELEDURI](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C51001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LABELEDURI_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_a/) | ANSI‑версия [`PR_EMS_AB_LABELEDURI`](./pr_ems_ab_labeleduri/). Тег свойства: 0x8C51001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LABELEDURI_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_labeleduri_w/) | Unicode‑версия [`PR_EMS_AB_LABELEDURI`](./pr_ems_ab_labeleduri/). Тег свойства: 0x8C51001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81780003 (PT_LONG). |
+| static readonly [PR_EMS_AB_LANGUAGE_ISO639](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C6C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LANGUAGE_ISO639_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_a/) | ANSI‑версия [`PR_EMS_AB_LANGUAGE_ISO639`](./pr_ems_ab_language_iso639/). Тег свойства: 0x8C6C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LANGUAGE_ISO639_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_language_iso639_w/) | Unicode‑версия [`PR_EMS_AB_LANGUAGE_ISO639`](./pr_ems_ab_language_iso639/). Тег свойства: 0x8C6C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_LDAP_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_display_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8171101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_LDAP_SEARCH_CFG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ldap_search_cfg/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1D0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_LINE_WRAP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_line_wrap/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C40003 (PT_LONG). |
+| static readonly [PR_EMS_AB_LINK_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_link_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C50003 (PT_LONG). |
+| static readonly [PR_EMS_AB_LIST_PUBLIC_FOLDERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_list_public_folders/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C50000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C6001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_a/) | ANSI‑версия [`PR_EMS_AB_LOCAL_BRIDGE_HEAD`](./pr_ems_ab_local_bridge_head/). Тег свойства: 0x80C6001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C7001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_a/) | ANSI-версия [`PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_local_bridge_head_address/). Тег свойства: 0x80C7001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_address_w/) | Unicode-версия [`PR_EMS_AB_LOCAL_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_local_bridge_head_address/). Тег свойства: 0x80C7001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_LOCAL_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_bridge_head_w/) | Unicode-версия [`PR_EMS_AB_LOCAL_BRIDGE_HEAD`](./pr_ems_ab_local_bridge_head/). Тег свойства: 0x80C6001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_LOCAL_INITIAL_TURN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_initial_turn/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C8000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_LOCAL_SCOPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C9101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_LOCAL_SCOPE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_local_scope_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80C9000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_LOG_FILENAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80CA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LOG_FILENAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_a/) | ANSI-версия [`PR_EMS_AB_LOG_FILENAME`](./pr_ems_ab_log_filename/). Тег свойства: 0x80CA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_LOG_FILENAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_filename_w/) | Unicode-версия [`PR_EMS_AB_LOG_FILENAME`](./pr_ems_ab_log_filename/). Тег свойства: 0x80CA001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_LOG_ROLLOVER_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_log_rollover_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80CB0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MAIL_DROP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C63001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MAIL_DROP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_a/) | ANSI-версия [`PR_EMS_AB_MAIL_DROP`](./pr_ems_ab_mail_drop/). Тег свойства: 0x8C63001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MAIL_DROP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mail_drop_w/) | Unicode-версия [`PR_EMS_AB_MAIL_DROP`](./pr_ems_ab_mail_drop/). Тег свойства: 0x8C63001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_MAINTAIN_AUTOREPLY_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maintain_autoreply_history/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80CC000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MANAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager/) | Содержит одну строку, ссылающуюся на менеджера почтового пользователя. Каноническое имя: PidTagAddressBookManager. Тег свойства: 0x8005000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MANAGER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t/) | Содержит DN менеджера почтового пользователя. Каноническое имя: PidTagAddressBookManagerDistinguishedName. Тег свойства: 0x8005001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MANAGER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_a/) | ANSI-версия [`PR_EMS_AB_MANAGER_T`](./pr_ems_ab_manager_t/). Тег свойства: 0x8005001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MANAGER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_manager_t_w/) | Unicode-версия [`PR_EMS_AB_MANAGER_T`](./pr_ems_ab_manager_t/). Тег свойства: 0x8005001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_MAPI_DISPLAY_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_display_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80CD0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MAPI_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mapi_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80CE0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MAXIMUM_OBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_maximum_object_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81690102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_MDB_BACKOFF_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_backoff_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80CF0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MDB_MSG_TIME_OUT_PERIOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_msg_time_out_period/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D00003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MDB_OVER_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_over_quota_limit/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D10003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MDB_STORAGE_QUOTA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_storage_quota/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D20003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MDB_UNREAD_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_unread_limit/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D30003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MDB_USE_DEFAULTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mdb_use_defaults/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D4000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MEMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member/) | Содержит участников списка рассылки. Каноническое имя: PidTagAddressBookMember. Тег свойства: 0x8009000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MEMBER_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t/) | Тег свойства MAPI PR_EMS_AB_MEMBER_T. Тег свойства: 0x8009001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MEMBER_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_a/) | ANSI-версия [`PR_EMS_AB_MEMBER_T`](./pr_ems_ab_member_t/). Тег свойства: 0x8009001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MEMBER_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_member_t_w/) | Unicode-версия [`PR_EMS_AB_MEMBER_T`](./pr_ems_ab_member_t/). Тег свойства: 0x8009001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_MESSAGE_TRACKING_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_message_tracking_enabled/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D5000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MIME_TYPES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mime_types/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1C0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_MODERATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderated/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81AC000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MODERATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8199001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MODERATOR_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_a/) | ANSI-версия [`PR_EMS_AB_MODERATOR`](./pr_ems_ab_moderator/). Тег свойства: 0x8199001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MODERATOR_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_moderator_w/) | Unicode-версия [`PR_EMS_AB_MODERATOR`](./pr_ems_ab_moderator/). Тег свойства: 0x8199001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D9101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORED_CONFIGURATIONS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_configurations_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D9000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MONITORED_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DA101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORED_SERVERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_servers_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DA000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MONITORED_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitored_services/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DB101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORING_ALERT_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_delay/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DC0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_ALERT_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_alert_units/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DD0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_style/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DE0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_AVAILABILITY_WINDOW](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_availability_window/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80DF0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E0101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_MAIL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_mail_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E0000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E1101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORING_CACHED_VIA_RPC_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_cached_via_rpc_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E1000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MONITORING_ESCALATION_PROCEDURE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_escalation_procedure/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E21102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E30003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_HOTSITE_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_hotsite_poll_units/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E40003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E50003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_MAIL_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_mail_update_units/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E60003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E70003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_NORMAL_POLL_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_normal_poll_units/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E80003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E9101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80EA101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_NDR_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_ndr_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80EA000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MONITORING_RECIPIENTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_recipients_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80E9000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80EB0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_RPC_UPDATE_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_rpc_update_units/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80EC0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_WARNING_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_delay/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80ED0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITORING_WARNING_UNITS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitoring_warning_units/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80EE0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_MONITOR_CLOCK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_clock/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D6000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MONITOR_SERVERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_servers/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D7000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MONITOR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_monitor_services/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80D8000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_MTA_LOCAL_CRED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80EF001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_a/) | ANSI-форма [`PR_EMS_AB_MTA_LOCAL_CRED`](./pr_ems_ab_mta_local_cred/). Тег свойства: 0x80EF001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MTA_LOCAL_CRED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_cred_w/) | Unicode-форма [`PR_EMS_AB_MTA_LOCAL_CRED`](./pr_ems_ab_mta_local_cred/). Тег свойства: 0x80EF001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F0001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_a/) | ANSI-форма [`PR_EMS_AB_MTA_LOCAL_DESIG`](./pr_ems_ab_mta_local_desig/). Тег свойства: 0x80F0001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_MTA_LOCAL_DESIG_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_mta_local_desig_w/) | Unicode-форма [`PR_EMS_AB_MTA_LOCAL_DESIG`](./pr_ems_ab_mta_local_desig/). Тег свойства: 0x80F0001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_NETWORK_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_network_address/) | Содержит список имен, под которыми сервер известен различным транспортам, используемым в сети. Каноническое имя: PidTagAddressBookNetworkAddress. Тег свойства: 0x8170101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_NEWSFEED_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsfeed_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81940003 (PT_LONG). |
+| static readonly [PR_EMS_AB_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8198001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NEWSGROUP_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_a/) | ANSI‑форма [`PR_EMS_AB_NEWSGROUP`](./pr_ems_ab_newsgroup/). Тег свойства: 0x8198001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NEWSGROUP_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_list/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81960102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_NEWSGROUP_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_newsgroup_w/) | Unicode‑форма [`PR_EMS_AB_NEWSGROUP`](./pr_ems_ab_newsgroup/). Тег свойства: 0x8198001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x817D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_a/) | ANSI‑форма [`PR_EMS_AB_NNTP_CHARACTER_SET`](./pr_ems_ab_nntp_character_set/). Тег свойства: 0x817D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NNTP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_character_set_w/) | Unicode‑форма [`PR_EMS_AB_NNTP_CHARACTER_SET`](./pr_ems_ab_nntp_character_set/). Тег свойства: 0x817D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8176001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_a/) | ANSI‑форма [`PR_EMS_AB_NNTP_CONTENT_FORMAT`](./pr_ems_ab_nntp_content_format/). Тег свойства: 0x8176001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NNTP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_content_format_w/) | Unicode‑форма [`PR_EMS_AB_NNTP_CONTENT_FORMAT`](./pr_ems_ab_nntp_content_format/). Тег свойства: 0x8176001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8197101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_NNTP_DISTRIBUTIONS_FLAG](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_distributions_flag/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A4000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A6101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_NNTP_NEWSFEEDS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nntp_newsfeeds_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A6000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_NT_MACHINE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F3001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NT_MACHINE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_a/) | ANSI‑форма [`PR_EMS_AB_NT_MACHINE_NAME`](./pr_ems_ab_nt_machine_name/). Тег свойства: 0x80F3001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_NT_MACHINE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_machine_name_w/) | Unicode‑форма [`PR_EMS_AB_NT_MACHINE_NAME`](./pr_ems_ab_nt_machine_name/). Тег свойства: 0x80F3001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_NT_SECURITY_DESCRIPTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_nt_security_descriptor/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80130102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_NUM_OF_OPEN_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_open_retries/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F40003 (PT_LONG). |
+| static readonly [PR_EMS_AB_NUM_OF_TRANSFER_RETRIES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_num_of_transfer_retries/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F50003 (PT_LONG). |
+| static readonly [PR_EMS_AB_N_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F10102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_N_ADDRESS_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_n_address_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F20003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OBJECT_CLASS_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_class_category/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F60003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OBJECT_OID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_oid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0xFFFA0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_object_version/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F70003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name/) | Содержит DN объекта адресной книги. Каноническое имя: PidTagAddressBookObjectDistinguishedName. Тег свойства: 0x803C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_a/) | ANSI‑форма [`PR_EMS_AB_OBJ_DIST_NAME`](./pr_ems_ab_obj_dist_name/). Тег свойства: 0x803C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_o/) | Тег свойства MAPI PR_EMS_AB_OBJ_DIST_NAME_O. Тег свойства: 0x803C000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OBJ_DIST_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_dist_name_w/) | Unicode‑форма [`PR_EMS_AB_OBJ_DIST_NAME`](./pr_ems_ab_obj_dist_name/). Тег свойства: 0x803C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C7101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_OBJ_VIEW_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_obj_view_containers_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C7000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F8101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_CONTAINERS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_containers_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F8000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_schedule/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80F90102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_a/) | ANSI‑форма [`PR_EMS_AB_OFF_LINE_AB_SERVER`](./pr_ems_ab_off_line_ab_server/). Тег свойства: 0x80FA001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FA000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_server_w/) | Unicode‑форма [`PR_EMS_AB_OFF_LINE_AB_SERVER`](./pr_ems_ab_off_line_ab_server/). Тег свойства: 0x80FA001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_OFF_LINE_AB_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_off_line_ab_style/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FB0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OID_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oid_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FC0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OM_OBJECT_CLASS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_object_class/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FD0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_OM_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_om_syntax/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FE0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OOF_REPLY_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_oof_reply_to_originator/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80FF000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_OPEN_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_open_retry_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81000003 (PT_LONG). |
+| static readonly [PR_EMS_AB_ORGANIZATIONAL_UNIT_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organizational_unit_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8102101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ORGANIZATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_organization_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8101101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81030102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ORIGINAL_DISPLAY_TABLE_MSDOS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_original_display_table_msdos/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81040102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_OTHER_RECIPS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_other_recips/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0xF000000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OUTBOUND_HOST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x818D0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_OUTBOUND_HOST_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_host_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B0000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8195001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_a/) | ANSI-форма [`PR_EMS_AB_OUTBOUND_NEWSFEED`](./pr_ems_ab_outbound_newsfeed/). Тег свойства: 0x8195001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OUTBOUND_NEWSFEED_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_newsfeed_w/) | Unicode-форма [`PR_EMS_AB_OUTBOUND_NEWSFEED`](./pr_ems_ab_outbound_newsfeed/). Тег свойства: 0x8195001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_OUTBOUND_SITES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8105101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_OUTBOUND_SITES_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outbound_sites_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8105000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OUTGOING_MSG_SIZE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_outgoing_msg_size_limit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x818F0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_OVERRIDE_NNTP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_override_nntp_content_format/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C6000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_OWA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C66001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OWA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_a/) | ANSI-форма [`PR_EMS_AB_OWA_SERVER`](./pr_ems_ab_owa_server/). Тег свойства: 0x8C66001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OWA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owa_server_w/) | Unicode-форма [`PR_EMS_AB_OWA_SERVER`](./pr_ems_ab_owa_server/). Тег свойства: 0x8C66001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner/) | Тег свойства MAPI PR_EMS_AB_OWNER. Тег свойства: 0x800C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OWNER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_a/) | ANSI-форма [`PR_EMS_AB_OWNER`](./pr_ems_ab_owner/). Тег свойства: 0x800C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_OWNER_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl/) | Тег свойства MAPI PR_EMS_AB_OWNER_BL. Тег свойства: 0x8024101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_OWNER_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_bl_o/) | Содержит список рассылочных списков, принадлежащих почтовому пользователю. Каноническое имя: PidTagAddressBookOwnerBackLink. Тег свойства: 0x8024000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OWNER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_o/) | Содержит одну строку, ссылающуюся на владельца рассылочного списка. Каноническое имя: PidTagAddressBookOwner. Тег свойства: 0x800C000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_OWNER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_owner_w/) | Unicode-форма [`PR_EMS_AB_OWNER`](./pr_ems_ab_owner/). Тег свойства: 0x800C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_parent_entryid/) | Содержит EntryID родительского контейнера в иерархии контейнеров адресной книги. Каноническое имя: PidTagAddressBookParentEntryId. Тег свойства: 0xFFFC0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_PERIOD_REPL_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_repl_stagger/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x810B0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_PERIOD_REP_SYNC_TIMES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_period_rep_sync_times/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x810A0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_PERSONAL_TITLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C6B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PERSONAL_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_a/) | ANSI-форма [`PR_EMS_AB_PERSONAL_TITLE`](./pr_ems_ab_personal_title/). Тег свойства: 0x8C6B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PERSONAL_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_personal_title_w/) | Unicode-форма [`PR_EMS_AB_PERSONAL_TITLE`](./pr_ems_ab_personal_title/). Тег свойства: 0x8C6B001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_PER_MSG_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_msg_dialog_display_table/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81080102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_PER_RECIP_DIALOG_DISPLAY_TABLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_per_recip_dialog_display_table/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81090102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_PF_CONTACTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8038101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_PF_CONTACTS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pf_contacts_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8038000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_POP_CHARACTER_SET](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8179001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_POP_CHARACTER_SET_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_a/) | ANSI-версия [`PR_EMS_AB_POP_CHARACTER_SET`](./pr_ems_ab_pop_character_set/). Тег свойства: 0x8179001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_POP_CHARACTER_SET_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_character_set_w/) | Unicode-версия [`PR_EMS_AB_POP_CHARACTER_SET`](./pr_ems_ab_pop_character_set/). Тег свойства: 0x8179001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8177001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_a/) | ANSI-версия [`PR_EMS_AB_POP_CONTENT_FORMAT`](./pr_ems_ab_pop_content_format/). Тег свойства: 0x8177001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_POP_CONTENT_FORMAT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_pop_content_format_w/) | Unicode-версия [`PR_EMS_AB_POP_CONTENT_FORMAT`](./pr_ems_ab_pop_content_format/). Тег свойства: 0x8177001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_PORT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_port_number/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B50003 (PT_LONG). |
+| static readonly [PR_EMS_AB_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_postal_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x810C1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_PREFERRED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preferred_delivery_method/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x810D1003 (PT_MV_LONG). |
+| static readonly [PR_EMS_AB_PRESERVE_INTERNET_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_preserve_internet_content/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C22000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_PRMD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x810E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PRMD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_a/) | ANSI-версия [`PR_EMS_AB_PRMD`](./pr_ems_ab_prmd/). Тег свойства: 0x810E001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PRMD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_prmd_w/) | Unicode-версия [`PR_EMS_AB_PRMD`](./pr_ems_ab_prmd/). Тег свойства: 0x810E001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_PROMO_EXPIRATION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_promo_expiration/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C20040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_PROTOCOL_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_protocol_settings/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B6101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_PROXY_ADDRESSES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_addresses/) | Содержит альтернативные адреса электронной почты для объекта адресной книги. Каноническое имя: PidTagAddressBookProxyAddresses. Тег свойства: 0x800F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_PROXY_GENERATION_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generation_enabled/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B1000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x810F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_a/) | ANSI-версия [`PR_EMS_AB_PROXY_GENERATOR_DLL`](./pr_ems_ab_proxy_generator_dll/). Тег свойства: 0x810F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PROXY_GENERATOR_DLL_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_proxy_generator_dll_w/) | Unicode-версия [`PR_EMS_AB_PROXY_GENERATOR_DLL`](./pr_ems_ab_proxy_generator_dll/). Тег свойства: 0x810F001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates/) | Содержит список почтовых пользователей, которым разрешено отправлять электронную почту от имени владельца почтового ящика. Каноническое имя: PidTagAddressBookPublicDelegates. Тег свойства: 0x8015000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8110101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_bl_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8110000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t/) | Тег свойства `PR_EMS_AB_PUBLIC_DELEGATES_T` MAPI. Тег свойства: 0x8015001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_a/) | ANSI-форма [`PR_EMS_AB_PUBLIC_DELEGATES_T`](./pr_ems_ab_public_delegates_t/). Тег свойства: 0x8015001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_PUBLIC_DELEGATES_T_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_public_delegates_t_w/) | Unicode-форма [`PR_EMS_AB_PUBLIC_DELEGATES_T`](./pr_ems_ab_public_delegates_t/). Тег свойства: 0x8015001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_P_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81060102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_P_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_p_selector_inbound/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81070102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_schedule/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81110102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_QUOTA_NOTIFICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_quota_notification_style/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81120003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RANGE_LOWER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_lower/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81130003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RANGE_UPPER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_range_upper/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81140003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RAS_ACCOUNT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81AD001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_ACCOUNT_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_a/) | ANSI-форма [`PR_EMS_AB_RAS_ACCOUNT`](./pr_ems_ab_ras_account/). Тег свойства: 0x81AD001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_ACCOUNT_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_account_w/) | Unicode-форма [`PR_EMS_AB_RAS_ACCOUNT`](./pr_ems_ab_ras_account/). Тег свойства: 0x81AD001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8115001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_a/) | ANSI-форма [`PR_EMS_AB_RAS_CALLBACK_NUMBER`](./pr_ems_ab_ras_callback_number/). Тег свойства: 0x8115001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_CALLBACK_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_callback_number_w/) | Unicode-форма [`PR_EMS_AB_RAS_CALLBACK_NUMBER`](./pr_ems_ab_ras_callback_number/). Тег свойства: 0x8115001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_RAS_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_password/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81AE0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8117001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_a/) | ANSI-форма [`PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME`](./pr_ems_ab_ras_phonebook_entry_name/). Тег свойства: 0x8117001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phonebook_entry_name_w/) | Unicode-форма [`PR_EMS_AB_RAS_PHONEBOOK_ENTRY_NAME`](./pr_ems_ab_ras_phonebook_entry_name/). Тег свойства: 0x8117001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8116001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_a/) | ANSI-форма [`PR_EMS_AB_RAS_PHONE_NUMBER`](./pr_ems_ab_ras_phone_number/). Тег свойства: 0x8116001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_phone_number_w/) | Unicode-форма [`PR_EMS_AB_RAS_PHONE_NUMBER`](./pr_ems_ab_ras_phone_number/). Тег свойства: 0x8116001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8118001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_a/) | ANSI форма [`PR_EMS_AB_RAS_REMOTE_SRVR_NAME`](./pr_ems_ab_ras_remote_srvr_name/). Тег свойства: 0x8118001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RAS_REMOTE_SRVR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_ras_remote_srvr_name_w/) | Unicode форма [`PR_EMS_AB_RAS_REMOTE_SRVR_NAME`](./pr_ems_ab_ras_remote_srvr_name/). Тег свойства: 0x8118001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_REFERRAL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_referral_list/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A3101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_REGISTERED_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_registered_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81191102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_a/) | ANSI форма [`PR_EMS_AB_REMOTE_BRIDGE_HEAD`](./pr_ems_ab_remote_bridge_head/). Тег свойства: 0x811A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_a/) | ANSI форма [`PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_remote_bridge_head_address/). Тег свойства: 0x811B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_address_w/) | Unicode форма [`PR_EMS_AB_REMOTE_BRIDGE_HEAD_ADDRESS`](./pr_ems_ab_remote_bridge_head_address/). Тег свойства: 0x811B001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_REMOTE_BRIDGE_HEAD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_bridge_head_w/) | Unicode форма [`PR_EMS_AB_REMOTE_BRIDGE_HEAD`](./pr_ems_ab_remote_bridge_head/). Тег свойства: 0x811A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_a/) | ANSI форма [`PR_EMS_AB_REMOTE_OUT_BH_SERVER`](./pr_ems_ab_remote_out_bh_server/). Тег свойства: 0x811C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811C000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_REMOTE_OUT_BH_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_out_bh_server_w/) | Unicode форма [`PR_EMS_AB_REMOTE_OUT_BH_SERVER`](./pr_ems_ab_remote_out_bh_server/). Тег свойства: 0x811C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_REMOTE_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_a/) | ANSI форма [`PR_EMS_AB_REMOTE_SITE`](./pr_ems_ab_remote_site/). Тег свойства: 0x811D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_REMOTE_SITE_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811D000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_REMOTE_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_remote_site_w/) | Unicode форма [`PR_EMS_AB_REMOTE_SITE`](./pr_ems_ab_remote_site/). Тег свойства: 0x811D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_REPLICATED_OBJECT_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replicated_object_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C620003 (PT_LONG). |
+| static readonly [PR_EMS_AB_REPLICATION_MAIL_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_mail_msg_size/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81680003 (PT_LONG). |
+| static readonly [PR_EMS_AB_REPLICATION_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_sensitivity/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811E0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_REPLICATION_STAGGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_replication_stagger/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x811F0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_REPORTS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports/) | Перечисляет всех непосредственных подчинённых почтового пользователя. Каноническое имя: PidTagAddressBookReports. Тег свойства: 0x800E000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_REPORTS_T](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_reports_t/) | Тег свойства MAPI PR_EMS_AB_REPORTS_T. Тег свойства: 0x800E000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_REPORT_TO_ORIGINATOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_originator/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8120000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_REPORT_TO_OWNER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_report_to_owner/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8121000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_REQUIRE_SSL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_require_ssl/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C25000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_REQ_SEQ](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_req_seq/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81220003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8123001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_a/) | ANSI-форма [`PR_EMS_AB_RESPONSIBLE_LOCAL_DXA`](./pr_ems_ab_responsible_local_dxa/). Тег свойства: 0x8123001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8123000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_RESPONSIBLE_LOCAL_DXA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_responsible_local_dxa_w/) | Unicode-форма [`PR_EMS_AB_RESPONSIBLE_LOCAL_DXA`](./pr_ems_ab_responsible_local_dxa/). Тег свойства: 0x8123001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_RETURN_EXACT_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_return_exact_msg_size/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C52000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_RID_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8124001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RID_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_a/) | ANSI-форма [`PR_EMS_AB_RID_SERVER`](./pr_ems_ab_rid_server/). Тег свойства: 0x8124001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_RID_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8124000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_RID_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rid_server_w/) | Unicode-форма [`PR_EMS_AB_RID_SERVER`](./pr_ems_ab_rid_server/). Тег свойства: 0x8124001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_ROLE_OCCUPANT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8125101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_ROLE_OCCUPANT_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_role_occupant_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8125000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_ROOT_NEWSGROUPS_FOLDER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_root_newsgroups_folder_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81B20102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_ROUTING_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_routing_list/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8126101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_RTS_CHECKPOINT_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_checkpoint_size/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81270003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RTS_RECOVERY_TIMEOUT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_recovery_timeout/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81280003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RTS_WINDOW_SIZE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_rts_window_size/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81290003 (PT_LONG). |
+| static readonly [PR_EMS_AB_RUNS_ON](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812A101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_RUNS_ON_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_runs_on_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812A000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_SCHEMA_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81730003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SCHEMA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_schema_version/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x817C1003 (PT_MV_LONG). |
+| static readonly [PR_EMS_AB_SEARCH_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812D0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SEARCH_GUIDE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_search_guide/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812E1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_SECURITY_POLICY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_policy/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C471102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_SECURITY_PROTOCOL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_security_protocol/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80371102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_SEE_ALSO](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SEE_ALSO_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_see_also_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812F000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_SEND_EMAIL_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_email_message/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C31000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_SEND_TNEF](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_send_tnef/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8191000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_SERIAL_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_serial_number/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8130101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0xFFFE001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_a/) | ANSI-форма [`PR_EMS_AB_SERVER`](./pr_ems_ab_server/). Тег свойства: 0xFFFE001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_server_w/) | Unicode-форма [`PR_EMS_AB_SERVER`](./pr_ems_ab_server/). Тег свойства: 0xFFFE001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SERVICE_ACTION_FIRST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_first/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81310003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SERVICE_ACTION_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_other/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81320003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SERVICE_ACTION_SECOND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_action_second/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81330003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_DELAY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_delay/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81340003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8135001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_a/) | ANSI-форма [`PR_EMS_AB_SERVICE_RESTART_MESSAGE`](./pr_ems_ab_service_restart_message/). Тег свойства: 0x8135001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SERVICE_RESTART_MESSAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_service_restart_message_w/) | Unicode-форма [`PR_EMS_AB_SERVICE_RESTART_MESSAGE`](./pr_ems_ab_service_restart_message/). Тег свойства: 0x8135001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SESSION_DISCONNECT_TIMER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_session_disconnect_timer/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81360003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SITE_AFFINITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_affinity/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8137101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SITE_FOLDER_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_guid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81660102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8167001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_a/) | ANSI-форма [`PR_EMS_AB_SITE_FOLDER_SERVER`](./pr_ems_ab_site_folder_server/). Тег свойства: 0x8167001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_o/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8167000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_SITE_FOLDER_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_folder_server_w/) | Unicode-форма [`PR_EMS_AB_SITE_FOLDER_SERVER`](./pr_ems_ab_site_folder_server/). Тег свойства: 0x8167001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SITE_PROXY_SPACE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_site_proxy_space/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8138101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_LIST_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_na/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C33101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_LIST_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_list_other/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C34101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C35001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_a/) | ANSI-версия [`PR_EMS_AB_SMIME_ALG_SELECTED_NA`](./pr_ems_ab_smime_alg_selected_na/). Тег свойства: 0x8C35001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_NA_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_na_w/) | Unicode-версия [`PR_EMS_AB_SMIME_ALG_SELECTED_NA`](./pr_ems_ab_smime_alg_selected_na/). Тег свойства: 0x8C35001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C36001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_a/) | ANSI-версия [`PR_EMS_AB_SMIME_ALG_SELECTED_OTHER`](./pr_ems_ab_smime_alg_selected_other/). Тег свойства: 0x8C36001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SMIME_ALG_SELECTED_OTHER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_smime_alg_selected_other_w/) | Unicode-версия [`PR_EMS_AB_SMIME_ALG_SELECTED_OTHER`](./pr_ems_ab_smime_alg_selected_other/). Тег свойства: 0x8C36001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SPACE_LAST_COMPUTED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_space_last_computed/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81390040 (PT_SYSTIME). |
+| static readonly [PR_EMS_AB_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_a/) | ANSI-версия [`PR_EMS_AB_STREET_ADDRESS`](./pr_ems_ab_street_address/). Тег свойства: 0x813A001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_street_address_w/) | Unicode-версия [`PR_EMS_AB_STREET_ADDRESS`](./pr_ems_ab_street_address/). Тег свойства: 0x813A001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SUBMISSION_CONT_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_submission_cont_length/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813C0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_SUB_REFS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813B101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SUB_REFS_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_refs_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813B000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_SUB_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x817B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SUB_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_a/) | ANSI-версия [`PR_EMS_AB_SUB_SITE`](./pr_ems_ab_sub_site/). Тег свойства: 0x817B001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_SUB_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_sub_site_w/) | Unicode-версия [`PR_EMS_AB_SUB_SITE`](./pr_ems_ab_sub_site/). Тег свойства: 0x817B001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_SUPPORTED_ALGORITHMS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_algorithms/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C550102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_SUPPORTED_APPLICATION_CONTEXT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supported_application_context/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813D1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813E101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_bl_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813F000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_SUPPORTING_STACK_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_supporting_stack_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x813E000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_SUPPORT_SMIME_SIGNATURES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_support_smime_signatures/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C48000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_S_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812B0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_S_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_s_selector_inbound/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x812C0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_TAGGED_X509_CERT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tagged_x509_cert/) | Тег свойства MAPI PR_EMS_AB_TAGGED_X509_CERT. Тег свойства: 0x8C6A1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_TARGET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address/) | Содержит адрес электронной почты внешней системы объекта адресной книги. Каноническое имя: PidTagAddressBookTargetAddress. Тег свойства: 0x8011001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TARGET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_a/) | ANSI-версия [`PR_EMS_AB_TARGET_ADDRESS`](./pr_ems_ab_target_address/). Тег свойства: 0x8011001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TARGET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_address_w/) | Unicode-версия [`PR_EMS_AB_TARGET_ADDRESS`](./pr_ems_ab_target_address/). Тег свойства: 0x8011001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_TARGET_MTAS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_target_mtas/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8142101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_number/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8012101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C68001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_a/) | ANSI-версия [`PR_EMS_AB_TELEPHONE_PERSONAL_PAGER`](./pr_ems_ab_telephone_personal_pager/). Тег свойства: 0x8C68001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TELEPHONE_PERSONAL_PAGER_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_telephone_personal_pager_w/) | Unicode-версия [`PR_EMS_AB_TELEPHONE_PERSONAL_PAGER`](./pr_ems_ab_telephone_personal_pager/). Тег свойства: 0x8C68001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_TELETEX_TERMINAL_IDENTIFIER](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_teletex_terminal_identifier/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81431102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_TEMP_ASSOC_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_temp_assoc_threshold/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81440003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TOMBSTONE_LIFETIME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tombstone_lifetime/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81450003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8146001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_a/) | ANSI-версия [`PR_EMS_AB_TRACKING_LOG_PATH_NAME`](./pr_ems_ab_tracking_log_path_name/). Тег свойства: 0x8146001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TRACKING_LOG_PATH_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_tracking_log_path_name_w/) | Unicode-версия [`PR_EMS_AB_TRACKING_LOG_PATH_NAME`](./pr_ems_ab_tracking_log_path_name/). Тег свойства: 0x8146001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_TRANSFER_RETRY_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_retry_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81490003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_non_urgent/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x814A0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_normal/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x814B0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRANSFER_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transfer_timeout_urgent/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x814C0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRANSLATION_TABLE_USED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_translation_table_used/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x814D0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRANSPORT_EXPEDITED_DATA](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_transport_expedited_data/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x814E000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_TRANS_RETRY_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_retry_mins/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81470003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRANS_TIMEOUT_MINS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trans_timeout_mins/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81480003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TRUST_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_trust_level/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x814F0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TURN_REQUEST_THRESHOLD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_turn_request_threshold/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81500003 (PT_LONG). |
+| static readonly [PR_EMS_AB_TWO_WAY_ALTERNATE_FACILITY](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_two_way_alternate_facility/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8151000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C38001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TYPE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_a/) | ANSI-версия [`PR_EMS_AB_TYPE`](./pr_ems_ab_type/). Тег свойства: 0x8C38001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_TYPE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_type_w/) | Unicode-версия [`PR_EMS_AB_TYPE`](./pr_ems_ab_type/). Тег свойства: 0x8C38001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_T_SELECTOR](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81400102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_T_SELECTOR_INBOUND](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_t_selector_inbound/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81410102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8152101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_UNAUTH_ORIG_BL_O](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_unauth_orig_bl_o/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8152000D (PT_OBJECT). |
+| static readonly [PR_EMS_AB_USENET_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8189001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_USENET_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_a/) | ANSI-версия [`PR_EMS_AB_USENET_SITE_NAME`](./pr_ems_ab_usenet_site_name/). Тег свойства: 0x8189001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_USENET_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usenet_site_name_w/) | Unicode-версия [`PR_EMS_AB_USENET_SITE_NAME`](./pr_ems_ab_usenet_site_name/). Тег свойства: 0x8189001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_USER_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_user_password/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81531102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_USE_SERVER_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_server_values/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x817E000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_USE_SITE_VALUES](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_use_site_values/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8183000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_USN_CHANGED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_changed/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x80290003 (PT_LONG). |
+| static readonly [PR_EMS_AB_USN_CREATED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_created/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81540003 (PT_LONG). |
+| static readonly [PR_EMS_AB_USN_DSA_LAST_OBJ_REMOVED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_dsa_last_obj_removed/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81550003 (PT_LONG). |
+| static readonly [PR_EMS_AB_USN_INTERSITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_intersite/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x817A0003 (PT_LONG). |
+| static readonly [PR_EMS_AB_USN_LAST_OBJ_REM](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_last_obj_rem/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81560003 (PT_LONG). |
+| static readonly [PR_EMS_AB_USN_SOURCE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_usn_source/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81570003 (PT_LONG). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_1](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81BF001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_a/) | ANSI-версия [`PR_EMS_AB_VIEW_CONTAINER_1`](./pr_ems_ab_view_container_1/). Тег свойства: 0x81BF001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_1_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_1_w/) | Unicode-версия [`PR_EMS_AB_VIEW_CONTAINER_1`](./pr_ems_ab_view_container_1/). Тег свойства: 0x81BF001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_2](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C0001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_a/) | ANSI‑форма [`PR_EMS_AB_VIEW_CONTAINER_2`](./pr_ems_ab_view_container_2/). Тег свойства: 0x81C0001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_2_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_2_w/) | Unicode‑форма [`PR_EMS_AB_VIEW_CONTAINER_2`](./pr_ems_ab_view_container_2/). Тег свойства: 0x81C0001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_3](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81C1001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_a/) | ANSI‑форма [`PR_EMS_AB_VIEW_CONTAINER_3`](./pr_ems_ab_view_container_3/). Тег свойства: 0x81C1001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_CONTAINER_3_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_container_3_w/) | Unicode‑форма [`PR_EMS_AB_VIEW_CONTAINER_3`](./pr_ems_ab_view_container_3/). Тег свойства: 0x81C1001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_VIEW_DEFINITION](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_definition/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C1B1102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_VIEW_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C180003 (PT_LONG). |
+| static readonly [PR_EMS_AB_VIEW_SITE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81BE001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_a/) | ANSI‑форма [`PR_EMS_AB_VIEW_SITE`](./pr_ems_ab_view_site/). Тег свойства: 0x81BE001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VIEW_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_view_site_w/) | Unicode‑форма [`PR_EMS_AB_VIEW_SITE`](./pr_ems_ab_view_site/). Тег свойства: 0x81BE001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C401102 (PT_MV_BINARY). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_GREETINGS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_greetings/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C3F101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C3D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_a/) | ANSI‑форма [`PR_EMS_AB_VOICE_MAIL_PASSWORD`](./pr_ems_ab_voice_mail_password/). Тег свойства: 0x8C3D001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_PASSWORD_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_password_w/) | Unicode‑форма [`PR_EMS_AB_VOICE_MAIL_PASSWORD`](./pr_ems_ab_voice_mail_password/). Тег свойства: 0x8C3D001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDED_NAME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recorded_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C3E0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_RECORDING_LENGTH](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_recording_length/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C431003 (PT_MV_LONG). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_SPEED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_speed/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C420003 (PT_LONG). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_SYSTEM_GUID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_system_guid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C3B0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C3C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_a/) | ANSI‑форма [`PR_EMS_AB_VOICE_MAIL_USER_ID`](./pr_ems_ab_voice_mail_user_id/). Тег свойства: 0x8C3C001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_USER_ID_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_user_id_w/) | Unicode‑форма [`PR_EMS_AB_VOICE_MAIL_USER_ID`](./pr_ems_ab_voice_mail_user_id/). Тег свойства: 0x8C3C001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_VOICE_MAIL_VOLUME](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_voice_mail_volume/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8C410003 (PT_LONG). |
+| static readonly [PR_EMS_AB_WWW_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8175001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_WWW_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_a/) | ANSI-форма [`PR_EMS_AB_WWW_HOME_PAGE`](./pr_ems_ab_www_home_page/). Тег свойства: 0x8175001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_WWW_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_www_home_page_w/) | Unicode-форма [`PR_EMS_AB_WWW_HOME_PAGE`](./pr_ems_ab_www_home_page/). Тег свойства: 0x8175001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_X121_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x121_address/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x8158101E (PT_MV_STRING8). |
+| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_incoming/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81590102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X25_CALL_USER_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_call_user_data_outgoing/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x815A0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_INCOMING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_incoming/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x815B0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X25_FACILITIES_DATA_OUTGOING](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_facilities_data_outgoing/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x815C0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X25_LEASED_LINE_PORT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_line_port/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x815D0102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X25_LEASED_OR_SWITCHED](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_leased_or_switched/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x815E000B (PT_BOOLEAN). |
+| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x815F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_a/) | ANSI-форма [`PR_EMS_AB_X25_REMOTE_MTA_PHONE`](./pr_ems_ab_x25_remote_mta_phone/). Тег свойства: 0x815F001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_X25_REMOTE_MTA_PHONE_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x25_remote_mta_phone_w/) | Unicode-форма [`PR_EMS_AB_X25_REMOTE_MTA_PHONE`](./pr_ems_ab_x25_remote_mta_phone/). Тег свойства: 0x815F001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_X400_ATTACHMENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_attachment_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81600102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X400_SELECTOR_SYNTAX](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x400_selector_syntax/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81610003 (PT_LONG). |
+| static readonly [PR_EMS_AB_X500_ACCESS_CONTROL_LIST](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_access_control_list/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81620102 (PT_BINARY). |
+| static readonly [PR_EMS_AB_X500_NC](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A2001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_X500_NC_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_a/) | ANSI-форма [`PR_EMS_AB_X500_NC`](./pr_ems_ab_x500_nc/). Тег свойства: 0x81A2001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_X500_NC_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_nc_w/) | Unicode-форма [`PR_EMS_AB_X500_NC`](./pr_ems_ab_x500_nc/). Тег свойства: 0x81A2001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_X500_RDN](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81A1001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_X500_RDN_A](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_a/) | ANSI-форма [`PR_EMS_AB_X500_RDN`](./pr_ems_ab_x500_rdn/). Тег свойства: 0x81A1001E (PT_STRING8). |
+| static readonly [PR_EMS_AB_X500_RDN_W](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_x500_rdn_w/) | Unicode-форма [`PR_EMS_AB_X500_RDN`](./pr_ems_ab_x500_rdn/). Тег свойства: 0x81A1001F (PT_UNICODE). |
+| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NON_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_non_urgent/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81630003 (PT_LONG). |
+| static readonly [PR_EMS_AB_XMIT_TIMEOUT_NORMAL](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_normal/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81640003 (PT_LONG). |
+| static readonly [PR_EMS_AB_XMIT_TIMEOUT_URGENT](../../aspose.email.mapi/mapipropertytag/pr_ems_ab_xmit_timeout_urgent/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x81650003 (PT_LONG). |
+| static readonly [PR_END_DATE](../../aspose.email.mapi/mapipropertytag/pr_end_date/) | Содержит значение свойства PidLidAppointmentEndWhole (раздел 2.14). Каноническое имя: PidTagEndDate. Тег свойства: 0x00610040 (PT_SYSTIME). |
+| static readonly [PR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_entryid/) | Содержит информацию для иденфикации многих различных типов объектов сообщений. Каноническое имя: PidTagEntryId. Тег свойства: 0x0FFF0102 (PT_BINARY). |
+| static readonly [PR_EVENTS_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_events_root_folder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x668A0102 (PT_BINARY). |
+| static readonly [PR_EXCEPTION_ENDTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_endtime/) | Содержит дату и время окончания исключения в локальном часовом поясе компьютера, когда исключение создаётся. |
+| static readonly [PR_EXCEPTION_REPLACETIME](../../aspose.email.mapi/mapipropertytag/pr_exception_replacetime/) | Указывает исходную дату и время в UTC, когда экземпляр в шаблоне повторения произошёл бы, если бы это не было исключением. |
+| static readonly [PR_EXCEPTION_STARTTIME](../../aspose.email.mapi/mapipropertytag/pr_exception_starttime/) | Содержит дату и время начала исключения в локальном часовом поясе компьютера, когда исключение создаётся. |
+| static readonly [PR_EXCESS_STORAGE_USED](../../aspose.email.mapi/mapipropertytag/pr_excess_storage_used/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FF60003 (PT_LONG). |
+| static readonly [PR_EXPIRY_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_expiry_number/) | Содержит целочисленное значение, которое используется вместе со свойством PidTagExpiryUnits (раздел 2.681) для определения времени отправки истечения. Каноническое имя: PidTagExpiryNumber. Тег свойства: 0x3FED0003 (PT_LONG). |
+| static readonly [PR_EXPIRY_TIME](../../aspose.email.mapi/mapipropertytag/pr_expiry_time/) | Содержит время в UTC, после которого клиент хочет получить событие истечения, если сообщение приходит с опозданием. Каноническое имя: PidTagExpiryTime. Тег свойства: 0x00150040 (PT_SYSTIME). |
+| static readonly [PR_EXPIRY_UNITS](../../aspose.email.mapi/mapipropertytag/pr_expiry_units/) | Содержит единицу времени, на которую умножается значение свойства PidTagExpiryNumber (раздел 2.679). Каноническое имя: PidTagExpiryUnits. Тег свойства: 0x3FEE0003 (PT_LONG). |
+| static readonly [PR_EXPLICIT_CONVERSION](../../aspose.email.mapi/mapipropertytag/pr_explicit_conversion/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C010003 (PT_LONG). |
+| static readonly [PR_EXTENDED_ACL_DATA](../../aspose.email.mapi/mapipropertytag/pr_extended_acl_data/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FFE0102 (PT_BINARY). |
+| static readonly [PR_FAST_TRANSFER](../../aspose.email.mapi/mapipropertytag/pr_fast_transfer/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x662F000D (PT_OBJECT). |
+| static readonly [PR_FAVORITES_DEFAULT_NAME](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6635001E (PT_STRING8). |
+| static readonly [PR_FAVORITES_DEFAULT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_a/) | ANSI-форма [`PR_FAVORITES_DEFAULT_NAME`](./pr_favorites_default_name/). Тег свойства: 0x6635001E (PT_STRING8). |
+| static readonly [PR_FAVORITES_DEFAULT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_favorites_default_name_w/) | Unicode-форма [`PR_FAVORITES_DEFAULT_NAME`](./pr_favorites_default_name/). Тег свойства: 0x6635001F (PT_UNICODE). |
+| static readonly [PR_FILTERING_HOOKS](../../aspose.email.mapi/mapipropertytag/pr_filtering_hooks/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D080102 (PT_BINARY). |
+| static readonly [PR_FINDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_finder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E70102 (PT_BINARY). |
+| static readonly [PR_FLAG_COMPLETE_TIME](../../aspose.email.mapi/mapipropertytag/pr_flag_complete_time/) | Указывает дату и время в координированном всемирном времени (UTC), когда объект сообщения был помечен как завершённый. |
+| static readonly [PR_FLAG_ICON](../../aspose.email.mapi/mapipropertytag/pr_flag_icon/) | Указывает значок флага объекта сообщения. |
+| static readonly [PR_FLAG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_flag_status/) | Указывает состояние флага объекта сообщения. |
+| static readonly [PR_FOLDER_ASSOCIATED_CONTENTS](../../aspose.email.mapi/mapipropertytag/pr_folder_associated_contents/) | Идентифицирует все сообщения FAI в текущей папке. Каноническое имя: PidTagFolderAssociatedContents. Тег свойства: 0x3610000D (PT_OBJECT). |
+| static readonly [PR_FOLDER_CHILD_COUNT](../../aspose.email.mapi/mapipropertytag/pr_folder_child_count/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66380003 (PT_LONG). |
+| static readonly [PR_FOLDER_DESIGN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_design_flags/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE20003 (PT_LONG). |
+| static readonly [PR_FOLDER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_folder_flags/) | Содержит вычисленное значение, указывающее тип или состояние папки. Каноническое имя: PidTagFolderFlags. Тег свойства: 0x66A80003 (PT_LONG). |
+| static readonly [PR_FOLDER_PATHNAME](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B5001E (PT_STRING8). |
+| static readonly [PR_FOLDER_PATHNAME_A](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_a/) | ANSI-версия [`PR_FOLDER_PATHNAME`](./pr_folder_pathname/). Тег свойства: 0x66B5001E (PT_STRING8). |
+| static readonly [PR_FOLDER_PATHNAME_W](../../aspose.email.mapi/mapipropertytag/pr_folder_pathname_w/) | Unicode-версия [`PR_FOLDER_PATHNAME`](./pr_folder_pathname/). Тег свойства: 0x66B5001F (PT_UNICODE). |
+| static readonly [PR_FOLDER_TYPE](../../aspose.email.mapi/mapipropertytag/pr_folder_type/) | Указывает тип папки, включающий корневую папку, обычную папку и папку поиска. Каноническое имя: PidTagFolderType. Тег свойства: 0x36010003 (PT_LONG). |
+| static readonly [PR_FOREIGN_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66670102 (PT_BINARY). |
+| static readonly [PR_FOREIGN_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_report_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66680102 (PT_BINARY). |
+| static readonly [PR_FOREIGN_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_foreign_subject_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66690102 (PT_BINARY). |
+| static readonly [PR_FORM_CATEGORY](../../aspose.email.mapi/mapipropertytag/pr_form_category/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3304001E (PT_STRING8). |
+| static readonly [PR_FORM_CATEGORY_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_a/) | ANSI-версия [`PR_FORM_CATEGORY`](./pr_form_category/). Тег свойства: 0x3304001E (PT_STRING8). |
+| static readonly [PR_FORM_CATEGORY_SUB](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3305001E (PT_STRING8). |
+| static readonly [PR_FORM_CATEGORY_SUB_A](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_a/) | ANSI-версия [`PR_FORM_CATEGORY_SUB`](./pr_form_category_sub/). Тег свойства: 0x3305001E (PT_STRING8). |
+| static readonly [PR_FORM_CATEGORY_SUB_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_sub_w/) | Unicode-версия [`PR_FORM_CATEGORY_SUB`](./pr_form_category_sub/). Тег свойства: 0x3305001F (PT_UNICODE). |
+| static readonly [PR_FORM_CATEGORY_W](../../aspose.email.mapi/mapipropertytag/pr_form_category_w/) | Unicode-версия [`PR_FORM_CATEGORY`](./pr_form_category/). Тег свойства: 0x3304001F (PT_UNICODE). |
+| static readonly [PR_FORM_CLSID](../../aspose.email.mapi/mapipropertytag/pr_form_clsid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x33020048 (PT_CLSID). |
+| static readonly [PR_FORM_CONTACT_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3303001E (PT_STRING8). |
+| static readonly [PR_FORM_CONTACT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_a/) | ANSI-версия [`PR_FORM_CONTACT_NAME`](./pr_form_contact_name/). Тег свойства: 0x3303001E (PT_STRING8). |
+| static readonly [PR_FORM_CONTACT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_contact_name_w/) | Unicode-версия [`PR_FORM_CONTACT_NAME`](./pr_form_contact_name/). Тег свойства: 0x3303001F (PT_UNICODE). |
+| static readonly [PR_FORM_DESIGNER_GUID](../../aspose.email.mapi/mapipropertytag/pr_form_designer_guid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x33090048 (PT_CLSID). |
+| static readonly [PR_FORM_DESIGNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3308001E (PT_STRING8). |
+| static readonly [PR_FORM_DESIGNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_a/) | ANSI-версия [`PR_FORM_DESIGNER_NAME`](./pr_form_designer_name/). Тег свойства: 0x3308001E (PT_STRING8). |
+| static readonly [PR_FORM_DESIGNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_form_designer_name_w/) | Unicode-версия [`PR_FORM_DESIGNER_NAME`](./pr_form_designer_name/). Тег свойства: 0x3308001F (PT_UNICODE). |
+| static readonly [PR_FORM_HIDDEN](../../aspose.email.mapi/mapipropertytag/pr_form_hidden/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3307000B (PT_BOOLEAN). |
+| static readonly [PR_FORM_HOST_MAP](../../aspose.email.mapi/mapipropertytag/pr_form_host_map/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x33061003 (PT_MV_LONG). |
+| static readonly [PR_FORM_MESSAGE_BEHAVIOR](../../aspose.email.mapi/mapipropertytag/pr_form_message_behavior/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x330A0003 (PT_LONG). |
+| static readonly [PR_FORM_VERSION](../../aspose.email.mapi/mapipropertytag/pr_form_version/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3301001E (PT_STRING8). |
+| static readonly [PR_FORM_VERSION_A](../../aspose.email.mapi/mapipropertytag/pr_form_version_a/) | ANSI-версия [`PR_FORM_VERSION`](./pr_form_version/). Тег свойства: 0x3301001E (PT_STRING8). |
+| static readonly [PR_FORM_VERSION_W](../../aspose.email.mapi/mapipropertytag/pr_form_version_w/) | Unicode-форма [`PR_FORM_VERSION`](./pr_form_version/). Тег свойства: 0x3301001F (PT_UNICODE). |
+| static readonly [PR_FREE_BUSY_FOR_LOCAL_SITE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_free_busy_for_local_site_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66250102 (PT_BINARY). |
+| static readonly [PR_FTP_SITE](../../aspose.email.mapi/mapipropertytag/pr_ftp_site/) | Содержит адрес сайта протокола передачи файлов (FTP) почтового пользователя. Каноническое имя: PidTagFtpSite. Тег свойства: 0x3A4C001E (PT_STRING8). |
+| static readonly [PR_FTP_SITE_A](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_a/) | ANSI-форма [`PR_FTP_SITE`](./pr_ftp_site/). Тег свойства: 0x3A4C001E (PT_STRING8). |
+| static readonly [PR_FTP_SITE_W](../../aspose.email.mapi/mapipropertytag/pr_ftp_site_w/) | Unicode-форма [`PR_FTP_SITE`](./pr_ftp_site/). Тег свойства: 0x3A4C001F (PT_UNICODE). |
+| static readonly [PR_GENDER](../../aspose.email.mapi/mapipropertytag/pr_gender/) | Содержит значение, представляющее пол почтового пользователя. Каноническое имя: PidTagGender. Тег свойства: 0x3A4D0002 (PT_SHORT). |
+| static readonly [PR_GENERATION](../../aspose.email.mapi/mapipropertytag/pr_generation/) | Содержит аббревиатуру поколения, которая следует за полным именем почтового пользователя. Каноническое имя: PidTagGeneration. Тег свойства: 0x3A05001E (PT_STRING8). |
+| static readonly [PR_GENERATION_A](../../aspose.email.mapi/mapipropertytag/pr_generation_a/) | ANSI-форма [`PR_GENERATION`](./pr_generation/). Тег свойства: 0x3A05001E (PT_STRING8). |
+| static readonly [PR_GENERATION_W](../../aspose.email.mapi/mapipropertytag/pr_generation_w/) | Unicode-форма [`PR_GENERATION`](./pr_generation/). Тег свойства: 0x3A05001F (PT_UNICODE). |
+| static readonly [PR_GIVEN_NAME](../../aspose.email.mapi/mapipropertytag/pr_given_name/) | Содержит собственное имя почтового пользователя. Каноническое имя: PidTagGivenName. Тег свойства: 0x3A06001E (PT_STRING8). |
+| static readonly [PR_GIVEN_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_given_name_a/) | ANSI-форма [`PR_GIVEN_NAME`](./pr_given_name/). Тег свойства: 0x3A06001E (PT_STRING8). |
+| static readonly [PR_GIVEN_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_given_name_w/) | Unicode-форма [`PR_GIVEN_NAME`](./pr_given_name/). Тег свойства: 0x3A06001F (PT_UNICODE). |
+| static readonly [PR_GOVERNMENT_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_government_id_number/) | Содержит государственный идентификатор почтового пользователя. Каноническое имя: PidTagGovernmentIdNumber. Тег свойства: 0x3A07001E (PT_STRING8). |
+| static readonly [PR_GOVERNMENT_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_a/) | ANSI-форма [`PR_GOVERNMENT_ID_NUMBER`](./pr_government_id_number/). Тег свойства: 0x3A07001E (PT_STRING8). |
+| static readonly [PR_GOVERNMENT_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_government_id_number_w/) | Unicode-форма [`PR_GOVERNMENT_ID_NUMBER`](./pr_government_id_number/). Тег свойства: 0x3A07001F (PT_UNICODE). |
+| static readonly [PR_GW_ADMIN_OPERATIONS](../../aspose.email.mapi/mapipropertytag/pr_gw_admin_operations/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66580003 (PT_LONG). |
+| static readonly [PR_GW_MTSIN_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsin_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66280102 (PT_BINARY). |
+| static readonly [PR_GW_MTSOUT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_gw_mtsout_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66290102 (PT_BINARY). |
+| static readonly [PR_HASATTACH](../../aspose.email.mapi/mapipropertytag/pr_hasattach/) | Указывает, содержит ли объект Message хотя бы одно вложение. Каноническое имя: PidTagHasAttachments. Тег свойства: 0x0E1B000B (PT_BOOLEAN). |
+| static readonly [PR_HAS_DAMS](../../aspose.email.mapi/mapipropertytag/pr_has_dams/) | Указывает, имеет ли объект Message отложенное действие, связанное с ним. Каноническое имя: PidTagHasDeferredActionMessages. Тег свойства: 0x3FEA000B (PT_BOOLEAN). |
+| static readonly [PR_HAS_MODERATOR_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_moderator_rules/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x663F000B (PT_BOOLEAN). |
+| static readonly [PR_HAS_NAMED_PROPERTIES](../../aspose.email.mapi/mapipropertytag/pr_has_named_properties/) | Указывает, имеет ли объект Message именованное свойство. Каноническое имя: PidTagHasNamedProperties. Тег свойства: 0x664A000B (PT_BOOLEAN). |
+| static readonly [PR_HAS_RULES](../../aspose.email.mapi/mapipropertytag/pr_has_rules/) | Указывает, имеет ли объект Folder правила. Каноническое имя: PidTagHasRules. Тег свойства: 0x663A000B (PT_BOOLEAN). |
+| static readonly [PR_HEADER_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_header_folder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E0A0102 (PT_BINARY). |
+| static readonly [PR_HIERARCHY_CHANGE_NUM](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_change_num/) | Содержит число, которое монотонно увеличивается каждый раз, когда в эту папку добавляется или удаляется подпапка. Каноническое имя: PidTagHierarchyChangeNumber. Тег свойства: 0x663E0003 (PT_LONG). |
+| static readonly [PR_HIERARCHY_SERVER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6623001E (PT_STRING8). |
+| static readonly [PR_HIERARCHY_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_a/) | ANSI-версия [`PR_HIERARCHY_SERVER`](./pr_hierarchy_server/). Тег свойства: 0x6623001E (PT_STRING8). |
+| static readonly [PR_HIERARCHY_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_server_w/) | Unicode-версия [`PR_HIERARCHY_SERVER`](./pr_hierarchy_server/). Тег свойства: 0x6623001F (PT_UNICODE). |
+| static readonly [PR_HIERARCHY_SYNCHRONIZER](../../aspose.email.mapi/mapipropertytag/pr_hierarchy_synchronizer/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x662C000D (PT_OBJECT). |
+| static readonly [PR_HOBBIES](../../aspose.email.mapi/mapipropertytag/pr_hobbies/) | Содержит названия увлечений почтового пользователя. Каноническое имя: PidTagHobbies. Тег свойства: 0x3A43001E (PT_STRING8). |
+| static readonly [PR_HOBBIES_A](../../aspose.email.mapi/mapipropertytag/pr_hobbies_a/) | ANSI-версия [`PR_HOBBIES`](./pr_hobbies/). Тег свойства: 0x3A43001E (PT_STRING8). |
+| static readonly [PR_HOBBIES_W](../../aspose.email.mapi/mapipropertytag/pr_hobbies_w/) | Unicode-версия [`PR_HOBBIES`](./pr_hobbies/). Тег свойства: 0x3A43001F (PT_UNICODE). |
+| static readonly [PR_HOME2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number/) | Содержит вторичный телефонный номер домашнего почтового пользователя. Каноническое имя: PidTagHome2TelephoneNumber. Тег свойства: 0x3A2F001E (PT_STRING8). |
+| static readonly [PR_HOME2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_a/) | ANSI-версия [`PR_HOME2_TELEPHONE_NUMBER`](./pr_home2_telephone_number/). Тег свойства: 0x3A2F001E (PT_STRING8). |
+| static readonly [PR_HOME2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home2_telephone_number_w/) | Unicode-версия [`PR_HOME2_TELEPHONE_NUMBER`](./pr_home2_telephone_number/). Тег свойства: 0x3A2F001F (PT_UNICODE). |
+| static readonly [PR_HOME_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_home_address_city/) | Содержит название места жительства почтового пользователя, например города или поселка. Каноническое имя: PidTagHomeAddressCity. Тег свойства: 0x3A59001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_a/) | ANSI-версия [`PR_HOME_ADDRESS_CITY`](./pr_home_address_city/). Тег свойства: 0x3A59001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_city_w/) | Unicode-версия [`PR_HOME_ADDRESS_CITY`](./pr_home_address_city/). Тег свойства: 0x3A59001F (PT_UNICODE). |
+| static readonly [PR_HOME_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_home_address_country/) | Содержит название страны/региона домашнего почтового пользователя. Каноническое имя: PidTagHomeAddressCountry. Тег свойства: 0x3A5A001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_a/) | ANSI-версия [`PR_HOME_ADDRESS_COUNTRY`](./pr_home_address_country/). Тег свойства: 0x3A5A001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_country_w/) | Unicode-версия [`PR_HOME_ADDRESS_COUNTRY`](./pr_home_address_country/). Тег свойства: 0x3A5A001F (PT_UNICODE). |
+| static readonly [PR_HOME_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code/) | Содержит почтовый индекс домашнего почтового адреса пользователя. Каноническое имя: PidTagHomeAddressPostalCode. Тег свойства: 0x3A5B001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_a/) | ANSI-версия [`PR_HOME_ADDRESS_POSTAL_CODE`](./pr_home_address_postal_code/). Тег свойства: 0x3A5B001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_postal_code_w/) | Unicode-версия [`PR_HOME_ADDRESS_POSTAL_CODE`](./pr_home_address_postal_code/). Тег свойства: 0x3A5B001F (PT_UNICODE). |
+| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box/) | Содержит номер или идентификатор домашнего почтового ящика пользователя. Каноническое имя: PidTagHomeAddressPostOfficeBox. Тег свойства: 0x3A5E001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_a/) | ANSI-версия [`PR_HOME_ADDRESS_POST_OFFICE_BOX`](./pr_home_address_post_office_box/). Тег свойства: 0x3A5E001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_post_office_box_w/) | Unicode-версия [`PR_HOME_ADDRESS_POST_OFFICE_BOX`](./pr_home_address_post_office_box/). Тег свойства: 0x3A5E001F (PT_UNICODE). |
+| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province/) | Содержит название штата или провинции домашнего почтового пользователя. Каноническое имя: PidTagHomeAddressStateOrProvince. Тег свойства: 0x3A5C001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_a/) | ANSI-версия [`PR_HOME_ADDRESS_STATE_OR_PROVINCE`](./pr_home_address_state_or_province/). Тег свойства: 0x3A5C001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_state_or_province_w/) | Unicode-версия [`PR_HOME_ADDRESS_STATE_OR_PROVINCE`](./pr_home_address_state_or_province/). Тег свойства: 0x3A5C001F (PT_UNICODE). |
+| static readonly [PR_HOME_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_home_address_street/) | Содержит домашний уличный адрес пользователя почты. Каноническое имя: PidTagHomeAddressStreet. Тег свойства: 0x3A5D001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_a/) | ANSI-форма [`PR_HOME_ADDRESS_STREET`](./pr_home_address_street/). Тег свойства: 0x3A5D001E (PT_STRING8). |
+| static readonly [PR_HOME_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_home_address_street_w/) | Unicode-форма [`PR_HOME_ADDRESS_STREET`](./pr_home_address_street/). Тег свойства: 0x3A5D001F (PT_UNICODE). |
+| static readonly [PR_HOME_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number/) | Содержит номер телефона домашнего факса пользователя почты. Каноническое имя: PidTagHomeFaxNumber. Тег свойства: 0x3A25001E (PT_STRING8). |
+| static readonly [PR_HOME_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_a/) | ANSI-форма [`PR_HOME_FAX_NUMBER`](./pr_home_fax_number/). Тег свойства: 0x3A25001E (PT_STRING8). |
+| static readonly [PR_HOME_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_fax_number_w/) | Unicode-форма [`PR_HOME_FAX_NUMBER`](./pr_home_fax_number/). Тег свойства: 0x3A25001F (PT_UNICODE). |
+| static readonly [PR_HOME_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number/) | Содержит основной номер телефона домашнего пользователя почты. Каноническое имя: PidTagHomeTelephoneNumber. Тег свойства: 0x3A09001E (PT_STRING8). |
+| static readonly [PR_HOME_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_a/) | ANSI-форма [`PR_HOME_TELEPHONE_NUMBER`](./pr_home_telephone_number/). Тег свойства: 0x3A09001E (PT_STRING8). |
+| static readonly [PR_HOME_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_home_telephone_number_w/) | Unicode-форма [`PR_HOME_TELEPHONE_NUMBER`](./pr_home_telephone_number/). Тег свойства: 0x3A09001F (PT_UNICODE). |
+| static readonly [PR_HTML](../../aspose.email.mapi/mapipropertytag/pr_html/) | Содержит текст тела сообщения в формате HTML. Каноническое имя: PidTagHtml. Тег свойства: 0x10130102 (PT_BINARY). |
+| static readonly [PR_ICON](../../aspose.email.mapi/mapipropertytag/pr_icon/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0FFD0102 (PT_BINARY). |
+| static readonly [PR_IDENTITY_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_identity_display/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E00001E (PT_STRING8). |
+| static readonly [PR_IDENTITY_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_identity_display_a/) | ANSI-форма [`PR_IDENTITY_DISPLAY`](./pr_identity_display/). Тег свойства: 0x3E00001E (PT_STRING8). |
+| static readonly [PR_IDENTITY_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_identity_display_w/) | Unicode-форма [`PR_IDENTITY_DISPLAY`](./pr_identity_display/). Тег свойства: 0x3E00001F (PT_UNICODE). |
+| static readonly [PR_IDENTITY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_identity_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E010102 (PT_BINARY). |
+| static readonly [PR_IDENTITY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_identity_search_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E050102 (PT_BINARY). |
+| static readonly [PR_IMAP_INTERNAL_DATE](../../aspose.email.mapi/mapipropertytag/pr_imap_internal_date/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65F50040 (PT_SYSTIME). |
+| static readonly [PR_IMPLICIT_CONVERSION_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_implicit_conversion_prohibited/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0016000B (PT_BOOLEAN). |
+| static readonly [PR_IMPORTANCE](../../aspose.email.mapi/mapipropertytag/pr_importance/) | Указывает уровень важности, присвоенный конечным пользователем объекту Message. Каноническое имя: PidTagImportance. Тег свойства: 0x00170003 (PT_LONG). |
+| static readonly [PR_INBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x668D001E (PT_STRING8). |
+| static readonly [PR_INBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_a/) | ANSI-форма [`PR_INBOUND_NEWSFEED_DN`](./pr_inbound_newsfeed_dn/). Тег свойства: 0x668D001E (PT_STRING8). |
+| static readonly [PR_INBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_inbound_newsfeed_dn_w/) | Unicode-форма [`PR_INBOUND_NEWSFEED_DN`](./pr_inbound_newsfeed_dn/). Тег свойства: 0x668D001F (PT_UNICODE). |
+| static readonly [PR_INCOMPLETE_COPY](../../aspose.email.mapi/mapipropertytag/pr_incomplete_copy/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0035000B (PT_BOOLEAN). |
+| static readonly [PR_INITIALS](../../aspose.email.mapi/mapipropertytag/pr_initials/) | Содержит инициалы частей полного имени пользователя почты. Каноническое имя: PidTagInitials. Тег свойства: 0x3A0A001E (PT_STRING8). |
+| static readonly [PR_INITIALS_A](../../aspose.email.mapi/mapipropertytag/pr_initials_a/) | ANSI-форма [`PR_INITIALS`](./pr_initials/). Тег свойства: 0x3A0A001E (PT_STRING8). |
+| static readonly [PR_INITIALS_W](../../aspose.email.mapi/mapipropertytag/pr_initials_w/) | Unicode-форма [`PR_INITIALS`](./pr_initials/). Тег свойства: 0x3A0A001F (PT_UNICODE). |
+| static readonly [PR_INITIAL_DETAILS_PANE](../../aspose.email.mapi/mapipropertytag/pr_initial_details_pane/) | Указывает, какую страницу шаблона отображения показывать первой. Каноническое имя: PidTagInitialDetailsPane. Тег свойства: 0x3F080003 (PT_LONG). |
+| static readonly [PR_INSTANCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_instance_key/) | Содержит объект на сервере NSPI. Каноническое имя: PidTagInstanceKey. Тег свойства: 0x0FF60102 (PT_BINARY). |
+| static readonly [PR_INTERNAL_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_internal_trace_info/) | Максимальный размер в килобайтах, который пользователь может накопить в своей почтовой коробке, после чего дальнейшая доставка электронной почты в эту коробку прекращается. Каноническое имя: PidTagProhibitReceiveQuota. Тег свойства: 0x666A0102 (PT_BINARY). |
+| static readonly [PR_INTERNET_APPROVED](../../aspose.email.mapi/mapipropertytag/pr_internet_approved/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1030001E (PT_STRING8). |
+| static readonly [PR_INTERNET_APPROVED_A](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_a/) | ANSI-форма [`PR_INTERNET_APPROVED`](./pr_internet_approved/). Тег свойства: 0x1030001E (PT_STRING8). |
+| static readonly [PR_INTERNET_APPROVED_W](../../aspose.email.mapi/mapipropertytag/pr_internet_approved_w/) | Unicode-форма [`PR_INTERNET_APPROVED`](./pr_internet_approved/). Тег свойства: 0x1030001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_ARTICLE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_internet_article_number/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E230003 (PT_LONG). |
+| static readonly [PR_INTERNET_CHARSET](../../aspose.email.mapi/mapipropertytag/pr_internet_charset/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x669A001E (PT_STRING8). |
+| static readonly [PR_INTERNET_CHARSET_A](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_a/) | ANSI-форма [`PR_INTERNET_CHARSET`](./pr_internet_charset/). Тег свойства: 0x669A001E (PT_STRING8). |
+| static readonly [PR_INTERNET_CHARSET_W](../../aspose.email.mapi/mapipropertytag/pr_internet_charset_w/) | Unicode-форма [`PR_INTERNET_CHARSET`](./pr_internet_charset/). Тег свойства: 0x669A001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_CONTROL](../../aspose.email.mapi/mapipropertytag/pr_internet_control/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1031001E (PT_STRING8). |
+| static readonly [PR_INTERNET_CONTROL_A](../../aspose.email.mapi/mapipropertytag/pr_internet_control_a/) | ANSI-форма [`PR_INTERNET_CONTROL`](./pr_internet_control/). Тег свойства: 0x1031001E (PT_STRING8). |
+| static readonly [PR_INTERNET_CONTROL_W](../../aspose.email.mapi/mapipropertytag/pr_internet_control_w/) | Unicode-форма [`PR_INTERNET_CONTROL`](./pr_internet_control/). Тег свойства: 0x1031001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_CPID](../../aspose.email.mapi/mapipropertytag/pr_internet_cpid/) | Указывает кодовую страницу, используемую для свойства PidTagBody (раздел 2.609) или свойства PidTagBodyHtml (раздел 2.612). Каноническое имя: PidTagInternetCodepage. Тег свойства: 0x3FDE0003 (PT_LONG). |
+| static readonly [PR_INTERNET_DISTRIBUTION](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1032001E (PT_STRING8). |
+| static readonly [PR_INTERNET_DISTRIBUTION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_a/) | ANSI-форма [`PR_INTERNET_DISTRIBUTION`](./pr_internet_distribution/). Тег свойства: 0x1032001E (PT_STRING8). |
+| static readonly [PR_INTERNET_DISTRIBUTION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_distribution_w/) | Unicode-форма [`PR_INTERNET_DISTRIBUTION`](./pr_internet_distribution/). Тег свойства: 0x1032001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_FOLLOWUP_TO](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1033001E (PT_STRING8). |
+| static readonly [PR_INTERNET_FOLLOWUP_TO_A](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_a/) | ANSI-форма [`PR_INTERNET_FOLLOWUP_TO`](./pr_internet_followup_to/). Тег свойства: 0x1033001E (PT_STRING8). |
+| static readonly [PR_INTERNET_FOLLOWUP_TO_W](../../aspose.email.mapi/mapipropertytag/pr_internet_followup_to_w/) | Unicode-форма [`PR_INTERNET_FOLLOWUP_TO`](./pr_internet_followup_to/). Тег свойства: 0x1033001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_LINES](../../aspose.email.mapi/mapipropertytag/pr_internet_lines/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10340003 (PT_LONG). |
+| static readonly [PR_INTERNET_MESSAGE_ID](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id/) | Соответствует полю message-id. Каноническое имя: PidTagInternetMessageId. Тег свойства: 0x1035001E (PT_STRING8). |
+| static readonly [PR_INTERNET_MESSAGE_ID_A](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_a/) | ANSI-форма [`PR_INTERNET_MESSAGE_ID`](./pr_internet_message_id/). Тег свойства: 0x1035001E (PT_STRING8). |
+| static readonly [PR_INTERNET_MESSAGE_ID_W](../../aspose.email.mapi/mapipropertytag/pr_internet_message_id_w/) | Unicode-форма [`PR_INTERNET_MESSAGE_ID`](./pr_internet_message_id/). Тег свойства: 0x1035001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_NEWSGROUPS](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1036001E (PT_STRING8). |
+| static readonly [PR_INTERNET_NEWSGROUPS_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_a/) | ANSI‑версия [`PR_INTERNET_NEWSGROUPS`](./pr_internet_newsgroups/). Тег свойства: 0x1036001E (PT_STRING8). |
+| static readonly [PR_INTERNET_NEWSGROUPS_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroups_w/) | Unicode‑версия [`PR_INTERNET_NEWSGROUPS`](./pr_internet_newsgroups/). Тег свойства: 0x1036001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A7001E (PT_STRING8). |
+| static readonly [PR_INTERNET_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_a/) | ANSI‑версия [`PR_INTERNET_NEWSGROUP_NAME`](./pr_internet_newsgroup_name/). Тег свойства: 0x66A7001E (PT_STRING8). |
+| static readonly [PR_INTERNET_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_internet_newsgroup_name_w/) | Unicode‑версия [`PR_INTERNET_NEWSGROUP_NAME`](./pr_internet_newsgroup_name/). Тег свойства: 0x66A7001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_NNTP_PATH](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1038001E (PT_STRING8). |
+| static readonly [PR_INTERNET_NNTP_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_a/) | ANSI‑версия [`PR_INTERNET_NNTP_PATH`](./pr_internet_nntp_path/). Тег свойства: 0x1038001E (PT_STRING8). |
+| static readonly [PR_INTERNET_NNTP_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_internet_nntp_path_w/) | Unicode‑версия [`PR_INTERNET_NNTP_PATH`](./pr_internet_nntp_path/). Тег свойства: 0x1038001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_ORGANIZATION](../../aspose.email.mapi/mapipropertytag/pr_internet_organization/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1037001E (PT_STRING8). |
+| static readonly [PR_INTERNET_ORGANIZATION_A](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_a/) | ANSI‑версия [`PR_INTERNET_ORGANIZATION`](./pr_internet_organization/). Тег свойства: 0x1037001E (PT_STRING8). |
+| static readonly [PR_INTERNET_ORGANIZATION_W](../../aspose.email.mapi/mapipropertytag/pr_internet_organization_w/) | Unicode‑версия [`PR_INTERNET_ORGANIZATION`](./pr_internet_organization/). Тег свойства: 0x1037001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_PRECEDENCE](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1041001E (PT_STRING8). |
+| static readonly [PR_INTERNET_PRECEDENCE_A](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_a/) | ANSI‑версия [`PR_INTERNET_PRECEDENCE`](./pr_internet_precedence/). Тег свойства: 0x1041001E (PT_STRING8). |
+| static readonly [PR_INTERNET_PRECEDENCE_W](../../aspose.email.mapi/mapipropertytag/pr_internet_precedence_w/) | Unicode‑версия [`PR_INTERNET_PRECEDENCE`](./pr_internet_precedence/). Тег свойства: 0x1041001F (PT_UNICODE). |
+| static readonly [PR_INTERNET_REFERENCES](../../aspose.email.mapi/mapipropertytag/pr_internet_references/) | Содержит список идентификаторов сообщений, указывающих сообщения, к которым относится этот ответ. Каноническое имя: PidTagInternetReferences. Тег свойства: 0x1039001E (PT_STRING8). |
+| static readonly [PR_INTERNET_REFERENCES_A](../../aspose.email.mapi/mapipropertytag/pr_internet_references_a/) | ANSI‑версия [`PR_INTERNET_REFERENCES`](./pr_internet_references/). Тег свойства: 0x1039001E (PT_STRING8). |
+| static readonly [PR_INTERNET_REFERENCES_W](../../aspose.email.mapi/mapipropertytag/pr_internet_references_w/) | Unicode‑версия [`PR_INTERNET_REFERENCES`](./pr_internet_references/). Тег свойства: 0x1039001F (PT_UNICODE). |
+| static readonly [PR_IN_CONFLICT](../../aspose.email.mapi/mapipropertytag/pr_in_conflict/) | Указывает, представляет ли вложение альтернативную реплику. Каноническое имя: PidTagInConflict. Тег свойства: 0x666C000B (PT_BOOLEAN). |
+| static readonly [PR_IN_REPLY_TO_ID](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id/) | Содержит значение свойства PidTagInternetMessageId оригинального сообщения (раздел 2.739). Каноническое имя: PidTagInReplyToId. Тег свойства: 0x1042001E (PT_STRING8). |
+| static readonly [PR_IN_REPLY_TO_ID_A](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_a/) | ANSI‑версия [`PR_IN_REPLY_TO_ID`](./pr_in_reply_to_id/). Тег свойства: 0x1042001E (PT_STRING8). |
+| static readonly [PR_IN_REPLY_TO_ID_W](../../aspose.email.mapi/mapipropertytag/pr_in_reply_to_id_w/) | Unicode‑версия [`PR_IN_REPLY_TO_ID`](./pr_in_reply_to_id/). Тег свойства: 0x1042001F (PT_UNICODE). |
+| static readonly [PR_IN_TRANSIT](../../aspose.email.mapi/mapipropertytag/pr_in_transit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6618000B (PT_BOOLEAN). |
+| static readonly [PR_IPM_APPOINTMENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_appointment_entryid/) | Содержит EntryID папки календаря Outlook. |
+| static readonly [PR_IPM_CONTACT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_contact_entryid/) | Содержит EntryID папки контактов Outlook. |
+| static readonly [PR_IPM_DAF_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_daf_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x661F0102 (PT_BINARY). |
+| static readonly [PR_IPM_DRAFTS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_drafts_entryid/) | Содержит EntryID папки Drafts Outlook. |
+| static readonly [PR_IPM_FAVORITES_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_favorites_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66300102 (PT_BINARY). |
+| static readonly [PR_IPM_ID](../../aspose.email.mapi/mapipropertytag/pr_ipm_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00180102 (PT_BINARY). |
+| static readonly [PR_IPM_JOURNAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_journal_entryid/) | Содержит EntryID папки Journal Outlook. |
+| static readonly [PR_IPM_NOTE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_note_entryid/) | Содержит EntryID папки Notes Outlook. |
+| static readonly [PR_IPM_OUTBOX_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E20102 (PT_BINARY). |
+| static readonly [PR_IPM_OUTBOX_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_outbox_search_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x34110102 (PT_BINARY). |
+| static readonly [PR_IPM_PUBLIC_FOLDERS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_public_folders_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66310102 (PT_BINARY). |
+| static readonly [PR_IPM_RETURN_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_ipm_return_requested/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C02000B (PT_BOOLEAN). |
+| static readonly [PR_IPM_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E40102 (PT_BINARY). |
+| static readonly [PR_IPM_SENTMAIL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_sentmail_search_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x34130102 (PT_BINARY). |
+| static readonly [PR_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E00102 (PT_BINARY). |
+| static readonly [PR_IPM_SUBTREE_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_subtree_search_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x34100102 (PT_BINARY). |
+| static readonly [PR_IPM_TASK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_task_entryid/) | Содержит EntryID папки Tasks Outlook. |
+| static readonly [PR_IPM_WASTEBASKET_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E30102 (PT_BINARY). |
+| static readonly [PR_IPM_WASTEBASKET_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_ipm_wastebasket_search_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x34120102 (PT_BINARY). |
+| static readonly [PR_ISDN_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_isdn_number/) | Содержит номер телефона Integrated Services Digital Network (ISDN) почтового пользователя. Каноническое имя: PidTagIsdnNumber. Тег свойства: 0x3A2D001E (PT_STRING8). |
+| static readonly [PR_ISDN_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_a/) | ANSI-форма [`PR_ISDN_NUMBER`](./pr_isdn_number/). Тег свойства: 0x3A2D001E (PT_STRING8). |
+| static readonly [PR_ISDN_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_isdn_number_w/) | Unicode-форма [`PR_ISDN_NUMBER`](./pr_isdn_number/). Тег свойства: 0x3A2D001F (PT_UNICODE). |
+| static readonly [PR_IS_NEWSGROUP](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6697000B (PT_BOOLEAN). |
+| static readonly [PR_IS_NEWSGROUP_ANCHOR](../../aspose.email.mapi/mapipropertytag/pr_is_newsgroup_anchor/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6696000B (PT_BOOLEAN). |
+| static readonly [PR_KEYWORD](../../aspose.email.mapi/mapipropertytag/pr_keyword/) | Содержит ключевое слово, которое идентифицирует почтового пользователя для системного администратора почтового пользователя. Каноническое имя: PidTagKeyword. Тег свойства: 0x3A0B001E (PT_STRING8). |
+| static readonly [PR_KEYWORD_A](../../aspose.email.mapi/mapipropertytag/pr_keyword_a/) | ANSI-форма [`PR_KEYWORD`](./pr_keyword/). Тег свойства: 0x3A0B001E (PT_STRING8). |
+| static readonly [PR_KEYWORD_W](../../aspose.email.mapi/mapipropertytag/pr_keyword_w/) | Unicode-форма [`PR_KEYWORD`](./pr_keyword/). Тег свойства: 0x3A0B001F (PT_UNICODE). |
+| static readonly [PR_LANGUAGE](../../aspose.email.mapi/mapipropertytag/pr_language/) | Содержит значение, указывающее язык, на котором пользователь пишет сообщения. Каноническое имя: PidTagLanguage. Тег свойства: 0x3A0C001E (PT_STRING8). |
+| static readonly [PR_LANGUAGES](../../aspose.email.mapi/mapipropertytag/pr_languages/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x002F001E (PT_STRING8). |
+| static readonly [PR_LANGUAGES_A](../../aspose.email.mapi/mapipropertytag/pr_languages_a/) | ANSI-версия [`PR_LANGUAGES`](./pr_languages/). Тег свойства: 0x002F001E (PT_STRING8). |
+| static readonly [PR_LANGUAGES_W](../../aspose.email.mapi/mapipropertytag/pr_languages_w/) | Unicode-версия [`PR_LANGUAGES`](./pr_languages/). Тег свойства: 0x002F001F (PT_UNICODE). |
+| static readonly [PR_LANGUAGE_A](../../aspose.email.mapi/mapipropertytag/pr_language_a/) | ANSI-версия [`PR_LANGUAGE`](./pr_language/). Тег свойства: 0x3A0C001E (PT_STRING8). |
+| static readonly [PR_LANGUAGE_W](../../aspose.email.mapi/mapipropertytag/pr_language_w/) | Unicode-версия [`PR_LANGUAGE`](./pr_language/). Тег свойства: 0x3A0C001F (PT_UNICODE). |
+| static readonly [PR_LAST_ACCESS_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_access_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A90040 (PT_SYSTIME). |
+| static readonly [PR_LAST_FULL_BACKUP](../../aspose.email.mapi/mapipropertytag/pr_last_full_backup/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66850040 (PT_SYSTIME). |
+| static readonly [PR_LAST_LOGOFF_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logoff_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A30040 (PT_SYSTIME). |
+| static readonly [PR_LAST_LOGON_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_logon_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A20040 (PT_SYSTIME). |
+| static readonly [PR_LAST_MODIFICATION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_modification_time/) | Содержит время последнего изменения объекта в UTC. Каноническое имя: PidTagLastModificationTime. Тег свойства: 0x30080040 (PT_SYSTIME). |
+| static readonly [PR_LAST_MODIFIER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_entryid/) | Указывает EntryID адресной книги последнего пользователя, изменившего содержимое сообщения. Каноническое имя: PidTagLastModifierEntryId. Тег свойства: 0x3FFB0102 (PT_BINARY). |
+| static readonly [PR_LAST_MODIFIER_NAME](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name/) | Содержит имя последнего почтового пользователя, изменившего объект Message. Каноническое имя: PidTagLastModifierName. Тег свойства: 0x3FFA001E (PT_STRING8). |
+| static readonly [PR_LAST_MODIFIER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_a/) | ANSI-версия [`PR_LAST_MODIFIER_NAME`](./pr_last_modifier_name/). Тег свойства: 0x3FFA001E (PT_STRING8). |
+| static readonly [PR_LAST_MODIFIER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_last_modifier_name_w/) | Unicode-версия [`PR_LAST_MODIFIER_NAME`](./pr_last_modifier_name/). Тег свойства: 0x3FFA001F (PT_UNICODE). |
+| static readonly [PR_LAST_VERB_EXECUTED](../../aspose.email.mapi/mapipropertytag/pr_last_verb_executed/) | Указывает последний глагол, выполненный для связанного элемента сообщения |
+| static readonly [PR_LAST_VERB_EXECUTION_TIME](../../aspose.email.mapi/mapipropertytag/pr_last_verb_execution_time/) | Содержит время выполнения последнего глагола. |
+| static readonly [PR_LATEST_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_latest_delivery_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00190040 (PT_SYSTIME). |
+| static readonly [PR_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_locale_id/) | Содержит LocaleID объекта входа в систему. Каноническое имя: PidTagLocaleId. Тег свойства: 0x66A10003 (PT_LONG). |
+| static readonly [PR_LOCALITY](../../aspose.email.mapi/mapipropertytag/pr_locality/) | Содержит название местности пользователя почты, например, город или поселок. Каноническое имя: PidTagLocality. Тег свойства: 0x3A27001E (PT_STRING8). |
+| static readonly [PR_LOCALITY_A](../../aspose.email.mapi/mapipropertytag/pr_locality_a/) | ANSI-версия [`PR_LOCALITY`](./pr_locality/). Тег свойства: 0x3A27001E (PT_STRING8). |
+| static readonly [PR_LOCALITY_W](../../aspose.email.mapi/mapipropertytag/pr_locality_w/) | Unicode-версия [`PR_LOCALITY`](./pr_locality/). Тег свойства: 0x3A27001F (PT_UNICODE). |
+| static readonly [PR_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_location/) | Содержит местоположение почтового пользователя. Каноническое имя: PidTagLocation. Тег свойства: 0x3A0D001E (PT_STRING8). |
+| static readonly [PR_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_location_a/) | ANSI-версия [`PR_LOCATION`](./pr_location/). Тег свойства: 0x3A0D001E (PT_STRING8). |
+| static readonly [PR_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_location_w/) | Unicode-версия [`PR_LOCATION`](./pr_location/). Тег свойства: 0x3A0D001F (PT_UNICODE). |
+| static readonly [PR_LONGTERM_ENTRYID_FROM_TABLE](../../aspose.email.mapi/mapipropertytag/pr_longterm_entryid_from_table/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66700102 (PT_BINARY). |
+| static readonly [PR_LTP_ROW_ID](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_id/) | ID строки LTP. |
+| static readonly [PR_LTP_ROW_VER](../../aspose.email.mapi/mapipropertytag/pr_ltp_row_ver/) | Версия строки LTP. |
+| static readonly [PR_MAILBOX_OWNER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_entryid/) | Содержит EntryID в глобальном списке адресов (GAL) владельца почтового ящика. Каноническое имя: PidTagMailboxOwnerEntryId. Тег свойства: 0x661B0102 (PT_BINARY). |
+| static readonly [PR_MAILBOX_OWNER_NAME](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name/) | Содержит отображаемое имя владельца почтового ящика. Каноническое имя: PidTagMailboxOwnerName. Тег свойства: 0x661C001E (PT_STRING8). |
+| static readonly [PR_MAILBOX_OWNER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_a/) | ANSI-версия [`PR_MAILBOX_OWNER_NAME`](./pr_mailbox_owner_name/). Тег свойства: 0x661C001E (PT_STRING8). |
+| static readonly [PR_MAILBOX_OWNER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mailbox_owner_name_w/) | Unicode-версия [`PR_MAILBOX_OWNER_NAME`](./pr_mailbox_owner_name/). Тег свойства: 0x661C001F (PT_UNICODE). |
+| static readonly [PR_MAIL_PERMISSION](../../aspose.email.mapi/mapipropertytag/pr_mail_permission/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A0E000B (PT_BOOLEAN). |
+| static readonly [PR_MANAGER_NAME](../../aspose.email.mapi/mapipropertytag/pr_manager_name/) | Содержит имя руководителя почтового пользователя. Каноническое имя: PidTagManagerName. Тег свойства: 0x3A4E001E (PT_STRING8). |
+| static readonly [PR_MANAGER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_manager_name_a/) | ANSI-версия [`PR_MANAGER_NAME`](./pr_manager_name/). Тег свойства: 0x3A4E001E (PT_STRING8). |
+| static readonly [PR_MANAGER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_manager_name_w/) | Unicode-версия [`PR_MANAGER_NAME`](./pr_manager_name/). Тег свойства: 0x3A4E001F (PT_UNICODE). |
+| static readonly [PR_MAPPING_SIGNATURE](../../aspose.email.mapi/mapipropertytag/pr_mapping_signature/) | 16-байтовая константа, присутствующая во всех объектах адресной книги, но отсутствующая в объектах автономной адресной книги. Каноническое имя: PidTagMappingSignature. Тег свойства: 0x0FF80102 (PT_BINARY). |
+| static readonly [PR_MDB_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_mdb_provider/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x34140102 (PT_BINARY). |
+| static readonly [PR_MEMBER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_member_entryid/) | Содержит информацию для иденфикации многих различных типов объектов сообщений. Каноническое имя: PidTagEntryId. Тег свойства: 0x0FFF0102 (PT_BINARY). |
+| static readonly [PR_MEMBER_ID](../../aspose.email.mapi/mapipropertytag/pr_member_id/) | Содержит уникальный идентификатор, который сервер обмена сообщениями генерирует для каждого пользователя. Каноническое имя: PidTagMemberId. Тег свойства: 0x66710014 (PT_LONGLONG). |
+| static readonly [PR_MEMBER_NAME](../../aspose.email.mapi/mapipropertytag/pr_member_name/) | Содержит читаемое пользователем имя пользователя. Каноническое имя: PidTagMemberName. Тег свойства: 0x6672001E (PT_STRING8). |
+| static readonly [PR_MEMBER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_member_name_a/) | ANSI-версия [`PR_MEMBER_NAME`](./pr_member_name/). Тег свойства: 0x6672001E (PT_STRING8). |
+| static readonly [PR_MEMBER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_member_name_w/) | Unicode-версия [`PR_MEMBER_NAME`](./pr_member_name/). Тег свойства: 0x6672001F (PT_UNICODE). |
+| static readonly [PR_MEMBER_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_member_rights/) | Содержит права доступа для указанного пользователя. Каноническое имя: PidTagMemberRights. Тег свойства: 0x66730003 (PT_LONG). |
+| static readonly [PR_MESSAGE_ATTACHMENTS](../../aspose.email.mapi/mapipropertytag/pr_message_attachments/) | Определяет все вложения текущего сообщения. Каноническое имя: PidTagMessageAttachments. Тег свойства: 0x0E13000D (PT_OBJECT). |
+| static readonly [PR_MESSAGE_CC_ME](../../aspose.email.mapi/mapipropertytag/pr_message_cc_me/) | Каноническое имя: PidTagMessageCcMe. Тег свойства: 0x0058000B (PT_BOOLEAN). |
+| static readonly [PR_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_message_class/) | Обозначает конкретный тип объекта Message. Каноническое имя: PidTagMessageClass. Тег свойства: 0x001A001E (PT_STRING8). |
+| static readonly [PR_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_message_class_a/) | ANSI-версия [`PR_MESSAGE_CLASS`](./pr_message_class/). Тег свойства: 0x001A001E (PT_STRING8). |
+| static readonly [PR_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_message_class_w/) | Unicode-версия [`PR_MESSAGE_CLASS`](./pr_message_class/). Тег свойства: 0x001A001F (PT_UNICODE). |
+| static readonly [PR_MESSAGE_CODEPAGE](../../aspose.email.mapi/mapipropertytag/pr_message_codepage/) | Указывает кодовую страницу, используемую для кодирования строковых свойств без Unicode в этом объекте Message. Каноническое имя: PidTagMessageCodepage. Тег свойства: 0x3FFD0003 (PT_LONG). |
+| static readonly [PR_MESSAGE_DELIVERY_ID](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_id/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x001B0102 (PT_BINARY). |
+| static readonly [PR_MESSAGE_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_delivery_time/) | Указывает время (в UTC), когда сервер получил сообщение. Каноническое имя: PidTagMessageDeliveryTime. Тег свойства: 0x0E060040 (PT_SYSTIME). |
+| static readonly [PR_MESSAGE_DOWNLOAD_TIME](../../aspose.email.mapi/mapipropertytag/pr_message_download_time/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E180003 (PT_LONG). |
+| static readonly [PR_MESSAGE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_message_flags/) | Указывает статус объекта Message. Каноническое имя: PidTagMessageFlags. Тег свойства: 0x0E070003 (PT_LONG). |
+| static readonly [PR_MESSAGE_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_message_locale_id/) | Содержит идентификатор локали Windows конечного пользователя, создавшего это сообщение. Каноническое имя: PidTagMessageLocaleId. Тег свойства: 0x3FF10003 (PT_LONG). |
+| static readonly [PR_MESSAGE_PROCESSED](../../aspose.email.mapi/mapipropertytag/pr_message_processed/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65E8000B (PT_BOOLEAN). |
+| static readonly [PR_MESSAGE_RECIPIENTS](../../aspose.email.mapi/mapipropertytag/pr_message_recipients/) | Определяет всех получателей текущего сообщения. Каноническое имя: PidTagMessageRecipients. Тег свойства: 0x0E12000D (PT_OBJECT). |
+| static readonly [PR_MESSAGE_RECIP_ME](../../aspose.email.mapi/mapipropertytag/pr_message_recip_me/) | Указывает, что владелец получающего почтового ящика является основным получателем или получателем копии (Cc) этого электронного сообщения. Каноническое имя: PidTagMessageRecipientMe. Тег свойства: 0x0059000B (PT_BOOLEAN). |
+| static readonly [PR_MESSAGE_SECURITY_LABEL](../../aspose.email.mapi/mapipropertytag/pr_message_security_label/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x001E0102 (PT_BINARY). |
+| static readonly [PR_MESSAGE_SITE_NAME](../../aspose.email.mapi/mapipropertytag/pr_message_site_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65E7001E (PT_STRING8). |
+| static readonly [PR_MESSAGE_SITE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_a/) | ANSI-версия [`PR_MESSAGE_SITE_NAME`](./pr_message_site_name/). Тег свойства: 0x65E7001E (PT_STRING8). |
+| static readonly [PR_MESSAGE_SITE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_message_site_name_w/) | Unicode-версия [`PR_MESSAGE_SITE_NAME`](./pr_message_site_name/). Тег свойства: 0x65E7001F (PT_UNICODE). |
+| static readonly [PR_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_message_size/) | Содержит размер в байтах, занимаемый объектом Message на сервере. Каноническое имя: PidTagMessageSize. Тег свойства: 0x0E080003 (PT_LONG). |
+| static readonly [PR_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_message_size_extended/) | Указывает 64-битную версию свойства PidTagMessageSize (раздел 2.787). Каноническое имя: PidTagMessageSizeExtended. Тег свойства: 0x0E080014 (PT_LONGLONG). |
+| static readonly [PR_MESSAGE_SUBMISSION_ID](../../aspose.email.mapi/mapipropertytag/pr_message_submission_id/) | Содержит идентификатор сообщения, назначенный агентом передачи сообщений. Каноническое имя: PidTagMessageSubmissionId. Тег свойства: 0x00470102 (PT_BINARY). |
+| static readonly [PR_MESSAGE_TOKEN](../../aspose.email.mapi/mapipropertytag/pr_message_token/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C030102 (PT_BINARY). |
+| static readonly [PR_MESSAGE_TO_ME](../../aspose.email.mapi/mapipropertytag/pr_message_to_me/) | Указывает, что владелец получающего почтового ящика является одним из основных получателей этого электронного сообщения. Каноническое имя: PidTagMessageToMe. Тег свойства: 0x0057000B (PT_BOOLEAN). |
+| static readonly [PR_MHS_COMMON_NAME](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name/) | Содержит общее имя пользователя обмена сообщениями для использования в заголовке сообщения. Каноническое имя: PidTagMessageHandlingSystemCommonName. Тег свойства: 0x3A0F001E (PT_STRING8). |
+| static readonly [PR_MHS_COMMON_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_a/) | ANSI-версия [`PR_MHS_COMMON_NAME`](./pr_mhs_common_name/). Тег свойства: 0x3A0F001E (PT_STRING8). |
+| static readonly [PR_MHS_COMMON_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_mhs_common_name_w/) | Unicode-версия [`PR_MHS_COMMON_NAME`](./pr_mhs_common_name/). Тег свойства: 0x3A0F001F (PT_UNICODE). |
+| static readonly [PR_MIDDLE_NAME](../../aspose.email.mapi/mapipropertytag/pr_middle_name/) | Указывает отчество(а) контакта. Каноническое имя: PidTagMiddleName. Тег свойства: 0x3A44001E (PT_STRING8). |
+| static readonly [PR_MIDDLE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_middle_name_a/) | ANSI-версия [`PR_MIDDLE_NAME`](./pr_middle_name/). Тег свойства: 0x3A44001E (PT_STRING8). |
+| static readonly [PR_MIDDLE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_middle_name_w/) | Unicode-версия [`PR_MIDDLE_NAME`](./pr_middle_name/). Тег свойства: 0x3A44001F (PT_UNICODE). |
+| static readonly [PR_MINI_ICON](../../aspose.email.mapi/mapipropertytag/pr_mini_icon/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0FFC0102 (PT_BINARY). |
+| static readonly [PR_MOBILE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number/) | Содержит сотовый телефонный номер пользователя почты. Каноническое имя: PidTagMobileTelephoneNumber. Тег свойства: 0x3A1C001E (PT_STRING8). |
+| static readonly [PR_MOBILE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_a/) | ANSI-версия [`PR_MOBILE_TELEPHONE_NUMBER`](./pr_mobile_telephone_number/). Тег свойства: 0x3A1C001E (PT_STRING8). |
+| static readonly [PR_MOBILE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_mobile_telephone_number_w/) | Unicode-версия [`PR_MOBILE_TELEPHONE_NUMBER`](./pr_mobile_telephone_number/). Тег свойства: 0x3A1C001F (PT_UNICODE). |
+| static readonly [PR_MODIFY_VERSION](../../aspose.email.mapi/mapipropertytag/pr_modify_version/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E1A0014 (PT_LONGLONG). |
+| static readonly [PR_MOVE_TO_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_folder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FF40102 (PT_BINARY). |
+| static readonly [PR_MOVE_TO_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_move_to_store_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FF30102 (PT_BINARY). |
+| static readonly [PR_MSG_BODY_ID](../../aspose.email.mapi/mapipropertytag/pr_msg_body_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FDD0003 (PT_LONG). |
+| static readonly [PR_MSG_STATUS](../../aspose.email.mapi/mapipropertytag/pr_msg_status/) | Указывает статус сообщения в таблице содержимого. Каноническое имя: PidTagMessageStatus. Тег свойства: 0x0E170003 (PT_LONG). |
+| static readonly [PR_MTS_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_id/) | Содержит идентификатор сообщения, назначенный агентом передачи сообщений. Каноническое имя: PidTagMessageSubmissionId. Тег свойства: 0x00470102 (PT_BINARY). |
+| static readonly [PR_MTS_REPORT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_report_id/) | Содержит идентификатор сообщения, назначенный агентом передачи сообщений. Каноническое имя: PidTagMessageSubmissionId. Тег свойства: 0x00470102 (PT_BINARY). |
+| static readonly [PR_MTS_SUBJECT_ID](../../aspose.email.mapi/mapipropertytag/pr_mts_subject_id/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66630102 (PT_BINARY). |
+| static readonly [PR_NDR_DIAG_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_diag_code/) | Содержит диагностический код уведомления о статусе доставки, как указано в [RFC3464]. Каноническое имя: PidTagNonDeliveryReportDiagCode. Тег свойства: 0x0C050003 (PT_LONG). |
+| static readonly [PR_NDR_REASON_CODE](../../aspose.email.mapi/mapipropertytag/pr_ndr_reason_code/) | Содержит целочисленное значение, указывающее причину сбоя доставки. Каноническое имя: PidTagNonDeliveryReportReasonCode. Тег свойства: 0x0C040003 (PT_LONG). |
+| static readonly [PR_NEWSFEED_INFO](../../aspose.email.mapi/mapipropertytag/pr_newsfeed_info/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A60102 (PT_BINARY). |
+| static readonly [PR_NEWSGROUP_COMPONENT](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A5001E (PT_STRING8). |
+| static readonly [PR_NEWSGROUP_COMPONENT_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_a/) | ANSI-версия [`PR_NEWSGROUP_COMPONENT`](./pr_newsgroup_component/). Тег свойства: 0x66A5001E (PT_STRING8). |
+| static readonly [PR_NEWSGROUP_COMPONENT_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_component_w/) | Unicode-версия [`PR_NEWSGROUP_COMPONENT`](./pr_newsgroup_component/). Тег свойства: 0x66A5001F (PT_UNICODE). |
+| static readonly [PR_NEWSGROUP_NAME](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E24001E (PT_STRING8). |
+| static readonly [PR_NEWSGROUP_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_a/) | ANSI-версия [`PR_NEWSGROUP_NAME`](./pr_newsgroup_name/). Тег свойства: 0x0E24001E (PT_STRING8). |
+| static readonly [PR_NEWSGROUP_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_name_w/) | Unicode-версия [`PR_NEWSGROUP_NAME`](./pr_newsgroup_name/). Тег свойства: 0x0E24001F (PT_UNICODE). |
+| static readonly [PR_NEWSGROUP_ROOT_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_newsgroup_root_folder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x668C0102 (PT_BINARY). |
+| static readonly [PR_NEW_SUBS_GET_AUTO_ADD](../../aspose.email.mapi/mapipropertytag/pr_new_subs_get_auto_add/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65E6000B (PT_BOOLEAN). |
+| static readonly [PR_NICKNAME](../../aspose.email.mapi/mapipropertytag/pr_nickname/) | Содержит псевдоним почтового пользователя. Каноническое имя: PidTagNickname. Тег свойства: 0x3A4F001E (PT_STRING8). |
+| static readonly [PR_NICKNAME_A](../../aspose.email.mapi/mapipropertytag/pr_nickname_a/) | ANSI-версия [`PR_NICKNAME`](./pr_nickname/). Тег свойства: 0x3A4F001E (PT_STRING8). |
+| static readonly [PR_NICKNAME_W](../../aspose.email.mapi/mapipropertytag/pr_nickname_w/) | Unicode-версия [`PR_NICKNAME`](./pr_nickname/). Тег свойства: 0x3A4F001F (PT_UNICODE). |
+| static readonly [PR_NNTP_ARTICLE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_article_folder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x668A0102 (PT_BINARY). |
+| static readonly [PR_NNTP_CONTROL_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_nntp_control_folder_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x668B0102 (PT_BINARY). |
+| static readonly [PR_NNTP_XREF](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1040001E (PT_STRING8). |
+| static readonly [PR_NNTP_XREF_A](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_a/) | ANSI-версия [`PR_NNTP_XREF`](./pr_nntp_xref/). Тег свойства: 0x1040001E (PT_STRING8). |
+| static readonly [PR_NNTP_XREF_W](../../aspose.email.mapi/mapipropertytag/pr_nntp_xref_w/) | Unicode-версия [`PR_NNTP_XREF`](./pr_nntp_xref/). Тег свойства: 0x1040001F (PT_UNICODE). |
+| static readonly [PR_NON_IPM_SUBTREE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_non_ipm_subtree_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66200102 (PT_BINARY). |
+| static readonly [PR_NON_RECEIPT_NOTIFICATION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_notification_requested/) | Указывает, отправляет ли клиент уведомление о непрочтении. Каноническое имя: PidTagNonReceiptNotificationRequested. Тег свойства: 0x0C06000B (PT_BOOLEAN). |
+| static readonly [PR_NON_RECEIPT_REASON](../../aspose.email.mapi/mapipropertytag/pr_non_receipt_reason/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x003E0003 (PT_LONG). |
+| static readonly [PR_NORMALIZED_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject/) | Содержит нормализованную тему сообщения. Каноническое имя: PidTagNormalizedSubject. Тег свойства: 0x0E1D001E (PT_STRING8). |
+| static readonly [PR_NORMALIZED_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_a/) | ANSI-версия [`PR_NORMALIZED_SUBJECT`](./pr_normalized_subject/). Тег свойства: 0x0E1D001E (PT_STRING8). |
+| static readonly [PR_NORMALIZED_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_normalized_subject_w/) | Unicode-версия [`PR_NORMALIZED_SUBJECT`](./pr_normalized_subject/). Тег свойства: 0x0E1D001F (PT_UNICODE). |
+| static readonly [PR_NORMAL_MESSAGE_SIZE](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B30003 (PT_LONG). |
+| static readonly [PR_NORMAL_MESSAGE_SIZE_EXTENDED](../../aspose.email.mapi/mapipropertytag/pr_normal_message_size_extended/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B30014 (PT_LONGLONG). |
+| static readonly [PR_NORMAL_MSG_W_ATTACH_COUNT](../../aspose.email.mapi/mapipropertytag/pr_normal_msg_w_attach_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66AD0003 (PT_LONG). |
+| static readonly [PR_NT_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A0001E (PT_STRING8). |
+| static readonly [PR_NT_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_a/) | ANSI-версия [`PR_NT_USER_NAME`](./pr_nt_user_name/). Тег свойства: 0x66A0001E (PT_STRING8). |
+| static readonly [PR_NT_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_nt_user_name_w/) | Unicode-версия [`PR_NT_USER_NAME`](./pr_nt_user_name/). Тег свойства: 0x66A0001F (PT_UNICODE). |
+| static readonly [PR_OBJECT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_object_type/) | Указывает тип объекта сервера. Каноническое имя: PidTagObjectType. Тег свойства: 0x0FFE0003 (PT_LONG). |
+| static readonly [PR_OBSOLETED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_obsoleted_ipms/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x001F0102 (PT_BINARY). |
+| static readonly [PR_OFFICE2_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number/) | Содержит вторичный телефонный номер в месте работы почтового пользователя. Каноническое имя: PidTagBusiness2TelephoneNumber. Тег свойства: 0x3A1B001E (PT_STRING8). |
+| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_a/) | ANSI-версия [`PR_OFFICE2_TELEPHONE_NUMBER`](./pr_office2_telephone_number/). Тег свойства: 0x3A1B001E (PT_STRING8). |
+| static readonly [PR_OFFICE2_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office2_telephone_number_w/) | Unicode-версия [`PR_OFFICE2_TELEPHONE_NUMBER`](./pr_office2_telephone_number/). Тег свойства: 0x3A1B001F (PT_UNICODE). |
+| static readonly [PR_OFFICE_LOCATION](../../aspose.email.mapi/mapipropertytag/pr_office_location/) | Содержит местоположение офиса почтового пользователя. Каноническое имя: PidTagOfficeLocation. Тег свойства: 0x3A19001E (PT_STRING8). |
+| static readonly [PR_OFFICE_LOCATION_A](../../aspose.email.mapi/mapipropertytag/pr_office_location_a/) | ANSI-версия [`PR_OFFICE_LOCATION`](./pr_office_location/). Тег свойства: 0x3A19001E (PT_STRING8). |
+| static readonly [PR_OFFICE_LOCATION_W](../../aspose.email.mapi/mapipropertytag/pr_office_location_w/) | Unicode-версия [`PR_OFFICE_LOCATION`](./pr_office_location/). Тег свойства: 0x3A19001F (PT_UNICODE). |
+| static readonly [PR_OFFICE_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number/) | Содержит основной номер телефона места работы пользователя. Каноническое имя: PidTagBusinessTelephoneNumber. Тег свойства: 0x3A08001E (PT_STRING8). |
+| static readonly [PR_OFFICE_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_a/) | ANSI-версия [`PR_OFFICE_TELEPHONE_NUMBER`](./pr_office_telephone_number/). Тег свойства: 0x3A08001E (PT_STRING8). |
+| static readonly [PR_OFFICE_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_office_telephone_number_w/) | Unicode-версия [`PR_OFFICE_TELEPHONE_NUMBER`](./pr_office_telephone_number/). Тег свойства: 0x3A08001F (PT_UNICODE). |
+| static readonly [PR_OFFLINE_ADDRBOOK_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_addrbook_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66230102 (PT_BINARY). |
+| static readonly [PR_OFFLINE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_offline_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x663D0003 (PT_LONG). |
+| static readonly [PR_OFFLINE_MESSAGE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_offline_message_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66270102 (PT_BINARY). |
+| static readonly [PR_OLDEST_DELETED_ON](../../aspose.email.mapi/mapipropertytag/pr_oldest_deleted_on/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66420040 (PT_SYSTIME). |
+| static readonly [PR_OOF_STATE](../../aspose.email.mapi/mapipropertytag/pr_oof_state/) | Указывает, находится ли пользователь в режиме отсутствия (OOF). Каноническое имя: PidTagOutOfOfficeState. Тег свойства: 0x661D000B (PT_BOOLEAN). |
+| static readonly [PR_ORGANIZATIONAL_ID_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number/) | Содержит идентификатор почтового пользователя, используемый в организации почтового пользователя. Каноническое имя: PidTagOrganizationalIdNumber. Тег свойства: 0x3A10001E (PT_STRING8). |
+| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_a/) | ANSI-версия [`PR_ORGANIZATIONAL_ID_NUMBER`](./pr_organizational_id_number/). Тег свойства: 0x3A10001E (PT_STRING8). |
+| static readonly [PR_ORGANIZATIONAL_ID_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_organizational_id_number_w/) | Unicode-версия [`PR_ORGANIZATIONAL_ID_NUMBER`](./pr_organizational_id_number/). Тег свойства: 0x3A10001F (PT_UNICODE). |
+| static readonly [PR_ORG_EMAIL_ADDR](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr/) | Тег свойства PR_ORG_EMAIL_ADDR MAPI. Тег свойства: 0x403E001E (PT_STRING8). |
+| static readonly [PR_ORG_EMAIL_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_a/) | ANSI-версия [`PR_ORG_EMAIL_ADDR`](./pr_org_email_addr/). Тег свойства: 0x403E001E (PT_STRING8). |
+| static readonly [PR_ORG_EMAIL_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_org_email_addr_w/) | Unicode-версия [`PR_ORG_EMAIL_ADDR`](./pr_org_email_addr/). Тег свойства: 0x403E001F (PT_UNICODE). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIPIENT_NAME](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recipient_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00200102 (PT_BINARY). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x007B001E (PT_STRING8). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_a/) | ANSI-версия [`PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE`](./pr_originally_intended_recip_addrtype/). Тег свойства: 0x007B001E (PT_STRING8). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_addrtype_w/) | Unicode-версия [`PR_ORIGINALLY_INTENDED_RECIP_ADDRTYPE`](./pr_originally_intended_recip_addrtype/). Тег свойства: 0x007B001F (PT_UNICODE). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x007C001E (PT_STRING8). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_a/) | ANSI-версия [`PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS`](./pr_originally_intended_recip_email_address/). Тег свойства: 0x007C001E (PT_STRING8). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_email_address_w/) | Unicode-версия [`PR_ORIGINALLY_INTENDED_RECIP_EMAIL_ADDRESS`](./pr_originally_intended_recip_email_address/). Тег свойства: 0x007C001F (PT_UNICODE). |
+| static readonly [PR_ORIGINALLY_INTENDED_RECIP_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originally_intended_recip_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10120102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0079001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_a/) | ANSI-версия [`PR_ORIGINAL_AUTHOR_ADDRTYPE`](./pr_original_author_addrtype/). Тег свойства: 0x0079001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_AUTHOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_addrtype_w/) | Unicode-версия [`PR_ORIGINAL_AUTHOR_ADDRTYPE`](./pr_original_author_addrtype/). Тег свойства: 0x0079001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x007A001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_a/) | ANSI-версия [`PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS`](./pr_original_author_email_address/). Тег свойства: 0x007A001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_email_address_w/) | Unicode-версия [`PR_ORIGINAL_AUTHOR_EMAIL_ADDRESS`](./pr_original_author_email_address/). Тег свойства: 0x007A001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_AUTHOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_author_entryid/) | Содержит структуру EntryID адресной книги ([MS-OXCDATA] раздел 2.2.5.2) и определяется в отчетных сообщениях для идентификации пользователя, отправившего оригинальное сообщение. Каноническое имя: PidTagOriginalAuthorEntryId. Тег свойства: 0x004C0102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_AUTHOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_author_name/) | Содержит отображаемое имя отправителя оригинального сообщения, на которое ссылается отчетное сообщение. Каноническое имя: PidTagOriginalAuthorName. Тег свойства: 0x004D001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_AUTHOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_a/) | ANSI-версия [`PR_ORIGINAL_AUTHOR_NAME`](./pr_original_author_name/). Тег свойства: 0x004D001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_AUTHOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_author_name_w/) | Unicode-версия [`PR_ORIGINAL_AUTHOR_NAME`](./pr_original_author_name/). Тег свойства: 0x004D001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_AUTHOR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_author_search_key/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00560102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_DELIVERY_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_delivery_time/) | Содержит время доставки в UTC из оригинального сообщения. Каноническое имя: PidTagOriginalDeliveryTime. Тег свойства: 0x00550040 (PT_SYSTIME). |
+| static readonly [PR_ORIGINAL_DISPLAY_BCC](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc/) | Содержит значение свойства PidTagDisplayBcc (раздел 2.665) из оригинального сообщения. Каноническое имя: PidTagOriginalDisplayBcc. Тег свойства: 0x0072001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_BCC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_a/) | ANSI‑форма [`PR_ORIGINAL_DISPLAY_BCC`](./pr_original_display_bcc/). Тег свойства: 0x0072001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_BCC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_bcc_w/) | Unicode‑форма [`PR_ORIGINAL_DISPLAY_BCC`](./pr_original_display_bcc/). Тег свойства: 0x0072001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_DISPLAY_CC](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc/) | Содержит значение свойства PidTagDisplayCc (раздел 2.666) из оригинального сообщения. Каноническое имя: PidTagOriginalDisplayCc. Тег свойства: 0x0073001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_CC_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_a/) | ANSI‑форма [`PR_ORIGINAL_DISPLAY_CC`](./pr_original_display_cc/). Тег свойства: 0x0073001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_CC_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_cc_w/) | Unicode‑форма [`PR_ORIGINAL_DISPLAY_CC`](./pr_original_display_cc/). Тег свойства: 0x0073001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_display_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A13001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_a/) | ANSI‑форма [`PR_ORIGINAL_DISPLAY_NAME`](./pr_original_display_name/). Тег свойства: 0x3A13001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_name_w/) | Unicode‑форма [`PR_ORIGINAL_DISPLAY_NAME`](./pr_original_display_name/). Тег свойства: 0x3A13001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_DISPLAY_TO](../../aspose.email.mapi/mapipropertytag/pr_original_display_to/) | Содержит значение свойства PidTagDisplayTo (раздел 2.669) из оригинального сообщения. Каноническое имя: PidTagOriginalDisplayTo. Тег свойства: 0x0074001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_TO_A](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_a/) | ANSI‑форма [`PR_ORIGINAL_DISPLAY_TO`](./pr_original_display_to/). Тег свойства: 0x0074001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_DISPLAY_TO_W](../../aspose.email.mapi/mapipropertytag/pr_original_display_to_w/) | Unicode‑форма [`PR_ORIGINAL_DISPLAY_TO`](./pr_original_display_to/). Тег свойства: 0x0074001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_EITS](../../aspose.email.mapi/mapipropertytag/pr_original_eits/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00210102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_entryid/) | Содержит оригинальный EntryID объекта. Каноническое имя: PidTagOriginalEntryId. Тег свойства: 0x3A120102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_search_key/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3A140102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype/) | Содержит значение свойства PidTagSenderAddressType оригинального отправителя сообщения (раздел 2.991). Каноническое имя: PidTagOriginalSenderAddressType. Тег свойства: 0x0066001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_a/) | ANSI‑форма [`PR_ORIGINAL_SENDER_ADDRTYPE`](./pr_original_sender_addrtype/). Тег свойства: 0x0066001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_addrtype_w/) | Unicode‑форма [`PR_ORIGINAL_SENDER_ADDRTYPE`](./pr_original_sender_addrtype/). Тег свойства: 0x0066001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address/) | Содержит значение свойства PidTagSenderEmailAddress оригинального отправителя сообщения (раздел 2.992). Каноническое имя: PidTagOriginalSenderEmailAddress. Тег свойства: 0x0067001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_a/) | ANSI‑форма [`PR_ORIGINAL_SENDER_EMAIL_ADDRESS`](./pr_original_sender_email_address/). Тег свойства: 0x0067001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_email_address_w/) | Unicode‑форма [`PR_ORIGINAL_SENDER_EMAIL_ADDRESS`](./pr_original_sender_email_address/). Тег свойства: 0x0067001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sender_entryid/) | Содержит EntryID адресной книги, установленный в сообщениях отчёта о доставке. Каноническое имя: PidTagOriginalSenderEntryId. Тег свойства: 0x005B0102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name/) | Содержит значение свойства PidTagSenderName оригинального отправителя сообщения (раздел 2.995) и устанавливается в сообщениях отчёта о доставке. Каноническое имя: PidTagOriginalSenderName. Тег свойства: 0x005A001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_a/) | ANSI‑форма [`PR_ORIGINAL_SENDER_NAME`](./pr_original_sender_name/). Тег свойства: 0x005A001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sender_name_w/) | Unicode-форма [`PR_ORIGINAL_SENDER_NAME`](./pr_original_sender_name/). Тег свойства: 0x005A001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sender_search_key/) | Содержит ключ поиска в адресной книге, установленный в оригинальном электронном сообщении. Каноническое имя: PidTagOriginalSenderSearchKey. Тег свойства: 0x005C0102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_original_sensitivity/) | Содержит значение чувствительности оригинального электронного сообщения. Каноническое имя: PidTagOriginalSensitivity. Тег свойства: 0x002E0003 (PT_LONG). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype/) | Содержит тип адреса конечного пользователя, представляемого отправителем оригинального электронного сообщения. Каноническое имя: PidTagOriginalSentRepresentingAddressType. Тег свойства: 0x0068001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_a/) | ANSI-форма [`PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE`](./pr_original_sent_representing_addrtype/). Тег свойства: 0x0068001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_addrtype_w/) | Unicode-форма [`PR_ORIGINAL_SENT_REPRESENTING_ADDRTYPE`](./pr_original_sent_representing_addrtype/). Тег свойства: 0x0068001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address/) | Содержит адрес электронной почты конечного пользователя, представляемого отправителем оригинального электронного сообщения. Каноническое имя: PidTagOriginalSentRepresentingEmailAddress. Тег свойства: 0x0069001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_a/) | ANSI-форма [`PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_original_sent_representing_email_address/). Тег свойства: 0x0069001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_email_address_w/) | Unicode-форма [`PR_ORIGINAL_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_original_sent_representing_email_address/). Тег свойства: 0x0069001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_entryid/) | Определяет EntryID адресной книги, содержащий идентификатор записи конечного пользователя, представляемого отправителем оригинального сообщения. Каноническое имя: PidTagOriginalSentRepresentingEntryId. Тег свойства: 0x005E0102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name/) | Содержит отображаемое имя конечного пользователя, представляемого отправителем оригинального электронного сообщения. Каноническое имя: PidTagOriginalSentRepresentingName. Тег свойства: 0x005D001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_a/) | ANSI-форма [`PR_ORIGINAL_SENT_REPRESENTING_NAME`](./pr_original_sent_representing_name/). Тег свойства: 0x005D001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_name_w/) | Unicode-форма [`PR_ORIGINAL_SENT_REPRESENTING_NAME`](./pr_original_sent_representing_name/). Тег свойства: 0x005D001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_original_sent_representing_search_key/) | Определяет ключ поиска в адресной книге, содержащий SearchKey конечного пользователя, представляемого отправителем оригинального сообщения. Каноническое имя: PidTagOriginalSentRepresentingSearchKey. Тег свойства: 0x005F0102 (PT_BINARY). |
+| static readonly [PR_ORIGINAL_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_original_subject/) | Указывает тему оригинального сообщения. Каноническое имя: PidTagOriginalSubject. Тег свойства: 0x0049001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_original_subject_a/) | ANSI-форма [`PR_ORIGINAL_SUBJECT`](./pr_original_subject/). Тег свойства: 0x0049001E (PT_STRING8). |
+| static readonly [PR_ORIGINAL_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_original_subject_w/) | Unicode-форма [`PR_ORIGINAL_SUBJECT`](./pr_original_subject/). Тег свойства: 0x0049001F (PT_UNICODE). |
+| static readonly [PR_ORIGINAL_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_original_submit_time/) | Указывает дату и время отправки оригинального электронного сообщения в формате UTC. Каноническое имя: PidTagOriginalSubmitTime. Тег свойства: 0x004E0040 (PT_SYSTIME). |
+| static readonly [PR_ORIGINATING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originating_mta_certificate/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E250102 (PT_BINARY). |
+| static readonly [PR_ORIGINATOR_ADDR](../../aspose.email.mapi/mapipropertytag/pr_originator_addr/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x665C001E (PT_STRING8). |
+| static readonly [PR_ORIGINATOR_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x665D001E (PT_STRING8). |
+| static readonly [PR_ORIGINATOR_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_a/) | ANSI-форма [`PR_ORIGINATOR_ADDRTYPE`](./pr_originator_addrtype/). Тег свойства: 0x665D001E (PT_STRING8). |
+| static readonly [PR_ORIGINATOR_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addrtype_w/) | Unicode-форма [`PR_ORIGINATOR_ADDRTYPE`](./pr_originator_addrtype/). Тег свойства: 0x665D001F (PT_UNICODE). |
+| static readonly [PR_ORIGINATOR_ADDR_A](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_a/) | ANSI-форма [`PR_ORIGINATOR_ADDR`](./pr_originator_addr/). Тег свойства: 0x665C001E (PT_STRING8). |
+| static readonly [PR_ORIGINATOR_ADDR_W](../../aspose.email.mapi/mapipropertytag/pr_originator_addr_w/) | Unicode-форма [`PR_ORIGINATOR_ADDR`](./pr_originator_addr/). Тег свойства: 0x665C001F (PT_UNICODE). |
+| static readonly [PR_ORIGINATOR_AND_DL_EXPANSION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_originator_and_dl_expansion_history/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10020102 (PT_BINARY). |
+| static readonly [PR_ORIGINATOR_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_originator_certificate/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00220102 (PT_BINARY). |
+| static readonly [PR_ORIGINATOR_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_delivery_report_requested/) | Указывает, запрашивает ли отправитель сообщения электронного письма подтверждение доставки от системы обмена сообщениями. Каноническое имя: PidTagOriginatorDeliveryReportRequested. Тег свойства: 0x0023000B (PT_BOOLEAN). |
+| static readonly [PR_ORIGINATOR_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_originator_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x665E0102 (PT_BINARY). |
+| static readonly [PR_ORIGINATOR_NAME](../../aspose.email.mapi/mapipropertytag/pr_originator_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x665B001E (PT_STRING8). |
+| static readonly [PR_ORIGINATOR_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_originator_name_a/) | ANSI-версия [`PR_ORIGINATOR_NAME`](./pr_originator_name/). Тег свойства: 0x665B001E (PT_STRING8). |
+| static readonly [PR_ORIGINATOR_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_originator_name_w/) | Unicode-версия [`PR_ORIGINATOR_NAME`](./pr_originator_name/). Тег свойства: 0x665B001F (PT_UNICODE). |
+| static readonly [PR_ORIGINATOR_NON_DELIVERY_REPORT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_originator_non_delivery_report_requested/) | Указывает, запрашивает ли отправитель сообщения электронного письма подавление уведомлений о недоставке. Каноническое имя: PidTagOriginatorNonDeliveryReportRequested. Тег свойства: 0x0C08000B (PT_BOOLEAN). |
+| static readonly [PR_ORIGINATOR_REQUESTED_ALTERNATE_RECIPIENT](../../aspose.email.mapi/mapipropertytag/pr_originator_requested_alternate_recipient/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C090102 (PT_BINARY). |
+| static readonly [PR_ORIGINATOR_RETURN_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_originator_return_address/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00240102 (PT_BINARY). |
+| static readonly [PR_ORIGIN_CHECK](../../aspose.email.mapi/mapipropertytag/pr_origin_check/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00270102 (PT_BINARY). |
+| static readonly [PR_ORIG_MESSAGE_CLASS](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class/) | Обозначает свойство PidTagMessageClass ([MS-OXCMSG] раздел 2.2.1.3) из исходного сообщения. Каноническое имя: PidTagOriginalMessageClass. Тег свойства: 0x004B001E (PT_STRING8). |
+| static readonly [PR_ORIG_MESSAGE_CLASS_A](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_a/) | ANSI-версия [`PR_ORIG_MESSAGE_CLASS`](./pr_orig_message_class/). Тег свойства: 0x004B001E (PT_STRING8). |
+| static readonly [PR_ORIG_MESSAGE_CLASS_W](../../aspose.email.mapi/mapipropertytag/pr_orig_message_class_w/) | Unicode-версия [`PR_ORIG_MESSAGE_CLASS`](./pr_orig_message_class/). Тег свойства: 0x004B001F (PT_UNICODE). |
+| static readonly [PR_OST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_ost_encryption/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x67020003 (PT_LONG). |
+| static readonly [PR_OTHER_ADDRESS_CITY](../../aspose.email.mapi/mapipropertytag/pr_other_address_city/) | Содержит название другого местоположения пользователя почты, например города или поселка. Каноническое имя: PidTagOtherAddressCity. Тег свойства: 0x3A5F001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_CITY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_a/) | ANSI-версия [`PR_OTHER_ADDRESS_CITY`](./pr_other_address_city/). Тег свойства: 0x3A5F001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_CITY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_city_w/) | Unicode-версия [`PR_OTHER_ADDRESS_CITY`](./pr_other_address_city/). Тег свойства: 0x3A5F001F (PT_UNICODE). |
+| static readonly [PR_OTHER_ADDRESS_COUNTRY](../../aspose.email.mapi/mapipropertytag/pr_other_address_country/) | Содержит название другой страны/региона пользователя почты. Каноническое имя: PidTagOtherAddressCountry. Тег свойства: 0x3A60001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_COUNTRY_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_a/) | ANSI-версия [`PR_OTHER_ADDRESS_COUNTRY`](./pr_other_address_country/). Тег свойства: 0x3A60001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_COUNTRY_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_country_w/) | Unicode-версия [`PR_OTHER_ADDRESS_COUNTRY`](./pr_other_address_country/). Тег свойства: 0x3A60001F (PT_UNICODE). |
+| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code/) | Содержит почтовый индекс другого почтового адреса пользователя почты. Каноническое имя: PidTagOtherAddressPostalCode. Тег свойства: 0x3A61001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_a/) | ANSI-версия [`PR_OTHER_ADDRESS_POSTAL_CODE`](./pr_other_address_postal_code/). Тег свойства: 0x3A61001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_postal_code_w/) | Unicode-версия [`PR_OTHER_ADDRESS_POSTAL_CODE`](./pr_other_address_postal_code/). Тег свойства: 0x3A61001F (PT_UNICODE). |
+| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box/) | Содержит номер или идентификатор другого почтового ящика пользователя почты. Каноническое имя: PidTagOtherAddressPostOfficeBox. Тег свойства: 0x3A64001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_a/) | ANSI-форма [`PR_OTHER_ADDRESS_POST_OFFICE_BOX`](./pr_other_address_post_office_box/). Тег свойства: 0x3A64001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_post_office_box_w/) | Unicode-форма [`PR_OTHER_ADDRESS_POST_OFFICE_BOX`](./pr_other_address_post_office_box/). Тег свойства: 0x3A64001F (PT_UNICODE). |
+| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province/) | Содержит название другого штата или провинции пользователя почты. Каноническое имя: PidTagOtherAddressStateOrProvince. Тег свойства: 0x3A62001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_a/) | ANSI-форма [`PR_OTHER_ADDRESS_STATE_OR_PROVINCE`](./pr_other_address_state_or_province/). Тег свойства: 0x3A62001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_state_or_province_w/) | Unicode-форма [`PR_OTHER_ADDRESS_STATE_OR_PROVINCE`](./pr_other_address_state_or_province/). Тег свойства: 0x3A62001F (PT_UNICODE). |
+| static readonly [PR_OTHER_ADDRESS_STREET](../../aspose.email.mapi/mapipropertytag/pr_other_address_street/) | Содержит другой уличный адрес пользователя почты. Каноническое имя: PidTagOtherAddressStreet. Тег свойства: 0x3A63001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_STREET_A](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_a/) | ANSI-форма [`PR_OTHER_ADDRESS_STREET`](./pr_other_address_street/). Тег свойства: 0x3A63001E (PT_STRING8). |
+| static readonly [PR_OTHER_ADDRESS_STREET_W](../../aspose.email.mapi/mapipropertytag/pr_other_address_street_w/) | Unicode-форма [`PR_OTHER_ADDRESS_STREET`](./pr_other_address_street/). Тег свойства: 0x3A63001F (PT_UNICODE). |
+| static readonly [PR_OTHER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number/) | Содержит альтернативный телефонный номер пользователя почты. Каноническое имя: PidTagOtherTelephoneNumber. Тег свойства: 0x3A1F001E (PT_STRING8). |
+| static readonly [PR_OTHER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_a/) | ANSI-форма [`PR_OTHER_TELEPHONE_NUMBER`](./pr_other_telephone_number/). Тег свойства: 0x3A1F001E (PT_STRING8). |
+| static readonly [PR_OTHER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_other_telephone_number_w/) | Unicode-форма [`PR_OTHER_TELEPHONE_NUMBER`](./pr_other_telephone_number/). Тег свойства: 0x3A1F001F (PT_UNICODE). |
+| static readonly [PR_OUTBOUND_NEWSFEED_DN](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x668E001E (PT_STRING8). |
+| static readonly [PR_OUTBOUND_NEWSFEED_DN_A](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_a/) | ANSI-форма [`PR_OUTBOUND_NEWSFEED_DN`](./pr_outbound_newsfeed_dn/). Тег свойства: 0x668E001E (PT_STRING8). |
+| static readonly [PR_OUTBOUND_NEWSFEED_DN_W](../../aspose.email.mapi/mapipropertytag/pr_outbound_newsfeed_dn_w/) | Unicode-форма [`PR_OUTBOUND_NEWSFEED_DN`](./pr_outbound_newsfeed_dn/). Тег свойства: 0x668E001F (PT_UNICODE). |
+| static readonly [PR_OVERALL_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_age_limit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66990003 (PT_LONG). |
+| static readonly [PR_OVERALL_MSG_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_overall_msg_age_limit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66930003 (PT_LONG). |
+| static readonly [PR_OWA_URL](../../aspose.email.mapi/mapipropertytag/pr_owa_url/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10F1001E (PT_STRING8). |
+| static readonly [PR_OWA_URL_A](../../aspose.email.mapi/mapipropertytag/pr_owa_url_a/) | ANSI-форма [`PR_OWA_URL`](./pr_owa_url/). Тег свойства: 0x10F1001E (PT_STRING8). |
+| static readonly [PR_OWA_URL_W](../../aspose.email.mapi/mapipropertytag/pr_owa_url_w/) | Unicode-форма [`PR_OWA_URL`](./pr_owa_url/). Тег свойства: 0x10F1001F (PT_UNICODE). |
+| static readonly [PR_OWNER_APPT_ID](../../aspose.email.mapi/mapipropertytag/pr_owner_appt_id/) | Указывает квазиповторяющееся значение среди всех объектов календаря в почтовом ящике пользователя. Каноническое имя: PidTagOwnerAppointmentId. Тег свойства: 0x00620003 (PT_LONG). |
+| static readonly [PR_OWNER_COUNT](../../aspose.email.mapi/mapipropertytag/pr_owner_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B60003 (PT_LONG). |
+| static readonly [PR_OWN_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_own_store_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E060102 (PT_BINARY). |
+| static readonly [PR_P1_CONTENT](../../aspose.email.mapi/mapipropertytag/pr_p1_content/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x11000102 (PT_BINARY). |
+| static readonly [PR_P1_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_p1_content_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x11010102 (PT_BINARY). |
+| static readonly [PR_PAGER_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number/) | Содержит номер телефона пейджера пользователя почты. Каноническое имя: PidTagPagerTelephoneNumber. Тег свойства: 0x3A21001E (PT_STRING8). |
+| static readonly [PR_PAGER_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_a/) | ANSI-форма [`PR_PAGER_TELEPHONE_NUMBER`](./pr_pager_telephone_number/). Тег свойства: 0x3A21001E (PT_STRING8). |
+| static readonly [PR_PAGER_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_pager_telephone_number_w/) | Unicode-форма [`PR_PAGER_TELEPHONE_NUMBER`](./pr_pager_telephone_number/). Тег свойства: 0x3A21001F (PT_UNICODE). |
+| static readonly [PR_PARENT_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_parent_display/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E05001E (PT_STRING8). |
+| static readonly [PR_PARENT_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_parent_display_a/) | ANSI-форма [`PR_PARENT_DISPLAY`](./pr_parent_display/). Тег свойства: 0x0E05001E (PT_STRING8). |
+| static readonly [PR_PARENT_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_parent_display_w/) | Unicode-форма [`PR_PARENT_DISPLAY`](./pr_parent_display/). Тег свойства: 0x0E05001F (PT_UNICODE). |
+| static readonly [PR_PARENT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_parent_entryid/) | Содержит EntryID папки, в которой находятся сообщения или подпапки. Каноническое имя: PidTagParentEntryId. Тег свойства: 0x0E090102 (PT_BINARY). |
+| static readonly [PR_PARENT_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_key/) | Содержит ключ поиска, используемый для корреляции оригинального сообщения и отчетов о оригинальном сообщении. Каноническое имя: PidTagParentKey. Тег свойства: 0x00250102 (PT_BINARY). |
+| static readonly [PR_PARENT_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_parent_source_key/) | Содержит значение в папке, которое содержит свойство PidTagSourceKey (раздел 2.1012) родительской папки. Каноническое имя: PidTagParentSourceKey. Тег свойства: 0x65E10102 (PT_BINARY). |
+| static readonly [PR_PERSONAL_HOME_PAGE](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page/) | Содержит URL личной домашней страницы пользователя почты. Каноническое имя: PidTagPersonalHomePage. Тег свойства: 0x3A50001E (PT_STRING8). |
+| static readonly [PR_PERSONAL_HOME_PAGE_A](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_a/) | ANSI-форма [`PR_PERSONAL_HOME_PAGE`](./pr_personal_home_page/). Тег свойства: 0x3A50001E (PT_STRING8). |
+| static readonly [PR_PERSONAL_HOME_PAGE_W](../../aspose.email.mapi/mapipropertytag/pr_personal_home_page_w/) | Unicode-форма [`PR_PERSONAL_HOME_PAGE`](./pr_personal_home_page/). Тег свойства: 0x3A50001F (PT_UNICODE). |
+| static readonly [PR_PHYSICAL_DELIVERY_BUREAU_FAX_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_bureau_fax_delivery/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C0A000B (PT_BOOLEAN). |
+| static readonly [PR_PHYSICAL_DELIVERY_MODE](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_mode/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C0B0003 (PT_LONG). |
+| static readonly [PR_PHYSICAL_DELIVERY_REPORT_REQUEST](../../aspose.email.mapi/mapipropertytag/pr_physical_delivery_report_request/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C0C0003 (PT_LONG). |
+| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C0D0102 (PT_BINARY). |
+| static readonly [PR_PHYSICAL_FORWARDING_ADDRESS_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_address_requested/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C0E000B (PT_BOOLEAN). |
+| static readonly [PR_PHYSICAL_FORWARDING_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_physical_forwarding_prohibited/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C0F000B (PT_BOOLEAN). |
+| static readonly [PR_PHYSICAL_RENDITION_ATTRIBUTES](../../aspose.email.mapi/mapipropertytag/pr_physical_rendition_attributes/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C100102 (PT_BINARY). |
+| static readonly [PR_POSTAL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_postal_address/) | Содержит почтовый адрес пользователя почты. Каноническое имя: PidTagPostalAddress. Тег свойства: 0x3A15001E (PT_STRING8). |
+| static readonly [PR_POSTAL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_postal_address_a/) | ANSI-форма [`PR_POSTAL_ADDRESS`](./pr_postal_address/). Тег свойства: 0x3A15001E (PT_STRING8). |
+| static readonly [PR_POSTAL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_postal_address_w/) | Unicode-форма [`PR_POSTAL_ADDRESS`](./pr_postal_address/). Тег свойства: 0x3A15001F (PT_UNICODE). |
+| static readonly [PR_POSTAL_CODE](../../aspose.email.mapi/mapipropertytag/pr_postal_code/) | Содержит почтовый индекс почтового адреса пользователя. Каноническое имя: PidTagPostalCode. Тег свойства: 0x3A2A001E (PT_STRING8). |
+| static readonly [PR_POSTAL_CODE_A](../../aspose.email.mapi/mapipropertytag/pr_postal_code_a/) | ANSI-форма [`PR_POSTAL_CODE`](./pr_postal_code/). Тег свойства: 0x3A2A001E (PT_STRING8). |
+| static readonly [PR_POSTAL_CODE_W](../../aspose.email.mapi/mapipropertytag/pr_postal_code_w/) | Unicode-форма [`PR_POSTAL_CODE`](./pr_postal_code/). Тег свойства: 0x3A2A001F (PT_UNICODE). |
+| static readonly [PR_POST_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_entries/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x103B0102 (PT_BINARY). |
+| static readonly [PR_POST_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x103C001E (PT_STRING8). |
+| static readonly [PR_POST_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_a/) | ANSI-форма [`PR_POST_FOLDER_NAMES`](./pr_post_folder_names/). Тег свойства: 0x103C001E (PT_STRING8). |
+| static readonly [PR_POST_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_folder_names_w/) | Unicode-форма [`PR_POST_FOLDER_NAMES`](./pr_post_folder_names/). Тег свойства: 0x103C001F (PT_UNICODE). |
+| static readonly [PR_POST_OFFICE_BOX](../../aspose.email.mapi/mapipropertytag/pr_post_office_box/) | Содержит номер или идентификатор почтового ящика пользователя. Каноническое имя: PidTagPostOfficeBox. Тег свойства: 0x3A2B001E (PT_STRING8). |
+| static readonly [PR_POST_OFFICE_BOX_A](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_a/) | ANSI-форма [`PR_POST_OFFICE_BOX`](./pr_post_office_box/). Тег свойства: 0x3A2B001E (PT_STRING8). |
+| static readonly [PR_POST_OFFICE_BOX_W](../../aspose.email.mapi/mapipropertytag/pr_post_office_box_w/) | Unicode-форма [`PR_POST_OFFICE_BOX`](./pr_post_office_box/). Тег свойства: 0x3A2B001F (PT_UNICODE). |
+| static readonly [PR_POST_REPLY_DENIED](../../aspose.email.mapi/mapipropertytag/pr_post_reply_denied/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x103F0102 (PT_BINARY). |
+| static readonly [PR_POST_REPLY_FOLDER_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_entries/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x103D0102 (PT_BINARY). |
+| static readonly [PR_POST_REPLY_FOLDER_NAMES](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x103E001E (PT_STRING8). |
+| static readonly [PR_POST_REPLY_FOLDER_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_a/) | ANSI-форма [`PR_POST_REPLY_FOLDER_NAMES`](./pr_post_reply_folder_names/). Тег свойства: 0x103E001E (PT_STRING8). |
+| static readonly [PR_POST_REPLY_FOLDER_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_post_reply_folder_names_w/) | Unicode-форма [`PR_POST_REPLY_FOLDER_NAMES`](./pr_post_reply_folder_names/). Тег свойства: 0x103E001F (PT_UNICODE). |
+| static readonly [PR_PREDECESSOR_CHANGE_LIST](../../aspose.email.mapi/mapipropertytag/pr_predecessor_change_list/) | Содержит значение, которое содержит сериализованное представление структуры PredecessorChangeList. Каноническое имя: PidTagPredecessorChangeList. Тег свойства: 0x65E30102 (PT_BINARY). |
+| static readonly [PR_PREFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name/) | Содержит имя перенаправления почтового пользователя. Каноническое имя: PidTagReferredByName. Тег свойства: 0x3A47001E (PT_STRING8). |
+| static readonly [PR_PREFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_a/) | ANSI-форма [`PR_PREFERRED_BY_NAME`](./pr_preferred_by_name/). Тег свойства: 0x3A47001E (PT_STRING8). |
+| static readonly [PR_PREFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_preferred_by_name_w/) | Unicode-форма [`PR_PREFERRED_BY_NAME`](./pr_preferred_by_name/). Тег свойства: 0x3A47001F (PT_UNICODE). |
+| static readonly [PR_PREPROCESS](../../aspose.email.mapi/mapipropertytag/pr_preprocess/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E22000B (PT_BOOLEAN). |
+| static readonly [PR_PREVENT_MSG_CREATE](../../aspose.email.mapi/mapipropertytag/pr_prevent_msg_create/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65F4000B (PT_BOOLEAN). |
+| static readonly [PR_PREVIEW](../../aspose.email.mapi/mapipropertytag/pr_preview/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FD9001E (PT_STRING8). |
+| static readonly [PR_PREVIEW_A](../../aspose.email.mapi/mapipropertytag/pr_preview_a/) | ANSI-форма [`PR_PREVIEW`](./pr_preview/). Тег свойства: 0x3FD9001E (PT_STRING8). |
+| static readonly [PR_PREVIEW_UNREAD](../../aspose.email.mapi/mapipropertytag/pr_preview_unread/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FD8001E (PT_STRING8). |
+| static readonly [PR_PREVIEW_UNREAD_A](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_a/) | ANSI-форма [`PR_PREVIEW_UNREAD`](./pr_preview_unread/). Тег свойства: 0x3FD8001E (PT_STRING8). |
+| static readonly [PR_PREVIEW_UNREAD_W](../../aspose.email.mapi/mapipropertytag/pr_preview_unread_w/) | Unicode-форма [`PR_PREVIEW_UNREAD`](./pr_preview_unread/). Тег свойства: 0x3FD8001F (PT_UNICODE). |
+| static readonly [PR_PREVIEW_W](../../aspose.email.mapi/mapipropertytag/pr_preview_w/) | Unicode-форма [`PR_PREVIEW`](./pr_preview/). Тег свойства: 0x3FD9001F (PT_UNICODE). |
+| static readonly [PR_PRIMARY_CAPABILITY](../../aspose.email.mapi/mapipropertytag/pr_primary_capability/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x39040102 (PT_BINARY). |
+| static readonly [PR_PRIMARY_FAX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number/) | Содержит номер телефона основного факса почтового пользователя. Каноническое имя: PidTagPrimaryFaxNumber. Тег свойства: 0x3A23001E (PT_STRING8). |
+| static readonly [PR_PRIMARY_FAX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_a/) | ANSI-форма [`PR_PRIMARY_FAX_NUMBER`](./pr_primary_fax_number/). Тег свойства: 0x3A23001E (PT_STRING8). |
+| static readonly [PR_PRIMARY_FAX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_fax_number_w/) | Unicode-форма [`PR_PRIMARY_FAX_NUMBER`](./pr_primary_fax_number/). Тег свойства: 0x3A23001F (PT_UNICODE). |
+| static readonly [PR_PRIMARY_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number/) | Содержит основной номер телефона почтового пользователя. Каноническое имя: PidTagPrimaryTelephoneNumber. Тег свойства: 0x3A1A001E (PT_STRING8). |
+| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_a/) | ANSI‑форма [`PR_PRIMARY_TELEPHONE_NUMBER`](./pr_primary_telephone_number/). Тег свойства: 0x3A1A001E (PT_STRING8). |
+| static readonly [PR_PRIMARY_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_primary_telephone_number_w/) | Unicode‑форма [`PR_PRIMARY_TELEPHONE_NUMBER`](./pr_primary_telephone_number/). Тег свойства: 0x3A1A001F (PT_UNICODE). |
+| static readonly [PR_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_priority/) | Указывает запрос клиента на приоритет, с которым сообщение должно быть отправлено системой обмена сообщениями. Каноническое имя: PidTagPriority. Тег свойства: 0x00260003 (PT_LONG). |
+| static readonly [PR_PROFESSION](../../aspose.email.mapi/mapipropertytag/pr_profession/) | Содержит название сферы деятельности почтового пользователя. Каноническое имя: PidTagProfession. Тег свойства: 0x3A46001E (PT_STRING8). |
+| static readonly [PR_PROFESSION_A](../../aspose.email.mapi/mapipropertytag/pr_profession_a/) | ANSI‑форма [`PR_PROFESSION`](./pr_profession/). Тег свойства: 0x3A46001E (PT_STRING8). |
+| static readonly [PR_PROFESSION_W](../../aspose.email.mapi/mapipropertytag/pr_profession_w/) | Unicode‑форма [`PR_PROFESSION`](./pr_profession/). Тег свойства: 0x3A46001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_AB_FILES_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x660E001E (PT_STRING8). |
+| static readonly [PR_PROFILE_AB_FILES_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_a/) | ANSI‑форма [`PR_PROFILE_AB_FILES_PATH`](./pr_profile_ab_files_path/). Тег свойства: 0x660E001E (PT_STRING8). |
+| static readonly [PR_PROFILE_AB_FILES_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_ab_files_path_w/) | Unicode‑форма [`PR_PROFILE_AB_FILES_PATH`](./pr_profile_ab_files_path/). Тег свойства: 0x660E001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_ADDR_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_addr_info/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66870102 (PT_BINARY). |
+| static readonly [PR_PROFILE_ALLPUB_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x6617001E (PT_STRING8). |
+| static readonly [PR_PROFILE_ALLPUB_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_a/) | ANSI‑форма [`PR_PROFILE_ALLPUB_COMMENT`](./pr_profile_allpub_comment/). Тег свойства: 0x6617001E (PT_STRING8). |
+| static readonly [PR_PROFILE_ALLPUB_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_comment_w/) | Unicode‑форма [`PR_PROFILE_ALLPUB_COMMENT`](./pr_profile_allpub_comment/). Тег свойства: 0x6617001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x6616001E (PT_STRING8). |
+| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_a/) | ANSI‑форма [`PR_PROFILE_ALLPUB_DISPLAY_NAME`](./pr_profile_allpub_display_name/). Тег свойства: 0x6616001E (PT_STRING8). |
+| static readonly [PR_PROFILE_ALLPUB_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_allpub_display_name_w/) | Unicode‑форма [`PR_PROFILE_ALLPUB_DISPLAY_NAME`](./pr_profile_allpub_display_name/). Тег свойства: 0x6616001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_AUTH_PACKAGE](../../aspose.email.mapi/mapipropertytag/pr_profile_auth_package/) | EntryID адресной книги пользователя, вошедшего в публичные папки. Каноническое имя: PidTagUserEntryId. Тег свойства: 0x66190003 (PT_LONG). |
+| static readonly [PR_PROFILE_BINDING_ORDER](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x6609001E (PT_STRING8). |
+| static readonly [PR_PROFILE_BINDING_ORDER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_a/) | ANSI‑форма [`PR_PROFILE_BINDING_ORDER`](./pr_profile_binding_order/). Тег свойства: 0x6609001E (PT_STRING8). |
+| static readonly [PR_PROFILE_BINDING_ORDER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_binding_order_w/) | Unicode‑форма [`PR_PROFILE_BINDING_ORDER`](./pr_profile_binding_order/). Тег свойства: 0x6609001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_CONFIG_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_config_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66010003 (PT_LONG). |
+| static readonly [PR_PROFILE_CONNECT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_connect_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66040003 (PT_LONG). |
+| static readonly [PR_PROFILE_FAVFLD_COMMENT](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x6615001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_COMMENT_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_a/) | ANSI‑форма [`PR_PROFILE_FAVFLD_COMMENT`](./pr_profile_favfld_comment/). Тег свойства: 0x6615001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_COMMENT_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_comment_w/) | Unicode‑форма [`PR_PROFILE_FAVFLD_COMMENT`](./pr_profile_favfld_comment/). Тег свойства: 0x6615001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x660F001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_a/) | ANSI-форма [`PR_PROFILE_FAVFLD_DISPLAY_NAME`](./pr_profile_favfld_display_name/). Тег свойства: 0x660F001E (PT_STRING8). |
+| static readonly [PR_PROFILE_FAVFLD_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_favfld_display_name_w/) | Unicode-форма [`PR_PROFILE_FAVFLD_DISPLAY_NAME`](./pr_profile_favfld_display_name/). Тег свойства: 0x660F001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_HOME_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6602001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_a/) | ANSI-форма [`PR_PROFILE_HOME_SERVER`](./pr_profile_home_server/). Тег свойства: 0x6602001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_ADDRS](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_addrs/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6613101E (PT_MV_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6612001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_a/) | ANSI-форма [`PR_PROFILE_HOME_SERVER_DN`](./pr_profile_home_server_dn/). Тег свойства: 0x6612001E (PT_STRING8). |
+| static readonly [PR_PROFILE_HOME_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_dn_w/) | Unicode-форма [`PR_PROFILE_HOME_SERVER_DN`](./pr_profile_home_server_dn/). Тег свойства: 0x6612001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_HOME_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_home_server_w/) | Unicode-форма [`PR_PROFILE_HOME_SERVER`](./pr_profile_home_server/). Тег свойства: 0x6602001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x660B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MAILBOX_A](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_a/) | ANSI-форма [`PR_PROFILE_MAILBOX`](./pr_profile_mailbox/). Тег свойства: 0x660B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MAILBOX_W](../../aspose.email.mapi/mapipropertytag/pr_profile_mailbox_w/) | Unicode-форма [`PR_PROFILE_MAILBOX`](./pr_profile_mailbox/). Тег свойства: 0x660B001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_MAX_RESTRICT](../../aspose.email.mapi/mapipropertytag/pr_profile_max_restrict/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x660D0003 (PT_LONG). |
+| static readonly [PR_PROFILE_MOAB](../../aspose.email.mapi/mapipropertytag/pr_profile_moab/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x667B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_a/) | ANSI-форма [`PR_PROFILE_MOAB`](./pr_profile_moab/). Тег свойства: 0x667B001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_GUID](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x667C001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_GUID_A](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_a/) | ANSI-форма [`PR_PROFILE_MOAB_GUID`](./pr_profile_moab_guid/). Тег свойства: 0x667C001E (PT_STRING8). |
+| static readonly [PR_PROFILE_MOAB_GUID_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_guid_w/) | Unicode-форма [`PR_PROFILE_MOAB_GUID`](./pr_profile_moab_guid/). Тег свойства: 0x667C001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_MOAB_SEQ](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_seq/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x667D0003 (PT_LONG). |
+| static readonly [PR_PROFILE_MOAB_W](../../aspose.email.mapi/mapipropertytag/pr_profile_moab_w/) | Unicode-форма [`PR_PROFILE_MOAB`](./pr_profile_moab/). Тег свойства: 0x667B001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D12001E (PT_STRING8). |
+| static readonly [PR_PROFILE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_name_a/) | ANSI-форма [`PR_PROFILE_NAME`](./pr_profile_name/). Тег свойства: 0x3D12001E (PT_STRING8). |
+| static readonly [PR_PROFILE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_name_w/) | Unicode-форма [`PR_PROFILE_NAME`](./pr_profile_name/). Тег свойства: 0x3D12001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_OFFLINE_INFO](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_info/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66110102 (PT_BINARY). |
+| static readonly [PR_PROFILE_OFFLINE_STORE_PATH](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6610001E (PT_STRING8). |
+| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_a/) | ANSI‑форма [`PR_PROFILE_OFFLINE_STORE_PATH`](./pr_profile_offline_store_path/). Тег свойства: 0x6610001E (PT_STRING8). |
+| static readonly [PR_PROFILE_OFFLINE_STORE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_profile_offline_store_path_w/) | Unicode‑форма [`PR_PROFILE_OFFLINE_STORE_PATH`](./pr_profile_offline_store_path/). Тег свойства: 0x6610001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_OPEN_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_open_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66090003 (PT_LONG). |
+| static readonly [PR_PROFILE_OPTIONS_DATA](../../aspose.email.mapi/mapipropertytag/pr_profile_options_data/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66890102 (PT_BINARY). |
+| static readonly [PR_PROFILE_SECURE_MAILBOX](../../aspose.email.mapi/mapipropertytag/pr_profile_secure_mailbox/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x67F00102 (PT_BINARY). |
+| static readonly [PR_PROFILE_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_server/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x660C001E (PT_STRING8). |
+| static readonly [PR_PROFILE_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_a/) | ANSI‑форма [`PR_PROFILE_SERVER`](./pr_profile_server/). Тег свойства: 0x660C001E (PT_STRING8). |
+| static readonly [PR_PROFILE_SERVER_DN](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6614001E (PT_STRING8). |
+| static readonly [PR_PROFILE_SERVER_DN_A](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_a/) | ANSI‑форма [`PR_PROFILE_SERVER_DN`](./pr_profile_server_dn/). Тег свойства: 0x6614001E (PT_STRING8). |
+| static readonly [PR_PROFILE_SERVER_DN_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_dn_w/) | Unicode‑форма [`PR_PROFILE_SERVER_DN`](./pr_profile_server_dn/). Тег свойства: 0x6614001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_server_w/) | Unicode‑форма [`PR_PROFILE_SERVER`](./pr_profile_server/). Тег свойства: 0x660C001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_TRANSPORT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_profile_transport_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66050003 (PT_LONG). |
+| static readonly [PR_PROFILE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_profile_type/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x660A0003 (PT_LONG). |
+| static readonly [PR_PROFILE_UI_STATE](../../aspose.email.mapi/mapipropertytag/pr_profile_ui_state/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66060003 (PT_LONG). |
+| static readonly [PR_PROFILE_UNRESOLVED_NAME](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6607001E (PT_STRING8). |
+| static readonly [PR_PROFILE_UNRESOLVED_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_a/) | ANSI‑форма [`PR_PROFILE_UNRESOLVED_NAME`](./pr_profile_unresolved_name/). Тег свойства: 0x6607001E (PT_STRING8). |
+| static readonly [PR_PROFILE_UNRESOLVED_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_name_w/) | Unicode‑форма [`PR_PROFILE_UNRESOLVED_NAME`](./pr_profile_unresolved_name/). Тег свойства: 0x6607001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_UNRESOLVED_SERVER](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6608001E (PT_STRING8). |
+| static readonly [PR_PROFILE_UNRESOLVED_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_a/) | ANSI‑форма [`PR_PROFILE_UNRESOLVED_SERVER`](./pr_profile_unresolved_server/). Тег свойства: 0x6608001E (PT_STRING8). |
+| static readonly [PR_PROFILE_UNRESOLVED_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_unresolved_server_w/) | Unicode‑форма [`PR_PROFILE_UNRESOLVED_SERVER`](./pr_profile_unresolved_server/). Тег свойства: 0x6608001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_USER](../../aspose.email.mapi/mapipropertytag/pr_profile_user/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6603001E (PT_STRING8). |
+| static readonly [PR_PROFILE_USER_A](../../aspose.email.mapi/mapipropertytag/pr_profile_user_a/) | ANSI‑форма [`PR_PROFILE_USER`](./pr_profile_user/). Тег свойства: 0x6603001E (PT_STRING8). |
+| static readonly [PR_PROFILE_USER_W](../../aspose.email.mapi/mapipropertytag/pr_profile_user_w/) | Unicode‑форма [`PR_PROFILE_USER`](./pr_profile_user/). Тег свойства: 0x6603001F (PT_UNICODE). |
+| static readonly [PR_PROFILE_VERSION](../../aspose.email.mapi/mapipropertytag/pr_profile_version/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66000003 (PT_LONG). |
+| static readonly [PR_PROMOTE_PROP_ID_LIST](../../aspose.email.mapi/mapipropertytag/pr_promote_prop_id_list/) | Максимальный размер в килобайтах, который пользователь может накопить в своей почтовой коробке, после чего дальнейшая доставка электронной почты в эту коробку прекращается. Каноническое имя: PidTagProhibitReceiveQuota. Тег свойства: 0x666A0102 (PT_BINARY). |
+| static readonly [PR_PROOF_OF_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C110102 (PT_BINARY). |
+| static readonly [PR_PROOF_OF_DELIVERY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_delivery_requested/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C12000B (PT_BOOLEAN). |
+| static readonly [PR_PROOF_OF_SUBMISSION](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E260102 (PT_BINARY). |
+| static readonly [PR_PROOF_OF_SUBMISSION_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_proof_of_submission_requested/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0028000B (PT_BOOLEAN). |
+| static readonly [PR_PROVIDER_DISPLAY](../../aspose.email.mapi/mapipropertytag/pr_provider_display/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3006001E (PT_STRING8). |
+| static readonly [PR_PROVIDER_DISPLAY_A](../../aspose.email.mapi/mapipropertytag/pr_provider_display_a/) | ANSI-версия [`PR_PROVIDER_DISPLAY`](./pr_provider_display/). Тег свойства: 0x3006001E (PT_STRING8). |
+| static readonly [PR_PROVIDER_DISPLAY_W](../../aspose.email.mapi/mapipropertytag/pr_provider_display_w/) | Unicode-версия [`PR_PROVIDER_DISPLAY`](./pr_provider_display/). Тег свойства: 0x3006001F (PT_UNICODE). |
+| static readonly [PR_PROVIDER_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x300A001E (PT_STRING8). |
+| static readonly [PR_PROVIDER_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_a/) | ANSI-версия [`PR_PROVIDER_DLL_NAME`](./pr_provider_dll_name/). Тег свойства: 0x300A001E (PT_STRING8). |
+| static readonly [PR_PROVIDER_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_provider_dll_name_w/) | Unicode-версия [`PR_PROVIDER_DLL_NAME`](./pr_provider_dll_name/). Тег свойства: 0x300A001F (PT_UNICODE). |
+| static readonly [PR_PROVIDER_ORDINAL](../../aspose.email.mapi/mapipropertytag/pr_provider_ordinal/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x300D0003 (PT_LONG). |
+| static readonly [PR_PROVIDER_SUBMIT_TIME](../../aspose.email.mapi/mapipropertytag/pr_provider_submit_time/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00480040 (PT_SYSTIME). |
+| static readonly [PR_PROVIDER_UID](../../aspose.email.mapi/mapipropertytag/pr_provider_uid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x300C0102 (PT_BINARY). |
+| static readonly [PR_PST_ENCRYPTION](../../aspose.email.mapi/mapipropertytag/pr_pst_encryption/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x67020003 (PT_LONG). |
+| static readonly [PR_PST_PASSWORD](../../aspose.email.mapi/mapipropertytag/pr_pst_password/) | Содержит CRC-32 хеш строки пароля PST. Если свойство существует и не равно нулю, то файл PST защищён паролем. |
+| static readonly [PR_PST_PATH](../../aspose.email.mapi/mapipropertytag/pr_pst_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6700001E (PT_STRING8). |
+| static readonly [PR_PST_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_pst_path_a/) | ANSI-версия [`PR_PST_PATH`](./pr_pst_path/). Тег свойства: 0x6700001E (PT_STRING8). |
+| static readonly [PR_PST_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_pst_path_w/) | Unicode-версия [`PR_PST_PATH`](./pr_pst_path/). Тег свойства: 0x6700001F (PT_UNICODE). |
+| static readonly [PR_PST_PW_SZ_NEW](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new/) | Содержит информацию для использования в шаблонах отображения списков рассылки. Каноническое имя: PidTagAddressBookManageDistributionList. Тег свойства: 0x6704001E (PT_STRING8). |
+| static readonly [PR_PST_PW_SZ_NEW_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_a/) | ANSI-версия [`PR_PST_PW_SZ_NEW`](./pr_pst_pw_sz_new/). Тег свойства: 0x6704001E (PT_STRING8). |
+| static readonly [PR_PST_PW_SZ_NEW_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_new_w/) | Unicode-версия [`PR_PST_PW_SZ_NEW`](./pr_pst_pw_sz_new/). Тег свойства: 0x6704001F (PT_UNICODE). |
+| static readonly [PR_PST_PW_SZ_OLD](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6703001E (PT_STRING8). |
+| static readonly [PR_PST_PW_SZ_OLD_A](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_a/) | ANSI-версия [`PR_PST_PW_SZ_OLD`](./pr_pst_pw_sz_old/). Тег свойства: 0x6703001E (PT_STRING8). |
+| static readonly [PR_PST_PW_SZ_OLD_W](../../aspose.email.mapi/mapipropertytag/pr_pst_pw_sz_old_w/) | Unicode-версия [`PR_PST_PW_SZ_OLD`](./pr_pst_pw_sz_old/). Тег свойства: 0x6703001F (PT_UNICODE). |
+| static readonly [PR_PST_REMEMBER_PW](../../aspose.email.mapi/mapipropertytag/pr_pst_remember_pw/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6701000B (PT_BOOLEAN). |
+| static readonly [PR_PUBLIC_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_public_folder_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x663C0102 (PT_BINARY). |
+| static readonly [PR_PUBLISH_IN_ADDRESS_BOOK](../../aspose.email.mapi/mapipropertytag/pr_publish_in_address_book/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE6000B (PT_BOOLEAN). |
+| static readonly [PR_RADIO_TELEPHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number/) | Содержит радиотелефонный номер почтового пользователя. Каноническое имя: PidTagRadioTelephoneNumber. Тег свойства: 0x3A1D001E (PT_STRING8). |
+| static readonly [PR_RADIO_TELEPHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_a/) | ANSI-версия [`PR_RADIO_TELEPHONE_NUMBER`](./pr_radio_telephone_number/). Тег свойства: 0x3A1D001E (PT_STRING8). |
+| static readonly [PR_RADIO_TELEPHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_radio_telephone_number_w/) | Unicode-версия [`PR_RADIO_TELEPHONE_NUMBER`](./pr_radio_telephone_number/). Тег свойства: 0x3A1D001F (PT_UNICODE). |
+| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype/) | Содержит тип адреса электронной почты конечного пользователя, представляемого владельцем получающего почтового ящика. Каноническое имя: PidTagReceivedRepresentingAddressType. Тег свойства: 0x0077001E (PT_STRING8). |
+| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_a/) | ANSI-версия [`PR_RCVD_REPRESENTING_ADDRTYPE`](./pr_rcvd_representing_addrtype/). Тег свойства: 0x0077001E (PT_STRING8). |
+| static readonly [PR_RCVD_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_addrtype_w/) | Unicode-версия [`PR_RCVD_REPRESENTING_ADDRTYPE`](./pr_rcvd_representing_addrtype/). Тег свойства: 0x0077001F (PT_UNICODE). |
+| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address/) | Содержит адрес электронной почты конечного пользователя, представляемого владельцем получающего почтового ящика. Каноническое имя: PidTagReceivedRepresentingEmailAddress. Тег свойства: 0x0078001E (PT_STRING8). |
+| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_a/) | ANSI-версия [`PR_RCVD_REPRESENTING_EMAIL_ADDRESS`](./pr_rcvd_representing_email_address/). Тег свойства: 0x0078001E (PT_STRING8). |
+| static readonly [PR_RCVD_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_email_address_w/) | Unicode-версия [`PR_RCVD_REPRESENTING_EMAIL_ADDRESS`](./pr_rcvd_representing_email_address/). Тег свойства: 0x0078001F (PT_UNICODE). |
+| static readonly [PR_RCVD_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_entryid/) | Содержит EntryID адресной книги, идентифицирующий конечного пользователя, представляемого владельцем получающего почтового ящика. Каноническое имя: PidTagReceivedRepresentingEntryId. Тег свойства: 0x00430102 (PT_BINARY). |
+| static readonly [PR_RCVD_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name/) | Содержит отображаемое имя конечного пользователя, представляемого владельцем получающего почтового ящика. Каноническое имя: PidTagReceivedRepresentingName. Тег свойства: 0x0044001E (PT_STRING8). |
+| static readonly [PR_RCVD_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_a/) | ANSI-версия [`PR_RCVD_REPRESENTING_NAME`](./pr_rcvd_representing_name/). Тег свойства: 0x0044001E (PT_STRING8). |
+| static readonly [PR_RCVD_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_name_w/) | Unicode-версия [`PR_RCVD_REPRESENTING_NAME`](./pr_rcvd_representing_name/). Тег свойства: 0x0044001F (PT_UNICODE). |
+| static readonly [PR_RCVD_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_rcvd_representing_search_key/) | Идентифицирует ключ поиска в адресной книге, содержащий двоично сравнимый ключ конечного пользователя, представляемого владельцем получающего почтового ящика. Каноническое имя: PidTagReceivedRepresentingSearchKey. Тег свойства: 0x00520102 (PT_BINARY). |
+| static readonly [PR_READ_RECEIPT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_entryid/) | Содержит EntryID адресной книги. Каноническое имя: PidTagReadReceiptEntryId. Тег свойства: 0x00460102 (PT_BINARY). |
+| static readonly [PR_READ_RECEIPT_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_requested/) | Указывает, запрашивает ли отправитель сообщения электронного письма подтверждение о прочтении от всех получателей, когда это сообщение читается или открывается. Каноническое имя: PidTagReadReceiptRequested. Тег свойства: 0x0029000B (PT_BOOLEAN). |
+| static readonly [PR_READ_RECEIPT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_read_receipt_search_key/) | Содержит ключ поиска в адресной книге. Каноническое имя: PidTagReadReceiptSearchKey. Тег свойства: 0x00530102 (PT_BINARY). |
+| static readonly [PR_RECEIPT_TIME](../../aspose.email.mapi/mapipropertytag/pr_receipt_time/) | Содержит время отправки уведомления о доставке сообщения, как указано в [RFC3798]. Каноническое имя: PidTagReceiptTime. Тег свойства: 0x002A0040 (PT_SYSTIME). |
+| static readonly [PR_RECEIVED_BY_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype/) | Содержит тип адреса электронной почты получателя сообщения. Каноническое имя: PidTagReceivedByAddressType. Тег свойства: 0x0075001E (PT_STRING8). |
+| static readonly [PR_RECEIVED_BY_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_a/) | ANSI-версия [`PR_RECEIVED_BY_ADDRTYPE`](./pr_received_by_addrtype/). Тег свойства: 0x0075001E (PT_STRING8). |
+| static readonly [PR_RECEIVED_BY_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_addrtype_w/) | Unicode-версия [`PR_RECEIVED_BY_ADDRTYPE`](./pr_received_by_addrtype/). Тег свойства: 0x0075001F (PT_UNICODE). |
+| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address/) | Содержит адрес электронной почты получателя сообщения. Каноническое имя: PidTagReceivedByEmailAddress. Тег свойства: 0x0076001E (PT_STRING8). |
+| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_a/) | ANSI-версия [`PR_RECEIVED_BY_EMAIL_ADDRESS`](./pr_received_by_email_address/). Тег свойства: 0x0076001E (PT_STRING8). |
+| static readonly [PR_RECEIVED_BY_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_email_address_w/) | Unicode-версия [`PR_RECEIVED_BY_EMAIL_ADDRESS`](./pr_received_by_email_address/). Тег свойства: 0x0076001F (PT_UNICODE). |
+| static readonly [PR_RECEIVED_BY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_received_by_entryid/) | Содержит EntryID адресной книги почтового ящика, получающего объект Email. Каноническое имя: PidTagReceivedByEntryId. Тег свойства: 0x003F0102 (PT_BINARY). |
+| static readonly [PR_RECEIVED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_received_by_name/) | Содержит отображаемое имя получателя сообщения электронной почты. Каноническое имя: PidTagReceivedByName. Тег свойства: 0x0040001E (PT_STRING8). |
+| static readonly [PR_RECEIVED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_a/) | ANSI-версия [`PR_RECEIVED_BY_NAME`](./pr_received_by_name/). Тег свойства: 0x0040001E (PT_STRING8). |
+| static readonly [PR_RECEIVED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_received_by_name_w/) | Unicode-версия [`PR_RECEIVED_BY_NAME`](./pr_received_by_name/). Тег свойства: 0x0040001F (PT_UNICODE). |
+| static readonly [PR_RECEIVED_BY_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_received_by_search_key/) | Определяет ключ поиска в адресной книге, содержащий двоичный сравнимый ключ, используемый для идентификации связанных объектов при поиске. Каноническое имя: PidTagReceivedBySearchKey. Тег свойства: 0x00510102 (PT_BINARY). |
+| static readonly [PR_RECEIVE_FOLDER_SETTINGS](../../aspose.email.mapi/mapipropertytag/pr_receive_folder_settings/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x3415000D (PT_OBJECT). |
+| static readonly [PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE](../../aspose.email.mapi/mapipropertytag/pr_recipient_autoresponse_prop_response/) | Тег свойства MAPI PR_RECIPIENT_AUTORESPONSE_PROP_RESPONSE. Тег свойства: 0x5FEC001F (PT_UNICODE). |
+| static readonly [PR_RECIPIENT_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_recipient_certificate/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C130102 (PT_BINARY). |
+| static readonly [PR_RECIPIENT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_recipient_flags/) | Указывает битовое поле, описывающее статус получателя. |
+| static readonly [PR_RECIPIENT_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_recipient_number/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66620003 (PT_LONG). |
+| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C14001E (PT_STRING8). |
+| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_A](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_a/) | ANSI-версия [`PR_RECIPIENT_NUMBER_FOR_ADVICE`](./pr_recipient_number_for_advice/). Тег свойства: 0x0C14001E (PT_STRING8). |
+| static readonly [PR_RECIPIENT_NUMBER_FOR_ADVICE_W](../../aspose.email.mapi/mapipropertytag/pr_recipient_number_for_advice_w/) | Unicode-версия [`PR_RECIPIENT_NUMBER_FOR_ADVICE`](./pr_recipient_number_for_advice/). Тег свойства: 0x0C14001F (PT_UNICODE). |
+| static readonly [PR_RECIPIENT_ON_ASSOC_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_assoc_msg_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66B00003 (PT_LONG). |
+| static readonly [PR_RECIPIENT_ON_NORMAL_MSG_COUNT](../../aspose.email.mapi/mapipropertytag/pr_recipient_on_normal_msg_count/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x66AF0003 (PT_LONG). |
+| static readonly [PR_RECIPIENT_REASSIGNMENT_PROHIBITED](../../aspose.email.mapi/mapipropertytag/pr_recipient_reassignment_prohibited/) | Указывает, запрещено ли добавление дополнительных или других получателей к сообщению электронной почты при пересылке сообщения. Каноническое имя: PidTagRecipientReassignmentProhibited. Тег свойства: 0x002B000B (PT_BOOLEAN). |
+| static readonly [PR_RECIPIENT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_status/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E150003 (PT_LONG). |
+| static readonly [PR_RECIPIENT_TRACKSTATUS](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus/) | Указывает статус ответа, возвращаемый участником. Каноническое имя: PidTagRecipientTrackStatus. Тег свойства: 0x5FFF0003 (PT_LONG). |
+| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time/) | Указывает дату и время, когда участник ответил. Значение указано в UTC. |
+| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_DELIVERY](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_delivery/) | Указывает дату и время доставки сообщения. Значение указано в UTC. |
+| static readonly [PR_RECIPIENT_TRACKSTATUS_TIME_READ](../../aspose.email.mapi/mapipropertytag/pr_recipient_trackstatus_time_read/) | Указывает дату и время, когда получатель прочитал сообщение. Значение указано в UTC. |
+| static readonly [PR_RECIPIENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_recipient_type/) | Представляет тип получателя сообщения. Каноническое имя: PidTagRecipientType. Тег свойства: 0x0C150003 (PT_LONG). |
+| static readonly [PR_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_record_key/) | Содержит уникальный двоичный сравнимый идентификатор конкретного объекта. Каноническое имя: PidTagRecordKey. Тег свойства: 0x0FF90102 (PT_BINARY). |
+| static readonly [PR_REDIRECTION_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_redirection_history/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x002C0102 (PT_BINARY). |
+| static readonly [PR_REFERRED_BY_NAME](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name/) | Содержит имя перенаправления почтового пользователя. Каноническое имя: PidTagReferredByName. Тег свойства: 0x3A47001E (PT_STRING8). |
+| static readonly [PR_REFERRED_BY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_a/) | ANSI-версия [`PR_REFERRED_BY_NAME`](./pr_referred_by_name/). Тег свойства: 0x3A47001E (PT_STRING8). |
+| static readonly [PR_REFERRED_BY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_referred_by_name_w/) | Unicode‑форма свойства [`PR_REFERRED_BY_NAME`](./pr_referred_by_name/). Тег свойства: 0x3A47001F (PT_UNICODE). |
+| static readonly [PR_REGISTERED_MAIL_TYPE](../../aspose.email.mapi/mapipropertytag/pr_registered_mail_type/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C160003 (PT_LONG). |
+| static readonly [PR_RELATED_IPMS](../../aspose.email.mapi/mapipropertytag/pr_related_ipms/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x002D0102 (PT_BINARY). |
+| static readonly [PR_REMOTE_PROGRESS](../../aspose.email.mapi/mapipropertytag/pr_remote_progress/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E0B0003 (PT_LONG). |
+| static readonly [PR_REMOTE_PROGRESS_TEXT](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E0C001E (PT_STRING8). |
+| static readonly [PR_REMOTE_PROGRESS_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_a/) | ANSI‑форма свойства [`PR_REMOTE_PROGRESS_TEXT`](./pr_remote_progress_text/). Тег свойства: 0x3E0C001E (PT_STRING8). |
+| static readonly [PR_REMOTE_PROGRESS_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_remote_progress_text_w/) | Unicode‑форма свойства [`PR_REMOTE_PROGRESS_TEXT`](./pr_remote_progress_text/). Тег свойства: 0x3E0C001F (PT_UNICODE). |
+| static readonly [PR_REMOTE_VALIDATE_OK](../../aspose.email.mapi/mapipropertytag/pr_remote_validate_ok/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E0D000B (PT_BOOLEAN). |
+| static readonly [PR_RENDERING_POSITION](../../aspose.email.mapi/mapipropertytag/pr_rendering_position/) | Представляет смещение в отображаемых символах, которое используется при рендеринге вложения в основном тексте сообщения. Каноническое имя: PidTagRenderingPosition. Тег свойства: 0x370B0003 (PT_LONG). |
+| static readonly [PR_REPLICATION_ALWAYS_INTERVAL](../../aspose.email.mapi/mapipropertytag/pr_replication_always_interval/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66940003 (PT_LONG). |
+| static readonly [PR_REPLICATION_MESSAGE_PRIORITY](../../aspose.email.mapi/mapipropertytag/pr_replication_message_priority/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66920003 (PT_LONG). |
+| static readonly [PR_REPLICATION_MSG_SIZE](../../aspose.email.mapi/mapipropertytag/pr_replication_msg_size/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66950003 (PT_LONG). |
+| static readonly [PR_REPLICATION_SCHEDULE](../../aspose.email.mapi/mapipropertytag/pr_replication_schedule/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66910102 (PT_BINARY). |
+| static readonly [PR_REPLICATION_STYLE](../../aspose.email.mapi/mapipropertytag/pr_replication_style/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66900003 (PT_LONG). |
+| static readonly [PR_REPLICA_LIST](../../aspose.email.mapi/mapipropertytag/pr_replica_list/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66980102 (PT_BINARY). |
+| static readonly [PR_REPLICA_SERVER](../../aspose.email.mapi/mapipropertytag/pr_replica_server/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6644001E (PT_STRING8). |
+| static readonly [PR_REPLICA_SERVER_A](../../aspose.email.mapi/mapipropertytag/pr_replica_server_a/) | ANSI‑форма свойства [`PR_REPLICA_SERVER`](./pr_replica_server/). Тег свойства: 0x6644001E (PT_STRING8). |
+| static readonly [PR_REPLICA_SERVER_W](../../aspose.email.mapi/mapipropertytag/pr_replica_server_w/) | Unicode‑форма свойства [`PR_REPLICA_SERVER`](./pr_replica_server/). Тег свойства: 0x6644001F (PT_UNICODE). |
+| static readonly [PR_REPLICA_VERSION](../../aspose.email.mapi/mapipropertytag/pr_replica_version/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x664B0014 (PT_LONGLONG). |
+| static readonly [PR_REPLY_RECIPIENT_ENTRIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_entries/) | Идентифицирует структуру FlatEntryList ([MS-OXCDATA] раздел 2.3.3) идентификаторов записей адресной книги для получателей, которые должны получить ответ. Каноническое имя: PidTagReplyRecipientEntries. Тег свойства: 0x004F0102 (PT_BINARY). |
+| static readonly [PR_REPLY_RECIPIENT_NAMES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names/) | Содержит список отображаемых имён получателей, которые должны получить ответ. Каноническое имя: PidTagReplyRecipientNames. Тег свойства: 0x0050001E (PT_STRING8). |
+| static readonly [PR_REPLY_RECIPIENT_NAMES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_a/) | ANSI‑форма свойства [`PR_REPLY_RECIPIENT_NAMES`](./pr_reply_recipient_names/). Тег свойства: 0x0050001E (PT_STRING8). |
+| static readonly [PR_REPLY_RECIPIENT_NAMES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_names_w/) | Unicode‑форма свойства [`PR_REPLY_RECIPIENT_NAMES`](./pr_reply_recipient_names/). Тег свойства: 0x0050001F (PT_UNICODE). |
+| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies/) | Свойство Microsoft Exchange, используемое сервером Exchange Server и клиентом Exchange Client, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FFC001E (PT_STRING8). |
+| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_A](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_a/) | ANSI‑форма свойства [`PR_REPLY_RECIPIENT_SMTP_PROXIES`](./pr_reply_recipient_smtp_proxies/). Тег свойства: 0x3FFC001E (PT_STRING8). |
+| static readonly [PR_REPLY_RECIPIENT_SMTP_PROXIES_W](../../aspose.email.mapi/mapipropertytag/pr_reply_recipient_smtp_proxies_w/) | Unicode-форма [`PR_REPLY_RECIPIENT_SMTP_PROXIES`](./pr_reply_recipient_smtp_proxies/). Тег свойства: 0x3FFC001F (PT_UNICODE). |
+| static readonly [PR_REPLY_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_reply_requested/) | Указывает, запрашивается ли ответ на объект Message. Каноническое имя: PidTagReplyRequested. Тег свойства: 0x0C17000B (PT_BOOLEAN). |
+| static readonly [PR_REPLY_TIME](../../aspose.email.mapi/mapipropertytag/pr_reply_time/) | Указывает время в UTC, которое отправитель назначил сроком выполнения связанной рабочей задачи. Каноническое имя: PidTagReplyTime. Тег свойства: 0x00300040 (PT_SYSTIME). |
+| static readonly [PR_REPORTING_DL_NAME](../../aspose.email.mapi/mapipropertytag/pr_reporting_dl_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10030102 (PT_BINARY). |
+| static readonly [PR_REPORTING_MTA_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_reporting_mta_certificate/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10040102 (PT_BINARY). |
+| static readonly [PR_REPORT_DESTINATION_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_destination_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66650102 (PT_BINARY). |
+| static readonly [PR_REPORT_DESTINATION_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6664001E (PT_STRING8). |
+| static readonly [PR_REPORT_DESTINATION_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_a/) | ANSI-форма [`PR_REPORT_DESTINATION_NAME`](./pr_report_destination_name/). Тег свойства: 0x6664001E (PT_STRING8). |
+| static readonly [PR_REPORT_DESTINATION_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_destination_name_w/) | Unicode-форма [`PR_REPORT_DESTINATION_NAME`](./pr_report_destination_name/). Тег свойства: 0x6664001F (PT_UNICODE). |
+| static readonly [PR_REPORT_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_report_entryid/) | Указывает идентификатор записи, который определяет приложение, создавшее сообщение отчёта. Каноническое имя: PidTagReportEntryId. Тег свойства: 0x00450102 (PT_BINARY). |
+| static readonly [PR_REPORT_NAME](../../aspose.email.mapi/mapipropertytag/pr_report_name/) | Содержит отображаемое имя сущности (обычно серверного агента), создавшей сообщение отчёта. Каноническое имя: PidTagReportName. Тег свойства: 0x003A001E (PT_STRING8). |
+| static readonly [PR_REPORT_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_report_name_a/) | ANSI-форма [`PR_REPORT_NAME`](./pr_report_name/). Тег свойства: 0x003A001E (PT_STRING8). |
+| static readonly [PR_REPORT_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_report_name_w/) | Unicode-форма [`PR_REPORT_NAME`](./pr_report_name/). Тег свойства: 0x003A001F (PT_UNICODE). |
+| static readonly [PR_REPORT_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_report_search_key/) | Содержит ключ поиска в адресной книге, представляющий сущность (обычно серверного агента), создавшую сообщение отчёта. Каноническое имя: PidTagReportSearchKey. Тег свойства: 0x00540102 (PT_BINARY). |
+| static readonly [PR_REPORT_TAG](../../aspose.email.mapi/mapipropertytag/pr_report_tag/) | Содержит данные, используемые для корреляции отчёта и исходного сообщения. Каноническое имя: PidTagReportTag. Тег свойства: 0x00310102 (PT_BINARY). |
+| static readonly [PR_REPORT_TEXT](../../aspose.email.mapi/mapipropertytag/pr_report_text/) | Содержит необязательный текст сообщения отчёта. Каноническое имя: PidTagReportText. Тег свойства: 0x1001001E (PT_STRING8). |
+| static readonly [PR_REPORT_TEXT_A](../../aspose.email.mapi/mapipropertytag/pr_report_text_a/) | ANSI-форма [`PR_REPORT_TEXT`](./pr_report_text/). Тег свойства: 0x1001001E (PT_STRING8). |
+| static readonly [PR_REPORT_TEXT_W](../../aspose.email.mapi/mapipropertytag/pr_report_text_w/) | Unicode-форма [`PR_REPORT_TEXT`](./pr_report_text/). Тег свойства: 0x1001001F (PT_UNICODE). |
+| static readonly [PR_REPORT_TIME](../../aspose.email.mapi/mapipropertytag/pr_report_time/) | Указывает время последнего обновления списка контактов, управляемого свойством PidTagJunkIncludeContacts (раздел 2.749). Каноническое имя: PidTagReportTime. Тег свойства: 0x00320040 (PT_SYSTIME). |
+| static readonly [PR_REQUESTED_DELIVERY_METHOD](../../aspose.email.mapi/mapipropertytag/pr_requested_delivery_method/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C180003 (PT_LONG). |
+| static readonly [PR_RESOLVE_METHOD](../../aspose.email.mapi/mapipropertytag/pr_resolve_method/) | Указывает, как разрешать любые конфликты с сообщением. Каноническое имя: PidTagResolveMethod. Тег свойства: 0x3FE70003 (PT_LONG). |
+| static readonly [PR_RESOURCE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_resource_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x30090003 (PT_LONG). |
+| static readonly [PR_RESOURCE_METHODS](../../aspose.email.mapi/mapipropertytag/pr_resource_methods/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E020003 (PT_LONG). |
+| static readonly [PR_RESOURCE_PATH](../../aspose.email.mapi/mapipropertytag/pr_resource_path/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E07001E (PT_STRING8). |
+| static readonly [PR_RESOURCE_PATH_A](../../aspose.email.mapi/mapipropertytag/pr_resource_path_a/) | ANSI-форма [`PR_RESOURCE_PATH`](./pr_resource_path/). Тег свойства: 0x3E07001E (PT_STRING8). |
+| static readonly [PR_RESOURCE_PATH_W](../../aspose.email.mapi/mapipropertytag/pr_resource_path_w/) | Unicode-форма [`PR_RESOURCE_PATH`](./pr_resource_path/). Тег свойства: 0x3E07001F (PT_UNICODE). |
+| static readonly [PR_RESOURCE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_resource_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E030003 (PT_LONG). |
+| static readonly [PR_RESPONSE_REQUESTED](../../aspose.email.mapi/mapipropertytag/pr_response_requested/) | Указывает, запрашивается ли ответ на объект Message. Каноническое имя: PidTagResponseRequested. Тег свойства: 0x0063000B (PT_BOOLEAN). |
+| static readonly [PR_RESPONSIBILITY](../../aspose.email.mapi/mapipropertytag/pr_responsibility/) | Указывает, гарантировал ли другой почтовый агент доставку сообщения. Каноническое имя: PidTagResponsibility. Тег свойства: 0x0E0F000B (PT_BOOLEAN). |
+| static readonly [PR_RESTRICTION_COUNT](../../aspose.email.mapi/mapipropertytag/pr_restriction_count/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66AA0003 (PT_LONG). |
+| static readonly [PR_RETENTION_AGE_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_retention_age_limit/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66C40003 (PT_LONG). |
+| static readonly [PR_RETURNED_IPM](../../aspose.email.mapi/mapipropertytag/pr_returned_ipm/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0033000B (PT_BOOLEAN). |
+| static readonly [PR_RIGHTS](../../aspose.email.mapi/mapipropertytag/pr_rights/) | Указывает разрешения папки пользователя. Каноническое имя: PidTagRights. Тег свойства: 0x66390003 (PT_LONG). |
+| static readonly [PR_ROWID](../../aspose.email.mapi/mapipropertytag/pr_rowid/) | Содержит уникальный идентификатор получателя в таблице получателей сообщения. Каноническое имя: PidTagRowid. Тег свойства: 0x30000003 (PT_LONG). |
+| static readonly [PR_ROW_TYPE](../../aspose.email.mapi/mapipropertytag/pr_row_type/) | Определяет тип строки. Каноническое имя: PidTagRowType. Тег свойства: 0x0FF50003 (PT_LONG). |
+| static readonly [PR_RTF_COMPRESSED](../../aspose.email.mapi/mapipropertytag/pr_rtf_compressed/) | Содержит текст тела сообщения в сжатом формате RTF. Каноническое имя: PidTagRtfCompressed. Тег свойства: 0x10090102 (PT_BINARY). |
+| static readonly [PR_RTF_IN_SYNC](../../aspose.email.mapi/mapipropertytag/pr_rtf_in_sync/) | Указывает, содержат ли свойства PidTagBody (раздел 2.609) и PidTagRtfCompressed (раздел 2.932) один и тот же текст (без учёта форматирования). Каноническое имя: PidTagRtfInSync. Тег свойства: 0x0E1F000B (PT_BOOLEAN). |
+| static readonly [PR_RTF_SYNC_BODY_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_count/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10070003 (PT_LONG). |
+| static readonly [PR_RTF_SYNC_BODY_CRC](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_crc/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10060003 (PT_LONG). |
+| static readonly [PR_RTF_SYNC_BODY_TAG](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x1008001E (PT_STRING8). |
+| static readonly [PR_RTF_SYNC_BODY_TAG_A](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_a/) | ANSI-форма [`PR_RTF_SYNC_BODY_TAG`](./pr_rtf_sync_body_tag/). Тег свойства: 0x1008001E (PT_STRING8). |
+| static readonly [PR_RTF_SYNC_BODY_TAG_W](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_body_tag_w/) | Unicode-форма [`PR_RTF_SYNC_BODY_TAG`](./pr_rtf_sync_body_tag/). Тег свойства: 0x1008001F (PT_UNICODE). |
+| static readonly [PR_RTF_SYNC_PREFIX_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_prefix_count/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10100003 (PT_LONG). |
+| static readonly [PR_RTF_SYNC_TRAILING_COUNT](../../aspose.email.mapi/mapipropertytag/pr_rtf_sync_trailing_count/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x10110003 (PT_LONG). |
+| static readonly [PR_RULES_DATA](../../aspose.email.mapi/mapipropertytag/pr_rules_data/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE10102 (PT_BINARY). |
+| static readonly [PR_RULES_TABLE](../../aspose.email.mapi/mapipropertytag/pr_rules_table/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE1000D (PT_OBJECT). |
+| static readonly [PR_RULE_ACTIONS](../../aspose.email.mapi/mapipropertytag/pr_rule_actions/) | Содержит набор действий, связанных с правилом. Каноническое имя: PidTagRuleActions. Тег свойства: 0x668000FE (PT_ACTIONS). |
+| static readonly [PR_RULE_ACTION_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_rule_action_number/) | Содержит индекс действия правила, которое завершилось с ошибкой. Каноническое имя: PidTagRuleActionNumber. Тег свойства: 0x66500003 (PT_LONG). |
+| static readonly [PR_RULE_ACTION_TYPE](../../aspose.email.mapi/mapipropertytag/pr_rule_action_type/) | Содержит поле ActionType ([MS-OXORULE] раздел 2.2.5.1) правила, которое завершилось с ошибкой. Каноническое имя: PidTagRuleActionType. Тег свойства: 0x66490003 (PT_LONG). |
+| static readonly [PR_RULE_CONDITION](../../aspose.email.mapi/mapipropertytag/pr_rule_condition/) | Определяет условия, при которых действие правила должно быть выполнено. Каноническое имя: PidTagRuleCondition. Тег свойства: 0x667900FD (PT_SRESTRICTION). |
+| static readonly [PR_RULE_ERROR](../../aspose.email.mapi/mapipropertytag/pr_rule_error/) | Содержит код ошибки, указывающий причину ошибки, возникшей при выполнении правила. Каноническое имя: PidTagRuleError. Тег свойства: 0x66480003 (PT_LONG). |
+| static readonly [PR_RULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_rule_folder_entryid/) | Содержит EntryID папки, в которой хранится правило, вызвавшее генерацию DAM. Каноническое имя: PidTagRuleFolderEntryId. Тег свойства: 0x66510102 (PT_BINARY). |
+| static readonly [PR_RULE_ID](../../aspose.email.mapi/mapipropertytag/pr_rule_id/) | Указывает уникальный идентификатор, генерируемый сервером сообщений для каждого правила при его первом создании. Каноническое имя: PidTagRuleId. Тег свойства: 0x66740014 (PT_LONGLONG). |
+| static readonly [PR_RULE_IDS](../../aspose.email.mapi/mapipropertytag/pr_rule_ids/) | Содержит буфер, полученный конкатенацией свойства PidTagRuleId (раздел свойства (раздел 2.625)). Каноническое имя: PidTagRuleIds. Тег свойства: 0x66750102 (PT_BINARY). |
+| static readonly [PR_RULE_LEVEL](../../aspose.email.mapi/mapipropertytag/pr_rule_level/) | Содержит 0x00000000. Это свойство не используется. Каноническое имя: PidTagRuleLevel. Тег свойства: 0x66830003 (PT_LONG). |
+| static readonly [PR_RULE_NAME](../../aspose.email.mapi/mapipropertytag/pr_rule_name/) | Указывает имя правила. Каноническое имя: PidTagRuleName. Тег свойства: 0x6682001E (PT_STRING8). |
+| static readonly [PR_RULE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_rule_name_a/) | ANSI-форма [`PR_RULE_NAME`](./pr_rule_name/). Тег свойства: 0x6682001E (PT_STRING8). |
+| static readonly [PR_RULE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_rule_name_w/) | Unicode-форма [`PR_RULE_NAME`](./pr_rule_name/). Тег свойства: 0x6682001F (PT_UNICODE). |
+| static readonly [PR_RULE_PROVIDER](../../aspose.email.mapi/mapipropertytag/pr_rule_provider/) | Строка, идентифицирующая клиентское приложение, владеющее правилом. Каноническое имя: PidTagRuleProvider. Тег свойства: 0x6681001E (PT_STRING8). |
+| static readonly [PR_RULE_PROVIDER_A](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_a/) | ANSI-форма [`PR_RULE_PROVIDER`](./pr_rule_provider/). Тег свойства: 0x6681001E (PT_STRING8). |
+| static readonly [PR_RULE_PROVIDER_DATA](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_data/) | Содержит непрозрачные данные, установленные клиентом для исключительного использования клиентом. Каноническое имя: PidTagRuleProviderData. Тег свойства: 0x66840102 (PT_BINARY). |
+| static readonly [PR_RULE_PROVIDER_W](../../aspose.email.mapi/mapipropertytag/pr_rule_provider_w/) | Unicode-форма [`PR_RULE_PROVIDER`](./pr_rule_provider/). Тег свойства: 0x6681001F (PT_UNICODE). |
+| static readonly [PR_RULE_SEQUENCE](../../aspose.email.mapi/mapipropertytag/pr_rule_sequence/) | Содержит значение, используемое для определения порядка, в котором правила оцениваются и выполняются. Каноническое имя: PidTagRuleSequence. Тег свойства: 0x66760003 (PT_LONG). |
+| static readonly [PR_RULE_STATE](../../aspose.email.mapi/mapipropertytag/pr_rule_state/) | Содержит флаги, указывающие состояние правила. Каноническое имя: PidTagRuleState. Тег свойства: 0x66770003 (PT_LONG). |
+| static readonly [PR_RULE_TRIGGER_HISTORY](../../aspose.email.mapi/mapipropertytag/pr_rule_trigger_history/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FF20102 (PT_BINARY). |
+| static readonly [PR_RULE_USER_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_rule_user_flags/) | Содержит непрозрачное свойство, которое клиент задает для своего исключительного использования. Каноническое имя: PidTagRuleUserFlags. Тег свойства: 0x66780003 (PT_LONG). |
+| static readonly [PR_SCHEDULE_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_schedule_folder_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x661E0102 (PT_BINARY). |
+| static readonly [PR_SEARCH](../../aspose.email.mapi/mapipropertytag/pr_search/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3607000D (PT_OBJECT). |
+| static readonly [PR_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_search_key/) | Содержит уникальный двоично-сравнимый ключ, идентифицирующий объект для поиска. Каноническое имя: PidTagSearchKey. Тег свойства: 0x300B0102 (PT_BINARY). |
+| static readonly [PR_SECURE_IN_SITE](../../aspose.email.mapi/mapipropertytag/pr_secure_in_site/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x669E000B (PT_BOOLEAN). |
+| static readonly [PR_SECURE_ORIGINATION](../../aspose.email.mapi/mapipropertytag/pr_secure_origination/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FE5000B (PT_BOOLEAN). |
+| static readonly [PR_SECURITY](../../aspose.email.mapi/mapipropertytag/pr_security/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00340003 (PT_LONG). |
+| static readonly [PR_SELECTABLE](../../aspose.email.mapi/mapipropertytag/pr_selectable/) | Это свойство не установлено и, если установлено, игнорируется. Каноническое имя: PidTagSelectable. Тег свойства: 0x3609000B (PT_BOOLEAN). |
+| static readonly [PR_SENDER_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype/) | Содержит тип адреса электронной почты владельца отправляющего почтового ящика. Каноническое имя: PidTagSenderAddressType. Тег свойства: 0x0C1E001E (PT_STRING8). |
+| static readonly [PR_SENDER_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_a/) | ANSI-форма [`PR_SENDER_ADDRTYPE`](./pr_sender_addrtype/). Тег свойства: 0x0C1E001E (PT_STRING8). |
+| static readonly [PR_SENDER_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sender_addrtype_w/) | Unicode-форма [`PR_SENDER_ADDRTYPE`](./pr_sender_addrtype/). Тег свойства: 0x0C1E001F (PT_UNICODE). |
+| static readonly [PR_SENDER_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address/) | Содержит адрес электронной почты владельца отправляющего почтового ящика. Каноническое имя: PidTagSenderEmailAddress. Тег свойства: 0x0C1F001E (PT_STRING8). |
+| static readonly [PR_SENDER_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_a/) | ANSI-форма [`PR_SENDER_EMAIL_ADDRESS`](./pr_sender_email_address/). Тег свойства: 0x0C1F001E (PT_STRING8). |
+| static readonly [PR_SENDER_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_email_address_w/) | Unicode-форма [`PR_SENDER_EMAIL_ADDRESS`](./pr_sender_email_address/). Тег свойства: 0x0C1F001F (PT_UNICODE). |
+| static readonly [PR_SENDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sender_entryid/) | Идентифицирует EntryID книги адресов, содержащий EntryID книги адресов владельца отправляющего почтового ящика. Каноническое имя: PidTagSenderEntryId. Тег свойства: 0x0C190102 (PT_BINARY). |
+| static readonly [PR_SENDER_NAME](../../aspose.email.mapi/mapipropertytag/pr_sender_name/) | Содержит отображаемое имя владельца отправляющего почтового ящика. Каноническое имя: PidTagSenderName. Тег свойства: 0x0C1A001E (PT_STRING8). |
+| static readonly [PR_SENDER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sender_name_a/) | ANSI-форма [`PR_SENDER_NAME`](./pr_sender_name/). Тег свойства: 0x0C1A001E (PT_STRING8). |
+| static readonly [PR_SENDER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sender_name_w/) | Unicode-форма [`PR_SENDER_NAME`](./pr_sender_name/). Тег свойства: 0x0C1A001F (PT_UNICODE). |
+| static readonly [PR_SENDER_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sender_search_key/) | Идентифицирует ключ поиска в книге адресов. Каноническое имя: PidTagSenderSearchKey. Тег свойства: 0x0C1D0102 (PT_BINARY). |
+| static readonly [PR_SENDER_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address/) | Содержит адрес электронной почты в формате SMTP для адреса отправляющего почтового ящика. Каноническое имя: PidTagSenderSmtpAddress. Тег свойства: 0x5D01001E (PT_STRING8). |
+| static readonly [PR_SENDER_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_a/) | ANSI-форма [`PR_SENDER_SMTP_ADDRESS`](./pr_sender_smtp_address/). Тег свойства: 0x5D01001E (PT_STRING8). |
+| static readonly [PR_SENDER_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sender_smtp_address_w/) | Unicode-форма [`PR_SENDER_SMTP_ADDRESS`](./pr_sender_smtp_address/). Тег свойства: 0x5D01001F (PT_UNICODE). |
+| static readonly [PR_SEND_INTERNET_ENCODING](../../aspose.email.mapi/mapipropertytag/pr_send_internet_encoding/) | Содержит битовую маску предпочтений кодирования сообщений для электронной почты, отправляемой объекту, поддерживающему электронную почту, представленного этим объектом книги адресов. Каноническое имя: PidTagSendInternetEncoding. Тег свойства: 0x3A710003 (PT_LONG). |
+| static readonly [PR_SEND_RICH_INFO](../../aspose.email.mapi/mapipropertytag/pr_send_rich_info/) | Указывает, может ли объект книги адресов, поддерживающий электронную почту, получать всё содержимое сообщения, включая Rich Text Format (RTF) и другие вложенные объекты. Каноническое имя: PidTagSendRichInfo. Тег свойства: 0x3A40000B (PT_BOOLEAN). |
+| static readonly [PR_SENSITIVITY](../../aspose.email.mapi/mapipropertytag/pr_sensitivity/) | Указывает оценку отправителем чувствительности объекта Message. Каноническое имя: PidTagSensitivity. Тег свойства: 0x00360003 (PT_LONG). |
+| static readonly [PR_SENTMAIL_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sentmail_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеющее канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E0A0102 (PT_BINARY). |
+| static readonly [PR_SENT_REPRESENTING_ADDRTYPE](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype/) | Содержит тип адреса электронной почты. Каноническое имя: PidTagSentRepresentingAddressType. Тег свойства: 0x0064001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_a/) | ANSI-форма [`PR_SENT_REPRESENTING_ADDRTYPE`](./pr_sent_representing_addrtype/). Тег свойства: 0x0064001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_ADDRTYPE_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_addrtype_w/) | Unicode-форма [`PR_SENT_REPRESENTING_ADDRTYPE`](./pr_sent_representing_addrtype/). Тег свойства: 0x0064001F (PT_UNICODE). |
+| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address/) | Содержит адрес электронной почты конечного пользователя, представленного владельцем отправляющего почтового ящика. Каноническое имя: PidTagSentRepresentingEmailAddress. Тег свойства: 0x0065001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_a/) | ANSI-форма [`PR_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_sent_representing_email_address/). Тег свойства: 0x0065001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_EMAIL_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_email_address_w/) | Unicode-форма [`PR_SENT_REPRESENTING_EMAIL_ADDRESS`](./pr_sent_representing_email_address/). Тег свойства: 0x0065001F (PT_UNICODE). |
+| static readonly [PR_SENT_REPRESENTING_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_entryid/) | Содержит идентификатор конечного пользователя, представленного владельцем отправляющего почтового ящика. Каноническое имя: PidTagSentRepresentingEntryId. Тег свойства: 0x00410102 (PT_BINARY). |
+| static readonly [PR_SENT_REPRESENTING_NAME](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name/) | Содержит отображаемое имя конечного пользователя, представленного владельцем отправляющего почтового ящика. Каноническое имя: PidTagSentRepresentingName. Тег свойства: 0x0042001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_a/) | ANSI-форма [`PR_SENT_REPRESENTING_NAME`](./pr_sent_representing_name/). Тег свойства: 0x0042001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_name_w/) | Unicode-форма [`PR_SENT_REPRESENTING_NAME`](./pr_sent_representing_name/). Тег свойства: 0x0042001F (PT_UNICODE). |
+| static readonly [PR_SENT_REPRESENTING_SEARCH_KEY](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_search_key/) | Содержит бинарно-сравнимый ключ, представляющий конечного пользователя, который представлен владельцем отправляющего почтового ящика. Каноническое имя: PidTagSentRepresentingSearchKey. Тег свойства: 0x003B0102 (PT_BINARY). |
+| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address/) | Содержит SMTP‑адрес электронной почты конечного пользователя, который представлен владельцем отправляющего почтового ящика. Каноническое имя: PidTagSentRepresentingSmtpAddress. Тег свойства: 0x5D02001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_a/) | ANSI-форма [`PR_SENT_REPRESENTING_SMTP_ADDRESS`](./pr_sent_representing_smtp_address/). Тег свойства: 0x5D02001E (PT_STRING8). |
+| static readonly [PR_SENT_REPRESENTING_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_sent_representing_smtp_address_w/) | Unicode-форма [`PR_SENT_REPRESENTING_SMTP_ADDRESS`](./pr_sent_representing_smtp_address/). Тег свойства: 0x5D02001F (PT_UNICODE). |
+| static readonly [PR_SERVICES](../../aspose.email.mapi/mapipropertytag/pr_services/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D0E0102 (PT_BINARY). |
+| static readonly [PR_SERVICE_DELETE_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_delete_files/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D10101E (PT_MV_STRING8). |
+| static readonly [PR_SERVICE_DLL_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D0A001E (PT_STRING8). |
+| static readonly [PR_SERVICE_DLL_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_a/) | ANSI-форма [`PR_SERVICE_DLL_NAME`](./pr_service_dll_name/). Тег свойства: 0x3D0A001E (PT_STRING8). |
+| static readonly [PR_SERVICE_DLL_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_dll_name_w/) | Unicode-форма [`PR_SERVICE_DLL_NAME`](./pr_service_dll_name/). Тег свойства: 0x3D0A001F (PT_UNICODE). |
+| static readonly [PR_SERVICE_ENTRY_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D0B001E (PT_STRING8). |
+| static readonly [PR_SERVICE_ENTRY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_a/) | ANSI-форма [`PR_SERVICE_ENTRY_NAME`](./pr_service_entry_name/). Тег свойства: 0x3D0B001E (PT_STRING8). |
+| static readonly [PR_SERVICE_ENTRY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_entry_name_w/) | Unicode-форма [`PR_SERVICE_ENTRY_NAME`](./pr_service_entry_name/). Тег свойства: 0x3D0B001F (PT_UNICODE). |
+| static readonly [PR_SERVICE_EXTRA_UIDS](../../aspose.email.mapi/mapipropertytag/pr_service_extra_uids/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D0D0102 (PT_BINARY). |
+| static readonly [PR_SERVICE_NAME](../../aspose.email.mapi/mapipropertytag/pr_service_name/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D09001E (PT_STRING8). |
+| static readonly [PR_SERVICE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_service_name_a/) | ANSI-форма [`PR_SERVICE_NAME`](./pr_service_name/). Тег свойства: 0x3D09001E (PT_STRING8). |
+| static readonly [PR_SERVICE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_service_name_w/) | Unicode-форма [`PR_SERVICE_NAME`](./pr_service_name/). Тег свойства: 0x3D09001F (PT_UNICODE). |
+| static readonly [PR_SERVICE_SUPPORT_FILES](../../aspose.email.mapi/mapipropertytag/pr_service_support_files/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D0F101E (PT_MV_STRING8). |
+| static readonly [PR_SERVICE_UID](../../aspose.email.mapi/mapipropertytag/pr_service_uid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D0C0102 (PT_BINARY). |
+| static readonly [PR_SMTP_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_smtp_address/) | Содержит SMTP‑адрес объекта Message. Каноническое имя: PidTagSmtpAddress. Тег свойства: 0x39FE001E (PT_STRING8). |
+| static readonly [PR_SMTP_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_smtp_address_w/) | Unicode-форма [`PR_SMTP_ADDRESS`](./pr_smtp_address/). Тег свойства: 0x39FE001F (PT_UNICODE). |
+| static readonly [PR_SORT_LOCALE_ID](../../aspose.email.mapi/mapipropertytag/pr_sort_locale_id/) | Содержит идентификатор локали. Каноническое имя: PidTagSortLocaleId. Тег свойства: 0x67050003 (PT_LONG). |
+| static readonly [PR_SOURCE_KEY](../../aspose.email.mapi/mapipropertytag/pr_source_key/) | Содержит значение, включающее внутренний глобальный идентификатор (GID) для этой папки или сообщения. Каноническое имя: PidTagSourceKey. Тег свойства: 0x65E00102 (PT_BINARY). |
+| static readonly [PR_SPLUS_FREE_BUSY_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_splus_free_busy_entryid/) | Содержит EntryID папки с именем "SCHEDULE+ FREE BUSY" в поддереве non-IPM публичного хранилища сообщений. Каноническое имя: PidTagSchedulePlusFreeBusyEntryId. Тег свойства: 0x66220102 (PT_BINARY). |
+| static readonly [PR_SPOOLER_STATUS](../../aspose.email.mapi/mapipropertytag/pr_spooler_status/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E100003 (PT_LONG). |
+| static readonly [PR_SPOUSE_NAME](../../aspose.email.mapi/mapipropertytag/pr_spouse_name/) | Содержит имя супруга/партнёра пользователя почты. Каноническое имя: PidTagSpouseName. Тег свойства: 0x3A48001E (PT_STRING8). |
+| static readonly [PR_SPOUSE_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_a/) | ANSI-версия [`PR_SPOUSE_NAME`](./pr_spouse_name/). Тег свойства: 0x3A48001E (PT_STRING8). |
+| static readonly [PR_SPOUSE_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_spouse_name_w/) | Unicode-версия [`PR_SPOUSE_NAME`](./pr_spouse_name/). Тег свойства: 0x3A48001F (PT_UNICODE). |
+| static readonly [PR_START_DATE](../../aspose.email.mapi/mapipropertytag/pr_start_date/) | Содержит значение свойства PidLidAppointmentStartWhole (раздел 2.29). Каноническое имя: PidTagStartDate. Тег свойства: 0x00600040 (PT_SYSTIME). |
+| static readonly [PR_STATE_OR_PROVINCE](../../aspose.email.mapi/mapipropertytag/pr_state_or_province/) | Содержит название штата или провинции пользователя. Каноническое имя: PidTagStateOrProvince. Тег свойства: 0x3A28001E (PT_STRING8). |
+| static readonly [PR_STATE_OR_PROVINCE_A](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_a/) | ANSI-версия [`PR_STATE_OR_PROVINCE`](./pr_state_or_province/). Тег свойства: 0x3A28001E (PT_STRING8). |
+| static readonly [PR_STATE_OR_PROVINCE_W](../../aspose.email.mapi/mapipropertytag/pr_state_or_province_w/) | Unicode-версия [`PR_STATE_OR_PROVINCE`](./pr_state_or_province/). Тег свойства: 0x3A28001F (PT_UNICODE). |
+| static readonly [PR_STATUS](../../aspose.email.mapi/mapipropertytag/pr_status/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x360B0003 (PT_LONG). |
+| static readonly [PR_STATUS_CODE](../../aspose.email.mapi/mapipropertytag/pr_status_code/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E040003 (PT_LONG). |
+| static readonly [PR_STATUS_STRING](../../aspose.email.mapi/mapipropertytag/pr_status_string/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E08001E (PT_STRING8). |
+| static readonly [PR_STATUS_STRING_A](../../aspose.email.mapi/mapipropertytag/pr_status_string_a/) | ANSI-версия [`PR_STATUS_STRING`](./pr_status_string/). Тег свойства: 0x3E08001E (PT_STRING8). |
+| static readonly [PR_STATUS_STRING_W](../../aspose.email.mapi/mapipropertytag/pr_status_string_w/) | Unicode-версия [`PR_STATUS_STRING`](./pr_status_string/). Тег свойства: 0x3E08001F (PT_UNICODE). |
+| static readonly [PR_STORAGE_LIMIT_INFORMATION](../../aspose.email.mapi/mapipropertytag/pr_storage_limit_information/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66A40003 (PT_LONG). |
+| static readonly [PR_STORAGE_QUOTA_LIMIT](../../aspose.email.mapi/mapipropertytag/pr_storage_quota_limit/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FF50003 (PT_LONG). |
+| static readonly [PR_STORE_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_store_entryid/) | Содержит уникальный EntryID хранилища сообщений, где находится объект. Каноническое имя: PidTagStoreEntryId. Тег свойства: 0x0FFB0102 (PT_BINARY). |
+| static readonly [PR_STORE_OFFLINE](../../aspose.email.mapi/mapipropertytag/pr_store_offline/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x6632000B (PT_BOOLEAN). |
+| static readonly [PR_STORE_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_store_providers/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D000102 (PT_BINARY). |
+| static readonly [PR_STORE_RECORD_KEY](../../aspose.email.mapi/mapipropertytag/pr_store_record_key/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0FFA0102 (PT_BINARY). |
+| static readonly [PR_STORE_SLOWLINK](../../aspose.email.mapi/mapipropertytag/pr_store_slowlink/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x7C0A000B (PT_BOOLEAN). |
+| static readonly [PR_STORE_STATE](../../aspose.email.mapi/mapipropertytag/pr_store_state/) | Указывает, есть ли у почтового ящика активные папки поиска. Каноническое имя: PidTagStoreState. Тег свойства: 0x340E0003 (PT_LONG). |
+| static readonly [PR_STORE_SUPPORT_MASK](../../aspose.email.mapi/mapipropertytag/pr_store_support_mask/) | Указывает, закодированы ли строковые свойства в файле .msg в Unicode. Каноническое имя: PidTagStoreSupportMask. Тег свойства: 0x340D0003 (PT_LONG). |
+| static readonly [PR_STREET_ADDRESS](../../aspose.email.mapi/mapipropertytag/pr_street_address/) | Содержит уличный адрес пользователя. Каноническое имя: PidTagStreetAddress. Тег свойства: 0x3A29001E (PT_STRING8). |
+| static readonly [PR_STREET_ADDRESS_A](../../aspose.email.mapi/mapipropertytag/pr_street_address_a/) | ANSI-версия [`PR_STREET_ADDRESS`](./pr_street_address/). Тег свойства: 0x3A29001E (PT_STRING8). |
+| static readonly [PR_STREET_ADDRESS_W](../../aspose.email.mapi/mapipropertytag/pr_street_address_w/) | Unicode-версия [`PR_STREET_ADDRESS`](./pr_street_address/). Тег свойства: 0x3A29001F (PT_UNICODE). |
+| static readonly [PR_SUBFOLDERS](../../aspose.email.mapi/mapipropertytag/pr_subfolders/) | Указывает, содержит ли папка подпапки. Каноническое имя: PidTagSubfolders. Тег свойства: 0x360A000B (PT_BOOLEAN). |
+| static readonly [PR_SUBJECT](../../aspose.email.mapi/mapipropertytag/pr_subject/) | Содержит тему электронного сообщения. Каноническое имя: PidTagSubject. Тег свойства: 0x0037001E (PT_STRING8). |
+| static readonly [PR_SUBJECT_A](../../aspose.email.mapi/mapipropertytag/pr_subject_a/) | ANSI-версия [`PR_SUBJECT`](./pr_subject/). Тег свойства: 0x0037001E (PT_STRING8). |
+| static readonly [PR_SUBJECT_IPM](../../aspose.email.mapi/mapipropertytag/pr_subject_ipm/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x00380102 (PT_BINARY). |
+| static readonly [PR_SUBJECT_PREFIX](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix/) | Содержит префикс темы сообщения. Каноническое имя: PidTagSubjectPrefix. Тег свойства: 0x003D001E (PT_STRING8). |
+| static readonly [PR_SUBJECT_PREFIX_A](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_a/) | ANSI-версия [`PR_SUBJECT_PREFIX`](./pr_subject_prefix/). Тег свойства: 0x003D001E (PT_STRING8). |
+| static readonly [PR_SUBJECT_PREFIX_W](../../aspose.email.mapi/mapipropertytag/pr_subject_prefix_w/) | Unicode-версия [`PR_SUBJECT_PREFIX`](./pr_subject_prefix/). Тег свойства: 0x003D001F (PT_UNICODE). |
+| static readonly [PR_SUBJECT_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_subject_trace_info/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66610102 (PT_BINARY). |
+| static readonly [PR_SUBJECT_W](../../aspose.email.mapi/mapipropertytag/pr_subject_w/) | Unicode-версия [`PR_SUBJECT`](./pr_subject/). Тег свойства: 0x0037001F (PT_UNICODE). |
+| static readonly [PR_SUBMIT_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_submit_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E140003 (PT_LONG). |
+| static readonly [PR_SUPERSEDES](../../aspose.email.mapi/mapipropertytag/pr_supersedes/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x103A001E (PT_STRING8). |
+| static readonly [PR_SUPERSEDES_A](../../aspose.email.mapi/mapipropertytag/pr_supersedes_a/) | ANSI-версия [`PR_SUPERSEDES`](./pr_supersedes/). Тег свойства: 0x103A001E (PT_STRING8). |
+| static readonly [PR_SUPERSEDES_W](../../aspose.email.mapi/mapipropertytag/pr_supersedes_w/) | Unicode-версия [`PR_SUPERSEDES`](./pr_supersedes/). Тег свойства: 0x103A001F (PT_UNICODE). |
+| static readonly [PR_SUPPLEMENTARY_INFO](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info/) | Содержит дополнительную информацию о уведомлении о статусе доставки, как указано в [RFC3464]. Каноническое имя: PidTagSupplementaryInfo. Тег свойства: 0x0C1B001E (PT_STRING8). |
+| static readonly [PR_SUPPLEMENTARY_INFO_A](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_a/) | ANSI-версия [`PR_SUPPLEMENTARY_INFO`](./pr_supplementary_info/). Тег свойства: 0x0C1B001E (PT_STRING8). |
+| static readonly [PR_SUPPLEMENTARY_INFO_W](../../aspose.email.mapi/mapipropertytag/pr_supplementary_info_w/) | Unicode-версия [`PR_SUPPLEMENTARY_INFO`](./pr_supplementary_info/). Тег свойства: 0x0C1B001F (PT_UNICODE). |
+| static readonly [PR_SURNAME](../../aspose.email.mapi/mapipropertytag/pr_surname/) | Содержит фамилию пользователя почты. Каноническое имя: PidTagSurname. Тег свойства: 0x3A11001E (PT_STRING8). |
+| static readonly [PR_SURNAME_A](../../aspose.email.mapi/mapipropertytag/pr_surname_a/) | ANSI-версия [`PR_SURNAME`](./pr_surname/). Тег свойства: 0x3A11001E (PT_STRING8). |
+| static readonly [PR_SURNAME_W](../../aspose.email.mapi/mapipropertytag/pr_surname_w/) | Unicode-версия [`PR_SURNAME`](./pr_surname/). Тег свойства: 0x3A11001F (PT_UNICODE). |
+| static readonly [PR_SVR_GENERATING_QUOTA_MSG](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3FF7001E (PT_STRING8). |
+| static readonly [PR_SVR_GENERATING_QUOTA_MSG_A](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_a/) | ANSI-версия [`PR_SVR_GENERATING_QUOTA_MSG`](./pr_svr_generating_quota_msg/). Тег свойства: 0x3FF7001E (PT_STRING8). |
+| static readonly [PR_SVR_GENERATING_QUOTA_MSG_W](../../aspose.email.mapi/mapipropertytag/pr_svr_generating_quota_msg_w/) | Unicode-версия [`PR_SVR_GENERATING_QUOTA_MSG`](./pr_svr_generating_quota_msg/). Тег свойства: 0x3FF7001F (PT_UNICODE). |
+| static readonly [PR_SWAPPED_TODO_DATA](../../aspose.email.mapi/mapipropertytag/pr_swapped_todo_data/) | Поддерживает второй набор значений свойств, которые не влияют на помеченное состояние объекта Message. |
+| static readonly [PR_SYNCHRONIZE_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_synchronize_flags/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x65E40003 (PT_LONG). |
+| static readonly [PR_SYS_CONFIG_FOLDER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_sys_config_folder_entryid/) | Свойство Microsoft Exchange, используемое Exchange Server и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66360102 (PT_BINARY). |
+| static readonly [PR_TELEX_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_telex_number/) | Содержит номер телекса пользователя почты. Это свойство возвращается с сервера NSPI как PtypMultipleBinary. В остальных случаях тип данных — PtypString. Каноническое имя: PidTagTelexNumber. Тег свойства: 0x3A2C001E (PT_STRING8). |
+| static readonly [PR_TELEX_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_telex_number_a/) | ANSI-версия [`PR_TELEX_NUMBER`](./pr_telex_number/). Тег свойства: 0x3A2C001E (PT_STRING8). |
+| static readonly [PR_TELEX_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_telex_number_w/) | Unicode-версия [`PR_TELEX_NUMBER`](./pr_telex_number/). Тег свойства: 0x3A2C001F (PT_UNICODE). |
+| static readonly [PR_TEMPLATEID](../../aspose.email.mapi/mapipropertytag/pr_templateid/) | Содержит значение свойства PidTagEntryId (раздел 2.674), представленное в формате постоянного идентификатора записи. Каноническое имя: PidTagTemplateid. Тег свойства: 0x39020102 (PT_BINARY). |
+| static readonly [PR_TEST_LINE_SPEED](../../aspose.email.mapi/mapipropertytag/pr_test_line_speed/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x662B0102 (PT_BINARY). |
+| static readonly [PR_TITLE](../../aspose.email.mapi/mapipropertytag/pr_title/) | Содержит должность почтового пользователя. Каноническое имя: PidTagTitle. Тег свойства: 0x3A17001E (PT_STRING8). |
+| static readonly [PR_TITLE_A](../../aspose.email.mapi/mapipropertytag/pr_title_a/) | ANSI-версия [`PR_TITLE`](./pr_title/). Тег свойства: 0x3A17001E (PT_STRING8). |
+| static readonly [PR_TITLE_W](../../aspose.email.mapi/mapipropertytag/pr_title_w/) | Unicode-версия [`PR_TITLE`](./pr_title/). Тег свойства: 0x3A17001F (PT_UNICODE). |
+| static readonly [PR_TNEF_CORRELATION_KEY](../../aspose.email.mapi/mapipropertytag/pr_tnef_correlation_key/) | Содержит значение, которое связывает вложение в формате Transport Neutral Encapsulation Format (TNEF) с сообщением. Каноническое имя: PidTagTnefCorrelationKey. Тег свойства: 0x007F0102 (PT_BINARY). |
+| static readonly [PR_TODO_ITEM_FLAGS](../../aspose.email.mapi/mapipropertytag/pr_todo_item_flags/) | Представляет помеченное состояние элемента задачи. |
+| static readonly [PR_TRACE_INFO](../../aspose.email.mapi/mapipropertytag/pr_trace_info/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66600102 (PT_BINARY). |
+| static readonly [PR_TRANSFER_ENABLED](../../aspose.email.mapi/mapipropertytag/pr_transfer_enabled/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x662A000B (PT_BOOLEAN). |
+| static readonly [PR_TRANSMITABLE_DISPLAY_NAME](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name/) | Содержит отображаемое имя объекта адресной книги, передаваемое вместе с сообщением. Каноническое имя: PidTagTransmittableDisplayName. Тег свойства: 0x3A20001E (PT_STRING8). |
+| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_a/) | ANSI-версия [`PR_TRANSMITABLE_DISPLAY_NAME`](./pr_transmitable_display_name/). Тег свойства: 0x3A20001E (PT_STRING8). |
+| static readonly [PR_TRANSMITABLE_DISPLAY_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_transmitable_display_name_w/) | Unicode-версия [`PR_TRANSMITABLE_DISPLAY_NAME`](./pr_transmitable_display_name/). Тег свойства: 0x3A20001F (PT_UNICODE). |
+| static readonly [PR_TRANSPORT_KEY](../../aspose.email.mapi/mapipropertytag/pr_transport_key/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E160003 (PT_LONG). |
+| static readonly [PR_TRANSPORT_MESSAGE_HEADERS](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers/) | Содержит информацию о конверте сообщения, специфичную для транспортного уровня, для электронной почты. Каноническое имя: PidTagTransportMessageHeaders. Тег свойства: 0x007D001E (PT_STRING8). |
+| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_A](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_a/) | ANSI-версия [`PR_TRANSPORT_MESSAGE_HEADERS`](./pr_transport_message_headers/). Тег свойства: 0x007D001E (PT_STRING8). |
+| static readonly [PR_TRANSPORT_MESSAGE_HEADERS_W](../../aspose.email.mapi/mapipropertytag/pr_transport_message_headers_w/) | Unicode-версия [`PR_TRANSPORT_MESSAGE_HEADERS`](./pr_transport_message_headers/). Тег свойства: 0x007D001F (PT_UNICODE). |
+| static readonly [PR_TRANSPORT_PROVIDERS](../../aspose.email.mapi/mapipropertytag/pr_transport_providers/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3D020102 (PT_BINARY). |
+| static readonly [PR_TRANSPORT_STATUS](../../aspose.email.mapi/mapipropertytag/pr_transport_status/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0E110003 (PT_LONG). |
+| static readonly [PR_TTYTDD_PHONE_NUMBER](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number/) | Содержит телефонный номер телекоммуникационного устройства для глухих (TTY/TDD) почтового пользователя. Каноническое имя: PidTagTelecommunicationsDeviceForDeafTelephoneNumber. Тег свойства: 0x3A4B001E (PT_STRING8). |
+| static readonly [PR_TTYTDD_PHONE_NUMBER_A](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_a/) | ANSI-версия [`PR_TTYTDD_PHONE_NUMBER`](./pr_ttytdd_phone_number/). Тег свойства: 0x3A4B001E (PT_STRING8). |
+| static readonly [PR_TTYTDD_PHONE_NUMBER_W](../../aspose.email.mapi/mapipropertytag/pr_ttytdd_phone_number_w/) | Unicode-версия [`PR_TTYTDD_PHONE_NUMBER`](./pr_ttytdd_phone_number/). Тег свойства: 0x3A4B001F (PT_UNICODE). |
+| static readonly [PR_TYPE_OF_MTS_USER](../../aspose.email.mapi/mapipropertytag/pr_type_of_mts_user/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x0C1C0003 (PT_LONG). |
+| static readonly [PR_USER_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_certificate/) | Содержит сертификат аутентификации ASN.1 для пользователя обмена сообщениями. Каноническое имя: PidTagUserCertificate. Тег свойства: 0x3A220102 (PT_BINARY). |
+| static readonly [PR_USER_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_user_entryid/) | EntryID адресной книги пользователя, вошедшего в публичные папки. Каноническое имя: PidTagUserEntryId. Тег свойства: 0x66190102 (PT_BINARY). |
+| static readonly [PR_USER_NAME](../../aspose.email.mapi/mapipropertytag/pr_user_name/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, которое не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x661A001E (PT_STRING8). |
+| static readonly [PR_USER_NAME_A](../../aspose.email.mapi/mapipropertytag/pr_user_name_a/) | ANSI-форма [`PR_USER_NAME`](./pr_user_name/). Тег свойства: 0x661A001E (PT_STRING8). |
+| static readonly [PR_USER_NAME_W](../../aspose.email.mapi/mapipropertytag/pr_user_name_w/) | Unicode-форма [`PR_USER_NAME`](./pr_user_name/). Тег свойства: 0x661A001F (PT_UNICODE). |
+| static readonly [PR_USER_X509_CERTIFICATE](../../aspose.email.mapi/mapipropertytag/pr_user_x509_certificate/) | Содержит список сертификатов для почтового пользователя. Каноническое имя: PidTagUserX509Certificate. Тег свойства: 0x3A701102 (PT_MV_BINARY). |
+| static readonly [PR_VALID_FOLDER_MASK](../../aspose.email.mapi/mapipropertytag/pr_valid_folder_mask/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35DF0003 (PT_LONG). |
+| static readonly [PR_VIEWS_ENTRYID](../../aspose.email.mapi/mapipropertytag/pr_views_entryid/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x35E50102 (PT_BINARY). |
+| static readonly [PR_WEDDING_ANNIVERSARY](../../aspose.email.mapi/mapipropertytag/pr_wedding_anniversary/) | Содержит дату годовщины свадьбы почтового пользователя. Каноническое имя: PidTagWeddingAnniversary. Тег свойства: 0x3A410040 (PT_SYSTIME). |
+| static readonly [PR_X400_CONTENT_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_content_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x003C0102 (PT_BINARY). |
+| static readonly [PR_X400_DEFERRED_DELIVERY_CANCEL](../../aspose.email.mapi/mapipropertytag/pr_x400_deferred_delivery_cancel/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3E09000B (PT_BOOLEAN). |
+| static readonly [PR_X400_ENVELOPE_TYPE](../../aspose.email.mapi/mapipropertytag/pr_x400_envelope_type/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x66530003 (PT_LONG). |
+| static readonly [PR_XPOS](../../aspose.email.mapi/mapipropertytag/pr_xpos/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F050003 (PT_LONG). |
+| static readonly [PR_YPOS](../../aspose.email.mapi/mapipropertytag/pr_ypos/) | Свойство Microsoft Exchange, используемое сервером Exchange и клиентом Exchange, не имеет канонического имени в [MS-OXPROPS]. Тег свойства: 0x3F060003 (PT_LONG). |
 
-### Смотрите также
+### См. также
 
-* пространство имен [Aspose.Email.Mapi](../../aspose.email.mapi)
-* сборка [Aspose.Email](../../)
+* namespace [Aspose.Email.Mapi](../../aspose.email.mapi/)
+* assembly [Aspose.Email](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

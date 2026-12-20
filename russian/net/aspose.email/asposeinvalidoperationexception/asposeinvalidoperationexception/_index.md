@@ -1,30 +1,30 @@
 ---
-title: AsposeInvalidOperationException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeInvalidOperationExceptionaspose.email/asposeinvalidoperationexception класс.
+title: "AsposeInvalidOperationException.AsposeInvalidOperationException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeInvalidOperationException. Инициализирует новый экземпляр класса AsposeInvalidOperationException"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposeinvalidoperationexception/asposeinvalidoperationexception/
 ---
 ## AsposeInvalidOperationException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeInvalidOperationException`](../../asposeinvalidoperationexception) класс.
+Инициализирует новый экземпляр класса [`AsposeInvalidOperationException`](../).
 
 ```csharp
 public AsposeInvalidOperationException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidOperationException](../../asposeinvalidoperationexception)
-* пространство имен [Aspose.Email](../../asposeinvalidoperationexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidOperationException(string) {#constructor_1}
 
-Инициализирует новый экземпляр[`AsposeInvalidOperationException`](../../asposeinvalidoperationexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidOperationException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeInvalidOperationException(string message)
@@ -34,31 +34,38 @@ public AsposeInvalidOperationException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidOperationException](../../asposeinvalidoperationexception)
-* пространство имен [Aspose.Email](../../asposeinvalidoperationexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidOperationException(string, string) {#constructor_4}
 
+Инициализирует новый экземпляр класса [`AsposeInvalidOperationException`](../) с сообщением об ошибке, построенным из строки формата с одним аргументом.
+
 ```csharp
 public AsposeInvalidOperationException(string format, string parameter)
 ```
 
-### Смотрите также
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| формат | String | Составная строка формата с одним заполнителем, `{0}`. |
+| параметр | String | Значение, вставляемое в *format*. |
 
-* class [AsposeInvalidOperationException](../../asposeinvalidoperationexception)
-* пространство имен [Aspose.Email](../../asposeinvalidoperationexception)
-* сборка [Aspose.Email](../../../)
+### См. также
+
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidOperationException(string, params object[]) {#constructor_3}
 
-Инициализирует новый экземпляр[`AsposeInvalidOperationException`](../../asposeinvalidoperationexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidOperationException`](../) с составной строкой формата.
 
 ```csharp
 public AsposeInvalidOperationException(string format, params object[] parameters)
@@ -66,20 +73,20 @@ public AsposeInvalidOperationException(string format, params object[] parameters
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameters | Object[] | Параметры формата |
+| формат | String | Составная строка формата, как для `String.Format`. |
+| parameters | Object[] | Объекты, вставляемые в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidOperationException](../../asposeinvalidoperationexception)
-* пространство имен [Aspose.Email](../../asposeinvalidoperationexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidOperationException(string, Exception) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeInvalidOperationException`](../../asposeinvalidoperationexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidOperationException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое его вызвало.
 
 ```csharp
 public AsposeInvalidOperationException(string message, Exception inner)
@@ -88,12 +95,12 @@ public AsposeInvalidOperationException(string message, Exception inner)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
-| inner | Exception | Исключение, вызывающее текущее исключение. |
+| inner | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidOperationException](../../asposeinvalidoperationexception)
-* пространство имен [Aspose.Email](../../asposeinvalidoperationexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidOperationException](../)
+* namespace [Aspose.Email](../../asposeinvalidoperationexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

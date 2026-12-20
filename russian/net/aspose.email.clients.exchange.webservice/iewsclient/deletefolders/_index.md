@@ -1,7 +1,7 @@
 ---
-title: DeleteFolders
-second_title: Справочник по Aspose.Email для .NET API
-description: Удаляет указанные папки
+title: "IEWSClient.DeleteFolders"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Удаляет указанные папки"
 type: docs
 weight: 610
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/deletefolders/
@@ -16,20 +16,20 @@ public void DeleteFolders(ExchangeFolderInfoCollection folders)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folders | ExchangeFolderInfoCollection | А[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection) содержащий информацию о папках для удаления |
+| folders | ExchangeFolderInfoCollection | Коллекция [`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection/) содержащая информацию о папках для удаления |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *folders* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *folders* равен `null` |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -43,19 +43,19 @@ public void DeleteFolders(StringCollection folderUris)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folderUris | StringCollection | Папка uris |
+| folderUris | StringCollection | URI папок |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *folderUris* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *folderUris* равно `null` |
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -69,21 +69,21 @@ public void DeleteFolders(ExchangeFolderInfoCollection folders, bool deletePerma
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folders | ExchangeFolderInfoCollection | А[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection) содержащий информацию о папках для удаления |
-| deletePermanently | Boolean | Указывает, следует ли удалить папку навсегда или ее следует переместить в папку DeletedItems. |
+| folders | ExchangeFolderInfoCollection | Коллекция [`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection/) содержащая информацию о папках для удаления |
+| deletePermanently | Boolean | Указывает, следует ли удалять папку навсегда или переместить её в папку DeletedItems |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *folders* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *folders* равен `null` |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -97,19 +97,19 @@ public void DeleteFolders(StringCollection folderUris, bool deletePermanently)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folderUris | StringCollection | Папка Ури |
-| deletePermanently | Boolean | Указывает, следует ли удалить папку навсегда или ее следует переместить в папку DeletedItems. |
+| folderUris | StringCollection | URI папки |
+| deletePermanently | Boolean | Указывает, следует ли удалять папку навсегда или переместить её в папку DeletedItems |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *folderUris* является`нулевой` |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *folderUris* равно `null` |
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

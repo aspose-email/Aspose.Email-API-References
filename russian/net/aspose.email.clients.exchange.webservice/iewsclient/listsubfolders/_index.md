@@ -1,14 +1,14 @@
 ---
-title: ListSubFolders
-second_title: Справочник по Aspose.Email для .NET API
-description: Получает коллекцию дочерних папок от parent
+title: "IEWSClient.ListSubFolders"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Получает коллекцию дочерних папок из родительской."
 type: docs
 weight: 1180
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/listsubfolders/
 ---
 ## ListSubFolders(string, string) {#listsubfolders_2}
 
-Получает коллекцию дочерних папок от parent
+Получает коллекцию дочерних папок от родительской
 
 ```csharp
 public ExchangeFolderInfoCollection ListSubFolders(string mailbox, string parentFolderUri)
@@ -16,25 +16,25 @@ public ExchangeFolderInfoCollection ListSubFolders(string mailbox, string parent
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| mailbox | String | Почтовый ящик, который используется для инициализации класса идентификатора папки. |
+| почтовый ящик | String | Почтовый ящик, используемый для инициализации класса идентификатора папки. |
 | parentFolderUri | String | Родительская папка |
 
 ### Возвращаемое значение
 
-[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection) который содержит подпапки из родительской папки
+[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection/) that contains subfolders from the parent folder
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListSubFolders(string) {#listsubfolders_1}
 
-Получает коллекцию дочерних папок от parent
+Получает коллекцию дочерних папок от родительской
 
 ```csharp
 public ExchangeFolderInfoCollection ListSubFolders(string parentFolderUri)
@@ -46,20 +46,20 @@ public ExchangeFolderInfoCollection ListSubFolders(string parentFolderUri)
 
 ### Возвращаемое значение
 
-[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection) который содержит подпапки из родительской папки
+[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection/) that contains subfolders from the parent folder
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListSubFolders(ExchangeFolderInfo) {#listsubfolders}
 
-Получает коллекцию дочерних общих папок от parent
+Получает коллекцию дочерних публичных папок от родительской
 
 ```csharp
 public ExchangeFolderInfoCollection ListSubFolders(ExchangeFolderInfo parentFolder)
@@ -67,18 +67,18 @@ public ExchangeFolderInfoCollection ListSubFolders(ExchangeFolderInfo parentFold
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| parentFolder | ExchangeFolderInfo | Родитель[`ExchangeFolderInfo`](../../../aspose.email.clients.exchange/exchangefolderinfo) |
+| parentFolder | ExchangeFolderInfo | Родитель [`ExchangeFolderInfo`](../../../aspose.email.clients.exchange/exchangefolderinfo/) |
 
 ### Возвращаемое значение
 
-[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection) который содержит подпапки из родительской папки
+[`ExchangeFolderInfoCollection`](../../../aspose.email.clients.exchange/exchangefolderinfocollection/) that contains subfolders from the parent folder
 
-### Смотрите также
+### См. также
 
-* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection)
-* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeFolderInfoCollection](../../../aspose.email.clients.exchange/exchangefolderinfocollection/)
+* class [ExchangeFolderInfo](../../../aspose.email.clients.exchange/exchangefolderinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

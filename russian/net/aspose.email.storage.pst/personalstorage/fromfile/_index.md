@@ -1,14 +1,14 @@
 ---
-title: FromFile
-second_title: Справочник по Aspose.Email для .NET API
-description: Загрузить PST из файла.
+title: "PersonalStorage.FromFile"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод PersonalStorage. Открывает файл PST или OST для чтения и записи."
 type: docs
 weight: 30
 url: /ru/net/aspose.email.storage.pst/personalstorage/fromfile/
 ---
 ## FromFile(string) {#fromfile}
 
-Загрузить PST из файла.
+Открывает файл PST или OST для чтения и записи.
 
 ```csharp
 public static PersonalStorage FromFile(string fileName)
@@ -16,27 +16,33 @@ public static PersonalStorage FromFile(string fileName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Имя PST-файла. |
+| fileName | String | Путь к файлу. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий текущий PST.
+Открытое хранилище.
 
-### Примечания
+### Исключения
 
-По умолчанию pst поддерживает запись.
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *fileName* равно `null` или пусто. |
 
-### Смотрите также
+## Замечания
 
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+Для открытия с записью требуется право записи в файл. Чтобы прочитать файл, который только для чтения или используется, используйте перегрузку с параметром writable и передайте `false`.
+
+### См. также
+
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## FromFile(string, bool) {#fromfile_3}
+## FromFile(string, bool) {#fromfile_2}
 
-Загрузить PST из файла.
+Открывает файл PST или OST.
 
 ```csharp
 public static PersonalStorage FromFile(string fileName, bool writable)
@@ -44,24 +50,34 @@ public static PersonalStorage FromFile(string fileName, bool writable)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Имя PST-файла. |
-| writable | Boolean | если установлено`истинный` тогда файл pst будет поддерживать запись, в противном случае он будет открыт в режиме только для чтения. |
+| fileName | String | Путь к файлу. |
+| записываемый | Boolean | `true` — открыть файл для чтения и записи; `false` — открыть его только для чтения. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий текущий PST.
+Открытое хранилище.
 
-### Смотрите также
+### Исключения
 
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+| исключение | условие |
+| --- | --- |
+| ArgumentNullException | *fileName* равно `null` или пусто. |
+
+## Замечания
+
+Для открытия с записью требуется право записи в файл. Чтобы прочитать файл, который только для чтения или используется, откройте его с установленным *writable* в `false`.
+
+### См. также
+
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FromFile(string, PersonalStorageLoadOptions) {#fromfile_1}
 
-Загрузить PST из файла.
+Открывает файл PST или OST с указанными параметрами.
 
 ```csharp
 public static PersonalStorage FromFile(string fileName, PersonalStorageLoadOptions loadOptions)
@@ -69,100 +85,29 @@ public static PersonalStorage FromFile(string fileName, PersonalStorageLoadOptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | String | Имя PST-файла. |
-| loadOptions | PersonalStorageLoadOptions | Варианты загрузки. |
+| fileName | String | Путь к файлу. |
+| loadOptions | PersonalStorageLoadOptions | Параметры открытия файла. |
 
 ### Возвращаемое значение
 
-Объект PersonalStorage, представляющий текущий PST.
+Открытое хранилище.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | fileName — имя файла не может быть нулевым или пустым |
-| ArgumentException | PersonalStorageLoadOptions.LeaveStreamOpen не может быть истинным. |
+| ArgumentNullException | *fileName* равно `null` или пусто. |
+| ArgumentException | `LeaveStreamOpen` параметра *loadOptions* равно `true`; при открытии файла оно должно быть `false`. |
 
-### Смотрите также
+## Замечания
 
-* class [PersonalStorageLoadOptions](../../personalstorageloadoptions)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
+Файл открывается для записи только если `PersonalStorageLoadOptions.Writable` равно `true`, что не является значением по умолчанию.
 
----
+### См. также
 
-## FromFile(string, CancellationToken) {#fromfile_5}
+* class [PersonalStorageLoadOptions](../../personalstorageloadoptions/)
+* class [PersonalStorage](../)
+* namespace [Aspose.Email.Storage.Pst](../../personalstorage/)
+* assembly [Aspose.Email](../../../)
 
-Загрузить PST из файла.
 
-```csharp
-public static PersonalStorage FromFile(string fileName, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| fileName | String | Имя PST-файла. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий текущий PST.
-
-### Примечания
-
-По умолчанию pst поддерживает запись.
-
-### Смотрите также
-
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## FromFile(string, bool, CancellationToken) {#fromfile_4}
-
-```csharp
-public static PersonalStorage FromFile(string fileName, bool writable, CancellationToken token)
-```
-
-### Смотрите также
-
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
----
-
-## FromFile(string, PersonalStorageLoadOptions, CancellationToken) {#fromfile_2}
-
-Загрузить PST из файла.
-
-```csharp
-public static PersonalStorage FromFile(string fileName, PersonalStorageLoadOptions loadOptions, 
-    CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| fileName | String | Имя PST-файла. |
-| loadOptions | PersonalStorageLoadOptions | Варианты загрузки. |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-Объект PersonalStorage, представляющий текущий PST.
-
-### Примечания
-
-По умолчанию pst поддерживает запись.
-
-### Смотрите также
-
-* class [PersonalStorageLoadOptions](../../personalstorageloadoptions)
-* class [PersonalStorage](../../personalstorage)
-* пространство имен [Aspose.Email.Storage.Pst](../../personalstorage)
-* сборка [Aspose.Email](../../../)
-
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
