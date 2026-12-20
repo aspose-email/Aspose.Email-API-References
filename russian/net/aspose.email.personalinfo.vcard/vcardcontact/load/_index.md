@@ -1,142 +1,14 @@
 ---
-title: Load
-second_title: Справочник по Aspose.Email для .NET API
-description: ЧитаетVCardContactaspose.email.personalinfo.vcard/vcardcontact из указанного потока содержащего vCard. Поддерживаемые версии vCard 2.1 и 3.0
+title: "VCardContact.Load"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод VCardContact. Считывает VCardContact из указанного файла vCard. Поддерживаемые версии vCard: 2.1 и 3.0"
 type: docs
 weight: 20
 url: /ru/net/aspose.email.personalinfo.vcard/vcardcontact/load/
 ---
-## Load(Stream, CancellationToken) {#load_3}
+## Load(string) {#load_2}
 
-Читает[`VCardContact`](../../vcardcontact) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0
-
-```csharp
-public static VCardContact Load(Stream stream, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | Поток для чтения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-чтение[`VCardContact`](../../vcardcontact)
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает чтение |
-
-### Смотрите также
-
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Load(Stream, Encoding, CancellationToken) {#load_2}
-
-Читает[`VCardContact`](../../vcardcontact) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0
-
-```csharp
-public static VCardContact Load(Stream stream, Encoding encoding, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| stream | Stream | Поток для чтения |
-| encoding | Encoding | Потоковое кодирование данных |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-чтение[`VCardContact`](../../vcardcontact)
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает чтение |
-
-### Смотрите также
-
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Load(string, CancellationToken) {#load_7}
-
-Читает[`VCardContact`](../../vcardcontact) из указанного файла vCard Поддерживаемые версии vCard: 2.1 и 3.0
-
-```csharp
-public static VCardContact Load(string filePath, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| filePath | String | Имя файла для чтения |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-чтение[`VCardContact`](../../vcardcontact)
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
-
-### Смотрите также
-
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Load(string, Encoding, CancellationToken) {#load_6}
-
-Читает[`VCardContact`](../../vcardcontact) из указанного файла vCard Поддерживаемые версии vCard: 2.1 и 3.0
-
-```csharp
-public static VCardContact Load(string filePath, Encoding encoding, CancellationToken token)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| filePath | String | Имя файла для чтения |
-| encoding | Encoding | Потоковое кодирование данных |
-| token | CancellationToken | Распространяет уведомление о том, что операции должны быть отменены. |
-
-### Возвращаемое значение
-
-чтение[`VCardContact`](../../vcardcontact)
-
-### Исключения
-
-| исключение | условие |
-| --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
-
-### Смотрите также
-
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
-
----
-
-## Load(string) {#load_4}
-
-Читает[`VCardContact`](../../vcardcontact) из указанного файла vCard Поддерживаемые версии vCard: 2.1 и 3.0
+Считывает [`VCardContact`](../) из указанного файла vCard. Поддерживаемые версии vCard: 2.1 и 3.0.
 
 ```csharp
 public static VCardContact Load(string filePath)
@@ -144,60 +16,73 @@ public static VCardContact Load(string filePath)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла для чтения |
+| filePath | String | Путь к файлу vCard для чтения. |
 
 ### Возвращаемое значение
 
-чтение[`VCardContact`](../../vcardcontact)
+Контакт, считанный из файла.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+## Замечания
 
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
+Файл, содержащий несколько контактов, возвращает только первый; используйте [`LoadAsMultiple`](../loadasmultiple/) для чтения всех.
+
+## Примеры
+
+[C#]
+
+```csharp
+var contact = VCardContact.Load("john-doe.vcf");
+```
+
+### См. также
+
+* class [VCardContact](../)
+* namespace [Aspose.Email.PersonalInfo.VCard](../../vcardcontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## Load(string, Encoding) {#load_5}
+## Load(string, VCardLoadOptions) {#load_3}
 
-Читает[`VCardContact`](../../vcardcontact) из указанного файла vCard Поддерживаемые версии vCard: 2.1 и 3.0
+Считывает [`VCardContact`](../) из указанного файла vCard. Поддерживаемые версии vCard: 2.1 и 3.0.
 
 ```csharp
-public static VCardContact Load(string filePath, Encoding encoding)
+public static VCardContact Load(string filePath, VCardLoadOptions options)
 ```
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла для чтения |
-| encoding | Encoding | Кодировка файла |
+| filePath | String | Путь к файлу vCard для чтения. |
+| options | VCardLoadOptions | Параметры, управляющие способом чтения контакта. |
 
 ### Возвращаемое значение
 
-чтение[`VCardContact`](../../vcardcontact)
+Контакт, считанный из файла.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+### См. также
 
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
+* class [VCardLoadOptions](../../vcardloadoptions/)
+* class [VCardContact](../)
+* namespace [Aspose.Email.PersonalInfo.VCard](../../vcardcontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## Load(Stream) {#load}
 
-Читает[`VCardContact`](../../vcardcontact) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0
+Считывает [`VCardContact`](../) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0.
 
 ```csharp
 public static VCardContact Load(Stream stream)
@@ -205,55 +90,60 @@ public static VCardContact Load(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для чтения |
+| поток | Stream | Поток для чтения. |
 
 ### Возвращаемое значение
 
-чтение[`VCardContact`](../../vcardcontact)
+Контакт, считанный из потока.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает чтение |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает чтение. |
 
-### Смотрите также
+## Замечания
 
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
+Поток, содержащий несколько контактов, возвращает только первый; используйте [`LoadAsMultiple`](../loadasmultiple/) для чтения всех.
+
+### См. также
+
+* class [VCardContact](../)
+* namespace [Aspose.Email.PersonalInfo.VCard](../../vcardcontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## Load(Stream, Encoding) {#load_1}
+## Load(Stream, VCardLoadOptions) {#load_1}
 
-Читает[`VCardContact`](../../vcardcontact) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0
+Считывает [`VCardContact`](../) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0.
 
 ```csharp
-public static VCardContact Load(Stream stream, Encoding encoding)
+public static VCardContact Load(Stream stream, VCardLoadOptions options)
 ```
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для чтения |
-| encoding | Encoding | Потоковое кодирование данных |
+| поток | Stream | Поток для чтения. |
+| options | VCardLoadOptions | Параметры, управляющие способом чтения контакта. |
 
 ### Возвращаемое значение
 
-чтение[`VCardContact`](../../vcardcontact)
+Контакт, считанный из потока.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает чтение |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает чтение. |
 
-### Смотрите также
+### См. также
 
-* class [VCardContact](../../vcardcontact)
-* пространство имен [Aspose.Email.PersonalInfo.VCard](../../vcardcontact)
-* сборка [Aspose.Email](../../../)
+* class [VCardLoadOptions](../../vcardloadoptions/)
+* class [VCardContact](../)
+* namespace [Aspose.Email.PersonalInfo.VCard](../../vcardcontact/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

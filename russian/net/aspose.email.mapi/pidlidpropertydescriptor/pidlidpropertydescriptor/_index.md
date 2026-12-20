@@ -1,14 +1,14 @@
 ---
-title: PidLidPropertyDescriptor
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярPidLidPropertyDescriptoraspose.email.mapi/pidlidpropertydescriptor class Свойства определяемые 32-битной величиной без знака вместе с набором свойств.
+title: "PidLidPropertyDescriptor.PidLidPropertyDescriptor"
+second_title: "Aspose.Email для .NET справка по API"
+description: "PidLidPropertyDescriptor constructor. Инициализирует новый экземпляр класса PidLidPropertyDescriptor"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.mapi/pidlidpropertydescriptor/pidlidpropertydescriptor/
 ---
 ## PidLidPropertyDescriptor(long, PropertyDataType, Guid) {#constructor}
 
-Инициализирует новый экземпляр[`PidLidPropertyDescriptor`](../../pidlidpropertydescriptor) class Свойства, определяемые 32-битной величиной без знака вместе с набором свойств.
+Инициализирует новый экземпляр класса [`PidLidPropertyDescriptor`](../).
 
 ```csharp
 public PidLidPropertyDescriptor(long longId, PropertyDataType type, Guid propertySet)
@@ -16,22 +16,22 @@ public PidLidPropertyDescriptor(long longId, PropertyDataType type, Guid propert
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| longId | Int64 | длинный идентификатор (LID): 32-разрядная величина без знака, которая в сочетании с GUID определяет именованное свойство. |
-| type | PropertyDataType | Указывает тип значений, разрешенных для свойства. |
-| propertySet | Guid | GUID, идентифицирующий группу свойств с аналогичной целью. |
+| longId | Int64 | Числовой идентификатор (LID) свойства в его наборе свойств. |
+| type | PropertyDataType | Тип данных свойства. |
+| propertySet | Guid | GUID набора свойств, например из [`KnownPropertySets`](../../knownpropertysets/). |
 
-### Смотрите также
+### См. также
 
-* enum [PropertyDataType](../../propertydatatype)
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../pidlidpropertydescriptor)
-* сборка [Aspose.Email](../../../)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PidLidPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidlidpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## PidLidPropertyDescriptor(string, long, PropertyDataType, Guid) {#constructor_1}
 
-Инициализирует новый экземпляр[`PidLidPropertyDescriptor`](../../pidlidpropertydescriptor) class Свойства, определяемые 32-битной величиной без знака вместе с набором свойств.
+Инициализирует новый экземпляр класса [`PidLidPropertyDescriptor`](../).
 
 ```csharp
 public PidLidPropertyDescriptor(string canonicalName, long longId, PropertyDataType type, 
@@ -40,23 +40,23 @@ public PidLidPropertyDescriptor(string canonicalName, long longId, PropertyDataT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| canonicalName | String | Имя, используемое для ссылки на свойство в документации. |
-| longId | Int64 | длинный идентификатор (LID): 32-разрядная величина без знака, которая в сочетании с GUID определяет именованное свойство. |
-| type | PropertyDataType | Указывает тип значений, разрешенных для свойства. |
-| propertySet | Guid | GUID, идентифицирующий группу свойств с аналогичной целью. |
+| canonicalName | String | Каноническое имя свойства, например `PidLidLocation`. |
+| longId | Int64 | Числовой идентификатор (LID) свойства в его наборе свойств. |
+| type | PropertyDataType | Тип данных свойства. |
+| propertySet | Guid | GUID набора свойств, например из [`KnownPropertySets`](../../knownpropertysets/). |
 
-### Смотрите также
+### См. также
 
-* enum [PropertyDataType](../../propertydatatype)
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../pidlidpropertydescriptor)
-* сборка [Aspose.Email](../../../)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PidLidPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidlidpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## PidLidPropertyDescriptor(string, string, long, PropertyDataType, Guid) {#constructor_2}
 
-Инициализирует новый экземпляр[`PidLidPropertyDescriptor`](../../pidlidpropertydescriptor) class Свойства, определяемые 32-битной величиной без знака вместе с набором свойств.
+Инициализирует новый экземпляр класса [`PidLidPropertyDescriptor`](../).
 
 ```csharp
 public PidLidPropertyDescriptor(string canonicalName, string name, long longId, 
@@ -65,17 +65,17 @@ public PidLidPropertyDescriptor(string canonicalName, string name, long longId,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| canonicalName | String | Имя, используемое для ссылки на свойство в документации. |
-| name | String | Имя MAPI, используемое для ссылки на свойство в документации. |
-| longId | Int64 | длинный идентификатор (LID): 32-разрядная величина без знака, которая в сочетании с GUID определяет именованное свойство. |
-| type | PropertyDataType | Указывает тип значений, разрешенных для свойства. |
-| propertySet | Guid | GUID, идентифицирующий группу свойств с аналогичной целью. |
+| canonicalName | String | Каноническое имя свойства, например `PidLidLocation`. |
+| name | String | Альтернативное (MAPI) имя свойства, например `dispidLocation`. |
+| longId | Int64 | Числовой идентификатор (LID) свойства в его наборе свойств. |
+| type | PropertyDataType | Тип данных свойства. |
+| propertySet | Guid | GUID набора свойств, например из [`KnownPropertySets`](../../knownpropertysets/). |
 
-### Смотрите также
+### См. также
 
-* enum [PropertyDataType](../../propertydatatype)
-* class [PidLidPropertyDescriptor](../../pidlidpropertydescriptor)
-* пространство имен [Aspose.Email.Mapi](../../pidlidpropertydescriptor)
-* сборка [Aspose.Email](../../../)
+* enum [PropertyDataType](../../propertydatatype/)
+* class [PidLidPropertyDescriptor](../)
+* namespace [Aspose.Email.Mapi](../../pidlidpropertydescriptor/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

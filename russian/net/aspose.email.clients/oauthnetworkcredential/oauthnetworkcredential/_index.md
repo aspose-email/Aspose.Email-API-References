@@ -1,14 +1,14 @@
 ---
-title: OAuthNetworkCredential
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярOAuthNetworkCredentialaspose.email.clients/oauthnetworkcredential класс
+title: "OAuthNetworkCredential.OAuthNetworkCredential"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор OAuthNetworkCredential. Инициализирует новый экземпляр класса OAuthNetworkCredential."
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients/oauthnetworkcredential/oauthnetworkcredential/
 ---
 ## OAuthNetworkCredential(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`OAuthNetworkCredential`](../../oauthnetworkcredential) класс
+Инициализирует новый экземпляр класса [`OAuthNetworkCredential`](../)
 
 ```csharp
 public OAuthNetworkCredential(string accessToken)
@@ -18,17 +18,17 @@ public OAuthNetworkCredential(string accessToken)
 | --- | --- | --- |
 | accessToken | String | Токен доступа |
 
-### Смотрите также
+### См. также
 
-* class [OAuthNetworkCredential](../../oauthnetworkcredential)
-* пространство имен [Aspose.Email.Clients](../../oauthnetworkcredential)
-* сборка [Aspose.Email](../../../)
+* class [OAuthNetworkCredential](../)
+* namespace [Aspose.Email.Clients](../../oauthnetworkcredential/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## OAuthNetworkCredential(ITokenProvider) {#constructor_1}
 
-Инициализирует новый экземпляр[`OAuthNetworkCredential`](../../oauthnetworkcredential) класс
+Инициализирует новый экземпляр класса [`OAuthNetworkCredential`](../)
 
 ```csharp
 public OAuthNetworkCredential(ITokenProvider tokenProvider)
@@ -38,18 +38,18 @@ public OAuthNetworkCredential(ITokenProvider tokenProvider)
 | --- | --- | --- |
 | tokenProvider | ITokenProvider | Поставщик токенов |
 
-### Смотрите также
+### См. также
 
-* interface [ITokenProvider](../../itokenprovider)
-* class [OAuthNetworkCredential](../../oauthnetworkcredential)
-* пространство имен [Aspose.Email.Clients](../../oauthnetworkcredential)
-* сборка [Aspose.Email](../../../)
+* interface [ITokenProvider](../../itokenprovider/)
+* class [OAuthNetworkCredential](../)
+* namespace [Aspose.Email.Clients](../../oauthnetworkcredential/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## OAuthNetworkCredential(IAsyncTokenProvider, string) {#constructor}
 
-Инициализирует новый экземпляр[`OAuthNetworkCredential`](../../oauthnetworkcredential) класс
+Инициализирует новый экземпляр класса [`OAuthNetworkCredential`](../)
 
 ```csharp
 public OAuthNetworkCredential(IAsyncTokenProvider tokenProvider, string username = null)
@@ -60,18 +60,18 @@ public OAuthNetworkCredential(IAsyncTokenProvider tokenProvider, string username
 | tokenProvider | IAsyncTokenProvider | Поставщик токенов |
 | username | String | Имя пользователя |
 
-### Смотрите также
+### См. также
 
-* interface [IAsyncTokenProvider](../../iasynctokenprovider)
-* class [OAuthNetworkCredential](../../oauthnetworkcredential)
-* пространство имен [Aspose.Email.Clients](../../oauthnetworkcredential)
-* сборка [Aspose.Email](../../../)
+* interface [IAsyncTokenProvider](../../iasynctokenprovider/)
+* class [OAuthNetworkCredential](../)
+* namespace [Aspose.Email.Clients](../../oauthnetworkcredential/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## OAuthNetworkCredential(string, string) {#constructor_4}
 
-Инициализирует новый экземпляр[`OAuthNetworkCredential`](../../oauthnetworkcredential) класс
+Инициализирует новый экземпляр класса [`OAuthNetworkCredential`](../)
 
 ```csharp
 public OAuthNetworkCredential(string userName, string accessToken)
@@ -82,17 +82,17 @@ public OAuthNetworkCredential(string userName, string accessToken)
 | userName | String | Имя пользователя |
 | accessToken | String | Токен доступа |
 
-### Смотрите также
+### См. также
 
-* class [OAuthNetworkCredential](../../oauthnetworkcredential)
-* пространство имен [Aspose.Email.Clients](../../oauthnetworkcredential)
-* сборка [Aspose.Email](../../../)
+* class [OAuthNetworkCredential](../)
+* namespace [Aspose.Email.Clients](../../oauthnetworkcredential/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## OAuthNetworkCredential(string, ITokenProvider) {#constructor_3}
 
-Инициализирует новый экземпляр[`OAuthNetworkCredential`](../../oauthnetworkcredential) класс
+Инициализирует новый экземпляр класса [`OAuthNetworkCredential`](../)
 
 ```csharp
 public OAuthNetworkCredential(string userName, ITokenProvider tokenProvider)
@@ -103,11 +103,11 @@ public OAuthNetworkCredential(string userName, ITokenProvider tokenProvider)
 | userName | String | Имя пользователя |
 | tokenProvider | ITokenProvider | Поставщик токенов |
 
-### Смотрите также
+### См. также
 
-* interface [ITokenProvider](../../itokenprovider)
-* class [OAuthNetworkCredential](../../oauthnetworkcredential)
-* пространство имен [Aspose.Email.Clients](../../oauthnetworkcredential)
-* сборка [Aspose.Email](../../../)
+* interface [ITokenProvider](../../itokenprovider/)
+* class [OAuthNetworkCredential](../)
+* namespace [Aspose.Email.Clients](../../oauthnetworkcredential/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

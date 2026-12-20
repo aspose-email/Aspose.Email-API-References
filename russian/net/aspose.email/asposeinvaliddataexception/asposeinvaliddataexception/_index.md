@@ -1,30 +1,30 @@
 ---
-title: AsposeInvalidDataException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeInvalidDataExceptionaspose.email/asposeinvaliddataexception класс.
+title: "AsposeInvalidDataException.AsposeInvalidDataException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeInvalidDataException. Инициализирует новый экземпляр класса AsposeInvalidDataException"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposeinvaliddataexception/asposeinvaliddataexception/
 ---
 ## AsposeInvalidDataException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeInvalidDataException`](../../asposeinvaliddataexception) класс.
+Инициализирует новый экземпляр класса [`AsposeInvalidDataException`](../).
 
 ```csharp
 public AsposeInvalidDataException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidDataException](../../asposeinvaliddataexception)
-* пространство имен [Aspose.Email](../../asposeinvaliddataexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidDataException](../)
+* namespace [Aspose.Email](../../asposeinvaliddataexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidDataException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeInvalidDataException`](../../asposeinvaliddataexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidDataException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeInvalidDataException(string message)
@@ -34,17 +34,17 @@ public AsposeInvalidDataException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidDataException](../../asposeinvaliddataexception)
-* пространство имен [Aspose.Email](../../asposeinvaliddataexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidDataException](../)
+* namespace [Aspose.Email](../../asposeinvaliddataexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidDataException(string, params object[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`AsposeInvalidDataException`](../../asposeinvaliddataexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeInvalidDataException`](../) с сообщением об ошибке, построенным из составной строки формата.
 
 ```csharp
 public AsposeInvalidDataException(string format, params object[] parameters)
@@ -52,20 +52,20 @@ public AsposeInvalidDataException(string format, params object[] parameters)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameters | Object[] | Параметры формата |
+| формат | String | Составная строка формата, как для `String.Format`. |
+| parameters | Object[] | Объекты, вставляемые в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidDataException](../../asposeinvaliddataexception)
-* пространство имен [Aspose.Email](../../asposeinvaliddataexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidDataException](../)
+* namespace [Aspose.Email](../../asposeinvaliddataexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidDataException(string, Exception) {#constructor_3}
 
-Инициализирует новый экземпляр[`AsposeInvalidDataException`](../../asposeinvaliddataexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeInvalidDataException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое его вызвало.
 
 ```csharp
 public AsposeInvalidDataException(string message, Exception innerException)
@@ -73,20 +73,20 @@ public AsposeInvalidDataException(string message, Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidDataException](../../asposeinvaliddataexception)
-* пространство имен [Aspose.Email](../../asposeinvaliddataexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidDataException](../)
+* namespace [Aspose.Email](../../asposeinvaliddataexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeInvalidDataException(Exception) {#constructor_1}
 
-Инициализирует новый экземпляр[`AsposeInvalidDataException`](../../asposeinvaliddataexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeInvalidDataException`](../) со ссылкой на исключение, которое его вызвало.
 
 ```csharp
 public AsposeInvalidDataException(Exception innerException)
@@ -94,12 +94,12 @@ public AsposeInvalidDataException(Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeInvalidDataException](../../asposeinvaliddataexception)
-* пространство имен [Aspose.Email](../../asposeinvaliddataexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeInvalidDataException](../)
+* namespace [Aspose.Email](../../asposeinvaliddataexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

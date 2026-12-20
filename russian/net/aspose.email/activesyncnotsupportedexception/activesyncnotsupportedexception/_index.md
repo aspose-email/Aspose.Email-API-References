@@ -1,14 +1,14 @@
 ---
-title: ActiveSyncNotSupportedException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярActiveSyncNotSupportedExceptionaspose.email/activesyncnotsupportedexception класс с указанным сообщением об ошибке.
+title: "ActiveSyncNotSupportedException.ActiveSyncNotSupportedException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор ActiveSyncNotSupportedException. Инициализирует новый экземпляр класса ActiveSyncNotSupportedException с указанным сообщением об ошибке"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/activesyncnotsupportedexception/activesyncnotsupportedexception/
 ---
 ## ActiveSyncNotSupportedException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`ActiveSyncNotSupportedException`](../../activesyncnotsupportedexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`ActiveSyncNotSupportedException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public ActiveSyncNotSupportedException(string message)
@@ -18,33 +18,33 @@ public ActiveSyncNotSupportedException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [ActiveSyncNotSupportedException](../../activesyncnotsupportedexception)
-* пространство имен [Aspose.Email](../../activesyncnotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [ActiveSyncNotSupportedException](../)
+* namespace [Aspose.Email](../../activesyncnotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ActiveSyncNotSupportedException() {#constructor}
 
-Инициализирует новый экземпляр[`ActiveSyncNotSupportedException`](../../activesyncnotsupportedexception) класс.
+Инициализирует новый экземпляр класса [`ActiveSyncNotSupportedException`](../).
 
 ```csharp
 public ActiveSyncNotSupportedException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [ActiveSyncNotSupportedException](../../activesyncnotsupportedexception)
-* пространство имен [Aspose.Email](../../activesyncnotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [ActiveSyncNotSupportedException](../)
+* namespace [Aspose.Email](../../activesyncnotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ActiveSyncNotSupportedException(string, Exception) {#constructor_3}
 
-Инициализирует новый экземпляр[`ActiveSyncNotSupportedException`](../../activesyncnotsupportedexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`ActiveSyncNotSupportedException`](../) с указанным сообщением об ошибке и ссылкой на внутреннее исключение, являющееся причиной данного исключения.
 
 ```csharp
 public ActiveSyncNotSupportedException(string message, Exception innerException)
@@ -53,19 +53,19 @@ public ActiveSyncNotSupportedException(string message, Exception innerException)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, являющееся причиной текущего исключения, или ссылка null (Nothing in Visual Basic), если внутреннее исключение не указано. |
 
-### Смотрите также
+### См. также
 
-* class [ActiveSyncNotSupportedException](../../activesyncnotsupportedexception)
-* пространство имен [Aspose.Email](../../activesyncnotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [ActiveSyncNotSupportedException](../)
+* namespace [Aspose.Email](../../activesyncnotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ActiveSyncNotSupportedException(Exception) {#constructor_1}
 
-Инициализирует новый экземпляр[`ActiveSyncNotSupportedException`](../../activesyncnotsupportedexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`ActiveSyncNotSupportedException`](../) со ссылкой на внутреннее исключение, являющееся причиной данного исключения.
 
 ```csharp
 public ActiveSyncNotSupportedException(Exception innerException)
@@ -73,12 +73,12 @@ public ActiveSyncNotSupportedException(Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, являющееся причиной текущего исключения, или ссылка null (Nothing in Visual Basic), если внутреннее исключение не указано. |
 
-### Смотрите также
+### См. также
 
-* class [ActiveSyncNotSupportedException](../../activesyncnotsupportedexception)
-* пространство имен [Aspose.Email](../../activesyncnotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [ActiveSyncNotSupportedException](../)
+* namespace [Aspose.Email](../../activesyncnotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

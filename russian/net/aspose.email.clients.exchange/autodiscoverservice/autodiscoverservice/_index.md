@@ -1,30 +1,30 @@
 ---
-title: AutodiscoverService
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAutodiscoverServiceaspose.email.clients.exchange/autodiscoverservice класс.
+title: "AutodiscoverService.AutodiscoverService"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AutodiscoverService. Инициализирует новый экземпляр класса AutodiscoverService"
 type: docs
 weight: 10
 url: /ru/net/aspose.email.clients.exchange/autodiscoverservice/autodiscoverservice/
 ---
 ## AutodiscoverService() {#constructor}
 
-Инициализирует новый экземпляр[`AutodiscoverService`](../../autodiscoverservice) класс.
+Инициализирует новый экземпляр класса [`AutodiscoverService`](../).
 
 ```csharp
 public AutodiscoverService()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AutodiscoverService](../../autodiscoverservice)
-* пространство имен [Aspose.Email.Clients.Exchange](../../autodiscoverservice)
-* сборка [Aspose.Email](../../../)
+* class [AutodiscoverService](../)
+* namespace [Aspose.Email.Clients.Exchange](../../autodiscoverservice/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AutodiscoverService(ExchangeVersion) {#constructor_1}
 
-Инициализирует новый экземпляр[`AutodiscoverService`](../../autodiscoverservice) класс.
+Инициализирует новый экземпляр класса [`AutodiscoverService`](../).
 
 ```csharp
 public AutodiscoverService(ExchangeVersion requestedServerVersion)
@@ -32,20 +32,20 @@ public AutodiscoverService(ExchangeVersion requestedServerVersion)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| requestedServerVersion | ExchangeVersion | Запрашиваемая версия сервера. |
+| requestedServerVersion | ExchangeVersion | Запрошенная версия сервера. |
 
-### Смотрите также
+### См. также
 
-* enum [ExchangeVersion](../../../aspose.email.clients.exchange.webservice/exchangeversion)
-* class [AutodiscoverService](../../autodiscoverservice)
-* пространство имен [Aspose.Email.Clients.Exchange](../../autodiscoverservice)
-* сборка [Aspose.Email](../../../)
+* enum [ExchangeVersion](../../../aspose.email.clients.exchange.webservice/exchangeversion/)
+* class [AutodiscoverService](../)
+* namespace [Aspose.Email.Clients.Exchange](../../autodiscoverservice/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AutodiscoverService(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AutodiscoverService`](../../autodiscoverservice) класс.
+Инициализирует новый экземпляр класса [`AutodiscoverService`](../).
 
 ```csharp
 public AutodiscoverService(string domain)
@@ -53,19 +53,19 @@ public AutodiscoverService(string domain)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| domain | String | Домен, который будет использоваться для определения URL-адреса службы. |
+| domain | String | Домен, который будет использоваться для определения URL сервиса. |
 
-### Смотрите также
+### См. также
 
-* class [AutodiscoverService](../../autodiscoverservice)
-* пространство имен [Aspose.Email.Clients.Exchange](../../autodiscoverservice)
-* сборка [Aspose.Email](../../../)
+* class [AutodiscoverService](../)
+* namespace [Aspose.Email.Clients.Exchange](../../autodiscoverservice/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AutodiscoverService(string, ExchangeVersion) {#constructor_3}
 
-Инициализирует новый экземпляр[`AutodiscoverService`](../../autodiscoverservice) класс.
+Инициализирует новый экземпляр класса [`AutodiscoverService`](../).
 
 ```csharp
 public AutodiscoverService(string domain, ExchangeVersion requestedServerVersion)
@@ -73,21 +73,21 @@ public AutodiscoverService(string domain, ExchangeVersion requestedServerVersion
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| domain | String | Домен, который будет использоваться для определения URL-адреса службы. |
-| requestedServerVersion | ExchangeVersion | Запрашиваемая версия сервера. |
+| domain | String | Домен, который будет использоваться для определения URL сервиса. |
+| requestedServerVersion | ExchangeVersion | Запрошенная версия сервера. |
 
-### Смотрите также
+### См. также
 
-* enum [ExchangeVersion](../../../aspose.email.clients.exchange.webservice/exchangeversion)
-* class [AutodiscoverService](../../autodiscoverservice)
-* пространство имен [Aspose.Email.Clients.Exchange](../../autodiscoverservice)
-* сборка [Aspose.Email](../../../)
+* enum [ExchangeVersion](../../../aspose.email.clients.exchange.webservice/exchangeversion/)
+* class [AutodiscoverService](../)
+* namespace [Aspose.Email.Clients.Exchange](../../autodiscoverservice/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AutodiscoverService(Uri) {#constructor_4}
 
-Инициализирует новый экземпляр[`AutodiscoverService`](../../autodiscoverservice) класс.
+Инициализирует новый экземпляр класса [`AutodiscoverService`](../).
 
 ```csharp
 public AutodiscoverService(Uri url)
@@ -95,19 +95,19 @@ public AutodiscoverService(Uri url)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | Uri | URL службы. |
+| url | Uri | URL сервиса. |
 
-### Смотрите также
+### См. также
 
-* class [AutodiscoverService](../../autodiscoverservice)
-* пространство имен [Aspose.Email.Clients.Exchange](../../autodiscoverservice)
-* сборка [Aspose.Email](../../../)
+* class [AutodiscoverService](../)
+* namespace [Aspose.Email.Clients.Exchange](../../autodiscoverservice/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AutodiscoverService(Uri, ExchangeVersion) {#constructor_5}
 
-Инициализирует новый экземпляр[`AutodiscoverService`](../../autodiscoverservice) класс.
+Инициализирует новый экземпляр класса [`AutodiscoverService`](../).
 
 ```csharp
 public AutodiscoverService(Uri url, ExchangeVersion requestedServerVersion)
@@ -115,14 +115,14 @@ public AutodiscoverService(Uri url, ExchangeVersion requestedServerVersion)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | Uri | URL службы. |
-| requestedServerVersion | ExchangeVersion | Запрашиваемая версия сервера. |
+| url | Uri | URL сервиса. |
+| requestedServerVersion | ExchangeVersion | Запрошенная версия сервера. |
 
-### Смотрите также
+### См. также
 
-* enum [ExchangeVersion](../../../aspose.email.clients.exchange.webservice/exchangeversion)
-* class [AutodiscoverService](../../autodiscoverservice)
-* пространство имен [Aspose.Email.Clients.Exchange](../../autodiscoverservice)
-* сборка [Aspose.Email](../../../)
+* enum [ExchangeVersion](../../../aspose.email.clients.exchange.webservice/exchangeversion/)
+* class [AutodiscoverService](../)
+* namespace [Aspose.Email.Clients.Exchange](../../autodiscoverservice/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

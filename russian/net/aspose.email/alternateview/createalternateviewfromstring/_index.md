@@ -1,14 +1,14 @@
 ---
-title: CreateAlternateViewFromString
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает AlternateView используя содержимое указанное в строке.
+title: "AlternateView.CreateAlternateViewFromString"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод AlternateView. Создает текстовый вид из строки"
 type: docs
 weight: 20
 url: /ru/net/aspose.email/alternateview/createalternateviewfromstring/
 ---
 ## CreateAlternateViewFromString(string) {#createalternateviewfromstring}
 
-Создает AlternateView, используя содержимое, указанное в строке.
+Создаёт представление простого текста из строки.
 
 ```csharp
 public static AlternateView CreateAlternateViewFromString(string content)
@@ -16,23 +16,23 @@ public static AlternateView CreateAlternateViewFromString(string content)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| content | String | Строка, содержащая содержимое. |
+| content | String | Содержимое представления. |
 
 ### Возвращаемое значение
 
-Объект AlternateView, представляющий альтернативное представление.
+Новое альтернативное представление.
 
-### Смотрите также
+### См. также
 
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CreateAlternateViewFromString(string, Encoding, string) {#createalternateviewfromstring_3}
 
-Создает AlternateView, используя содержимое, указанное в строке.
+Создаёт представление из строки с указанной кодировкой и типом медиа.
 
 ```csharp
 public static AlternateView CreateAlternateViewFromString(string content, Encoding contentEncoding, 
@@ -41,25 +41,25 @@ public static AlternateView CreateAlternateViewFromString(string content, Encodi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| content | String | Строка, содержащая содержимое. |
-| contentEncoding | Encoding | Кодировка контента. |
-| mediaType | String | Тип интернет-СМИ. |
+| content | String | Содержимое представления. |
+| contentEncoding | Encoding | Кодировка символов содержимого. |
+| mediaType | String | MIME-тип содержимого, например `text/html`. |
 
 ### Возвращаемое значение
 
-Объект AlternateView, представляющий альтернативное представление.
+Новое альтернативное представление.
 
-### Смотрите также
+### См. также
 
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CreateAlternateViewFromString(string, ContentType) {#createalternateviewfromstring_1}
 
-Создает AlternateView, используя содержимое, указанное в строке.
+Создаёт представление из строки с указанным типом содержимого.
 
 ```csharp
 public static AlternateView CreateAlternateViewFromString(string content, ContentType contentType)
@@ -67,25 +67,25 @@ public static AlternateView CreateAlternateViewFromString(string content, Conten
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| content | String | Строка, содержащая содержимое. |
-| contentType | ContentType | Тип содержимого. |
+| content | String | Содержимое представления. |
+| contentType | ContentType | Тип содержимого представления, включая его медиа‑тип и набор символов. |
 
 ### Возвращаемое значение
 
-Объект AlternateView, представляющий альтернативное представление.
+Новое альтернативное представление.
 
-### Смотрите также
+### См. также
 
-* class [ContentType](../../../aspose.email.mime/contenttype)
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [ContentType](../../../aspose.email.mime/contenttype/)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## CreateAlternateViewFromString(string, ContentType, TransferEncoding) {#createalternateviewfromstring_2}
 
-Создает AlternateView, используя содержимое, указанное в строке.
+Создаёт представление из строки с указанным типом содержимого и кодировкой передачи.
 
 ```csharp
 public static AlternateView CreateAlternateViewFromString(string content, ContentType contentType, 
@@ -94,20 +94,20 @@ public static AlternateView CreateAlternateViewFromString(string content, Conten
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| content | String | Строка, содержащая содержимое. |
-| contentType | ContentType | Тип содержимого. |
-| transferencoding | TransferEncoding | Кодировка передачи. |
+| content | String | Содержимое представления. |
+| contentType | ContentType | Тип содержимого представления, включая его медиа‑тип и набор символов. |
+| transferencoding | TransferEncoding | Кодировка передачи содержимого, например Base64 или quoted-printable. |
 
 ### Возвращаемое значение
 
-Объект AlternateView, представляющий альтернативное представление.
+Новое альтернативное представление.
 
-### Смотрите также
+### См. также
 
-* class [ContentType](../../../aspose.email.mime/contenttype)
-* enum [TransferEncoding](../../../aspose.email.mime/transferencoding)
-* class [AlternateView](../../alternateview)
-* пространство имен [Aspose.Email](../../alternateview)
-* сборка [Aspose.Email](../../../)
+* class [ContentType](../../../aspose.email.mime/contenttype/)
+* enum [TransferEncoding](../../../aspose.email.mime/transferencoding/)
+* class [AlternateView](../)
+* namespace [Aspose.Email](../../alternateview/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

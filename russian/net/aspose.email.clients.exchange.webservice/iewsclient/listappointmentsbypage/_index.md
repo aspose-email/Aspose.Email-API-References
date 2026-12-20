@@ -1,14 +1,14 @@
 ---
-title: ListAppointmentsByPage
-second_title: Справочник по Aspose.Email для .NET API
-description: Извлекает страницу с встречами для папки календаря
+title: "IEWSClient.ListAppointmentsByPage"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Получает страницу с встречами для папки календаря"
 type: docs
 weight: 1080
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/listappointmentsbypage/
 ---
 ## ListAppointmentsByPage(int) {#listappointmentsbypage_2}
 
-Извлекает страницу с встречами для папки календаря
+Получает страницу с встречами для папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage)
@@ -16,24 +16,24 @@ public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| itemsPerPage | Int32 | Количество элементов на странице |
+| itemsPerPage | Int32 | Количество элементов на странице. |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(string, int) {#listappointmentsbypage_6}
 
-Извлекает страницу с встречами для указанной папки календаря
+Получает страницу с встречами для указанной папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPerPage)
@@ -42,24 +42,24 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPer
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| itemsPerPage | Int32 | Количество элементов на странице |
+| itemsPerPage | Int32 | Количество элементов на странице. |
 
 ### Возвращаемое значение
 
 Возвращает коллекцию встреч
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(MailQuery, int) {#listappointmentsbypage}
 
-Извлекает страницу с встречами для папки календаря
+Получает страницу с встречами для папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(MailQuery query, int itemsPerPage)
@@ -67,26 +67,26 @@ public AppointmentPageInfo ListAppointmentsByPage(MailQuery query, int itemsPerP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
-| itemsPerPage | Int32 | Количество элементов на странице |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(string, MailQuery, int) {#listappointmentsbypage_4}
 
-Извлекает страницу с встречами для указанной папки календаря
+Получает страницу с встречами для указанной папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery query, 
@@ -96,26 +96,26 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery qu
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
-| itemsPerPage | Int32 | Количество элементов на странице |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(int, int) {#listappointmentsbypage_3}
 
-Извлекает страницу с встречами для папки календаря
+Получает страницу с встречами для папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage, int itemOffset)
@@ -123,25 +123,25 @@ public AppointmentPageInfo ListAppointmentsByPage(int itemsPerPage, int itemOffs
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| itemOffset | Int32 | Смещение следующего элемента в поле зрения |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| itemOffset | Int32 | Смещение следующего элемента в представлении |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(string, int, int) {#listappointmentsbypage_7}
 
-Извлекает страницу с встречами для указанной папки календаря
+Получает страницу с встречами для указанной папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPerPage, 
@@ -151,25 +151,25 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, int itemsPer
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| itemOffset | Int32 | Смещение следующего элемента в поле зрения |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| itemOffset | Int32 | Смещение следующего элемента в представлении |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(MailQuery, int, int) {#listappointmentsbypage_1}
 
-Извлекает страницу с встречами для папки календаря
+Получает страницу с встречами для папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(MailQuery query, int itemsPerPage, int itemOffset)
@@ -177,27 +177,27 @@ public AppointmentPageInfo ListAppointmentsByPage(MailQuery query, int itemsPerP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| itemOffset | Int32 | Смещение следующего элемента в поле зрения |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| itemOffset | Int32 | Смещение следующего элемента в представлении |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListAppointmentsByPage(string, MailQuery, int, int) {#listappointmentsbypage_5}
 
-Извлекает страницу с встречами для указанной папки календаря
+Получает страницу с встречами для указанной папки календаря
 
 ```csharp
 public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery query, 
@@ -207,20 +207,20 @@ public AppointmentPageInfo ListAppointmentsByPage(string folderUri, MailQuery qu
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | folderUri | String | Папка для поиска встреч. |
-| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery) который представляет критерии поиска встреч. |
-| itemsPerPage | Int32 | Количество элементов на странице |
-| itemOffset | Int32 | Смещение следующего элемента в поле зрения |
+| query | MailQuery | [`MailQuery`](../../../aspose.email.tools.search/mailquery/) который представляет критерии поиска встреч. |
+| itemsPerPage | Int32 | Количество элементов на странице. |
+| itemOffset | Int32 | Смещение следующего элемента в представлении |
 
 ### Возвращаемое значение
 
 Возвращает страницу с встречами
 
-### Смотрите также
+### См. также
 
-* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo)
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [AppointmentPageInfo](../../../aspose.email.clients.exchange/appointmentpageinfo/)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

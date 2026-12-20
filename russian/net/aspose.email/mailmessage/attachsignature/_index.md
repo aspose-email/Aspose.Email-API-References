@@ -1,14 +1,14 @@
 ---
-title: AttachSignature
-second_title: Справочник по Aspose.Email для .NET API
-description: Создает подписанное сообщение. Создает доступную только для чтения копию указанного сообщения MailMessage и добавляет к нему цифровую подпись.
+title: "MailMessage.AttachSignature"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MailMessage. Создаёт подписанную копию сообщения S/MIME. Копия только для чтения."
 type: docs
-weight: 390
+weight: 400
 url: /ru/net/aspose.email/mailmessage/attachsignature/
 ---
 ## AttachSignature(X509Certificate2, bool) {#attachsignature_3}
 
-Создает подписанное сообщение. Создает доступную только для чтения копию указанного сообщения MailMessage и добавляет к нему цифровую подпись.
+Создает подписанную копию сообщения (S/MIME). Копия доступна только для чтения.
 
 ```csharp
 public virtual MailMessage AttachSignature(X509Certificate2 certificate, bool detached)
@@ -16,20 +16,24 @@ public virtual MailMessage AttachSignature(X509Certificate2 certificate, bool de
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| certificate | X509Certificate2 | сертификат Х.509. |
-| detached | Boolean | .Если detached имеет значение true, подпись отсоединяется. Если detached имеет значение false (по умолчанию), подпись не отсоединяется. |
+| сертификат | X509Certificate2 | Сертификат с закрытым ключом, которым будет выполнена подпись. |
+| отсоединённый | Boolean | `true` — создать отсоединённую подпись (`multipart/signed`), которую могут читать клиенты, не поддерживающие S/MIME; `false` (по умолчанию) — вложить сообщение в подпись. |
 
-### Смотрите также
+### Возвращаемое значение
 
-* class [MailMessage](../../mailmessage)
-* пространство имен [Aspose.Email](../../mailmessage)
-* сборка [Aspose.Email](../../../)
+Подписанная, только для чтения копия сообщения.
+
+### См. также
+
+* class [MailMessage](../)
+* namespace [Aspose.Email](../../mailmessage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AttachSignature(CmsSigner, bool) {#attachsignature_1}
 
-Создает подписанное сообщение. Создает доступную только для чтения копию указанного сообщения MailMessage и добавляет к нему цифровую подпись.
+Создает подписанную копию сообщения (S/MIME). Копия доступна только для чтения.
 
 ```csharp
 public virtual MailMessage AttachSignature(CmsSigner signer, bool detached)
@@ -37,24 +41,24 @@ public virtual MailMessage AttachSignature(CmsSigner signer, bool detached)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| signer | CmsSigner | Система.Безопасность.Криптография.Pkcs.CmsSigner. |
-| detached | Boolean | .Если detached имеет значение true, подпись отсоединяется. Если detached имеет значение false (по умолчанию), подпись не отсоединяется. |
+| подписант | CmsSigner | Подписант, со своим сертификатом и параметрами. |
+| отсоединённый | Boolean | `true` — создать отсоединённую подпись (`multipart/signed`), которую могут читать клиенты, не поддерживающие S/MIME; `false` (по умолчанию) — вложить сообщение в подпись. |
 
 ### Возвращаемое значение
 
-Подписанное сообщение MailMessage.
+Подписанная, только для чтения копия сообщения.
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../mailmessage)
-* пространство имен [Aspose.Email](../../mailmessage)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../)
+* namespace [Aspose.Email](../../mailmessage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AttachSignature(X509Certificate2) {#attachsignature_2}
 
-Создает подписанное сообщение. Создает доступную только для чтения копию указанного сообщения MailMessage и добавляет к нему цифровую подпись.
+Создает подписанную копию сообщения (S/MIME). Копия доступна только для чтения.
 
 ```csharp
 public virtual MailMessage AttachSignature(X509Certificate2 certificate)
@@ -62,23 +66,45 @@ public virtual MailMessage AttachSignature(X509Certificate2 certificate)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| certificate | X509Certificate2 | сертификат Х.509. |
+| сертификат | X509Certificate2 | Сертификат с закрытым ключом, которым будет выполнена подпись. |
 
 ### Возвращаемое значение
 
-Подписанное сообщение MailMessage.
+Подписанная, только для чтения копия сообщения.
 
-### Смотрите также
+## Примеры
 
-* class [MailMessage](../../mailmessage)
-* пространство имен [Aspose.Email](../../mailmessage)
-* сборка [Aspose.Email](../../../)
+В следующем примере показано, как прикрепить сертификат с помощью метода AttachSignature.
+
+[C#]
+
+```csharp
+var privateCertFile = "MartinCertificate.pfx";
+var privateCert = new X509Certificate2(privateCertFile, "anothertestaccount");
+var msg = new MailMessage("user@domain.com", "receiver@domain.com", "subject:Signed message only by AE", "body:Test Body of signed message by AE");
+var signed = msg.AttachSignature(privateCert, true);
+```
+
+[Visual Basic]
+
+```csharp
+Dim privateCertFile = "MartinCertificate.pfx"
+Dim privateCert = New X509Certificate2(privateCertFile, "anothertestaccount")
+Dim msg = New MailMessage("user@domain.com", "receiver@domain.com", "subject:Signed message only by AE", "body:Test Body of signed message by AE")
+Dim signed = msg.AttachSignature(privateCert, True)
+```
+
+### См. также
+
+* class [MailMessage](../)
+* namespace [Aspose.Email](../../mailmessage/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AttachSignature(CmsSigner) {#attachsignature}
 
-Создает подписанное сообщение. Создает доступную только для чтения копию указанного сообщения MailMessage и добавляет к нему цифровую подпись.
+Создает подписанную копию сообщения (S/MIME). Копия доступна только для чтения.
 
 ```csharp
 public virtual MailMessage AttachSignature(CmsSigner signer)
@@ -86,16 +112,16 @@ public virtual MailMessage AttachSignature(CmsSigner signer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| signer | CmsSigner | Система.Безопасность.Криптография.Pkcs.CmsSigner. |
+| подписант | CmsSigner | Подписант, со своим сертификатом и параметрами. |
 
 ### Возвращаемое значение
 
-Подписанное сообщение MailMessage.
+Подписанная, только для чтения копия сообщения.
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../mailmessage)
-* пространство имен [Aspose.Email](../../mailmessage)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../)
+* namespace [Aspose.Email](../../mailmessage/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

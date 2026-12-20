@@ -1,14 +1,14 @@
 ---
-title: WriteIf
-second_title: Справочник по Aspose.Email для .NET API
-description: Записывает указанное сообщение в приложения если условие истинно.
+title: "Logger.WriteIf"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Logger метод. Записывает указанное сообщение в аппендеры, если условие истинно"
 type: docs
 weight: 90
 url: /ru/net/aspose.email.tools.logging/logger/writeif/
 ---
 ## WriteIf(bool, string) {#writeif_4}
 
-Записывает указанное сообщение в приложения, если условие истинно.
+Записывает указанное сообщение в аппендеры, если условие истинно.
 
 ```csharp
 public void WriteIf(bool condition, string message)
@@ -16,20 +16,20 @@ public void WriteIf(bool condition, string message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| condition | Boolean | Условие для проверки. |
+| условие | Boolean | Условие для проверки. |
 | message | String | Сообщение для записи. |
 
-### Смотрите также
+### См. также
 
-* class [Logger](../../logger)
-* пространство имен [Aspose.Email.Tools.Logging](../../logger)
-* сборка [Aspose.Email](../../../)
+* class [Logger](../)
+* namespace [Aspose.Email.Tools.Logging](../../logger/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## WriteIf(bool, object) {#writeif_2}
 
-Записывает указанное сообщение в приложения, если условие истинно.
+Записывает указанное сообщение в аппендеры, если условие истинно.
 
 ```csharp
 public void WriteIf(bool condition, object message)
@@ -37,20 +37,20 @@ public void WriteIf(bool condition, object message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| condition | Boolean | Условие для проверки. |
+| условие | Boolean | Условие для проверки. |
 | message | Object | Сообщение для записи. |
 
-### Смотрите также
+### См. также
 
-* class [Logger](../../logger)
-* пространство имен [Aspose.Email.Tools.Logging](../../logger)
-* сборка [Aspose.Email](../../../)
+* class [Logger](../)
+* namespace [Aspose.Email.Tools.Logging](../../logger/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## WriteIf(bool, object, Exception) {#writeif_3}
 
-Записывает указанное сообщение и исключение в приложения, если условие истинно.
+Записывает указанное сообщение и исключение в аппендеры, если условие истинно.
 
 ```csharp
 public void WriteIf(bool condition, object message, Exception exception)
@@ -58,21 +58,21 @@ public void WriteIf(bool condition, object message, Exception exception)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| condition | Boolean | Условие для проверки. |
+| условие | Boolean | Условие для проверки. |
 | message | Object | Сообщение для записи. |
-| exception | Exception | Исключение написать. |
+| исключение | Exception | Исключение для записи. |
 
-### Смотрите также
+### См. также
 
-* class [Logger](../../logger)
-* пространство имен [Aspose.Email.Tools.Logging](../../logger)
-* сборка [Aspose.Email](../../../)
+* class [Logger](../)
+* namespace [Aspose.Email.Tools.Logging](../../logger/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## WriteIf(LogLevel, string) {#writeif}
 
-Записывает указанное сообщение, если включен уровень ведения журнала.
+Записывает указанное сообщение, если уровень журнала включен.
 
 ```csharp
 public void WriteIf(LogLevel condition, string message)
@@ -80,21 +80,21 @@ public void WriteIf(LogLevel condition, string message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| condition | LogLevel | Уровень журнала. |
-| message | String | Сообщение для регистрации. |
+| условие | LogLevel | Уровень журнала. |
+| message | String | Сообщение для журналирования. |
 
-### Смотрите также
+### См. также
 
-* class [LogLevel](../../loglevel)
-* class [Logger](../../logger)
-* пространство имен [Aspose.Email.Tools.Logging](../../logger)
-* сборка [Aspose.Email](../../../)
+* class [LogLevel](../../loglevel/)
+* class [Logger](../)
+* namespace [Aspose.Email.Tools.Logging](../../logger/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## WriteIf(LogLevel, string, Exception) {#writeif_1}
 
-Записывает указанное сообщение и исключение, если включен уровень ведения журнала.
+Записывает указанное сообщение и исключение, если уровень журнала включен.
 
 ```csharp
 public void WriteIf(LogLevel condition, string message, Exception exception)
@@ -102,15 +102,15 @@ public void WriteIf(LogLevel condition, string message, Exception exception)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| condition | LogLevel | Уровень журнала. |
-| message | String | Сообщение для регистрации. |
-| exception | Exception | Исключение для журнала. |
+| условие | LogLevel | Уровень журнала. |
+| message | String | Сообщение для журналирования. |
+| исключение | Exception | Исключение для журналирования. |
 
-### Смотрите также
+### См. также
 
-* class [LogLevel](../../loglevel)
-* class [Logger](../../logger)
-* пространство имен [Aspose.Email.Tools.Logging](../../logger)
-* сборка [Aspose.Email](../../../)
+* class [LogLevel](../../loglevel/)
+* class [Logger](../)
+* namespace [Aspose.Email.Tools.Logging](../../logger/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,14 +1,14 @@
 ---
-title: FromVCard
-second_title: Справочник по Aspose.Email для .NET API
-description: ЧитаетMapiContactaspose.email.mapi/mapicontact из указанного файла vCard Поддерживаемые версии vCard 2.1 и 3.0
+title: "MapiContact.FromVCard"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MapiContact. Загружает контакт из файла vCard. Поддерживаются версии vCard 2.1 и 3.0."
 type: docs
 weight: 20
 url: /ru/net/aspose.email.mapi/mapicontact/fromvcard/
 ---
-## FromVCard(string) {#fromvcard_2}
+## FromVCard(string) {#fromvcard_3}
 
-Читает[`MapiContact`](../../mapicontact) из указанного файла vCard Поддерживаемые версии vCard: 2.1 и 3.0
+Загружает контакт из файла vCard. Поддерживаются версии vCard 2.1 и 3.0.
 
 ```csharp
 public static MapiContact FromVCard(string filePath)
@@ -16,60 +16,61 @@ public static MapiContact FromVCard(string filePath)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла для чтения |
+| filePath | String | Путь к файлу vCard. |
 
 ### Возвращаемое значение
 
-чтение[`MapiContact`](../../mapicontact)
+Загруженный контакт.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+### См. также
 
-* class [MapiContact](../../mapicontact)
-* пространство имен [Aspose.Email.Mapi](../../mapicontact)
-* сборка [Aspose.Email](../../../)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## FromVCard(string, Encoding) {#fromvcard_3}
+## FromVCard(string, VCardLoadOptions) {#fromvcard_4}
 
-Читает[`MapiContact`](../../mapicontact) из указанного файла vCard Поддерживаемые версии vCard: 2.1 и 3.0
+Загружает контакт из файла vCard. Поддерживаются версии vCard 2.1 и 3.0.
 
 ```csharp
-public static MapiContact FromVCard(string filePath, Encoding encoding)
+public static MapiContact FromVCard(string filePath, VCardLoadOptions options)
 ```
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filePath | String | Имя файла для чтения |
-| encoding | Encoding | Кодировка файловых данных |
+| filePath | String | Путь к файлу vCard. |
+| options | VCardLoadOptions | Параметры загрузки vCard. |
 
 ### Возвращаемое значение
 
-чтение[`MapiContact`](../../mapicontact)
+Загруженный контакт.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentException | *filePath* является`нулевой`или же`пустой` |
+| ArgumentException | *filePath* равен `null` или пуст. |
 
-### Смотрите также
+### См. также
 
-* class [MapiContact](../../mapicontact)
-* пространство имен [Aspose.Email.Mapi](../../mapicontact)
-* сборка [Aspose.Email](../../../)
+* class [VCardLoadOptions](../../../aspose.email.personalinfo.vcard/vcardloadoptions/)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## FromVCard(Stream) {#fromvcard}
 
-Читает[`MapiContact`](../../mapicontact) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0
+Загружает контакт из потока, содержащего vCard. Поддерживаются версии vCard 2.1 и 3.0.
 
 ```csharp
 public static MapiContact FromVCard(Stream stream)
@@ -77,55 +78,56 @@ public static MapiContact FromVCard(Stream stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для чтения |
+| поток | Stream | Поток для чтения. |
 
 ### Возвращаемое значение
 
-чтение[`MapiContact`](../../mapicontact)
+Загруженный контакт.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает чтение |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает чтение. |
 
-### Смотрите также
+### См. также
 
-* class [MapiContact](../../mapicontact)
-* пространство имен [Aspose.Email.Mapi](../../mapicontact)
-* сборка [Aspose.Email](../../../)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
-## FromVCard(Stream, Encoding) {#fromvcard_1}
+## FromVCard(Stream, VCardLoadOptions) {#fromvcard_1}
 
-Читает[`MapiContact`](../../mapicontact) из указанного потока, содержащего vCard. Поддерживаемые версии vCard: 2.1 и 3.0
+Загружает контакт из потока, содержащего vCard. Поддерживаются версии vCard 2.1 и 3.0.
 
 ```csharp
-public static MapiContact FromVCard(Stream stream, Encoding encoding)
+public static MapiContact FromVCard(Stream stream, VCardLoadOptions options)
 ```
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| stream | Stream | Поток для чтения |
-| encoding | Encoding | Потоковое кодирование данных |
+| поток | Stream | Поток для чтения. |
+| options | VCardLoadOptions | Параметры загрузки vCard. |
 
 ### Возвращаемое значение
 
-чтение[`MapiContact`](../../mapicontact)
+Загруженный контакт.
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| ArgumentNullException | *stream* является`нулевой` |
-| NotSupportedException | *stream* не поддерживает чтение |
+| ArgumentNullException | *stream* равно `null`. |
+| NotSupportedException | *stream* не поддерживает чтение. |
 
-### Смотрите также
+### См. также
 
-* class [MapiContact](../../mapicontact)
-* пространство имен [Aspose.Email.Mapi](../../mapicontact)
-* сборка [Aspose.Email](../../../)
+* class [VCardLoadOptions](../../../aspose.email.personalinfo.vcard/vcardloadoptions/)
+* class [MapiContact](../)
+* namespace [Aspose.Email.Mapi](../../mapicontact/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

@@ -1,7 +1,7 @@
 ---
-title: UpdateTask
-second_title: Справочник по Aspose.Email для .NET API
-description: Обновляет указанную задачу.
+title: "IEWSClient.UpdateTask"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Обновляет указанную задачу."
 type: docs
 weight: 1520
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/updatetask/
@@ -16,18 +16,18 @@ public string UpdateTask(MapiTask task)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| task | MapiTask | Ан[`MapiTask`](../../../aspose.email.mapi/mapitask) содержащие информацию о задании. |
+| task | MapiTask | Объект [`MapiTask`](../../../aspose.email.mapi/mapitask/) с информацией о задаче. |
 
 ### Возвращаемое значение
 
-Ури задачи.
+URI задачи.
 
-### Смотрите также
+### См. также
 
-* class [MapiTask](../../../aspose.email.mapi/mapitask)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiTask](../../../aspose.email.mapi/mapitask/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -42,18 +42,18 @@ public string UpdateTask(string uri, MapiTask task)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uri | String | Идентификатор задачи |
-| task | MapiTask | Ан[`ExchangeTask`](../../exchangetask) содержащие информацию о задании. |
+| task | MapiTask | Объект [`ExchangeTask`](../../exchangetask/) с информацией о задаче. |
 
 ### Возвращаемое значение
 
-Ури задачи.
+URI задачи.
 
-### Смотрите также
+### См. также
 
-* class [MapiTask](../../../aspose.email.mapi/mapitask)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiTask](../../../aspose.email.mapi/mapitask/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -69,20 +69,20 @@ public string UpdateTask(string uri, MapiTask task,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uri | String | Идентификатор задачи |
-| task | MapiTask | Ан[`ExchangeTask`](../../exchangetask) содержащие информацию о задании. |
-| additionalProperties | IEnumerable`1 | Дополнительные свойства MAPI, которые можно использовать в объекте MAPI. |
+| task | MapiTask | Объект [`ExchangeTask`](../../exchangetask/) с информацией о задаче. |
+| additionalProperties | IEnumerable`1 | Дополнительные свойства MAPI, которые могут использоваться в объекте MAPI. |
 
 ### Возвращаемое значение
 
-Ури задачи.
+URI задачи.
 
-### Смотрите также
+### См. также
 
-* class [MapiTask](../../../aspose.email.mapi/mapitask)
-* class [PropertyDescriptor](../../../aspose.email.mapi/propertydescriptor)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MapiTask](../../../aspose.email.mapi/mapitask/)
+* class [PropertyDescriptor](../../../aspose.email.mapi/propertydescriptor/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -96,21 +96,21 @@ public void UpdateTask(ExchangeTask task)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| task | ExchangeTask | Ан[`ExchangeTask`](../../exchangetask) содержащие информацию о задании. |
+| task | ExchangeTask | Объект [`ExchangeTask`](../../exchangetask/) с информацией о задаче. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | Свойство UniqueUri*task* является`нулевой`или же`пустой`. |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *task* является`нулевой`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Свойство UniqueUri объекта *task* равно `null` или `empty`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *task* равно `null`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeTask](../../exchangetask)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeTask](../../exchangetask/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
@@ -124,22 +124,22 @@ public void UpdateTask(ExchangeTask task, UpdateTaskOptions options)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| task | ExchangeTask | Ан[`ExchangeTask`](../../exchangetask) содержащие информацию о задании. |
-| options | UpdateTaskOptions | Варианты обновления. |
+| task | ExchangeTask | Объект [`ExchangeTask`](../../exchangetask/) с информацией о задаче. |
+| options | UpdateTaskOptions | Опции обновления. |
 
 ### Исключения
 
 | исключение | условие |
 | --- | --- |
-| [AsposeArgumentException](../../../aspose.email/asposeargumentexception) | Свойство UniqueUri*task* является`нулевой`или же`пустой`. |
-| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception) | *task* является`нулевой`. |
+| [AsposeArgumentException](../../../aspose.email/asposeargumentexception/) | Свойство UniqueUri объекта *task* равно `null` или `empty`. |
+| [AsposeArgumentNullException](../../../aspose.email/asposeargumentnullexception/) | *task* равно `null`. |
 
-### Смотрите также
+### См. также
 
-* class [ExchangeTask](../../exchangetask)
-* enum [UpdateTaskOptions](../../updatetaskoptions)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [ExchangeTask](../../exchangetask/)
+* enum [UpdateTaskOptions](../../updatetaskoptions/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

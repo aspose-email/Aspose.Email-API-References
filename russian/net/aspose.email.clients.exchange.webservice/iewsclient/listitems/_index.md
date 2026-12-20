@@ -1,39 +1,14 @@
 ---
-title: ListItems
-second_title: Справочник по Aspose.Email для .NET API
-description: Получить список идентификаторов элементов в указанной папке
+title: "IEWSClient.ListItems"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод IEWSClient. Получить список URI элементов в указанной папке"
 type: docs
 weight: 1120
 url: /ru/net/aspose.email.clients.exchange.webservice/iewsclient/listitems/
 ---
-## ListItems(string, string) {#listitems_3}
-
-Получить список идентификаторов элементов в указанной папке
-
-```csharp
-public string[] ListItems(string mailbox, string folder)
-```
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| mailbox | String | Почтовый ящик, который используется для инициализации класса идентификатора папки. |
-| folder | String | папка для поиска предметов |
-
-### Возвращаемое значение
-
-Возвращает список идентификаторов элементов
-
-### Смотрите также
-
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
-
----
-
 ## ListItems(string, string, MailQuery) {#listitems_4}
 
-Получить список идентификаторов элементов в указанной папке
+Получить список URI элементов в указанной папке
 
 ```csharp
 public string[] ListItems(string mailbox, string folder, MailQuery query)
@@ -41,26 +16,26 @@ public string[] ListItems(string mailbox, string folder, MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| mailbox | String | Почтовый ящик, который используется для инициализации класса идентификатора папки. |
-| folder | String | папка для поиска предметов |
-| query | MailQuery | Дополнительные условия для выбора товаров |
+| почтовый ящик | String | Почтовый ящик, используемый для инициализации класса идентификатора папки. |
+| папка | String | папка для поиска элементов |
+| запрос | MailQuery | Дополнительные условия для выбора элементов |
 
 ### Возвращаемое значение
 
-Возвращает список идентификаторов элементов
+Возвращает список URI элементов
 
-### Смотрите также
+### См. также
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string, string, MailQuery, bool) {#listitems_5}
 
-Получить список идентификаторов элементов в указанной папке
+Получить список URI элементов в указанной папке
 
 ```csharp
 public string[] ListItems(string mailbox, string folder, MailQuery query, bool recursive)
@@ -68,27 +43,27 @@ public string[] ListItems(string mailbox, string folder, MailQuery query, bool r
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| mailbox | String | Почтовый ящик, который используется для инициализации класса идентификатора папки. |
-| folder | String | папка для поиска предметов |
-| query | MailQuery | Дополнительные условия для выбора товаров |
-| recursive | Boolean | Указывает, должен ли запрос быть рекурсивным. |
+| почтовый ящик | String | Почтовый ящик, используемый для инициализации класса идентификатора папки. |
+| папка | String | папка для поиска элементов |
+| запрос | MailQuery | Дополнительные условия для выбора элементов |
+| рекурсивный | Boolean | Указывает, должен ли запрос быть рекурсивным. |
 
 ### Возвращаемое значение
 
-Возвращает список идентификаторов элементов
+Возвращает список URI элементов
 
-### Смотрите также
+### См. также
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string) {#listitems}
 
-Получить список идентификаторов элементов в указанной папке
+Получить список URI элементов в указанной папке
 
 ```csharp
 public string[] ListItems(string folder)
@@ -96,23 +71,23 @@ public string[] ListItems(string folder)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folder | String | папка для поиска предметов |
+| папка | String | папка для поиска элементов |
 
 ### Возвращаемое значение
 
-Возвращает список идентификаторов элементов
+Возвращает список URI элементов
 
-### Смотрите также
+### См. также
 
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string, MailQuery) {#listitems_1}
 
-Получить список идентификаторов элементов в указанной папке
+Получить список URI элементов в указанной папке
 
 ```csharp
 public string[] ListItems(string folder, MailQuery query)
@@ -120,25 +95,25 @@ public string[] ListItems(string folder, MailQuery query)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folder | String | папка для поиска предметов |
-| query | MailQuery | Дополнительные условия для выбора товаров |
+| папка | String | папка для поиска элементов |
+| запрос | MailQuery | Дополнительные условия для выбора элементов |
 
 ### Возвращаемое значение
 
-Возвращает список идентификаторов элементов
+Возвращает список URI элементов
 
-### Смотрите также
+### См. также
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## ListItems(string, MailQuery, bool) {#listitems_2}
 
-Получить список идентификаторов элементов в указанной папке
+Получить список URI элементов в указанной папке
 
 ```csharp
 public string[] ListItems(string folder, MailQuery query, bool recursive)
@@ -146,19 +121,44 @@ public string[] ListItems(string folder, MailQuery query, bool recursive)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| folder | String | папка для поиска предметов |
-| query | MailQuery | Дополнительные условия для выбора товаров |
-| recursive | Boolean | Указывает, должен ли запрос быть рекурсивным. |
+| папка | String | папка для поиска элементов |
+| запрос | MailQuery | Дополнительные условия для выбора элементов |
+| рекурсивный | Boolean | Указывает, должен ли запрос быть рекурсивным. |
 
 ### Возвращаемое значение
 
-Возвращает список идентификаторов элементов
+Возвращает список URI элементов
 
-### Смотрите также
+### См. также
 
-* class [MailQuery](../../../aspose.email.tools.search/mailquery)
-* interface [IEWSClient](../../iewsclient)
-* пространство имен [Aspose.Email.Clients.Exchange.WebService](../../iewsclient)
-* сборка [Aspose.Email](../../../)
+* class [MailQuery](../../../aspose.email.tools.search/mailquery/)
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+---
+
+## ListItems(string, string) {#listitems_3}
+
+Получить список URI элементов в указанной папке
+
+```csharp
+public string[] ListItems(string mailbox, string folder)
+```
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| почтовый ящик | String | Почтовый ящик, используемый для инициализации класса идентификатора папки. |
+| папка | String | папка для поиска элементов |
+
+### Возвращаемое значение
+
+Возвращает список URI элементов
+
+### См. также
+
+* interface [IEWSClient](../)
+* namespace [Aspose.Email.Clients.Exchange.WebService](../../iewsclient/)
+* assembly [Aspose.Email](../../../)
+
+

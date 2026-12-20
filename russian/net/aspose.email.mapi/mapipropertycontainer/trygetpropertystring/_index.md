@@ -1,14 +1,14 @@
 ---
-title: TryGetPropertyString
-second_title: Справочник по Aspose.Email для .NET API
-description: Попытаться получить данные свойства в виде строки с указанным тегом и кодовой страницей.
+title: "MapiPropertyContainer.TryGetPropertyString"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Метод MapiPropertyContainer. Получает значение свойства как строку, декодируя ANSI‑строку с указанной кодовой страницей"
 type: docs
 weight: 170
 url: /ru/net/aspose.email.mapi/mapipropertycontainer/trygetpropertystring/
 ---
 ## TryGetPropertyString(long, int) {#trygetpropertystring_3}
 
-Попытаться получить данные свойства в виде строки с указанным тегом и кодовой страницей.
+Получает значение свойства как строку, декодируя ANSI‑строку с указанной кодовой страницей.
 
 ```csharp
 public string TryGetPropertyString(long tag, int codepage)
@@ -16,24 +16,24 @@ public string TryGetPropertyString(long tag, int codepage)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Ключ тега свойства. |
-| codepage | Int32 | Кодовая страница. |
+| тег | Int64 | Тег свойства. |
+| codepage | Int32 | Кодовая страница ANSI (8-битной) строки. |
 
 ### Возвращаемое значение
 
-Строка, содержащая содержимое данных свойства.
+Значение или `null`, если свойство не существует.
 
-### Смотрите также
+### См. также
 
-* class [MapiPropertyContainer](../../mapipropertycontainer)
-* пространство имен [Aspose.Email.Mapi](../../mapipropertycontainer)
-* сборка [Aspose.Email](../../../)
+* class [MapiPropertyContainer](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertycontainer/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## TryGetPropertyString(long) {#trygetpropertystring_2}
 
-Попытаться получить данные свойства в виде строки с указанным тегом.
+Получает значение свойства как строку.
 
 ```csharp
 public string TryGetPropertyString(long tag)
@@ -41,23 +41,23 @@ public string TryGetPropertyString(long tag)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Ключ тега свойства. |
+| тег | Int64 | Тег свойства. |
 
 ### Возвращаемое значение
 
-Строка, содержащая содержимое данных свойства.
+Значение или `null`, если свойство не существует.
 
-### Смотрите также
+### См. также
 
-* class [MapiPropertyContainer](../../mapipropertycontainer)
-* пространство имен [Aspose.Email.Mapi](../../mapipropertycontainer)
-* сборка [Aspose.Email](../../../)
+* class [MapiPropertyContainer](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertycontainer/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## TryGetPropertyString(long, ref string, int) {#trygetpropertystring_1}
 
-Получает значение указанного свойства как тип String. Возвращаемое значение указывает, успешно ли выполнена операция.
+Получает значение свойства как строку, если свойство существует, декодируя ANSI‑строку с указанной кодовой страницей.
 
 ```csharp
 public bool TryGetPropertyString(long tag, ref string value, int codepage)
@@ -65,25 +65,25 @@ public bool TryGetPropertyString(long tag, ref string value, int codepage)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Тег свойства MAPI. |
-| value | String& | Когда этот метод возвращает значение, содержит значение указанного свойства, если свойство существует. Этот параметр передается неинициализированным. |
-| codepage | Int32 | Указанная кодовая страница используется для получения строкового значения. |
+| тег | Int64 | Тег свойства. |
+| value | String& | Когда этот метод возвращается, значение свойства, если оно существует; в противном случае значение остаётся неизменным. |
+| codepage | Int32 | Кодовая страница ANSI (8-битной) строки. |
 
 ### Возвращаемое значение
 
-true, если s был успешно преобразован; в противном случае ложно.
+`true`, если свойство существует; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
-* class [MapiPropertyContainer](../../mapipropertycontainer)
-* пространство имен [Aspose.Email.Mapi](../../mapipropertycontainer)
-* сборка [Aspose.Email](../../../)
+* class [MapiPropertyContainer](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertycontainer/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## TryGetPropertyString(long, ref string) {#trygetpropertystring}
 
-Получает значение указанного свойства как тип String. Возвращаемое значение указывает, успешно ли выполнена операция.
+Получает значение свойства как строку, если свойство существует.
 
 ```csharp
 public bool TryGetPropertyString(long tag, ref string value)
@@ -91,17 +91,17 @@ public bool TryGetPropertyString(long tag, ref string value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| tag | Int64 | Тег свойства MAPI. |
-| value | String& | Когда этот метод возвращается, содержит значение указанного свойства, если свойство существует. Этот параметр передается неинициализированным. |
+| тег | Int64 | Тег свойства. |
+| value | String& | Когда этот метод возвращается, значение свойства, если оно существует; в противном случае значение остаётся неизменным. |
 
 ### Возвращаемое значение
 
-true, если s был успешно преобразован; в противном случае ложно.
+`true`, если свойство существует; в противном случае `false`.
 
-### Смотрите также
+### См. также
 
-* class [MapiPropertyContainer](../../mapipropertycontainer)
-* пространство имен [Aspose.Email.Mapi](../../mapipropertycontainer)
-* сборка [Aspose.Email](../../../)
+* class [MapiPropertyContainer](../)
+* namespace [Aspose.Email.Mapi](../../mapipropertycontainer/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

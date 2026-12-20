@@ -1,14 +1,14 @@
 ---
-title: SmtpException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярSmtpExceptionaspose.email/smtpexception класс
+title: "SmtpException.SmtpException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор SmtpException. Инициализирует новый экземпляр класса SmtpException с кодом состояния, возвращённым сервером"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/smtpexception/smtpexception/
 ---
 ## SmtpException(SmtpStatusCode) {#constructor_1}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../) с кодом состояния, возвращённым сервером.
 
 ```csharp
 public SmtpException(SmtpStatusCode statusCode)
@@ -16,20 +16,20 @@ public SmtpException(SmtpStatusCode statusCode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| statusCode | SmtpStatusCode | Код состояния смтп |
+| statusCode | SmtpStatusCode | Код состояния SMTP. |
 
-### Смотрите также
+### См. также
 
-* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode)
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(SmtpStatusCode, string) {#constructor_2}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../) с кодом состояния, возвращённым сервером, и сообщением об ошибке.
 
 ```csharp
 public SmtpException(SmtpStatusCode statusCode, string message)
@@ -37,37 +37,37 @@ public SmtpException(SmtpStatusCode statusCode, string message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| statusCode | SmtpStatusCode | Код состояния смтп |
-| message | String | Сообщение об ошибке |
+| statusCode | SmtpStatusCode | Код состояния SMTP. |
+| message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode)
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* enum [SmtpStatusCode](../../../aspose.email.clients.smtp/smtpstatuscode/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException() {#constructor}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../).
 
 ```csharp
 public SmtpException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string) {#constructor_3}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public SmtpException(string message)
@@ -75,19 +75,19 @@ public SmtpException(string message)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке |
+| message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, SendMessagesResult) {#constructor_4}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../) с сообщением об ошибке и результатом отправки нескольких сообщений.
 
 ```csharp
 public SmtpException(string message, SendMessagesResult result)
@@ -95,21 +95,21 @@ public SmtpException(string message, SendMessagesResult result)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке |
-| result | SendMessagesResult | Результат операции |
+| message | String | Сообщение, описывающее ошибку. |
+| result | SendMessagesResult | Отправленные и неудавшиеся сообщения. |
 
-### Смотрите также
+### См. также
 
-* class [SendMessagesResult](../../../aspose.email.clients.smtp/sendmessagesresult)
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* class [SendMessagesResult](../../../aspose.email.clients.smtp/sendmessagesresult/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, Exception) {#constructor_6}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public SmtpException(string message, Exception innerException)
@@ -117,20 +117,20 @@ public SmtpException(string message, Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, Exception, MailMessage) {#constructor_7}
 
-Инициализирует новый экземпляр[`SmtpException`](../../smtpexception) класс
+Инициализирует новый экземпляр класса [`SmtpException`](../) для сообщения, которое не удалось отправить.
 
 ```csharp
 public SmtpException(string message, Exception innerException, MailMessage mailMessage)
@@ -138,30 +138,37 @@ public SmtpException(string message, Exception innerException, MailMessage mailM
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
-| mailMessage | MailMessage |  |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
+| mailMessage | MailMessage | Сообщение, которое не удалось отправить. |
 
-### Смотрите также
+### См. также
 
-* class [MailMessage](../../mailmessage)
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+* class [MailMessage](../../mailmessage/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## SmtpException(string, MailMessage) {#constructor_5}
 
+Инициализирует новый экземпляр класса [`SmtpException`](../) для сообщения, которое не удалось отправить.
+
 ```csharp
 public SmtpException(string message, MailMessage mailMessage)
 ```
 
-### Смотрите также
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| message | String | Сообщение, описывающее ошибку. |
+| mailMessage | MailMessage | Сообщение, которое не удалось отправить. |
 
-* class [MailMessage](../../mailmessage)
-* class [SmtpException](../../smtpexception)
-* пространство имен [Aspose.Email](../../smtpexception)
-* сборка [Aspose.Email](../../../)
+### См. также
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+* class [MailMessage](../../mailmessage/)
+* class [SmtpException](../)
+* namespace [Aspose.Email](../../smtpexception/)
+* assembly [Aspose.Email](../../../)
+
+

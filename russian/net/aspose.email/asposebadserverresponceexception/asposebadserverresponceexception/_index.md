@@ -1,14 +1,14 @@
 ---
-title: AsposeBadServerResponceException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeBadServerResponceExceptionaspose.email/asposebadserverresponceexception класс с указанным сообщением об ошибке.
+title: "AsposeBadServerResponceException.AsposeBadServerResponceException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeBadServerResponceException. Инициализирует новый экземпляр класса AsposeBadServerResponceException с указанным сообщением об ошибке"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposebadserverresponceexception/asposebadserverresponceexception/
 ---
 ## AsposeBadServerResponceException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeBadServerResponceException`](../../asposebadserverresponceexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeBadServerResponceException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeBadServerResponceException(string message)
@@ -18,33 +18,33 @@ public AsposeBadServerResponceException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeBadServerResponceException](../../asposebadserverresponceexception)
-* пространство имен [Aspose.Email](../../asposebadserverresponceexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeBadServerResponceException](../)
+* namespace [Aspose.Email](../../asposebadserverresponceexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeBadServerResponceException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeBadServerResponceException`](../../asposebadserverresponceexception) класс.
+Инициализирует новый экземпляр класса [`AsposeBadServerResponceException`](../).
 
 ```csharp
 public AsposeBadServerResponceException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeBadServerResponceException](../../asposebadserverresponceexception)
-* пространство имен [Aspose.Email](../../asposebadserverresponceexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeBadServerResponceException](../)
+* namespace [Aspose.Email](../../asposebadserverresponceexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeBadServerResponceException(string, Exception) {#constructor_3}
 
-Инициализирует новый экземпляр[`AsposeBadServerResponceException`](../../asposebadserverresponceexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeBadServerResponceException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeBadServerResponceException(string message, Exception innerException)
@@ -52,20 +52,20 @@ public AsposeBadServerResponceException(string message, Exception innerException
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeBadServerResponceException](../../asposebadserverresponceexception)
-* пространство имен [Aspose.Email](../../asposebadserverresponceexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeBadServerResponceException](../)
+* namespace [Aspose.Email](../../asposebadserverresponceexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeBadServerResponceException(Exception) {#constructor_1}
 
-Инициализирует новый экземпляр[`AsposeBadServerResponceException`](../../asposebadserverresponceexception) класс со ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeBadServerResponceException`](../) со ссылкой на исключение, которое её вызвало.
 
 ```csharp
 public AsposeBadServerResponceException(Exception innerException)
@@ -73,12 +73,12 @@ public AsposeBadServerResponceException(Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeBadServerResponceException](../../asposebadserverresponceexception)
-* пространство имен [Aspose.Email](../../asposebadserverresponceexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeBadServerResponceException](../)
+* namespace [Aspose.Email](../../asposebadserverresponceexception/)
+* assembly [Aspose.Email](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+

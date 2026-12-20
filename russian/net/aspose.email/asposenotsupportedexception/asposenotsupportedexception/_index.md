@@ -1,30 +1,30 @@
 ---
-title: AsposeNotSupportedException
-second_title: Справочник по Aspose.Email для .NET API
-description: Инициализирует новый экземплярAsposeNotSupportedExceptionaspose.email/asposenotsupportedexception класс.
+title: "AsposeNotSupportedException.AsposeNotSupportedException"
+second_title: "Aspose.Email для .NET справка по API"
+description: "Конструктор AsposeNotSupportedException. Инициализирует новый экземпляр класса AsposeNotSupportedException"
 type: docs
 weight: 10
 url: /ru/net/aspose.email/asposenotsupportedexception/asposenotsupportedexception/
 ---
 ## AsposeNotSupportedException() {#constructor}
 
-Инициализирует новый экземпляр[`AsposeNotSupportedException`](../../asposenotsupportedexception) класс.
+Инициализирует новый экземпляр класса [`AsposeNotSupportedException`](../).
 
 ```csharp
 public AsposeNotSupportedException()
 ```
 
-### Смотрите также
+### См. также
 
-* class [AsposeNotSupportedException](../../asposenotsupportedexception)
-* пространство имен [Aspose.Email](../../asposenotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeNotSupportedException](../)
+* namespace [Aspose.Email](../../asposenotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeNotSupportedException(string) {#constructor_2}
 
-Инициализирует новый экземпляр[`AsposeNotSupportedException`](../../asposenotsupportedexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeNotSupportedException`](../) с указанным сообщением об ошибке.
 
 ```csharp
 public AsposeNotSupportedException(string message)
@@ -34,31 +34,38 @@ public AsposeNotSupportedException(string message)
 | --- | --- | --- |
 | message | String | Сообщение, описывающее ошибку. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeNotSupportedException](../../asposenotsupportedexception)
-* пространство имен [Aspose.Email](../../asposenotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeNotSupportedException](../)
+* namespace [Aspose.Email](../../asposenotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeNotSupportedException(string, string) {#constructor_5}
 
+Инициализирует новый экземпляр класса [`AsposeNotSupportedException`](../) с сообщением об ошибке, построенным из форматной строки с одним аргументом.
+
 ```csharp
 public AsposeNotSupportedException(string format, string parameter)
 ```
 
-### Смотрите также
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| формат | String | Составная строка формата с одним заполнителем, `{0}`. |
+| параметр | String | Значение, вставляемое в *format*. |
 
-* class [AsposeNotSupportedException](../../asposenotsupportedexception)
-* пространство имен [Aspose.Email](../../asposenotsupportedexception)
-* сборка [Aspose.Email](../../../)
+### См. также
+
+* class [AsposeNotSupportedException](../)
+* namespace [Aspose.Email](../../asposenotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeNotSupportedException(string, params object[]) {#constructor_4}
 
-Инициализирует новый экземпляр[`AsposeArgumentOutOfRangeException`](../../asposeargumentoutofrangeexception) класс с указанным сообщением об ошибке.
+Инициализирует новый экземпляр класса [`AsposeNotSupportedException`](../) с составной форматной строкой.
 
 ```csharp
 public AsposeNotSupportedException(string format, params object[] parameters)
@@ -66,20 +73,20 @@ public AsposeNotSupportedException(string format, params object[] parameters)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| format | String | Формат сообщения |
-| parameters | Object[] | Параметры формата |
+| формат | String | Составная строка формата, как для `String.Format`. |
+| parameters | Object[] | Объекты, вставляемые в *format*. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeNotSupportedException](../../asposenotsupportedexception)
-* пространство имен [Aspose.Email](../../asposenotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeNotSupportedException](../)
+* namespace [Aspose.Email](../../asposenotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeNotSupportedException(string, Exception) {#constructor_3}
 
-Инициализирует новый экземпляр[`AsposeNotSupportedException`](../../asposenotsupportedexception) класс с указанным сообщением об ошибке и ссылкой на внутреннее исключение, которое является причиной этого исключения.
+Инициализирует новый экземпляр класса [`AsposeNotSupportedException`](../) с указанным сообщением об ошибке и ссылкой на исключение, которое его вызвало.
 
 ```csharp
 public AsposeNotSupportedException(string message, Exception innerException)
@@ -87,27 +94,33 @@ public AsposeNotSupportedException(string message, Exception innerException)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | String | Сообщение об ошибке, объясняющее причину исключения. |
-| innerException | Exception | Исключение, являющееся причиной текущего исключения, или пустая ссылка (Nothing в Visual Basic), если внутреннее исключение не указано. |
+| message | String | Сообщение, описывающее ошибку. |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-### Смотрите также
+### См. также
 
-* class [AsposeNotSupportedException](../../asposenotsupportedexception)
-* пространство имен [Aspose.Email](../../asposenotsupportedexception)
-* сборка [Aspose.Email](../../../)
+* class [AsposeNotSupportedException](../)
+* namespace [Aspose.Email](../../asposenotsupportedexception/)
+* assembly [Aspose.Email](../../../)
 
 ---
 
 ## AsposeNotSupportedException(Exception) {#constructor_1}
 
+Инициализирует новый экземпляр класса [`AsposeNotSupportedException`](../) со ссылкой на исключение, которое его вызвало.
+
 ```csharp
 public AsposeNotSupportedException(Exception innerException)
 ```
 
-### Смотрите также
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| innerException | Exception | Исключение, вызвавшее данное исключение, или `null`. |
 
-* class [AsposeNotSupportedException](../../asposenotsupportedexception)
-* пространство имен [Aspose.Email](../../asposenotsupportedexception)
-* сборка [Aspose.Email](../../../)
+### См. также
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Email.dll -->
+* class [AsposeNotSupportedException](../)
+* namespace [Aspose.Email](../../asposenotsupportedexception/)
+* assembly [Aspose.Email](../../../)
+
+
